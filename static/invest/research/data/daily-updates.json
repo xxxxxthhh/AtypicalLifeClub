@@ -3,6 +3,84 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "eqix-2026",
+      "signalId": "equinix-q3-2026-billed-cabinets-mrr-20261028",
+      "type": "facts",
+      "evidenceDate": "2026-10-28",
+      "title": {
+        "en": "Equinix Q3 MRR rose 11% year over year as billed cabinets grew 6.2%",
+        "zh": "Equinix 三季度 MRR 同比增 11%，计费机柜增 6.2%"
+      },
+      "change": {
+        "en": "Normalized constant-currency MRR grew 11% year over year, billed cabinets grew 6.2%, MRR per cabinet rose 5.7%, and utilization stayed at 78%.",
+        "zh": "标准化固定汇率 MRR 同比增 11%，计费机柜增 6.2%，单柜 MRR 增 5.7%，利用率持平于 78%。"
+      },
+      "meaning": {
+        "en": "On the disclosed bases, MRR grew faster than billed cabinets and the revenue-per-cabinet proxy improved.",
+        "zh": "按披露口径，MRR 增速高于计费机柜增速，单柜收益代理指标改善。"
+      },
+      "next": {
+        "en": "Compare organic revenue per cabinet and utilization on consistent bases.",
+        "zh": "核对同口径的有机单柜收益率及利用率。"
+      },
+      "id": "research-f8a3c9b0cfcdb558040e8f54625e7dfacb14969113b14f9f8a0d5c1c46974d80",
+      "publishedDate": "2026-11-29",
+      "company": "Equinix",
+      "ticker": "EQIX"
+    },
+    {
+      "reportId": "eqix-2026",
+      "signalId": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
+      "type": "facts",
+      "evidenceDate": "2026-10-28",
+      "title": {
+        "en": "Equinix disclosed 418 MW of previously opened xScale capacity",
+        "zh": "Equinix 披露 xScale 此前已开放 418 MW"
+      },
+      "change": {
+        "en": "Previously opened capacity was 418 MW, with 411 MW leased. The total including announced projects was 604 MW.",
+        "zh": "此前已开放产能为 418 MW，其中 411 MW 已出租。含已公布项目的组合总产能为 604 MW。"
+      },
+      "meaning": {
+        "en": "Portfolio capacity and leasing are quantified. The Hampton/AMER 3 and VIE conditions remain open.",
+        "zh": "组合产能和出租规模已有量化依据。Hampton／AMER 3 及 VIE 条件仍待核实。"
+      },
+      "next": {
+        "en": "Check newly opened Hampton/AMER 3 capacity and comparable VIE exposure.",
+        "zh": "核对 Hampton／AMER 3 的新增开放容量和同口径 VIE 暴露。"
+      },
+      "id": "research-1052ff61f0ae6ca3a73af39523f2bb068c641dc5bbc9e55f551e539327697628",
+      "publishedDate": "2026-11-29",
+      "company": "Equinix",
+      "ticker": "EQIX"
+    },
+    {
+      "reportId": "gevernova-2026",
+      "signalId": "gevernova-q3-2026-wind-loss-guide-20261028",
+      "type": "facts",
+      "evidenceDate": "2026-10-28",
+      "title": {
+        "en": "GE Vernova Wind turned positive in Q3 while its full-year loss guide widened",
+        "zh": "GE Vernova 风电三季度分部 EBITDA 转正，全年亏损指引扩大"
+      },
+      "change": {
+        "en": "Wind segment EBITDA was positive $72M in Q3 versus a $61M loss a year earlier. Its full-year loss guidance widened to $400–500M.",
+        "zh": "风电三季度分部 EBITDA 为 7,200 万美元，上年同期亏损 6,100 万美元。全年亏损指引扩大至 4–5 亿美元。"
+      },
+      "meaning": {
+        "en": "Quarterly improvement coincided with a wider cumulative loss. Attribution of multiple compression still needs verification.",
+        "zh": "单季改善与累计亏损扩大同时出现，倍数压缩归因仍待验证。"
+      },
+      "next": {
+        "en": "Check full-year Wind results and separately review whether the relevant factors compressed the multiple.",
+        "zh": "核对全年风电实绩，并单独复核倍数是否因相关因素压缩。"
+      },
+      "id": "research-ef48e5f81389b69f766ad3b269e36d0f584099b2b6b863ec2a3624763cbf8a8c",
+      "publishedDate": "2026-11-29",
+      "company": "GE Vernova",
+      "ticker": "GEV"
+    },
+    {
       "reportId": "corning-2026",
       "signalId": "corning-q3-2026-carrying-debt-20261029",
       "type": "facts",
