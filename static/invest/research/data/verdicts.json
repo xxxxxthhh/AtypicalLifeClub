@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28",
+  "generatedAt": "2026-11-29",
   "dataAsOf": "2026-11-27",
   "benchmark": "SMH",
   "entries": [
@@ -2792,6 +2792,25 @@
       "daysHeld": 38,
       "migration": false,
       "benchmarkSymbol": "SMH"
+    },
+    {
+      "reportId": "alphabet-2026",
+      "fromStance": "neutral-watch",
+      "toStance": "cautious",
+      "toConviction": "medium",
+      "startDate": "2026-07-30",
+      "startPrice": 333.68,
+      "endDate": "2026-11-29",
+      "endPrice": 272.44,
+      "changePct": -18.4,
+      "benchmarkChangePct": -4.8,
+      "relativePct": -13.6,
+      "bookBenchmarkSymbol": "SMH",
+      "bookBenchmarkChangePct": -18.3,
+      "bookRelativePct": -0.1,
+      "daysHeld": 122,
+      "migration": false,
+      "benchmarkSymbol": "QQQ"
     }
   ]
 }
