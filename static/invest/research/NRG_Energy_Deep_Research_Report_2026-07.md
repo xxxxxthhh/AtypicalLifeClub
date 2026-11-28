@@ -1,13 +1,19 @@
 # NRG Energy Deep Research Report - Does AI Power Demand Reach Merchant Gas and Retail Power?
 
 Coverage date: 2026-07-05
-Last updated: 2026-11-10
+Last updated: 2026-11-29
 Ticker: NYSE: NRG
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive Summary
+
+> **2026-11-29 factual monitoring update**
+>
+> The Q3 10-Q shows a $30M year-over-year benefit in the East economic gross-margin bridge from increased demand response activity, including the CPower acquisition and higher 2026 PJM auction prices. The earnings exhibit reports East adjusted EBITDA of $614M versus $107M and attributes part of the improvement to higher capacity prices for owned generation. The realized gross-margin attribution directly supports the PJM auction-price portion of the original condition and the existing within reading. The $30M is a combined attribution with no standalone auction-price amount. The release attributes the Texas result to retail margins and weather. [Primary source 1](https://www.sec.gov/Archives/edgar/data/1013871/000101387126000025/nrg-20260930.htm) [Primary source 2](https://www.sec.gov/Archives/edgar/data/1013871/000101387126000022/nrgq32026ex991.htm)
+>
+> Valuation retains the 2026-07-30 historical anchor. The published stance and conviction are unchanged.
 
 > **2026-11-10 factual update**: Q3 2026 (quarter ended 2026-09-30; 8-K Ex 99.1 before the open on 2026-11-09; 10-Q the same day) GAAP net income was $561M, Adjusted EBITDA $2,013M ($1,205M a year earlier) and FCFbG $1,242M; segments were Texas $1,018M ($807M; higher retail margins and favorable weather), East $614M ($107M; new assets and CPower plus higher capacity prices for owned generation) and Vivint $317M ($278M; higher customer adds and monthly recurring service margin per customer). 2026 guidance is reaffirmed (Adjusted EBITDA $5,325-5,825M) and 2027 initiated at $5,500-6,000M (excluding the sale). The same day NRG agreed to sell six gas plants totalling 4.9GW (NYISO, ISO-NE, ERCOT) to LS Power for $4B cash, an implied 2027 EV/Adjusted EBITDA of 8.0x per the company, keeping the entire PJM portfolio and CPower, with closing targeted for Q2 2027 (HSR/FERC/NYSPSC) and about 20GW remaining. $977M had been repurchased through 10-31; repurchases total $3B across 2026-2027, with an incremental $1B expected to begin before the end of Q4 2026; post-closing debt reduction of $2B is planned 'to maintain the Company's current leverage profile'. At 9-30 debt and finance leases were $22,923M, cash $148M and total liquidity $6,027M. The 1.2GW BYOP project 'remains on track' with the counterparty unnamed.
 >
