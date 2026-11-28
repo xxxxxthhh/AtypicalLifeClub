@@ -3,13 +3,15 @@
 > **2026-10-31 review of monitoring**: From the Q3 report (disclosed 2026-10-30), derived standalone Q3 operating-cash conversion was about 72.3% and receivables and inventory grew more slowly than revenue sequentially, so cash-conversion is within; the Q3 report gives no module gross margin or price attribution, and the derived Q3 consolidated margin of about 46.61% is only a proxy, so module-gross-margin is unclear.
 
 Coverage date: 2026-09-09
-Last updated: 2026-10-31
+Last updated: 2026-11-29
 Ticker: SZSE: 300308
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive Summary <!-- report-module:overview -->
+
+> **2026-11-12 gross margin disclosure.** Zhongji Innolight reported Q3 2026 gross margin of 46.6% on its website, consistent with the consolidated margin of about 46.61% derived from the quarterly and interim filings. The company said a larger share of high-end products and greater silicon photonics penetration supported the improvement in profitability. Module-level gross margin and the effect of pricing still require disclosure, leaving the original monitoring trigger unresolved. The valuation retains its historical 2026-09-09 basis. The published stance and conviction are unchanged. [Issuer release](https://www.zj-innolight.com/en/newsinfo/232.html)
 
 > **2026-10-31 factual update**: The 2026 Third Quarter Report (unaudited, period ended 2026-09-30, disclosed on CNINFO on 2026-10-30) shows Q3 revenue of RMB 27.769B (+171.83%), parent net profit of RMB 8.587B (+173.74%) and parent net profit ex-exceptionals of RMB 9.018B (+190.13%); Q3 net non-recurring items were −RMB 0.431B, and the company says fair-value losses on listed equity investments in Q3 reduced parent net profit by about RMB 0.440B. 9M revenue was RMB 69.547B (+178.13%), parent net profit RMB 22.238B (+211.81%) and net cash from operating activities RMB 8.008B (+46.81%, which the company attributes mainly to correspondingly higher sales collections; tax refunds received were RMB 5.218B). Deriving Q3 as 9M less the interim: Q3 cost of sales about RMB 14.826B and consolidated gross margin about 46.61% (Q2 derived about 46.42%, 9M 46.39%); Q3 operating cash flow about RMB 6.209B, converting at about 72.3% of Q3 parent net profit (Q2 −19.8%). At 2026-09-30 receivables were RMB 17.309B and inventory RMB 23.878B, +15.39% and +20.44% from end-June, while standalone revenue rose from a derived RMB 22.281B in Q2 to RMB 27.769B (+24.63%). 9M FX losses were about RMB 1.387B (Q3 about RMB 0.678B) and interest income about RMB 0.338B (Q3 about RMB 0.183B). Evidence limits: the full 14-page Q3 report (Sections 1-4 and the quarterly financial statements) was read and contains no capacity/output/unit-sales table, no product-level (module) gross margin, no top-five customer table and no form-factor (pluggable/NPO/CPO) split; Q3 cost of sales and operating cash flow are derived as 9M less the interim and are not separately stated by the issuer.
 
