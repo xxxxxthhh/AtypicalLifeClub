@@ -6048,15 +6048,9 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": [
-      "EQIX"
-    ],
-    "reportIds": [
-      "eqix-2026"
-    ],
-    "monitoringRefs": [
-      "eqix-2026:mrr-cabinet-yield"
-    ]
+    "tickers": ["EQIX"],
+    "reportIds": ["eqix-2026"],
+    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6071,15 +6065,9 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": [
-      "EQIX"
-    ],
-    "reportIds": [
-      "eqix-2026"
-    ],
-    "monitoringRefs": [
-      "eqix-2026:xscale-jv-economics"
-    ]
+    "tickers": ["EQIX"],
+    "reportIds": ["eqix-2026"],
+    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6094,14 +6082,8 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": [
-      "GEV"
-    ],
-    "reportIds": [
-      "gevernova-2026"
-    ],
-    "monitoringRefs": [
-      "gevernova-2026:valuation-wind-drag"
-    ]
+    "tickers": ["GEV"],
+    "reportIds": ["gevernova-2026"],
+    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
   }
 ]
