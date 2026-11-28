@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "marvell-2026",
+      "signalId": "marvell-celestial-ai-fy2027-q2-commercialization-20260828",
+      "type": "facts",
+      "evidenceDate": "2026-08-28",
+      "title": {
+        "en": "Marvell Celestial AI revenue monitoring update",
+        "zh": "Marvell 更新 Celestial AI 收入监测"
+      },
+      "change": {
+        "en": "The FY2027 Q2 Form 10-Q reported immaterial Celestial AI revenue and earnings from closing through August 1.",
+        "zh": "FY2027 第二季 10-Q 披露，Celestial AI 从交割至 8 月 1 日的收入及盈利未达到重大水平。"
+      },
+      "meaning": {
+        "en": "The closing announcement put initial revenue in H2 FY2028. The filing leaves any change in milestone or major design-in timing unconfirmed.",
+        "zh": "交割公告把初步收入预期定在 FY2028 下半年。季报未证实里程碑或大客户设计导入时点变化。"
+      },
+      "next": {
+        "en": "Compare subsequent filings with the stated revenue milestones and watch for a named major-customer design-in.",
+        "zh": "对照后续申报的实际收入里程碑和具名大客户设计导入。"
+      },
+      "id": "research-cf120f91fd59412c9d63f769e6171c8d99e6183741cdc150bb449c22d9067104",
+      "publishedDate": "2026-11-29",
+      "company": "Marvell Technology",
+      "ticker": "MRVL"
+    },
+    {
       "reportId": "innolight-2026",
       "signalId": "innolight-q3-2026-margin-commentary-20261112",
       "type": "facts",
