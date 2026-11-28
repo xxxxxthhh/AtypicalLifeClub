@@ -6172,5 +6172,28 @@
     "monitoringRefs": [
       "neov-2026:dilution-runway"
     ]
+  },
+  {
+    "id": "nrg-east-pjm-auction-margin-attribution-20261109",
+    "date": "2026-11-09",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "NRG：10-Q 将较高 PJM 拍卖价格列入 East 毛利桥",
+      "en": "NRG: 10-Q includes higher PJM auction prices in the East gross-margin bridge"
+    },
+    "detail": {
+      "zh": "Q3 10-Q 在 East 经济毛利同比桥中列出一项 $30M 增益，归因于需求响应活动增加，包括收购 CPower 与 2026 年 PJM 拍卖价格提高。8-K 业绩稿同时披露 East 调整后 EBITDA $614M（上年同期 $107M），并把部分改善归于自有发电机组的容量价格提高。 已实现毛利归因直接支持原条件的 PJM 拍卖价格部分，沿用阈内读数。$30M 是合并归因，PJM 价格贡献无法单列。Texas 的披露归因于零售利润率和天气。 https://www.sec.gov/Archives/edgar/data/1013871/000101387126000025/nrg-20260930.htm https://www.sec.gov/Archives/edgar/data/1013871/000101387126000022/nrgq32026ex991.htm",
+      "en": "The Q3 10-Q shows a $30M year-over-year benefit in the East economic gross-margin bridge from increased demand response activity, including the CPower acquisition and higher 2026 PJM auction prices. The earnings exhibit reports East adjusted EBITDA of $614M versus $107M and attributes part of the improvement to higher capacity prices for owned generation. The realized gross-margin attribution directly supports the PJM auction-price portion of the original condition and the existing within reading. The $30M is a combined attribution with no standalone auction-price amount. The release attributes the Texas result to retail margins and weather. https://www.sec.gov/Archives/edgar/data/1013871/000101387126000025/nrg-20260930.htm https://www.sec.gov/Archives/edgar/data/1013871/000101387126000022/nrgq32026ex991.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "NRG"
+    ],
+    "reportIds": [
+      "nrg-2026"
+    ],
+    "monitoringRefs": [
+      "nrg-2026:ercot-pjm-capacity-pricing"
+    ]
   }
 ]
