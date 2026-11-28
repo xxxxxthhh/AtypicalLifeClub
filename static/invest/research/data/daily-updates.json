@@ -3,6 +3,58 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "cameco-2026",
+      "signalId": "cameco-key-lake-outage-schedule-20261030",
+      "type": "facts",
+      "evidenceDate": "2026-10-30",
+      "title": {
+        "en": "Cameco’s Key Lake mill outage carried into Q4 as the annual production range narrowed",
+        "zh": "Cameco Key Lake 选厂停修延续至四季度，年度产量指引上限调低"
+      },
+      "change": {
+        "en": "The Q3 MD&A says the Key Lake mill outage carried into Q4, with new infrastructure being commissioned. The 2026 attributable production range narrowed from 19.5–21.5M lb to 19.5–20.5M lb.",
+        "zh": "三季度 MD&A 显示，Key Lake 选厂停修由第三季度延续至第四季度，新设施正在调试。2026 年权益产量指引由 1,950–2,150 万磅收窄至 1,950–2,050 万磅。"
+      },
+      "meaning": {
+        "en": "Cameco attributed the narrower range to greater certainty about production timing near year-end. The Q2 MD&A gave a start quarter and a longer planned outage without giving a completion date. The two original tests still lack disruption attribution and a planned completion date, respectively. The reading moves from within range to unclear.",
+        "zh": "Cameco 将指引收窄归因于临近年底时生产时点更明确。二季度 MD&A 给出停修开始季度及较长的计划停修期，未列明确完工日。两项原条件所需的中断归因与计划完工日仍待证实，读数由阈内改为不明。"
+      },
+      "next": {
+        "en": "Check the issuer’s original and actual completion or restart dates and its explanation for the production guidance.",
+        "zh": "核对发行人披露的原定与实际完工或重启时间，以及产量指引的原因说明。"
+      },
+      "id": "research-8821f8f3b268d7ab285278d8acffcbba210bed03e3b11053a61ae2821c6d917a",
+      "publishedDate": "2026-11-28",
+      "company": "Cameco Corporation",
+      "ticker": "CCJ"
+    },
+    {
+      "reportId": "cerebras-2026",
+      "signalId": "cerebras-openai-capacity-shortfall-20261112",
+      "type": "facts",
+      "evidenceDate": "2026-11-12",
+      "title": {
+        "en": "Cerebras disclosed a shortfall in capacity delivered to OpenAI",
+        "zh": "Cerebras 披露 OpenAI 容量交付低于合同约定"
+      },
+      "change": {
+        "en": "The Q3 10-Q says capacity delivered to OpenAI as of September 30 was below the master agreement’s requirement before adjusting for excused delays. On that basis, service credits began accruing on October 1. Either party can elect to terminate a tranche if the shortfall remains uncured 90 days after the relevant milestone.",
+        "zh": "三季度 10-Q 披露，截至 9 月 30 日，未计入获豁免延误时，向 OpenAI 交付的容量低于主协议约定。按同一口径，服务抵扣自 10 月 1 日起开始累计。若短缺在相关里程碑后 90 天仍未补足，双方均可选择终止相应批次。"
+      },
+      "meaning": {
+        "en": "RPO was US$26.1B, above the US$24.0B floor. The delivery shortfall and conditional termination rights leave actual termination or a reduction in committed capacity unresolved. The earnings release gives no attributable amount for new named non-OpenAI, non-UAE contracts. The compound reading remains unclear.",
+        "zh": "RPO 为 261 亿美元，高于 240 亿美元下限。交付缺口和有条件的终止权仍无法确定实际终止或承诺容量下调。业绩稿未披露具名非 OpenAI、非 UAE 客户新增合同的可归属金额，原复合条件仍为不明。"
+      },
+      "next": {
+        "en": "Check for actual tranche termination, changes in committed capacity, cure of shortfalls, and contract value or attributable RPO for named new customers.",
+        "zh": "留意实际终止、承诺容量变更、缺口补足及新具名客户的合同金额或可归属 RPO。"
+      },
+      "id": "research-071b2d4a3731b6ace4f3f8d9927ca11b72800d6bc501b3c62eeb870497db4ab8",
+      "publishedDate": "2026-11-28",
+      "company": "Cerebras Systems",
+      "ticker": "CBRS"
+    },
+    {
       "reportId": "broadcom-2026",
       "signalId": "broadcom-fy2026-q3-vcf-contract-terms-10q",
       "type": "facts",
