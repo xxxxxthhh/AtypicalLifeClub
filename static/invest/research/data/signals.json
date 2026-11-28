@@ -6071,9 +6071,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:mrr-cabinet-yield"
+    ]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6088,9 +6094,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:xscale-jv-economics"
+    ]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6105,9 +6117,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["GEV"],
-    "reportIds": ["gevernova-2026"],
-    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
+    "tickers": [
+      "GEV"
+    ],
+    "reportIds": [
+      "gevernova-2026"
+    ],
+    "monitoringRefs": [
+      "gevernova-2026:valuation-wind-drag"
+    ]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6176,6 +6194,29 @@
     ],
     "monitoringRefs": [
       "nrg-2026:ercot-pjm-capacity-pricing"
+    ]
+  },
+  {
+    "id": "nrg-q3-2026-retail-vivint-volume-customers-20261109",
+    "date": "2026-11-09",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "NRG Q3 家庭售电量增长 9.0%，零售家庭客户减少 1.6%",
+      "en": "NRG Q3 home electricity sales rose 9.0% as retail Home customers fell 1.6%"
+    },
+    "detail": {
+      "zh": "NRG 2026 Q3 10-Q 披露家庭和商业零售售电量分别为 18,819 GWh 与 28,371 GWh，同比 +9.0% 与 +4.2%。期末零售家庭客户 552.0 万（−1.6%），Vivint Smart Home 客户 259.3 万（+7.4%，含 Home Protection）。Texas 服务零售负荷的成本下降 16%，East 上升 4%。8-K 附件 99.1 称 Vivint 单客户月度经常性服务毛利上升，未量化涨幅。指标方向各异，原监测读数维持不明。https://www.sec.gov/Archives/edgar/data/1013871/000101387126000025/nrg-20260930.htm https://www.sec.gov/Archives/edgar/data/1013871/000101387126000022/nrgq32026ex991.htm",
+      "en": "NRG's Q3 2026 10-Q reports 18,819 GWh of home retail electricity sales (+9.0% year over year) and 28,371 GWh of business retail electricity sales (+4.2%). Quarter-end retail Home customers were 5.520M (−1.6%), and Vivint Smart Home customers were 2.593M (+7.4%, including Home Protection). The cost to serve retail load fell 16% in Texas and rose 4% in the East. The 8-K Exhibit 99.1 reports higher monthly recurring service margin per Vivint customer without quantifying the increase. The mixed indicators retain the unclear monitoring reading. https://www.sec.gov/Archives/edgar/data/1013871/000101387126000025/nrg-20260930.htm https://www.sec.gov/Archives/edgar/data/1013871/000101387126000022/nrgq32026ex991.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "NRG"
+    ],
+    "reportIds": [
+      "nrg-2026"
+    ],
+    "monitoringRefs": [
+      "nrg-2026:retail-vivint-margin"
     ]
   }
 ]
