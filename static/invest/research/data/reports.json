@@ -1893,7 +1893,7 @@
     ],
     "category": "tech",
     "date": "2026-07-05",
-    "lastUpdate": "2026-11-28",
+    "lastUpdate": "2026-11-29",
     "file": "/invest/research/reports/view.html?id=eqix-2026",
     "markdownFiles": {
       "zh": "/invest/research/Equinix_深度研究报告_2026-07.md",
@@ -2019,14 +2019,14 @@
           "en": "Hampton / AMER 3 and other xScale JVs add capacity without excessive VIE exposure"
         },
         "latest": {
-          "zh": "Q3 2026（8-K Ex 99.1 与 10-Q，2026-10-28）：新闻稿及所读 10-Q 章节（附注 4 权益法投资与 VIE、MD&A 概览／扩张机会／流动性）中未见 xScale 产能、lease-up 或 JV 经济性数据；9 月完成的 atNorth 合资企业在 10-Q 中与 xScale 合资企业分列。VIE 风险暴露属资本／资产负债表输入，留待 Mode B。",
-          "en": "Q3 2026 (8-K Ex 99.1 and 10-Q, 2026-10-28): no xScale capacity, lease-up or JV-economics figures were found in the release or in the 10-Q sections read (Note 4 equity method investments and VIEs; MD&A overview, expansion opportunities and liquidity); the atNorth joint venture completed in September is presented separately from the xScale joint ventures in the 10-Q. VIE exposure is a capital/balance-sheet input left to Mode B."
+          "zh": "Q3 2026（2026-10-28 发行人演示第 26 页）：xScale 此前已开放 418 MW、已出租 411 MW；含已公布项目的组合总产能为 604 MW、已出租 583 MW。演示未单列 Hampton／AMER 3 产能。同期 10-Q 附注 4 将 atNorth 与 xScale 合资企业分列。",
+          "en": "Q3 2026 (2026-10-28 issuer deck, slide 26): xScale previously opened capacity was 418 MW, with 411 MW leased. Total portfolio capacity including announced projects was 604 MW, with 583 MW leased. The deck does not break out Hampton/AMER 3 capacity. The Q3 10-Q's Note 4 presents atNorth separately from the xScale joint ventures."
         },
         "nextCheck": "2026-Q3 xScale JV disclosures and capacity updates",
         "nextCheckDate": "2026-10",
         "reading": "unclear",
         "readingAsOf": "2026-10-28",
-        "readingNote": "产能腿无本季披露，VIE 暴露腿属资本输入、本包不判，两腿均未知。 / The capacity leg has no Q3 disclosure and the VIE-exposure leg is a capital input not graded in this package; both legs are unknown."
+        "readingNote": "已核实组合产能与出租规模。Hampton／AMER 3 新增开放容量、VIE 暴露的项目归属和历史可比性仍待核对，合取条件未定。 / Portfolio capacity and leasing are documented. Newly opened Hampton/AMER 3 capacity and the attribution and comparability of VIE exposure remain unresolved, leaving the combined condition open."
       },
       {
         "id": "mrr-cabinet-yield",
@@ -2041,14 +2041,14 @@
           "en": "MRR growth matches or exceeds cabinet additions and utilization, avoiding footprint growth without yield"
         },
         "latest": {
-          "zh": "Q3 2026（8-K Ex 99.1 与 10-Q，2026-10-28）：recurring revenue $2.442B（Q3 2025 为 $2.215B；据 10-Q 同比 +10%，reported 与 constant currency 一致）；新闻稿称 MRR 连续第四个季度同比双位数增长，未给精确百分比。2026-09-30 与 2025-09-30 cabinet utilization 均约 78%。新闻稿称 2026 年计划交付的 cabinets 比最初预期多近 40%（计划产能，不是计费 cabinet 增量）；所读文件未披露计费 cabinet 数量或增量。",
-          "en": "Q3 2026 (8-K Ex 99.1 and 10-Q, 2026-10-28): recurring revenue was $2.442B (Q3 2025: $2.215B; +10% YoY as reported and in constant currency per the 10-Q); the release says MRR grew double digits YoY for the fourth consecutive quarter without an exact percentage. Cabinet utilization was approximately 78% at both 2026-09-30 and 2025-09-30. The release says nearly 40% more cabinets are planned for delivery in 2026 than initially anticipated (planned capacity, not billed-cabinet additions); billed-cabinet counts or additions are not disclosed in the documents read."
+          "zh": "Q3 2026（2026-10-28 发行人演示第 7、23 页与同期 10-Q）：经常性收入 $2.442B（上年 $2.215B，同比 +10%）。标准化固定汇率 MRR 同比 +11%。期末计费机柜 313,300 个，上年 295,000 个（同比 +6.2%），上季 307,600 个（环比净增 5,700 个）。报告口径单柜 MRR 为 $2,574，上年 $2,436（同比 +5.7%）。期末利用率 78%，同比持平。演示指标自 2025 Q4 起纳入 MainOne。",
+          "en": "Q3 2026 (2026-10-28 issuer deck, slides 7 and 23, and Q3 10-Q): recurring revenue was $2.442B (prior year $2.215B, +10% YoY). Normalized constant-currency MRR grew 11% YoY. Billed cabinets reached 313,300 from 295,000 a year earlier (+6.2%) and 307,600 the prior quarter (+5,700). As-reported MRR per cabinet was $2,574 versus $2,436 (+5.7% YoY). Period-end utilization was 78%, unchanged YoY. The deck metrics include MainOne beginning in Q4 2025."
         },
         "nextCheck": "MRR, cabinet and utilization disclosures",
         "nextCheckDate": "2026-10",
-        "reading": "unclear",
+        "reading": "within",
         "readingAsOf": "2026-10-28",
-        "readingNote": "MRR／recurring revenue 增速与 utilization 已核；cabinet additions 未披露，无法比较 MRR 增速与 cabinet 增量，未知腿不判未触发。 / Recurring-revenue growth and utilization verified; cabinet additions are undisclosed, so MRR growth cannot be compared with cabinet additions and the unknown leg is not graded within."
+        "readingNote": "按各自披露口径，MRR 增速高于计费机柜增速，利用率持平，披露的单柜 MRR 同比增长。MainOne 纳入口径与汇率口径不同，不能把增速差全部归因于有机收益率。 / On the disclosed bases, MRR outgrew billed cabinets, utilization held steady and reported MRR per cabinet rose YoY. MainOne scope and currency differences limit attribution of the spread to organic yield."
       },
       {
         "id": "power-capex-availability",

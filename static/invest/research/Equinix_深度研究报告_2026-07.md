@@ -3,7 +3,7 @@
 > **2026-10-30 监测复核**: 互联收入与净增量支持密度方向，不能独立认证 proximity moat；interconnection-revenue-density 为 unclear。
 
 标的收录日期：2026-07-05
-最近更新日期：2026-11-28
+最近更新日期：2026-11-29
 代码：NASDAQ: EQIX
 免责声明：本报告仅用于信息与研究交流，不构成任何投资建议，请自行完成尽职调查。
 
@@ -155,8 +155,8 @@
 | --- | --- | --- | --- |
 | Interconnection revenue 与平台密度 | ~~Q1 interconnection revenue $446M；2025 年末 507,000+ interconnections~~ **Q2 2026 新增 interconnections 创纪录 9,700 个（Q1 interconnection revenue $446M、2025 年末 507,000+ 为上次收入/存量口径）**；**Q3 2026（2026-10-28 发布）：interconnection revenue $465M（Q3 2025 为 $422M，同比 +10%，reported 与 normalized constant currency 一致；Q2 2026 为 $453M）；Fabric revenue +24%；净增 interconnections 6,900 个** | interconnection revenue 和 total interconnections 继续增长，验证 AI/云/网络 proximity moat | 2026-Q3 interconnection revenue and platform metrics |
 | AI bookings 与 annualized presales | ~~Q1 annualized gross bookings $378M、presales 约 $140M、largest deals 约 60% AI-related~~ **Q2 2026 annualized gross bookings $424M（+23% Y/Y）；presales 约 $140M、largest deals 约 60% AI-related 为 Q1 口径**；**Q3 2026（2026-10-28 发布）：annualized gross bookings 创纪录 $533M（同比 +35%；前九个月 $1.3B、+23%）；新闻稿与 10-Q 未给 presales 金额或 AI 相关交易占比** | AI-related largest deals 维持高位并转化为 commenced recurring revenue | 2026-Q3 bookings and presales |
-| xScale JV capacity 与经济性 | Q1 xScale JV equity investments $678M；Hampton campus $459M consideration 转入 AMER 3 JV；**Q3 2026（2026-10-28 发布）：新闻稿及所读 10-Q 章节（权益法投资附注、MD&A）中未见 xScale 产能或 lease-up 数据** | Hampton / AMER 3 与其他 xScale JVs 增加容量，同时不过度扩大 VIE 风险暴露 | xScale JV disclosures and capacity updates |
-| MRR / cabinet yield proxy | ~~MRR 同比 +12% reported；2025 增加 23,250 个 retail cabinets~~ **Q2 2026 MRR 同比 +11%（reported 与 normalized constant currency 一致）；recurring revenue $2.377B**；**Q3 2026（2026-10-28 发布）：recurring revenue $2.442B（同比 +10%，reported 与 constant currency 一致）；新闻稿称 MRR 同比双位数增长；cabinet utilization 在 2026-09-30 与 2025-09-30 均约 78%；所读文件未披露计费 cabinet 增量** | MRR 增长高于或匹配 cabinet additions 与 utilization，避免只扩 footprint 不扩收益 | MRR, cabinet and utilization disclosures |
+| xScale JV capacity 与经济性 | Q1 xScale JV equity investments $678M，Hampton campus 以 $459M 对价转入 AMER 3 JV。Q3 发行人演示披露此前已开放产能 418 MW（已出租 411 MW），含已公布项目的组合总产能 604 MW（已出租 583 MW）。演示未单列 Hampton／AMER 3，VIE 条件仍待复核。[Q3 演示第 26 页](https://d1io3yog0oux5.cloudfront.net/_9265c348484ba4c35acb76f7e6f1f241/equinix/db/2183/27073/earnings_presentation/Equinix_Q3_26_Earnings_Presentation_Final.pdf) | Hampton / AMER 3 与其他 xScale JVs 增加容量，同时不过度扩大 VIE 风险暴露 | xScale JV disclosures and capacity updates |
+| MRR / cabinet yield proxy | Q3 经常性收入 $2.442B（同比 +10%）。Q3 发行人演示披露，标准化固定汇率 MRR 同比 +11%，计费机柜 313,300 个（同比 +6.2%、环比净增 5,700 个），报告口径单柜 MRR 为 $2,574（同比 +5.7%），期末利用率 78%、同比持平。按各自披露口径，MRR 增速高于计费机柜增速。演示自 2025 Q4 起纳入 MainOne。[Q3 演示第 7、23 页](https://d1io3yog0oux5.cloudfront.net/_9265c348484ba4c35acb76f7e6f1f241/equinix/db/2183/27073/earnings_presentation/Equinix_Q3_26_Earnings_Presentation_Final.pdf) | MRR 增长高于或匹配 cabinet additions 与 utilization，避免只扩 footprint 不扩收益 | MRR, cabinet and utilization disclosures |
 | 电力可得性与 capex 约束 | 2026 non-recurring capex 指引约 $3.8B（不含 xScale/land），power 与 supply chain 为明确风险；**Q3 2026（2026-10-28 发布）：Q3 capex $1,558M（Q3 2025 为 $1,136M）；FY2026 总 capex 指引 $5–6B 与 non-recurring capex 指引 $4,710–5,690M 不变；新闻稿称 2026 年计划交付 cabinets 比最初预期多近 40%；10-Q 仍称多数都会区存在审批延迟、电价上涨推高 utilities 费用** | power、grid interconnect、供应链或 capex inflation 推迟 capacity 或压缩 returns | capex, power and project timing updates |
 
 未来 rerun 应由这些项目触发。只有当 monitoring update 改变链条 read-through 或估值容错率时，报告才需要实质更新。
