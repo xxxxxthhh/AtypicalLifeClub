@@ -6080,5 +6080,28 @@
     "monitoringRefs": [
       "eqix-2026:xscale-jv-economics"
     ]
+  },
+  {
+    "id": "gevernova-q3-2026-wind-loss-guide-20261028",
+    "date": "2026-10-28",
+    "title": {
+      "zh": "GE Vernova 风电三季度分部 EBITDA 转正，全年亏损指引扩大",
+      "en": "GE Vernova Wind turned positive in Q3 while its full-year loss guide widened"
+    },
+    "detail": {
+      "zh": "风电三季度分部 EBITDA 为 7,200 万美元，上年同期亏损 6,100 万美元。前九个月亏损由 3.73 亿扩大至 5.85 亿美元，全年亏损指引由约 4 亿扩大至 4–5 亿美元。倍数压缩这一完整条件仍待单独复核。后续核对全年实绩及压缩归因。来源 https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm",
+      "en": "Wind segment EBITDA was $72M, versus a $61M loss a year earlier. The nine-month loss widened to $585M from $373M and FY2026 loss guidance widened to $400–500M from about $400M. Assessment of the full multiple-compression condition remains open. Check full-year results and test any multiple-compression attribution separately. Source https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm"
+    },
+    "crossChecks": [],
+    "scope": "report-monitoring",
+    "tickers": [
+      "GEV"
+    ],
+    "reportIds": [
+      "gevernova-2026"
+    ],
+    "monitoringRefs": [
+      "gevernova-2026:valuation-wind-drag"
+    ]
   }
 ]
