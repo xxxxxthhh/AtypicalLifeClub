@@ -6057,5 +6057,28 @@
     "monitoringRefs": [
       "eqix-2026:mrr-cabinet-yield"
     ]
+  },
+  {
+    "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
+    "date": "2026-10-28",
+    "title": {
+      "zh": "Equinix 披露 xScale 此前已开放 418 MW",
+      "en": "Equinix disclosed 418 MW of previously opened xScale capacity"
+    },
+    "detail": {
+      "zh": "xScale 此前已开放 418 MW、已出租 411 MW。含已公布项目的组合总产能为 604 MW、已出租 583 MW。演示未单列 Hampton／AMER 3，仍需核对该项目的新增开放容量及可比的 VIE 风险暴露。来源 https://d1io3yog0oux5.cloudfront.net/_9265c348484ba4c35acb76f7e6f1f241/equinix/db/2183/27073/earnings_presentation/Equinix_Q3_26_Earnings_Presentation_Final.pdf https://www.sec.gov/Archives/edgar/data/1101239/000110123926000180/eqix-20260930.htm",
+      "en": "xScale had 418 MW of previously opened capacity, with 411 MW leased. The total including announced projects was 604 MW of capacity and 583 MW leased. The deck does not break out Hampton/AMER 3. Follow up on newly opened capacity there and comparable VIE exposure. Sources https://d1io3yog0oux5.cloudfront.net/_9265c348484ba4c35acb76f7e6f1f241/equinix/db/2183/27073/earnings_presentation/Equinix_Q3_26_Earnings_Presentation_Final.pdf https://www.sec.gov/Archives/edgar/data/1101239/000110123926000180/eqix-20260930.htm"
+    },
+    "crossChecks": [],
+    "scope": "report-monitoring",
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:xscale-jv-economics"
+    ]
   }
 ]
