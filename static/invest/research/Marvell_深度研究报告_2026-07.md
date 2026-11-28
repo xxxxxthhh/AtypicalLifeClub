@@ -1,13 +1,17 @@
 # Marvell Technology（MRVL）深度研究报告
 
 标的收录日期：2026-07-04
-最近更新日期：2026-11-03
+最近更新日期：2026-11-29
 代码：NASDAQ: MRVL
 免责声明：本报告仅用于信息与研究交流，不构成任何投资建议，请自行完成尽职调查。
 
 ---
 
 ## 执行摘要
+
+> **Celestial AI 监测（2026-11-29）。** Marvell 在 2 月 2 日交割公告中预计，Celestial AI 自 FY2028 下半年开始贡献收入，FY2028 第四季的年化收入运行率达到 5 亿美元，FY2029 第四季达到 10 亿美元。上述数字为管理层预期。8 月 28 日提交的 FY2027 第二季 Form 10-Q 附注 4 披露，从交割至 8 月 1 日季末，Celestial AI 的收入和盈利均未达到重大水平。该申报未证实收入里程碑或具名大客户设计导入提前或延后。[交割公告](https://investor.marvell.com/news-events/press-releases/detail/1005/marvell-completes-acquisition-of-celestial-ai) · [Form 10-Q](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000025/0001835632-26-000025.pdf)
+>
+> **历史估值边界。** 报告沿用 7 月 30 日的估值口径，已发布的立场和确信度维持原判。
 
 > **2026-11-03 并购事实**：并购（8-K Item 1.01，2026-11-02；协议日 2026-11-01）：Marvell 与 Lumentum 签署最终协议，以全股票方式收购 Lumentum，固定换股比例为每股 Lumentum 换 4.500 股 Marvell，Matt Murphy 续任董事长兼 CEO，含 Lumentum CEO Michael Hurlston 在内的三名 Lumentum 董事将进入 Marvell 董事会。公司预计 2028 年上半年交割，尚需双方股东批准（含增加授权股本的章程修订）、HSR 及其他监管批准、S-4 生效等条件；协议外部日为 2027-11-01，在监管批准未取得等情形下可延至 2028-08-01。交易尚未完成。
 >
@@ -130,7 +134,7 @@ Matt Murphy 管理层的优点是战略转向清晰：剥离/弱化低增长业�
 1. **客户项目可见度低。** Amazon Trainium、Microsoft Maia 等项目份额和代际切换不透明。
 2. **Broadcom 竞争更强。** AVGO 在 custom XPU 上已有更大规模、更强现金流和客户锁定。
 3. 历史估值口径：**估值过高——2026-07-31 已削弱。** ~~约 19x FY2027E EV/Sales 对任何收入延迟都很敏感。~~ **按 07-30 重新裁定收盘 $183.30，EV/Sales 约 14.1x FY2027E（07-29 谷底约 12.6x，属已被取代的中间口径）。** 对收入延迟的敏感性性质未变，但程度已下降。
-4. **Celestial AI 贡献偏远期。** 收购增强技术栈，但收入显著贡献要到 FY2028 后，整合风险存在。
+4. **Celestial AI 贡献偏远期。** 公司在交割时预计 FY2028 下半年开始贡献收入，并在当年第四季加速。后续申报仍需验证兑现进度。
 5. **NVLink Fusion 可能是生态锁定而非利润转移。** NVIDIA 提供 fabric 和关键系统组件，MRVL 的议价空间未必无限。
 
 下行情景：若 AWS/Microsoft custom silicon ramp 慢于预期，或 Broadcom/Alchip/内部团队拿走更多份额，MRVL 的收入展望会被下修，当前高倍数会先压缩。
@@ -211,7 +215,7 @@ Marvell 的链条验证任务，是检验 custom ASIC、光互连和 NVIDIA 兼�
 - FY2027 Q1 收入 $2.42B、Q1 财务表、现金/债务/现金流与 2026-07-02 收盘 $245.29、市值约 $214.6B，使用 Yahoo Finance/yfinance 于 2026-07-04 拉取。该市场数据会随行情源修订，后续应由 `static/invest/research/update_prices.py` 维护。
 - FY2027/FY2028 收入展望约 $11.5B/$16.5B、数据中心收入约 $1.832B、当前季度约 $2.7B 收入和 $0.93 EPS 指引、AI bookings 评论，参考 MarketWatch 报道：https://www.marketwatch.com/story/marvells-stock-seesaws-as-exceptional-ai-demand-drives-a-stronger-growth-outlook-05324935。
 - NVIDIA $2B 投资、NVLink Fusion 合作、Marvell custom XPU 与 optical interconnect 角色，参考 Tom's Hardware 报道：https://www.tomshardware.com/tech-industry/nvidia-invests-2-billion-in-marvell-to-deepen-nvlink-fusion-partnership。
-- Celestial AI $3.25B 收购、photonic fabric、FY2028 后贡献节奏，参考 WSJ 报道：https://www.wsj.com/business/marvell-technology-swings-to-profit-on-higher-data-center-demand-00cf6185。
+- Celestial AI 公布的 $3.25B 交易金额及 photonic fabric 背景，参考 WSJ 报道：https://www.wsj.com/business/marvell-technology-swings-to-profit-on-higher-data-center-demand-00cf6185。上文链接的发行人交割公告预计自 FY2028 下半年开始贡献收入。
 - AWS Trainium、Microsoft Maia、客户可见度和 custom accelerator 收入不确定性，参考 Barron's 报道：https://www.barrons.com/articles/marvell-stock-downgraded-amazon-microsoft-37ce1f32。
 
 2026-11-03 独立复核的一手来源：[Source 1](https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/d81187dex991.htm); [Source 2](https://www.sec.gov/Archives/edgar/data/1835632/000119312526442728/d352474d425.htm)

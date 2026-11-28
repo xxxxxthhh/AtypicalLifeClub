@@ -9663,8 +9663,8 @@
     "priceSymbol": "MRVL",
     "title": "Marvell Technology 深度研究报告 - Broadcom 之外的 custom ASIC 与光互连架构校验",
     "titleEn": "Marvell Technology Deep Research Report - Custom ASIC and Optical Interconnect Check Beyond Broadcom",
-    "summary": "2026-11-03 — 并购（8-K Item 1.01，2026-11-02；协议日 2026-11-01）：Marvell 与 Lumentum 签署最终协议，以全股票方式收购 Lumentum，固定换股比例为每股 Lumentum 换 4.500 股 Marvell，Matt Murphy 续任董事长兼 CEO，含 Lumentum CEO Michael Hurlston 在内的三名 Lumentum 董事将进入 Marvell 董事会。公司预计 2028 年上半年交割，尚需双方股东批准（含增加授权股本的章程修订）、HSR 及其他监管批准、S-4 生效等条件；协议外部日为 2027-11-01，在监管批准未取得等情形下可延至 2028-08-01。交易尚未完成。 同一联合新闻稿（8-K Ex 99.1，0001193125-26-442714）称 FY2027 Q3 初步收入与此前指引一致，维持中值（2026-08-27 指引 $3.150B），区间由 ±5% 收窄至 ±2%；未给分部或客户拆分。 估值、网格与立场仍按 2026-07-30 历史基础，均以独立公司为前提；并购条款待 Mode B 重算，价格、估值数字、立场和确信度本包未更新。",
-    "summaryEn": "2026-11-03 — Merger (8-K Item 1.01, 2026-11-02; agreement dated 2026-11-01): Marvell and Lumentum signed a definitive agreement for Marvell to acquire Lumentum in an all-stock transaction at a fixed 4.500 Marvell shares per Lumentum share; Matt Murphy remains Chairman and CEO, and three Lumentum directors including CEO Michael Hurlston will join the Marvell board. The companies expect closing in the first half of calendar 2028, subject to both stockholder votes (including a charter amendment increasing authorized shares), HSR and other regulatory approvals, S-4 effectiveness and other conditions; the outside date is 2027-11-01, extendable to 2028-08-01 in certain circumstances where required regulatory approvals are outstanding. The transaction has not closed. The same joint release (8-K Ex 99.1, 0001193125-26-442714) reports FY2027 Q3 preliminary revenue consistent with prior guidance, keeping the midpoint (the $3.150B guide of 2026-08-27) and narrowing the range from +/-5% to +/-2%; it gives no segment or customer split. Valuation, the grid and the stance remain on the 2026-07-30 historical basis , all on a standalone premise; the merger terms await Mode B recomputation, and price, valuation figures, stance and conviction are not updated in this package.",
+    "summary": "2026-11-29 监测更新：Marvell 2026-02-02 交割公告预计 Celestial AI 自 FY2028 下半年开始贡献收入，FY2028 第四季年化运行率达 5 亿美元、FY2029 第四季达 10 亿美元（管理层预期）；2026-08-28 提交的 FY2027 第二季 10-Q 附注 4 披露，交割至 2026-08-01 季末的收入和盈利均未达到重大水平，未证实收入里程碑或具名大客户设计导入提前或延后。 2026-11-03 — 并购（8-K Item 1.01，2026-11-02；协议日 2026-11-01）：Marvell 与 Lumentum 签署最终协议，以全股票方式收购 Lumentum，固定换股比例为每股 Lumentum 换 4.500 股 Marvell，Matt Murphy 续任董事长兼 CEO，含 Lumentum CEO Michael Hurlston 在内的三名 Lumentum 董事将进入 Marvell 董事会。公司预计 2028 年上半年交割，尚需双方股东批准（含增加授权股本的章程修订）、HSR 及其他监管批准、S-4 生效等条件；协议外部日为 2027-11-01，在监管批准未取得等情形下可延至 2028-08-01。交易尚未完成。 同一联合新闻稿（8-K Ex 99.1，0001193125-26-442714）称 FY2027 Q3 初步收入与此前指引一致，维持中值（2026-08-27 指引 $3.150B），区间由 ±5% 收窄至 ±2%；未给分部或客户拆分。 估值、网格与立场仍按 2026-07-30 历史基础，均以独立公司为前提；并购条款待 Mode B 重算，价格、估值数字、立场和确信度本包未更新。",
+    "summaryEn": "2026-11-29 monitoring update: Marvell's 2026-02-02 closing release expects initial Celestial AI revenue in the second half of FY2028, with a $500M annualized run rate in Q4 FY2028 and $1B in Q4 FY2029 (management expectations); Note 4 of the FY2027 Q2 Form 10-Q filed 2026-08-28 says Celestial AI revenue and earnings from closing through the 2026-08-01 quarter-end were immaterial, and does not establish earlier or later milestones or a named large-customer design-in. 2026-11-03 — Merger (8-K Item 1.01, 2026-11-02; agreement dated 2026-11-01): Marvell and Lumentum signed a definitive agreement for Marvell to acquire Lumentum in an all-stock transaction at a fixed 4.500 Marvell shares per Lumentum share; Matt Murphy remains Chairman and CEO, and three Lumentum directors including CEO Michael Hurlston will join the Marvell board. The companies expect closing in the first half of calendar 2028, subject to both stockholder votes (including a charter amendment increasing authorized shares), HSR and other regulatory approvals, S-4 effectiveness and other conditions; the outside date is 2027-11-01, extendable to 2028-08-01 in certain circumstances where required regulatory approvals are outstanding. The transaction has not closed. The same joint release (8-K Ex 99.1, 0001193125-26-442714) reports FY2027 Q3 preliminary revenue consistent with prior guidance, keeping the midpoint (the $3.150B guide of 2026-08-27) and narrowing the range from +/-5% to +/-2%; it gives no segment or customer split. Valuation, the grid and the stance remain on the 2026-07-30 historical basis , all on a standalone premise; the merger terms await Mode B recomputation, and price, valuation figures, stance and conviction are not updated in this package.",
     "tags": [
       "AI计算",
       "自定义ASIC",
@@ -9673,7 +9673,7 @@
     ],
     "category": "tech",
     "date": "2026-07-04",
-    "lastUpdate": "2026-11-03",
+    "lastUpdate": "2026-11-29",
     "file": "/invest/research/reports/view.html?id=marvell-2026",
     "markdownFiles": {
       "zh": "/invest/research/Marvell_深度研究报告_2026-07.md",
@@ -9773,10 +9773,12 @@
           "en": "Celestial AI revenue milestones or large-customer design-ins arrive earlier or later than expected"
         },
         "latest": {
-          "zh": "$3.25B 收购增强 silicon photonics/photonic fabric，显著收入贡献偏 FY2028 后",
-          "en": "$3.25B acquisition strengthens silicon photonics / photonic fabric; material revenue contribution is later-dated"
+          "zh": "Marvell 于 2026-02-02 完成 Celestial AI 交割。交割公告预计 FY2028 下半年初步贡献收入，FY2028 第四季的年化收入运行率达到 5 亿美元，FY2029 第四季达到 10 亿美元。2026-08-28 提交的 FY2027 第二季 10-Q 表示，从交割至 2026-08-01 季末，Celestial AI 的收入和盈利均未达到重大水平。收入里程碑及具名大客户设计导入是否提前或延后仍待证实。",
+          "en": "Marvell completed the Celestial AI acquisition on 2026-02-02. The closing release projected initial revenue in the second half of FY2028 and annualized run rates of $500M in Q4 FY2028 and $1B in Q4 FY2029. The FY2027 Q2 Form 10-Q filed 2026-08-28 says Celestial AI revenue and earnings from closing through the 2026-08-01 quarter-end were immaterial. Changes in revenue milestone or named large-customer design-in timing remain unverified."
         },
-        "nextCheck": "整合与 revenue milestone / integration and revenue milestones"
+        "nextCheck": "整合与 revenue milestone / integration and revenue milestones",
+        "reading": "unclear",
+        "readingAsOf": "2026-08-28"
       },
       {
         "id": "valuation-revenue-ramp",
