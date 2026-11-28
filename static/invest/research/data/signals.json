@@ -5896,5 +5896,28 @@
     "monitoringRefs": [
       "cadence-2026:backlog-rpo-conversion"
     ]
+  },
+  {
+    "id": "cameco-key-lake-outage-schedule-20261030",
+    "date": "2026-10-30",
+    "title": {
+      "zh": "Cameco Key Lake 选厂停修延续至四季度，年度产量指引上限调低",
+      "en": "Cameco’s Key Lake mill outage carried into Q4 as the annual production range narrowed"
+    },
+    "detail": {
+      "zh": "三季度 MD&A 显示，Key Lake 选厂停修由第三季度延续至第四季度，新设施正在调试。2026 年权益产量指引由 1,950–2,150 万磅收窄至 1,950–2,050 万磅。 Cameco 将指引收窄归因于临近年底时生产时点更明确。二季度 MD&A 给出停修开始季度及较长的计划停修期，未列明确完工日。两项原条件所需的中断归因与计划完工日仍待证实，读数由阈内改为不明。 来源：https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20News%20Release.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf",
+      "en": "The Q3 MD&A says the Key Lake mill outage carried into Q4, with new infrastructure being commissioned. The 2026 attributable production range narrowed from 19.5–21.5M lb to 19.5–20.5M lb. Cameco attributed the narrower range to greater certainty about production timing near year-end. The Q2 MD&A gave a start quarter and a longer planned outage without giving a completion date. The two original tests still lack disruption attribution and a planned completion date, respectively. The reading moves from within range to unclear. Sources: https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20News%20Release.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf"
+    },
+    "crossChecks": [],
+    "scope": "report-monitoring",
+    "tickers": [
+      "CCJ"
+    ],
+    "reportIds": [
+      "cameco-2026"
+    ],
+    "monitoringRefs": [
+      "cameco-2026:mine-supply-reliability"
+    ]
   }
 ]
