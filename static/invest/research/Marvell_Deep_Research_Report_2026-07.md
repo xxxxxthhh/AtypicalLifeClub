@@ -1,13 +1,17 @@
 # Marvell Technology (MRVL) Deep Research Report
 
 Coverage date: 2026-07-04
-Last updated: 2026-11-03
+Last updated: 2026-11-29
 Ticker: NASDAQ: MRVL
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive Summary
+
+> **Celestial AI monitoring (2026-11-29).** Marvell's February 2 closing release expected initial Celestial AI revenue in the second half of FY2028, reaching a $500 million annualized run rate in Q4 FY2028 and $1 billion in Q4 FY2029. These are management expectations. Note 4 of the August 28 FY2027 Q2 Form 10-Q says Celestial AI's revenue and earnings from closing through the August 1 quarter-end were immaterial. The filing does not establish a change in milestone timing or the timing of a named large-customer design-in. [Closing release](https://investor.marvell.com/news-events/press-releases/detail/1005/marvell-completes-acquisition-of-celestial-ai) · [Form 10-Q](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000025/0001835632-26-000025.pdf)
+>
+> **Historical valuation boundary.** The report uses its July 30 valuation basis. The published stance and conviction are unchanged.
 
 > **2026-11-03 merger fact**: Merger (8-K Item 1.01, 2026-11-02; agreement dated 2026-11-01): Marvell and Lumentum signed a definitive agreement for Marvell to acquire Lumentum in an all-stock transaction at a fixed 4.500 Marvell shares per Lumentum share; Matt Murphy remains Chairman and CEO, and three Lumentum directors including CEO Michael Hurlston will join the Marvell board. The companies expect closing in the first half of calendar 2028, subject to both stockholder votes (including a charter amendment increasing authorized shares), HSR and other regulatory approvals, S-4 effectiveness and other conditions; the outside date is 2027-11-01, extendable to 2028-08-01 in certain circumstances where required regulatory approvals are outstanding. The transaction has not closed.
 >
@@ -130,7 +134,7 @@ The bear case is that MRVL's story is large, but the near-term financial denomin
 1. **Customer-project visibility is low.** AWS Trainium, Microsoft Maia, and generational share shifts remain opaque.
 2. **Broadcom is the stronger competitor.** AVGO has larger custom XPU scale, stronger cash flow, and more customer lock-in.
 3. Historical valuation basis: **Valuation is high — weakened 2026-07-31.** ~~Roughly 19x FY2027E EV/Sales is sensitive to any revenue delay.~~ **At the re-anchored old 07-29 price of $163.40, EV/Sales was roughly 12.6x FY2027E; about 14.1x at the 07-30 re-adjudication close (see the header).** Sensitivity to revenue delay is unchanged in kind but smaller in degree.
-4. **Celestial AI contribution is later-dated.** The deal strengthens the stack, but meaningful revenue comes later and integration risk exists.
+4. **Celestial AI contribution is later-dated.** At closing the company expected initial revenue in the second half of FY2028, with a ramp in the fourth quarter of that year. Later filings still need to confirm delivery.
 5. **NVLink Fusion may be ecosystem lock-in rather than profit transfer.** NVIDIA supplies fabric and key system components, so MRVL's bargaining power may be limited.
 
 Downside context: if AWS / Microsoft custom silicon ramps slower than expected, or Broadcom / Alchip / internal teams take more share, MRVL's revenue outlook can be revised down and the high multiple should compress first.
@@ -211,7 +215,7 @@ Upgrade trigger: move to neutral-watch or constructive if FY2027 data-center rev
 - FY2027 Q1 revenue of $2.42B, Q1 financial tables, cash / debt / cash flow, and the Jul 2, 2026 close of $245.29 with roughly $214.6B market cap were pulled through Yahoo Finance/yfinance on 2026-07-04. This market-data snapshot can be revised by the data provider and should subsequently be maintained by `static/invest/research/update_prices.py`.
 - FY2027 / FY2028 revenue outlook of about $11.5B / $16.5B, data-center revenue around $1.832B, current-quarter revenue around $2.7B and EPS around $0.93, and AI bookings commentary are sourced from MarketWatch: https://www.marketwatch.com/story/marvells-stock-seesaws-as-exceptional-ai-demand-drives-a-stronger-growth-outlook-05324935.
 - NVIDIA's $2B investment, NVLink Fusion partnership, and Marvell's custom XPU / optical interconnect role are sourced from Tom's Hardware: https://www.tomshardware.com/tech-industry/nvidia-invests-2-billion-in-marvell-to-deepen-nvlink-fusion-partnership.
-- Celestial AI's $3.25B acquisition, photonic fabric, and FY2028+ contribution timing are sourced from WSJ: https://www.wsj.com/business/marvell-technology-swings-to-profit-on-higher-data-center-demand-00cf6185.
+- The announced $3.25B Celestial AI transaction figure and photonic fabric context are sourced from WSJ: https://www.wsj.com/business/marvell-technology-swings-to-profit-on-higher-data-center-demand-00cf6185. The issuer closing release linked above gives the expected start of revenue contribution as H2 FY2028.
 - AWS Trainium, Microsoft Maia, customer visibility, and custom accelerator revenue uncertainty are sourced from Barron's: https://www.barrons.com/articles/marvell-stock-downgraded-amazon-microsoft-37ce1f32.
 
 Primary sources independently reviewed on 2026-11-03: [Source 1](https://www.sec.gov/Archives/edgar/data/1835632/000119312526442714/d81187dex991.htm); [Source 2](https://www.sec.gov/Archives/edgar/data/1835632/000119312526442728/d352474d425.htm)
