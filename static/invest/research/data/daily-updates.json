@@ -3,6 +3,84 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "corning-2026",
+      "signalId": "corning-q3-2026-carrying-debt-20261029",
+      "type": "facts",
+      "evidenceDate": "2026-10-29",
+      "title": {
+        "en": "Corning carrying debt fell to $8.2B in Q3",
+        "zh": "康宁三季度账面债务降至 82 亿美元"
+      },
+      "change": {
+        "en": "Long-term debt plus current maturities and short-term borrowings fell from $8.424B to $8.200B.",
+        "zh": "长期债务与一年内到期部分及短期借款合计由 84.24 亿降至 82.00 亿美元。"
+      },
+      "meaning": {
+        "en": "Quarterly carrying debt fell. The current multiple and AI capital spending cycle remain unresolved.",
+        "zh": "账面债务环比下降，估值触发仍有两个条件待核对。"
+      },
+      "next": {
+        "en": "Compare the next balance sheet and review the current multiple and capital spending cycle separately.",
+        "zh": "对照下期财务报表，并在单独复核中核验当前倍数及资本开支周期。"
+      },
+      "id": "research-e791fe402755a27eb2aba9d23f7f0f103a3d627f0a2d66e548fefff7d28cd4c7",
+      "publishedDate": "2026-11-29",
+      "company": "Corning",
+      "ticker": "GLW"
+    },
+    {
+      "reportId": "digital-realty-2026",
+      "signalId": "digital-realty-q3-2026-reported-net-debt-and-atm-20261029",
+      "type": "facts",
+      "evidenceDate": "2026-10-29",
+      "title": {
+        "en": "Digital Realty net debt reached $20.465B and quarterly ATM proceeds were about $450M",
+        "zh": "Digital Realty 净债务升至 204.65 亿美元，季度 ATM 净额约 4.50 亿美元"
+      },
+      "change": {
+        "en": "Issuer net debt including its share of JVs rose from $18.539B to $20.465B. GAAP interest expense fell and capitalized interest rose.",
+        "zh": "含合资企业分摊的净债务从 185.39 亿升至 204.65 亿美元。GAAP 利息费用下降，资本化利息上升。"
+      },
+      "meaning": {
+        "en": "Leverage and equity issuance are observable. Whether backlog conversion also fell short of expectations is still open.",
+        "zh": "杠杆与股本融资可观察，是否同时出现 backlog 兑现不及预期仍待核对。"
+      },
+      "next": {
+        "en": "Reconcile actual and scheduled starts, then recheck net debt, interest and actual share count.",
+        "zh": "逐期对照实际开租与预期，并重核净债务、利息和实际股数。"
+      },
+      "id": "research-b062b3175d50a6aaac90774268be6a92fb65af4bb476cc0ab15c4434042d4596",
+      "publishedDate": "2026-11-29",
+      "company": "Digital Realty",
+      "ticker": "DLR"
+    },
+    {
+      "reportId": "eqix-2026",
+      "signalId": "equinix-q3-2026-interconnection-count-20261028",
+      "type": "facts",
+      "evidenceDate": "2026-10-28",
+      "title": {
+        "en": "Equinix ended Q3 with 529,600 interconnections",
+        "zh": "Equinix 三季度期末互联连接达 52.96 万个"
+      },
+      "change": {
+        "en": "The issuer deck shows 6,900 net additions from Q2 and about 6.0% year-over-year growth. Interconnection revenue was $465M, up about 10% year over year.",
+        "zh": "发行人演示披露连接总量环比净增 6,900 个，同比约增 6.0%。同期互联收入为 4.65 亿美元，同比约增 10%。"
+      },
+      "meaning": {
+        "en": "Revenue and period-end connection count both grew, supporting the original density condition.",
+        "zh": "收入和期末连接总量均增长，支持密度的原监测条件。"
+      },
+      "next": {
+        "en": "Check next quarter’s count and revenue, and seek evidence of the independent contribution of network proximity.",
+        "zh": "核对下季度期末总量、收入与网络邻近性的独立贡献。"
+      },
+      "id": "research-7ed53e3b5e5d3dc55103a1ddb4a19bf2095c7c775d4160d6c966615aaf531f16",
+      "publishedDate": "2026-11-29",
+      "company": "Equinix",
+      "ticker": "EQIX"
+    },
+    {
       "reportId": "coreweave-2026",
       "signalId": "coreweave-q3-10q-debt-and-lease-schedules-20261112",
       "type": "facts",
