@@ -1,11 +1,17 @@
 # NeoVolta (NEOV) Deep Research Report
 
 Coverage date: 2026-02-09
-Last updated: 2026-11-17
+Last updated: 2026-11-29
 Ticker: NASDAQ: NEOV
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
+
+> **2026-11-29 factual monitoring update**
+>
+> On September 4, NeoVolta entered into a $20M senior secured loan and issued lenders 1,454,545 warrants with a $3.30 exercise price. At September 30 it had $25.97M of cash and equivalents plus $2.81M of restricted cash. The September quarter used $6.62M in operating cash and $7.35M in investing cash. Common shares outstanding were 59,103,184 on November 12. At September 30 the $20M note had a net carrying amount of $15.07M and was classified as a current liability because, based on recent trading volume, the company expects its volume-based principal payments to repay the note in full within twelve months; the contractual minimum payments are $8.75M in the rest of fiscal 2027 and $11.25M in fiscal 2028. The loan requires unrestricted cash of at least $5.0M, and the company reported covenant compliance at September 30. The company also anticipates up to $19M of additional cash contributions to the Georgia joint venture through June 30, 2027, to be funded largely from remaining offering proceeds and possibly future equity and debt financings, and says a March 2026 prospectus covers an at-the-market offering of up to $30M that it expects to use for working capital. The financing introduced potential dilution. The 10-Q reports no further public or private equity offering in the September quarter. The quarter’s cash use and post-financing cash balance leave the original renewed equity-issuance or cash-squeeze trigger unclear. [Primary source 1](https://www.sec.gov/Archives/edgar/data/1748137/000168316826006967/neovolta_8k.htm) [Primary source 2](https://www.sec.gov/Archives/edgar/data/1748137/000168316826008635/neovolta_i10q-093026.htm)
+>
+> Valuation retains the 2026-08-17 historical anchor. The published stance and conviction are unchanged.
 
 > **2026-11-17 factual update:** The November 12, 2026 release says a $116M master purchase agreement was signed, with deliveries anchoring the Georgia plant’s 2027 ramp. It does not name the buyer or explicitly connect that agreement to the original Infinite Grid 1.1GWh/$200M LOI. The consulting-agreement section of the September 30 10-Q (EDGAR filingDate November 13, accepted November 12 at 22:57:56Z) only states that no related offtake had been executed or was probable at September 30; that period-end state is not a claim of no contract in November. These two inspected documents do not provide named terms reconciling the new agreement to the original LOI, so the exact conversion condition remains unclear. A master agreement, specific orders, delivery, recognized revenue and cash collection are not interchangeable. Only the exact monitoring items named by this update are refreshed; historical failures and other unknown legs are not cleared. Valuation retains the published 2026-08-17 historical anchor; current capital and financial denominators await Mode B. The published stance and conviction are unchanged. [Primary source](https://www.sec.gov/Archives/edgar/data/1748137/000168316826008635/neovolta_i10q-093026.htm); [Primary source](https://www.sec.gov/Archives/edgar/data/1748137/000168316826008619/neovolta_ex9901.htm)
 
