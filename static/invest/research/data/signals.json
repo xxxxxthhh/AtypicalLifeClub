@@ -5942,5 +5942,32 @@
     "monitoringRefs": [
       "cerebras-2026:rpo-and-openai"
     ]
+  },
+  {
+    "id": "ondas-mode-b-dilution-valuation-20261127",
+    "date": "2026-11-27",
+    "title": {
+      "zh": "Ondas 估值复核：已触发稀释下调条件",
+      "en": "Ondas valuation review: dilution downgrade guard met"
+    },
+    "detail": {
+      "zh": "原下调条件已触发：两份 10-Q 封面的同日历日在外股数由 368,459,664 增至 591,442,459，+60.52%，高于 25%，两期均不含尚未交付的 44,999,998 股 DZYNE 对价。以 2026-11-27 收盘 $4.10 和上述 11 月封面股数计，市值 $2,424.914M、企业价值 $1,963.751M，对应 $331.494M 报告 TTM 营收的 5.92 倍和 FY2026 $550M 目标下限的 3.57 倍。20/50/30 情景的加权终值 $6.08 对应年化 13.58%，各情景年化加权为 4.75%，熊市累计亏损 77.7%。明确稀释触发和每股下行风险支持回避。季后现金、DZYNE 独立经营及对赌交割尚有披露缺口，确信度为中。 https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm https://www.sec.gov/Archives/edgar/data/1646188/000121390025109604/ea0264505-10q_ondas.htm https://www.sec.gov/Archives/edgar/data/1646188/000119312526349288/onds-20260630.htm https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm https://www.sec.gov/Archives/edgar/data/1646188/000121390026121852/ea0312644-8k_ondas.htm https://www.sec.gov/Archives/edgar/data/1646188/000121390026122950/ea031321601ex99-1.htm https://api.nasdaq.com/api/quote/ONDS/info?assetclass=stocks https://query1.finance.yahoo.com/v8/finance/chart/ONDS?period1=1795651200&period2=1795910400&interval=1d&events=history",
+      "en": "The original downgrade clause is met: matched-date 10-Q covers show outstanding shares rising from 368,459,664 to 591,442,459, or 60.52% against the 25% threshold, with 44,999,998 undelivered DZYNE shares outside both counts. At the November 27, 2026 close of $4.10 on the November cover count, market cap is $2,424.914M and modeled EV is $1,963.751M, or 5.92× $331.494M of reported TTM sales and 3.57× the $550M FY2026 guide floor. The 20/50/30 cases give $6.08 of weighted terminal value and 13.58% CAGR on that value. Probability-weighted scenario CAGRs are 4.75% and the bear case loses 77.7%. The dilution guard and per-share downside support bearish-avoid. Uncertainty around post-quarter liquidity, DZYNE standalone economics and earn-out settlements places conviction at medium. https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm https://www.sec.gov/Archives/edgar/data/1646188/000121390025109604/ea0264505-10q_ondas.htm https://www.sec.gov/Archives/edgar/data/1646188/000119312526349288/onds-20260630.htm https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm https://www.sec.gov/Archives/edgar/data/1646188/000121390026121852/ea0312644-8k_ondas.htm https://www.sec.gov/Archives/edgar/data/1646188/000121390026122950/ea031321601ex99-1.htm https://api.nasdaq.com/api/quote/ONDS/info?assetclass=stocks https://query1.finance.yahoo.com/v8/finance/chart/ONDS?period1=1795651200&period2=1795910400&interval=1d&events=history"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "ONDS"
+    ],
+    "reportIds": [
+      "onds-2026"
+    ],
+    "scope": "report-monitoring",
+    "monitoringRefs": [
+      "onds-2026:share-dilution",
+      "onds-2026:cash-burn-refinancing",
+      "onds-2026:goodwill-impairment",
+      "onds-2026:customer-concentration",
+      "onds-2026:dzyne-integration"
+    ]
   }
 ]
