@@ -6034,5 +6034,28 @@
     "monitoringRefs": [
       "eqix-2026:interconnection-revenue-density"
     ]
+  },
+  {
+    "id": "equinix-q3-2026-billed-cabinets-mrr-20261028",
+    "date": "2026-10-28",
+    "title": {
+      "zh": "Equinix 三季度 MRR 同比增 11%，计费机柜增 6.2%",
+      "en": "Equinix Q3 MRR rose 11% year over year as billed cabinets grew 6.2%"
+    },
+    "detail": {
+      "zh": "标准化固定汇率 MRR 同比增 11%，期末计费机柜为 313,300 个，年增 6.2%、季增 5,700 个。报告口径单柜 MRR 为 2,574 美元，同比增 5.7%，利用率同比持平于 78%。按各自披露口径，MRR 增速高于计费机柜增速。后续核对同口径的有机收益率与利用率。来源 https://d1io3yog0oux5.cloudfront.net/_9265c348484ba4c35acb76f7e6f1f241/equinix/db/2183/27073/earnings_presentation/Equinix_Q3_26_Earnings_Presentation_Final.pdf",
+      "en": "Normalized constant-currency MRR grew 11% YoY. Billed cabinets reached 313,300, up a derived 6.2% YoY and 5,700 QoQ. Reported MRR per cabinet rose a derived 5.7% YoY to $2,574, with utilization flat at 78%. MRR outgrew billed cabinets on the disclosed bases. Compare organic yield and utilization on consistent bases in the next quarter. Source https://d1io3yog0oux5.cloudfront.net/_9265c348484ba4c35acb76f7e6f1f241/equinix/db/2183/27073/earnings_presentation/Equinix_Q3_26_Earnings_Presentation_Final.pdf"
+    },
+    "crossChecks": [],
+    "scope": "report-monitoring",
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:mrr-cabinet-yield"
+    ]
   }
 ]
