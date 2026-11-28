@@ -5919,5 +5919,28 @@
     "monitoringRefs": [
       "cameco-2026:mine-supply-reliability"
     ]
+  },
+  {
+    "id": "cerebras-openai-capacity-shortfall-20261112",
+    "date": "2026-11-12",
+    "title": {
+      "zh": "Cerebras 披露 OpenAI 容量交付低于合同约定",
+      "en": "Cerebras disclosed a shortfall in capacity delivered to OpenAI"
+    },
+    "detail": {
+      "zh": "三季度 10-Q 披露，截至 9 月 30 日，未计入获豁免延误时，向 OpenAI 交付的容量低于主协议约定。按同一口径，服务抵扣自 10 月 1 日起开始累计。若短缺在相关里程碑后 90 天仍未补足，双方均可选择终止相应批次。 RPO 为 261 亿美元，高于 240 亿美元下限。交付缺口和有条件的终止权仍无法确定实际终止或承诺容量下调。业绩稿未披露具名非 OpenAI、非 UAE 客户新增合同的可归属金额，原复合条件仍为不明。 来源：https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/cbrs-20260930.htm https://www.sec.gov/Archives/edgar/data/2021728/000162828026073366/cbrsannouncesfinancialresu.htm",
+      "en": "The Q3 10-Q says capacity delivered to OpenAI as of September 30 was below the master agreement’s requirement before adjusting for excused delays. On that basis, service credits began accruing on October 1. Either party can elect to terminate a tranche if the shortfall remains uncured 90 days after the relevant milestone. RPO was US$26.1B, above the US$24.0B floor. The delivery shortfall and conditional termination rights leave actual termination or a reduction in committed capacity unresolved. The earnings release gives no attributable amount for new named non-OpenAI, non-UAE contracts. The compound reading remains unclear. Sources: https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/cbrs-20260930.htm https://www.sec.gov/Archives/edgar/data/2021728/000162828026073366/cbrsannouncesfinancialresu.htm"
+    },
+    "crossChecks": [],
+    "scope": "report-monitoring",
+    "tickers": [
+      "CBRS"
+    ],
+    "reportIds": [
+      "cerebras-2026"
+    ],
+    "monitoringRefs": [
+      "cerebras-2026:rpo-and-openai"
+    ]
   }
 ]
