@@ -3,9 +3,11 @@
 > **2026-10-31 review of monitoring**: Q3 2026 0-1MW plus interconnection bookings grew to a record $152M (interconnection-0-1mw within), and the power and permitting legs of development capacity remain undisclosed (development-power-capacity unclear); the backlog-commencement-lag and ai-lease-bookings readings were not updated, pending reviewer adjudication.
 
 Coverage date: 2026-07-04
-Last updated: 2026-10-31
+Last updated: 2026-11-28
 Ticker: NYSE: DLR
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
+
+> **2026-11-28 monitoring update** Issuer net debt including its share of joint ventures rose from $18.539B to $20.465B and net debt to last-quarter annualized adjusted EBITDA rose from 4.7x to 5.2x. GAAP interest expense fell from $113.9M to $93.3M and capitalized interest rose from $37.1M to $71.0M. Q3 ATM sales were approximately 2.4M common shares for about $450M net. There is evidence on leverage and equity financing. Whether acquisition-adjusted backlog conversion fell short of expectations remains unclear, leaving the compound condition unresolved. The report retains its historical valuation basis, published stance and conviction. [dlr-q3-full](https://www.sec.gov/Archives/edgar/data/1297996/000110465926120212/0001104659-26-120212.txt) · [dlr-q2-full](https://www.sec.gov/Archives/edgar/data/1297996/000110465926086270/0001104659-26-086270.txt) · [dlr-ex99d2](https://www.sec.gov/Archives/edgar/data/1297996/000110465926120212/dlr-ex99d2.htm)
 
 ---
 
