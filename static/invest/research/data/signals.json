@@ -5942,5 +5942,28 @@
     "monitoringRefs": [
       "cerebras-2026:rpo-and-openai"
     ]
+  },
+  {
+    "id": "coreweave-q3-10q-debt-and-lease-schedules-20261112",
+    "date": "2026-11-12",
+    "title": {
+      "zh": "CoreWeave 三季度 10-Q 披露债务和租赁付款到期表",
+      "en": "CoreWeave Q3 10-Q disclosed debt and lease payment schedules"
+    },
+    "detail": {
+      "zh": "2026-11-12 提交的 Q3 10-Q：截至 9 月 30 日，附注 10 列示债务本金共 475.05 亿美元，2026 年余下期间、2027 年和 2028 全年分别应偿 24.33 亿、109.74 亿和 54.79 亿美元。前两段合计 134.07 亿美元。附注 8 列示截至 2027 年末的未折现经营及融资租赁付款合计 33.33 亿美元（5.80 亿＋0.17 亿＋23.75 亿＋3.61 亿）。另有部分尚未起租租约的全租期预计未折现付款 474 亿美元，起租时间为 2026–2029 年，租期为 7 至 17 年。 年度到期表未拆分 2028 年截至 9 月的付款。原 24 个月测试仍缺利息、采购付款时点、已签合约可用于偿付的现金和三年 GPU 寿命下的回收假设，读数维持 unclear。 来源：https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+      "en": "The Q3 10-Q filed on 2026-11-12 lists $47.505 billion in debt principal as of September 30 in Note 10. Scheduled principal was $2.433 billion for the rest of 2026, $10.974 billion for 2027 and $5.479 billion for all of 2028. The first two buckets sum to $13.407 billion. Note 8 lists $3.333 billion of combined undiscounted operating and finance lease payments through December 2027 ($580M + $17M + $2,375M + $361M). It also discloses $47.4 billion of estimated undiscounted payments over the full terms of certain leases yet to commence, with starts in 2026–2029 and terms of seven to seventeen years. The annual schedules do not isolate payments through September 2028. The original 24-month test still needs interest, purchase-payment timing, cash available under signed contracts and recovery assumptions for a three-year GPU life. The reading remains unclear. Source: https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm"
+    },
+    "crossChecks": [],
+    "scope": "report-monitoring",
+    "tickers": [
+      "CRWV"
+    ],
+    "reportIds": [
+      "coreweave-2026"
+    ],
+    "monitoringRefs": [
+      "coreweave-2026:solvency-gpu-life-stress"
+    ]
   }
 ]
