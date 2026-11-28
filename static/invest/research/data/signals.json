@@ -6057,5 +6057,32 @@
     "monitoringRefs": [
       "alphabet-2026:search-vs-ai-answers"
     ]
+  },
+  {
+    "id": "alphabet-mode-b-q3-funding-valuation-20261127",
+    "date": "2026-11-27",
+    "title": {
+      "zh": "Alphabet Q3 实际发行股权触发下调复评",
+      "en": "Alphabet Q3 equity issuance triggers downgrade reassessment"
+    },
+    "detail": {
+      "zh": "以 11 月 27 日收盘 $272.44 为锚，11 月 29 日复评为谨慎 / 中确信。Q3 实际 ATM 净筹 $12.4B，TTM FCF 仍为 +$19.747B。按股类市值 $3,366.299B，剔除可交易股权投资并计入优先股后的基准 EV 为 $3,336.953B，对应 21.26x TTM 营业利润及 168.99x TTM FCF。Cloud 的高增长与利润率、现有 TPU 协议的 2027 年预期及正 TTM FCF 是反向证据。 https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm https://api.nasdaq.com/api/quote/GOOG/info?assetclass=stocks https://api.nasdaq.com/api/quote/GOOGL/info?assetclass=stocks",
+      "en": "The November 29 reassessment uses the November 27 close of $272.44 and moves the stance to cautious at medium conviction. Executed Q3 ATM sales raised $12.4B net and TTM FCF remained positive at $19.747B. Class-aware equity value was $3,366.299B. Base EV, excluding marketable equities from cash and including preferred stock, was $3,336.953B, or 21.26x TTM EBIT and 168.99x TTM FCF. Cloud growth and margins, the 2027 expectation for existing TPU agreements and positive TTM FCF provide counterevidence. https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm https://api.nasdaq.com/api/quote/GOOG/info?assetclass=stocks https://api.nasdaq.com/api/quote/GOOGL/info?assetclass=stocks"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "GOOG"
+    ],
+    "reportIds": [
+      "alphabet-2026"
+    ],
+    "scope": "report-monitoring",
+    "monitoringRefs": [
+      "alphabet-2026:fcf-and-funding-mix",
+      "alphabet-2026:cloud-backlog-conversion",
+      "alphabet-2026:depreciation-wave",
+      "alphabet-2026:tpu-external-monetization",
+      "alphabet-2026:adtech-remedy-outcome"
+    ]
   }
 ]
