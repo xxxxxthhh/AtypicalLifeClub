@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "nrg-2026",
+      "signalId": "nrg-q3-2026-retail-vivint-volume-customers-20261109",
+      "type": "facts",
+      "evidenceDate": "2026-11-09",
+      "title": {
+        "en": "NRG Q3 home electricity sales rose as retail Home customers fell",
+        "zh": "NRG Q3 家庭售电量增长，零售家庭客户减少"
+      },
+      "change": {
+        "en": "Home and business electricity volumes grew 9.0% and 4.2% year over year. Quarter-end retail Home customers fell 1.6%, while Vivint Smart Home customers rose 7.4%.",
+        "zh": "家庭和商业零售售电量同比增长 9.0% 和 4.2%。期末零售家庭客户同比减少 1.6%，Vivint Smart Home 客户增长 7.4%。"
+      },
+      "meaning": {
+        "en": "Retail load costs fell in Texas and rose in the East. Vivint monthly recurring service margin per customer improved, leaving the combined monitoring reading mixed.",
+        "zh": "Texas 和 East 的服务零售负荷成本分别下降和上升。Vivint 单客户月度经常性服务毛利上升，零售与 Vivint 监测仍呈混合读数。"
+      },
+      "next": {
+        "en": "Use the next segment results to see whether volumes, costs, customer counts and Vivint service margin per customer move in the same direction.",
+        "zh": "用下一份分部财报比较售电量、服务成本、客户数和 Vivint 单客户服务毛利是否趋于一致。"
+      },
+      "id": "research-9103ae69c93aa9031b5a4d567dc66d0a835a349705e253f8a7efb20ba2aaedca",
+      "publishedDate": "2026-11-29",
+      "company": "NRG Energy",
+      "ticker": "NRG"
+    },
+    {
       "reportId": "neov-2026",
       "signalId": "neov-secured-funding-and-cash-20261113",
       "type": "facts",
