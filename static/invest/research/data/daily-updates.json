@@ -3,6 +3,58 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "neov-2026",
+      "signalId": "neov-secured-funding-and-cash-20261113",
+      "type": "facts",
+      "evidenceDate": "2026-11-13",
+      "title": {
+        "en": "NeoVolta: $20M secured loan with warrants and September cash disclosure",
+        "zh": "NeoVolta：$20M 担保贷款附认股权证，9 月末现金披露"
+      },
+      "change": {
+        "en": "On September 4, NeoVolta entered into a $20M senior secured loan and issued lenders 1,454,545 warrants with a $3.30 exercise price. At September 30 it had $25.97M of cash and equivalents plus $2.81M of restricted cash. The September quarter used $6.62M in operating cash and $7.35M in investing cash. Common shares outstanding were 59,103,184 on November 12. At September 30 the $20M note had a net carrying amount of $15.07M and was classified as a current liability because, based on recent trading volume, the company expects its volume-based principal payments to repay the note in full within twelve months; the contractual minimum payments are $8.75M in the rest of fiscal 2027 and $11.25M in fiscal 2028. The loan requires unrestricted cash of at least $5.0M, and the company reported covenant compliance at September 30. The company also anticipates up to $19M of additional cash contributions to the Georgia joint venture through June 30, 2027, to be funded largely from remaining offering proceeds and possibly future equity and debt financings, and says a March 2026 prospectus covers an at-the-market offering of up to $30M that it expects to use for working capital.",
+        "zh": "9 月 4 日签订本金 $20M 的优先担保贷款，并向贷款人发行 1,454,545 份认股权证，行权价 $3.30。9 月末现金及等价物为 $25.97M，另有 $2.81M 受限现金。9 月季度经营及投资活动分别净用现 $6.62M 和 $7.35M。11 月 12 日普通股为 59,103,184 股。截至 9 月 30 日，该 $20M 票据账面净额为 $15.07M，并列为流动负债：公司依据近期成交量预计，按成交量计算的本金偿付将在 12 个月内还清全部票据；合同最低偿付额为 2027 财年剩余期间 $8.75M、2028 财年 $11.25M。贷款要求无限制现金不低于 $5.0M，公司称 9 月 30 日遵守全部契约。公司还预计到 2027 年 6 月 30 日为佐治亚合资公司追加最多 $19M 现金出资，主要来自此前发行的剩余募资款，并可能依靠未来股权和债务融资；公司称 2026 年 3 月的招股说明书涵盖最高 $30M 的 at-the-market 发行，预计用于营运资金。"
+      },
+      "meaning": {
+        "en": "The financing introduced potential dilution. The 10-Q reports no further public or private equity offering in the September quarter. The quarter’s cash use and post-financing cash balance leave the original renewed equity-issuance or cash-squeeze trigger unclear.",
+        "zh": "本次融资带来潜在稀释。10-Q 确认 9 月季度未再完成公开或私募股权发行。单季用现和贷款后现金余额不足以判定是否出现原条件所指的再次增发或现金告急。"
+      },
+      "next": {
+        "en": "Check subsequent filings for equity issuance, warrant exercises, available cash and covenant compliance.",
+        "zh": "核查后续申报中的股权发行、权证行权、可用现金与贷款契约执行。"
+      },
+      "id": "research-b5cc1eab11ee8c22399cfca61ee5e4952cea6476b0556676a2700ff43d7d397f",
+      "publishedDate": "2026-11-29",
+      "company": "NeoVolta",
+      "ticker": "NEOV"
+    },
+    {
+      "reportId": "nrg-2026",
+      "signalId": "nrg-east-pjm-auction-margin-attribution-20261109",
+      "type": "facts",
+      "evidenceDate": "2026-11-09",
+      "title": {
+        "en": "NRG: 10-Q includes higher PJM auction prices in the East gross-margin bridge",
+        "zh": "NRG：10-Q 将较高 PJM 拍卖价格列入 East 毛利桥"
+      },
+      "change": {
+        "en": "The Q3 10-Q shows a $30M year-over-year benefit in the East economic gross-margin bridge from increased demand response activity, including the CPower acquisition and higher 2026 PJM auction prices. The earnings exhibit reports East adjusted EBITDA of $614M versus $107M and attributes part of the improvement to higher capacity prices for owned generation.",
+        "zh": "Q3 10-Q 在 East 经济毛利同比桥中列出一项 $30M 增益，归因于需求响应活动增加，包括收购 CPower 与 2026 年 PJM 拍卖价格提高。8-K 业绩稿同时披露 East 调整后 EBITDA $614M（上年同期 $107M），并把部分改善归于自有发电机组的容量价格提高。"
+      },
+      "meaning": {
+        "en": "The realized gross-margin attribution directly supports the PJM auction-price portion of the original condition and the existing within reading. The $30M is a combined attribution with no standalone auction-price amount. The release attributes the Texas result to retail margins and weather.",
+        "zh": "已实现毛利归因直接支持原条件的 PJM 拍卖价格部分，沿用阈内读数。$30M 是合并归因，PJM 价格贡献无法单列。Texas 的披露归因于零售利润率和天气。"
+      },
+      "next": {
+        "en": "Check subsequent margin bridges for separate auction-price, procurement and Texas scarcity contributions.",
+        "zh": "跟踪后续毛利桥是否单列拍卖价格、采购活动及 Texas 稀缺性贡献。"
+      },
+      "id": "research-7da96969dfb47ea0f90c80627a0a730ddfeb2a3272de3b031b7f665eb1815843",
+      "publishedDate": "2026-11-29",
+      "company": "NRG Energy",
+      "ticker": "NRG"
+    },
+    {
       "reportId": "marvell-2026",
       "signalId": "marvell-celestial-ai-fy2027-q2-commercialization-20260828",
       "type": "facts",
