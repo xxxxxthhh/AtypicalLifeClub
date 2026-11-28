@@ -6011,5 +6011,28 @@
     "monitoringRefs": [
       "digital-realty-2026:leverage-valuation-risk"
     ]
+  },
+  {
+    "id": "equinix-q3-2026-interconnection-count-20261028",
+    "date": "2026-10-28",
+    "title": {
+      "zh": "Equinix 三季度期末互联连接达 52.96 万个",
+      "en": "Equinix ended Q3 with 529,600 interconnections"
+    },
+    "detail": {
+      "zh": "发行人演示披露连接总量环比净增 6,900 个，同比约增 6.0%。同期互联收入为 4.65 亿美元，同比约增 10%。 收入和期末连接总量均增长，支持密度的原监测条件。 核对下季度期末总量、收入与网络邻近性的独立贡献。 来源 https://d1io3yog0oux5.cloudfront.net/_9265c348484ba4c35acb76f7e6f1f241/equinix/db/2183/27073/earnings_presentation/Equinix_Q3_26_Earnings_Presentation_Final.pdf https://www.sec.gov/Archives/edgar/data/1101239/000110123926000178/a991eqix-q326xpr.htm",
+      "en": "The issuer deck shows 6,900 net additions from Q2 and about 6.0% year-over-year growth. Interconnection revenue was $465M, up about 10% year over year. Revenue and period-end connection count both grew, supporting the original density condition. Check next quarter’s count and revenue, and seek evidence of the independent contribution of network proximity. Sources https://d1io3yog0oux5.cloudfront.net/_9265c348484ba4c35acb76f7e6f1f241/equinix/db/2183/27073/earnings_presentation/Equinix_Q3_26_Earnings_Presentation_Final.pdf https://www.sec.gov/Archives/edgar/data/1101239/000110123926000178/a991eqix-q326xpr.htm"
+    },
+    "crossChecks": [],
+    "scope": "report-monitoring",
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:interconnection-revenue-density"
+    ]
   }
 ]
