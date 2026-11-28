@@ -13723,7 +13723,7 @@
       "IPO"
     ],
     "date": "2026-10-19",
-    "lastUpdate": "2026-11-24",
+    "lastUpdate": "2026-11-28",
     "file": "/invest/research/reports/view.html?id=cerebras-2026",
     "markdownFiles": {
       "zh": "/invest/research/Cerebras_深度研究报告_2026-10.md",
@@ -13806,13 +13806,14 @@
           "en": "OpenAI partly terminating or lowering committed capacity, or RPO below $24.0B, is negative; new named contracts with customers other than OpenAI and the UAE entities adding at least $3B to RPO are positive (judged by the company-announced contract value or the same-period RPO increase)"
         },
         "latest": {
-          "zh": "2026-11-12 业绩稿：2026-09-30 RPO $26.1B，高于 $24.0B 下限；稿件点名 Oracle 合作（计划 2027 年提供服务），另称一项前三大 hyperscaler 合同但未具名、未给可归属 RPO 金额。不能把总 RPO 或新客户数量当作非 OpenAI/非 UAE 具名合同新增至少 $3B 的证明，也不能由稿件未谈终止推断 OpenAI 承诺未变。原正负复合腿仍未全闭合，reading=unclear。 来源：https://www.sec.gov/Archives/edgar/data/2021728/000162828026073366/cbrsannouncesfinancialresu.htm",
-          "en": "The November 12, 2026 release gives September 30 RPO of $26.1B, above the $24.0B floor. It names an Oracle relationship for planned service availability in 2027 and an additional top-three-hyperscaler deal without naming the counterparty or sizing attributable RPO. Total RPO or the number of new customers does not prove at least $3B of additional named non-OpenAI/non-UAE contracts. Silence on termination does not establish unchanged OpenAI commitments. The original positive and negative compound conditions remain incompletely observed, so unclear. Source: https://www.sec.gov/Archives/edgar/data/2021728/000162828026073366/cbrsannouncesfinancialresu.htm"
+          "zh": "三季度 10-Q 披露，截至 9 月 30 日，未计入获豁免延误时，向 OpenAI 交付的容量低于主协议约定。按同一口径，服务抵扣自 10 月 1 日起开始累计。若短缺在相关里程碑后 90 天仍未补足，双方均可选择终止相应批次。 RPO 为 261 亿美元，高于 240 亿美元下限。交付缺口和有条件的终止权仍无法确定实际终止或承诺容量下调。业绩稿未披露具名非 OpenAI、非 UAE 客户新增合同的可归属金额，原复合条件仍为不明。 来源：https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/cbrs-20260930.htm https://www.sec.gov/Archives/edgar/data/2021728/000162828026073366/cbrsannouncesfinancialresu.htm",
+          "en": "The Q3 10-Q says capacity delivered to OpenAI as of September 30 was below the master agreement’s requirement before adjusting for excused delays. On that basis, service credits began accruing on October 1. Either party can elect to terminate a tranche if the shortfall remains uncured 90 days after the relevant milestone. RPO was US$26.1B, above the US$24.0B floor. The delivery shortfall and conditional termination rights leave actual termination or a reduction in committed capacity unresolved. The earnings release gives no attributable amount for new named non-OpenAI, non-UAE contracts. The compound reading remains unclear. Sources: https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/cbrs-20260930.htm https://www.sec.gov/Archives/edgar/data/2021728/000162828026073366/cbrsannouncesfinancialresu.htm"
         },
         "nextCheck": "Q3 10-Q，预计 2026-11 / Q3 10-Q, expected 2026-11",
         "nextCheckDate": "2026-11",
         "reading": "unclear",
-        "readingAsOf": "2026-11-12"
+        "readingAsOf": "2026-11-12",
+        "readingNote": "RPO 为 261 亿美元，高于 240 亿美元下限。交付缺口和有条件的终止权仍无法确定实际终止或承诺容量下调。业绩稿未披露具名非 OpenAI、非 UAE 客户新增合同的可归属金额，原复合条件仍为不明。 / RPO was US$26.1B, above the US$24.0B floor. The delivery shortfall and conditional termination rights leave actual termination or a reduction in committed capacity unresolved. The earnings release gives no attributable amount for new named non-OpenAI, non-UAE contracts. The compound reading remains unclear."
       },
       {
         "id": "core-revenue-margin",
