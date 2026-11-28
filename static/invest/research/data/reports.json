@@ -2848,7 +2848,7 @@
     ],
     "category": "tech",
     "date": "2026-06-29",
-    "lastUpdate": "2026-10-28",
+    "lastUpdate": "2026-11-28",
     "file": "/invest/research/reports/view.html?id=corning-2026",
     "markdownFiles": {
       "zh": "/invest/research/Corning_深度研究报告_2026-06.md",
@@ -2993,11 +2993,13 @@
           "en": "the ~71x 2026E core-EPS multiple compresses in an AI-capex downcycle; ~$9B debt"
         },
         "latest": {
-          "zh": "2026-06-26 冻结快照：股价约 $221（2026-06-26 收盘）、市值约 $1,900 亿、约 71x 2026E 核心 EPS、卖方均价低于市价。本次监测增加 Q2 2026 经营证据，但不刷新股价、年度 EPS 估计或由此得到的倍数；财报后单纯的股价变动不构成可记录信号，重新评级需一次单独的当前价格估值复核。",
-          "en": "Frozen June 26, 2026 snapshot: stock ~$221 (2026-06-26 close), ~$190B cap, about 71x 2026E core EPS, sell-side average below market. This monitoring pass adds Q2 2026 operating evidence but does not refresh the share price, annual EPS estimate, or resulting multiple; any post-earnings share-price move alone is not a loggable signal, and a separate current-price valuation review is required before re-rating."
+          "zh": "2026-06-26 冻结快照：股价约 $221（2026-06-26 收盘）、市值约 $1,900 亿、约 71x 2026E 核心 EPS、卖方均价低于市价。本次监测增加 Q2 2026 经营证据，但不刷新股价、年度 EPS 估计或由此得到的倍数；财报后单纯的股价变动不构成可记录信号，重新评级需一次单独的当前价格估值复核。 截至 2026-09-30，流动部分长期债务及短期借款 9.33 亿美元，长期债务 72.67 亿美元，合计账面债务 82.00 亿美元，低于 6 月底的 84.24 亿美元。估值触发的当前倍数和 AI 资本开支周期两项仍待核对。",
+          "en": "Frozen June 26, 2026 snapshot: stock ~$221 (2026-06-26 close), ~$190B cap, about 71x 2026E core EPS, sell-side average below market. This monitoring pass adds Q2 2026 operating evidence but does not refresh the share price, annual EPS estimate, or resulting multiple; any post-earnings share-price move alone is not a loggable signal, and a separate current-price valuation review is required before re-rating. At September 30, 2026, the current portion of long-term debt and short-term borrowings was $933M and long-term debt was $7.267B. Combined carrying debt was $8.200B, down from $8.424B at June 30. The current multiple and the AI capital spending cycle still need review."
         },
         "nextCheck": "2026-Q3 财报 / Q3 earnings",
-        "nextCheckDate": "2026-10"
+        "nextCheckDate": "2026-10",
+        "reading": "unclear",
+        "readingAsOf": "2026-10-29"
       }
     ]
   },
