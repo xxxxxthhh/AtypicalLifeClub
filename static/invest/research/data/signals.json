@@ -5965,5 +5965,28 @@
     "monitoringRefs": [
       "coreweave-2026:solvency-gpu-life-stress"
     ]
+  },
+  {
+    "id": "corning-q3-2026-carrying-debt-20261029",
+    "date": "2026-10-29",
+    "title": {
+      "zh": "康宁三季度账面债务降至 82 亿美元",
+      "en": "Corning carrying debt fell to $8.2B in Q3"
+    },
+    "detail": {
+      "zh": "长期债务与一年内到期部分及短期借款合计由 84.24 亿降至 82.00 亿美元。 账面债务环比下降，估值触发仍有两个条件待核对。 对照下期财务报表，并在单独复核中核验当前倍数及资本开支周期。 来源 https://www.sec.gov/Archives/edgar/data/24741/000002474126000279/glw-20260930.htm https://www.sec.gov/Archives/edgar/data/24741/000002474126000255/glw-20260630.htm",
+      "en": "Long-term debt plus current maturities and short-term borrowings fell from $8.424B to $8.200B. Quarterly carrying debt fell. The current multiple and AI capital spending cycle remain unresolved. Compare the next balance sheet and review the current multiple and capital spending cycle separately. Sources https://www.sec.gov/Archives/edgar/data/24741/000002474126000279/glw-20260930.htm https://www.sec.gov/Archives/edgar/data/24741/000002474126000255/glw-20260630.htm"
+    },
+    "crossChecks": [],
+    "scope": "report-monitoring",
+    "tickers": [
+      "GLW"
+    ],
+    "reportIds": [
+      "corning-2026"
+    ],
+    "monitoringRefs": [
+      "corning-2026:valuation-debt"
+    ]
   }
 ]
