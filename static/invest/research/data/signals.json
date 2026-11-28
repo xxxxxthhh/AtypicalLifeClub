@@ -5988,5 +5988,28 @@
     "monitoringRefs": [
       "corning-2026:valuation-debt"
     ]
+  },
+  {
+    "id": "digital-realty-q3-2026-reported-net-debt-and-atm-20261029",
+    "date": "2026-10-29",
+    "title": {
+      "zh": "Digital Realty 净债务升至 204.65 亿美元，季度 ATM 净额约 4.50 亿美元",
+      "en": "Digital Realty net debt reached $20.465B and quarterly ATM proceeds were about $450M"
+    },
+    "detail": {
+      "zh": "含合资企业分摊的净债务从 185.39 亿升至 204.65 亿美元。GAAP 利息费用下降，资本化利息上升。 杠杆与股本融资可观察，是否同时出现 backlog 兑现不及预期仍待核对。 逐期对照实际开租与预期，并重核净债务、利息和实际股数。 来源 https://www.sec.gov/Archives/edgar/data/1297996/000110465926120212/0001104659-26-120212.txt https://www.sec.gov/Archives/edgar/data/1297996/000110465926086270/0001104659-26-086270.txt https://www.sec.gov/Archives/edgar/data/1297996/000110465926120212/dlr-ex99d2.htm",
+      "en": "Issuer net debt including its share of JVs rose from $18.539B to $20.465B. GAAP interest expense fell and capitalized interest rose. Leverage and equity issuance are observable. Whether backlog conversion also fell short of expectations is still open. Reconcile actual and scheduled starts, then recheck net debt, interest and actual share count. Sources https://www.sec.gov/Archives/edgar/data/1297996/000110465926120212/0001104659-26-120212.txt https://www.sec.gov/Archives/edgar/data/1297996/000110465926086270/0001104659-26-086270.txt https://www.sec.gov/Archives/edgar/data/1297996/000110465926120212/dlr-ex99d2.htm"
+    },
+    "crossChecks": [],
+    "scope": "report-monitoring",
+    "tickers": [
+      "DLR"
+    ],
+    "reportIds": [
+      "digital-realty-2026"
+    ],
+    "monitoringRefs": [
+      "digital-realty-2026:leverage-valuation-risk"
+    ]
   }
 ]
