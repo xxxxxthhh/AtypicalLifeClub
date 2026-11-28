@@ -3434,7 +3434,7 @@
     ],
     "category": "energy",
     "date": "2026-06-27",
-    "lastUpdate": "2026-10-30",
+    "lastUpdate": "2026-11-29",
     "file": "/invest/research/reports/view.html?id=gevernova-2026",
     "markdownFiles": {
       "zh": "/invest/research/GE_Vernova_深度研究报告_2026-06.md",
@@ -3535,13 +3535,14 @@
           "en": "AI-capex digestion or wider Wind losses compress the ~45-48x EV/2026E EBITDA"
         },
         "latest": {
-          "zh": "估值仍冻结在 2026-06-26 快照；Wind Q2 EBITDA 亏损 $275M（上年同期 $165M、Q1 $382M），FY2026 全年约 $400M 亏损指引维持不变",
-          "en": "Valuation remains frozen at the 2026-06-26 snapshot; Wind Q2 EBITDA loss was $275M (vs $165M a year ago and $382M in Q1), while the approximately $400M FY2026 loss guide was maintained"
+          "zh": "Q3 2026（2026-10-28 业绩公告）：Wind 当季分部 EBITDA 为 $72M，上年同期亏损 $61M。前九个月分部 EBITDA 亏损由 $373M 扩大到 $585M，FY2026 亏损指引由约 $400M 扩大至 $400–500M。",
+          "en": "Q3 2026 (2026-10-28 earnings release): Wind segment EBITDA was $72M versus a $61M loss a year earlier. The nine-month segment EBITDA loss widened to $585M from $373M, and the FY2026 loss guide widened to $400–500M from about $400M."
         },
         "nextCheck": "2026-Q3 财报 / Q3 earnings",
         "nextCheckDate": "2026-10",
         "reading": "unclear",
-        "readingAsOf": "2026-07-22"
+        "readingAsOf": "2026-10-28",
+        "readingNote": "当季同比转正，累计亏损和全年亏损指引扩大。AI capex 消化及倍数是否因此压缩仍待独立估值复核。 / Quarterly segment EBITDA turned positive YoY while the cumulative loss and full-year guide widened. AI-capex digestion and any resulting multiple compression require a separate valuation review."
       }
     ],
     "conviction": "medium",

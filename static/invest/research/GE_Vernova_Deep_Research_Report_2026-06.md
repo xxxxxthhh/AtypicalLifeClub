@@ -1,7 +1,7 @@
 # GE Vernova (GEV) Deep Research Report
 
 Coverage date: 2026-06-27
-Last updated: 2026-10-30
+Last updated: 2026-11-29
 Ticker: NYSE: GEV
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
@@ -195,7 +195,7 @@ Historical valuation basis: **What's priced in & the expectation gap (re-derived
 **Medium-term (6-18 months):**
 - Delivery of the adjusted EBITDA margin ramp toward the mid-teens and beyond.
 - Progress toward the $200B backlog target (2027).
-- Loss-reduction/disposition progress in the Wind segment.
+- Loss-reduction/disposition progress in the Wind segment. In the [2026-10-28 Q3 release](https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm), Wind earned $72M in segment EBITDA versus a $61M loss a year earlier. The nine-month loss widened to $585M from $373M, and the FY2026 loss guide widened to $400–500M from about $400M. These are operating readings. Assessment of the full multiple-compression trigger is still open, and the report retains its historical valuation basis and published stance and conviction.
 
 **Long-term (18+ months):**
 - The durability of the electricity super-cycle and GE Vernova's share.
