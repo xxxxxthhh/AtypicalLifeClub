@@ -721,11 +721,11 @@
       "symbol": "ONDS",
       "status": "carried-forward",
       "attemptedAt": "2026-11-28",
-      "baseDate": "2026-09-18",
-      "basePrice": 7.39,
+      "baseDate": "2026-11-27",
+      "basePrice": 4.1,
       "lastDate": "2026-11-27",
       "lastClose": 4.1,
-      "changePct": -44.5,
+      "changePct": 0.0,
       "currency": "USD"
     },
     {

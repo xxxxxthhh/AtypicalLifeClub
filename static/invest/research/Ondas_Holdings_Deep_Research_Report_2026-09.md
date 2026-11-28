@@ -1,67 +1,43 @@
 # Ondas Inc. (formerly Ondas Holdings Inc., NASDAQ: ONDS) Deep Research Report
 
 Coverage date: 2026-09-21
-Last updated: 2026-11-24
+Last updated: 2026-11-28
 Ticker: NASDAQ: ONDS
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
-> **2026-11-12 — Ondas shares outstanding rise 60.52% year over year.** The two Form 10-Q covers show 368,459,664 and 591,442,459 common shares outstanding on November 10, 2025 and November 10, 2026 respectively. The calculated 60.52% increase exceeds the monitor’s 25% threshold. The 2026 Form 10-Q lists 44,999,998 deferred DZYNE consideration shares for delivery on January 4, 2027. They are excluded from the comparison, which uses the actual cover-page share counts. The historical 2026-09-18 valuation anchor and the published stance and conviction remain in place. [Source 1](https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm) · [Source 2](https://www.sec.gov/Archives/edgar/data/1646188/000121390025109604/ea0264505-10q_ondas.htm)
+> **2026-11-12 — Ondas shares outstanding rise 60.52% year over year.** The two Form 10-Q covers show 368,459,664 and 591,442,459 common shares outstanding on November 10, 2025 and November 10, 2026 respectively. The calculated 60.52% increase exceeds the monitor’s 25% threshold. The 2026 Form 10-Q lists 44,999,998 deferred DZYNE consideration shares for delivery on January 4, 2027. They are excluded from the comparison, which uses the actual cover-page share counts. [Source 1](https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm) · [Source 2](https://www.sec.gov/Archives/edgar/data/1646188/000121390025109604/ea0264505-10q_ondas.htm)
 
-> **2026-11-23 — Ondas reaffirms revenue targets and plans to slow acquisitions.** Ondas’s November 23 shareholder letter reaffirmed revenue targets of at least $550 million for FY2026 and an initial $1.1 billion for FY2027, excluding additional acquisitions. Management intends to substantially slow new acquisitions, raise approval thresholds and prioritize delivery, integration and working capital. The new disclosure is management’s intended capital-allocation priority. The revenue targets carry over from the prior release. The letter contains no Q4 actuals establishing operating leverage. The historical 2026-09-18 valuation anchor and the published stance and conviction remain in place. [Source 1](https://www.sec.gov/Archives/edgar/data/1646188/000121390026122950/ea031321601ex99-1.htm) · [Source 2](https://www.sec.gov/Archives/edgar/data/1646188/000121390026122950/ea0313216-8k_ondas.htm)
+> **2026-11-23 — Ondas reaffirms revenue targets and plans to slow acquisitions.** Ondas’s November 23 shareholder letter reaffirmed revenue targets of at least $550 million for FY2026 and an initial $1.1 billion for FY2027, excluding additional acquisitions. Management intends to substantially slow new acquisitions, raise approval thresholds and prioritize delivery, integration and working capital. The new disclosure is management’s intended capital-allocation priority. The revenue targets carry over from the prior release. The letter contains no Q4 actuals establishing operating leverage. [Source 1](https://www.sec.gov/Archives/edgar/data/1646188/000121390026122950/ea031321601ex99-1.htm) · [Source 2](https://www.sec.gov/Archives/edgar/data/1646188/000121390026122950/ea0313216-8k_ondas.htm)
 
-> **2026-11-17 factual addendum (evidence dated 2026-11-12) — Ondas Q3: $167.5M revenue; organic growth is management-estimated and Q4 leverage remains unproven：** The November 12, 2026 release reports approximately $167.5M of Q3 revenue, above the original $140M floor, and raises the FY2026 target from $525-550M to at least $550M. Neither original adverse leg is met, so within. Company-defined backlog is $835M with $214M of new orders. Targets of more than $250M Q4 revenue and at least $1.1B FY2027 revenue are forward-looking, not recognized revenue; backlog is not GAAP RPO or immediately collectible cash. For Q3 2026 management reports 64% pro forma organic YoY growth assuming the current portfolio was owned in both periods, above the original 30% floor: within on that issuer-defined basis. It is not the roughly sixteen-fold reported-revenue comparison. The 64% is management-defined and calculated; this unit does not have independently reconstructible numerator and denominator for each acquisition cohort, and does not present it as an independently recomputed organic rate or proof of DZYNE standalone quality. Q3 2026 adjusted cash operating expense of $118.7M divided by revenue of $167.5M is approximately 70.9% (derived from rounded disclosures); adjusted EBITDA was a $59.7M loss and GAAP operating loss $189.5M. The ratio is below 80% this quarter, but the original condition explicitly names Q4 2026: Q3 does not mature that future-period test, so unclear. Management still targets Q4 platform-level EBITDA break-even and moves company-wide break-even forward to Q3 2027. Neither is achieved profit, and platform and consolidated scopes are not interchangeable. This is a factual update of the named monitoring items only. Older facts below retain their original dates and do not certify all monitoring as current. Valuation retains the published 2026-09-18 historical anchor; current capital and financial denominators await Mode B. The published stance and conviction are unchanged. [Primary source](https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm)
+> **2026-11-17 factual addendum (evidence dated 2026-11-12) — Ondas Q3: $167.5M revenue; organic growth is management-estimated and Q4 leverage remains unproven：** The November 12, 2026 release reports approximately $167.5M of Q3 revenue, above the original $140M floor, and raises the FY2026 target from $525-550M to at least $550M. Neither original adverse leg is met, so within. Company-defined backlog is $835M with $214M of new orders. Targets of more than $250M Q4 revenue and at least $1.1B FY2027 revenue are forward-looking, not recognized revenue; backlog is not GAAP RPO or immediately collectible cash. For Q3 2026 management reports 64% pro forma organic YoY growth assuming the current portfolio was owned in both periods, above the original 30% floor: within on that issuer-defined basis. It is not the roughly sixteen-fold reported-revenue comparison. The 64% is management-defined and calculated; this unit does not have independently reconstructible numerator and denominator for each acquisition cohort, and does not present it as an independently recomputed organic rate or proof of DZYNE standalone quality. Q3 2026 adjusted cash operating expense of $118.7M divided by revenue of $167.5M is approximately 70.9% (derived from rounded disclosures); adjusted EBITDA was a $59.7M loss and GAAP operating loss $189.5M. The ratio is below 80% this quarter, but the original condition explicitly names Q4 2026: Q3 does not mature that future-period test, so unclear. Management still targets Q4 platform-level EBITDA break-even and moves company-wide break-even forward to Q3 2027. Neither is achieved profit, and platform and consolidated scopes are not interchangeable. This is a factual update of the named monitoring items only. Older facts below retain their original dates and do not certify all monitoring as current. [Primary source](https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm)
 
 ## 1. Executive Summary and Current View <!-- report-module:overview -->
 
-**One-line thesis:** In twelve months Ondas used roughly $2 billion of equity issuance to buy itself from a company with $50.73M of annual revenue into a defense-autonomy group that management now guides to $525-550M — the orders are real (backlog of $613M at June 30, including the orders Mistral has captured under the **ceiling** of its $982M U.S. Army LUS IDIQ — the ceiling itself is not an order), but almost all of the revenue growth was purchased rather than grown (pro forma same-portfolio first-half growth was 112.4% against a reported 1,172.5%), and the full-year target requires fourth-quarter revenue of $251.1-261.1M, roughly tripling the $83.77M actually delivered in Q2 within two quarters. At $7.39 the shares already price a 2026-2029 revenue CAGR of 35.3%-55.6%; our base case is 30.0%.
+The original downgrade threshold has been met. The two Ondas 10-Q covers report 368,459,664 shares on November 10, 2025 and 591,442,459 on November 10, 2026, an increase of **60.52%** against a 25% limit. The 44,999,998 additional DZYNE shares due January 4, 2027 are outside both outstanding-share counts. The **proposed stance is bearish-avoid, medium conviction**, following the original disjunctive trigger. The November 27 regular close of **$4.10** compensates for part of the risk, but the modeled downside remains substantial and the probability-weighted scenario CAGRs fall short of the required return. See §§7–10 for the trigger audit, capital bridge and scenario assumptions.
 
-**Investment view:**
+| Metric | Latest disclosed or modeled basis |
+|---|---:|
+| ONDS regular close, 2026-11-27 (13:00 ET holiday session) | $4.10 |
+| Common shares on the 10-Q cover, 2026-11-10 | 591,442,459 |
+| Market cap at anchor | $2,424.914M |
+| Q3 cash plus short-term investments, excluding restricted cash | $788.873M |
+| Liquidity after disclosed $50M post-quarter PDW investment | $738.873M, before other Q4 changes |
+| Interest-bearing notes plus convertible notes, carrying amount | $6.108M |
+| Accrued purchase/contingent consideration plus noncontrolling interest | $271.602M |
+| Enterprise value on that bridge | $1,963.751M |
+| Reported TTM revenue through 2026-09-30 | $331.494M |
+| Q3 revenue / GAAP operating loss / adjusted EBITDA | $167.489M / −$189.506M / −$59.662M |
+| FY2026 / FY2027 management revenue targets | At least $550M / $1.1B, excluding additional acquisitions |
+| Weighted terminal value / CAGR on that value | $6.08 per share / +13.58% |
+| Probability-weighted scenario CAGRs / bear outcome | +4.75% / $0.92 per share, −77.7% total |
 
-- **Stance:** cautious
-- **Conviction:** medium. The negative-skew arithmetic is very robust — widening both the exit multiples and the revenue paths to generous settings still leaves the probability-weighted annualized return between −0.9% and +1.0%, all below the hurdle. But the input quality is weaker than usual: backlog is a company-defined measure with no reconciliation to GAAP remaining performance obligations, and the acquired entity carrying most of the second-half ramp (DZYNE) cannot yet produce standalone historical financials.
-- **Key catalysts:** the Q3 2026 print in mid-November (against $140-155M guidance — the first time the order book is tested by delivery), the fourth-quarter shipment cadence in late December, and the 44,999,998 deferred DZYNE consideration shares due 2027-01-04
-- **Monitoring window:** 3-15 months
-- **This is a valuation and capital-structure judgment, not a "the business is fake" judgment.** The orders, customers and products all verify against primary filings. The problem is that the price has pre-paid for an execution path materially more aggressive than our base case, while every round of growth simultaneously expands the denominator.
-
-**Key data (price anchor: Friday 2026-09-18 close, U.S. Eastern; this report was written 2026-09-21 at 11:37 ET, before that day's close):**
-
-| Metric | Value |
-|--------|-------|
-| Share price (2026-09-18 close) | $7.39 |
-| 52-week range (intraday, computed from Nasdaq daily history) | $4.95 (2025-11-07) - $15.28 (2026-01-12) |
-| 52-week closing range | $5.25 (2025-11-06) - $14.01 (2026-01-08) |
-| Drawdown from the 52-week closing high | −47.3% |
-| Shares outstanding (570,552,341 on the 10-Q cover dated 2026-08-11 + 10,689,655 Gate/Bron consideration shares issued 2026-09-14) | 581,241,996 |
-| Market capitalization | $4,295.4M |
-| Cash + restricted cash + short-term investments (2026-06-30) | $1,392.965M |
-| Pro forma cash (after $322.3M of Q3 acquisition cash and $130.0M for Gate/Bron) | $940.665M |
-| Total interest-bearing debt (2026-06-30) | $6.408M |
-| Contingent consideration liability (2026-06-30, current + non-current) | $134.076M |
-| Enterprise value (market cap + debt + contingent consideration − pro forma cash) | $3,495.2M |
-| Warrant liability (2026-06-30; excluded from EV, see §8) | $1,043.740M |
-| TTM revenue (Q3 2025 - Q2 2026) | $174.103M |
-| FY2026 management revenue target | $525-550M (midpoint $537.5M) |
-| EV/Sales (TTM) | 20.08x |
-| EV/Sales (FY2026E midpoint) | 6.50x |
-| P/S (TTM) | 24.67x |
-| P/S (FY2026E midpoint) | 7.99x |
-| TTM P/E | Not meaningful (continuing operating losses; GAAP net income is driven by warrant fair-value movements) |
-| First-half adjusted EBITDA | −$61.506M (−45.9% margin) |
-| First-half operating cash flow | −$137.379M (−102.6% of revenue) |
-| First-half stock-based compensation | $88.753M (66.3% of revenue) |
-| Goodwill + intangibles / total assets (2026-06-30) | 41.6% ($1,244.630M / $2,993.497M) |
-| Backlog (company-defined, 2026-06-30) | $613M; $757M pro forma for DZYNE and Cyberhawk |
-| Probability-weighted annualized return (3.28 years) | **−6.8%**, 14.8-16.8 points below the 8%-10% required return |
-
-**Three definitional points that have to come first:**
-
-1. **GAAP net income is an accounting artifact this period, not an operating result.** First-half net income attributable to stockholders of +$273.073M is driven by three non-operating items: a net $404.8M gain on the change in fair value of the warrant liability, a $51.5M gain on the deconsolidation of Ondas Networks, and a $46.2M loss on obtaining control of Indo Earth Moving. The operating loss over the same period was −$205.617M. Any P/E built on first-half EPS of $0.41 ($0.38 diluted) is meaningless.
-2. **Ondas Networks is no longer consolidated.** On 2026-01-16 minority holders exercised warrants, diluting Ondas below control; the company deconsolidated and now retains only a roughly 47.5% interest (carried at fair value under the fair-value option, $26.802M at 2026-06-30) plus a $10M face, 8%, December-2027 note receivable. **The company now reports a single segment.** Describing Ondas as "autonomous systems plus rail private wireless, two segments" has been obsolete since the first quarter of 2026.
-3. **The legal name changed from Ondas Holdings Inc. to Ondas Inc.** (per the SEC filer's former-names record); the ticker remains ONDS. This report keeps the filenames agreed in the assignment and uses the current name throughout the body.
+Q3 revenue and the FY2026 target cleared the original operating downside tests. The group still used $140.648M of operating cash in Q3, and goodwill plus intangibles are 62.7% of assets. The November 23 shareholder letter prioritizes delivery, integration and working capital and intends to slow new acquisitions. Upcoming checks are Q4 cash conversion and consolidated profitability, delivery of the DZYNE shares, and the year-end goodwill test. The initial September valuation survives as a dated historical comparison in the appendix and stance history. Sources: [2026 Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm), [2025 Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1646188/000121390025109604/ea0264505-10q_ondas.htm), [November 23 letter](https://www.sec.gov/Archives/edgar/data/1646188/000121390026122950/ea031321601ex99-1.htm), [Nasdaq close](https://api.nasdaq.com/api/quote/ONDS/info?assetclass=stocks), [Nasdaq calendar](https://www.nasdaq.com/market-activity/stock-market-holiday-schedule).
 
 ## 2. Business Overview and Revenue Structure <!-- report-module:business -->
+
+**Current operating structure.** Ondas still reports one GAAP reportable segment. The Q3 release describes Ondas Sentinel as a U.S. defense platform bringing together DZYNE and World View and describes a Land Systems business unit within OAS. These are management operating groupings. The portfolio details below preserve their original September observation dates. [10-Q](https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm) · [Q3 results](https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm)
 
 **Business units (as described in the Q2 2026 10-Q):** the company organizes around two units. **Ondas Autonomous Systems (OAS)** covers unmanned and autonomous aerial and ground systems and integrated mission solutions for defense, homeland security, public safety and critical infrastructure, spanning Counter-Unmanned Aerial Systems (CUAS), aerial Intelligence, Surveillance and Reconnaissance (ISR), and Unmanned Ground Vehicles (UGV). **Ondas Capital** handles strategic investments, partnerships and capital formation. For financial reporting there is a single segment; the CODM (the chief executive officer) reviews consolidated information and uses net income before income taxes as the primary operating measure. **A definitional note:** in guiding to adjusted EBITDA break-even, the 2026-08-13 release uses the phrase "at the operating platform level, which includes OAS and Ondas Sentinel," but neither the 10-Q nor the 10-K defines "Ondas Sentinel" or lists it as a business unit or reportable segment. This report quotes the release verbatim when citing that guidance but makes no inference about Ondas Sentinel's scope, revenue or losses - it is a grouping name that appears only in the release (see appendix data gap 11).
 
@@ -115,6 +91,8 @@ The pro forma basis pushes the 2026 acquisitions back to the start of 2025, lift
 
 ## 3. Industry, Competition and Moat <!-- report-module:competition -->
 
+**September peer snapshot.** The table below preserves the prior market and financial dates. The new ONDS multiples are in §8 and are on a different date from this peer table.
+
 **Industry backdrop.** The Israel-Middle East conflict and the war in Ukraine have moved small drones, counter-drone systems and autonomous effects from peripheral equipment to procurement priorities. Ondas's asset base is tightly concentrated on exactly that line: kinetic and protocol counter-UAS (Iron Drone Raider, Sentrycs CoRF), long-endurance ISR and strike (DZYNE ULTRA/IonStrike), unmanned ground vehicles (Robo-Team), and the propulsion that powers them (Rotron rotary engines, Apeiro motors). This is a market with **very strong demand and an extremely fragmented supply side** — and it is precisely that fragmentation that opened the window for Ondas to consolidate using its stock.
 
 **Position versus comparable companies (prices and share counts as of 2026-09-18; revenue is the sum of each company's four most recently reported quarters):**
@@ -126,16 +104,18 @@ The pro forma basis pushes the 2026 acquisitions back to the start of 2025, lift
 | Kratos Defense | KTOS | $47.46 | $8,910M | $1,528.9M | 5.83x | 4.89x | Cash $1,438M (2026-06-28) |
 | Red Cat | RCAT | $6.75 | $1,031M | $48.5M | 21.24x | n/a | Cash tag not retrieved; EV not comparable |
 
-Ondas's TTM multiple sits alongside only Red Cat, the other micro-cap drone narrative stock, and is four to five times the multiples of two mature defense-electronics companies with billion-dollar revenue and visible cash flow. Using the FY2026 guidance midpoint to stretch the denominator to $537.5M brings P/S to 7.99x and EV/Sales to 6.50x — still roughly 35%-60% above AVAV and KTOS, at the cost of having to believe the guidance is delivered in full.
+At the September snapshot, ONDS traded at a materially higher trailing multiple than AVAV and KTOS and close to RCAT on P/S. The modeled exit multiples in §8 are scenario inputs, rather than updates of those historical peer quotes.
 
 **Moat assessment, both sides:**
 
 - **What holds up:** (a) **a position inside the Israeli defense supply chain** — Bird Aerosystems, Sentrycs, 4M, Omnisys, Apeiro, SPO, Insight and Gate/Bron are all Israeli or Eastern European targets whose capabilities are hard to replicate from scratch in the United States and are scarce in the current geopolitical environment; (b) **certification and program assets** — American Robotics' FAA Type Certificate and DZYNE's existing U.S. Air Force and Army program relationships are access rights that take years to earn; (c) **integration leverage in the sales motion** — bundling detection (Sentrycs), interception (Iron Drone), ISR (ULTRA) and ground systems (Robo-Team) into a "system of systems" genuinely is more attractive to government buyers than point suppliers, and that is the defensible core of management's "Core + Strategic" narrative.
-- **What does not hold up:** (a) **most of the moat was bought, not grown** — at least thirteen acquisitions closed between August 2025 and September 2026, and goodwill went from $27.752M at 2025-06-30 to $661.362M at 2026-06-30 (with DZYNE's $493.460M still to be added in Q3); a portfolio that grew goodwill 24x in fourteen months has not had its synergies tested through a single full cycle; (b) **pricing power is unproven** — GAAP gross margin was 43.1% in Q2 2026 versus 53.1% in Q2 2025 (adjusted gross margin 50.4% versus 51.5%), so scale has not brought margin expansion; (c) **Customer A is still 40%** — inside a portfolio that is supposed to be diversified, one customer remains four-tenths of revenue and four-tenths of receivables, so concentration risk has not been diluted away by the deal-making; (d) **counter-UAS is a fast-iterating category in which every government is sponsoring domestic suppliers**, so today's interception approach may not be the standard in three years.
+- **What does not hold up:** (a) **most of the moat was bought, not grown** — at least thirteen acquisitions closed between August 2025 and September 2026, and goodwill went from $27.752M at 2025-06-30 to $661.362M at 2026-06-30 (the Q2 estimate of additional DZYNE goodwill was $493.460M; the Q3 preliminary amount is now $536.148M); a portfolio that grew goodwill 24x in fourteen months has not had its synergies tested through a single full cycle; (b) **pricing power is unproven** — GAAP gross margin was 43.1% in Q2 2026 versus 53.1% in Q2 2025 (adjusted gross margin 50.4% versus 51.5%), so scale has not brought margin expansion; (c) **Customer A was 40% of Q2 sales** — inside a portfolio that is supposed to be diversified, one customer accounted for about four-tenths of Q2 revenue and receivables. The Q3 filing reports 15% and 22%, respectively, while two other Q3 customers each account for more than 10% of sales; (d) **counter-UAS is a fast-iterating category in which every government is sponsoring domestic suppliers**, so today's interception approach may not be the standard in three years.
 
 **Conclusion:** we agree with management on the demand-side industry call. On the supply side, we think what Ondas currently owns is a **combined channel-and-access advantage rather than a structural technology or cost moat**. That distinction is what argues for exit multiples converging toward AVAV and KTOS rather than staying near 20x EV/Sales.
 
 ## 4. Financial Health, Cash Flow and Red-Flag Check <!-- report-module:financial -->
+
+**Q3 2026 update.** Revenue was $167.489M vs. $10.098M, gross profit $36.500M (21.79%), GAAP operating loss $189.506M, and net loss attributable to common stockholders $62.567M. The $125.108M warrant fair-value gain helped narrow the reported loss below the operating loss. Nine-month operating outflow of $278.027M less the Q2 filing’s H1 outflow of $137.379M yields $140.648M Q3 operating cash used. Nine-month SBC of $148.599M less $88.753M in H1 yields $59.846M in Q3. The release reconciles Q3 adjusted cash operating expense of $118.671M and adjusted EBITDA loss of $59.662M. Use its $88.835M and $46.220M Q2 comparatives for sequential non-GAAP comparison. The nine-acquisition Q3 pro forma table reports $182.996M versus $96.908M revenue, or +88.83%, on its own ASC 805 basis. Management’s 64% same-portfolio organic rate uses a different basis. The historical tables below preserve the source definitions available in September. [Q3 filing](https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm) · [Q2 filing](https://www.sec.gov/Archives/edgar/data/1646188/000119312526349288/onds-20260630.htm) · [Q3 results](https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm)
 
 **Quarterly income statement sequence (US$ millions; Q4 2025 derived as FY2025 less the first nine months):**
 
@@ -244,6 +224,8 @@ The pro forma cash figure used in the EV calculation is $940.665M (liquidity of 
 
 ## 5. Management, Governance and Capital Allocation <!-- report-module:management -->
 
+**Current capital-allocation update.** The November 23 shareholder letter says management intends to slow new acquisitions and prioritize execution and working capital. The November 18 8-K and prospectus concern resale of previously issued World View consideration shares. They do not advance the cover count. The cash bridge and pending consideration are in §8; the governance and financing history below was compiled for the September coverage and is dated accordingly. [Shareholder letter](https://www.sec.gov/Archives/edgar/data/1646188/000121390026122950/ea031321601ex99-1.htm) · [November 18 8-K](https://www.sec.gov/Archives/edgar/data/1646188/000121390026121852/ea0312644-8k_ondas.htm)
+
 **Key executives:** Eric A. Brock is Chairman, Chief Executive Officer and President (and also Chairman/CEO of OAS); Neil J. Laird is Chief Financial Officer and Treasurer; Robert Patrick Huston is Chief Operating Officer, General Counsel and Secretary (appointed an executive officer on 2025-12-17).
 
 **Compensation and incentives (2026-04-21 DEF 14A and Form 4 filings):**
@@ -323,183 +305,127 @@ Conclusion: what persistently dilutes shareholders is still the **grants** rathe
 
 ## 6. Bull and Bear Cases <!-- report-module:bullBear -->
 
-**Bull case (the 30% weight in the scenario grid)**
+**Bull case (20%).** The Q3 print exceeded the original $155M high end and management reports $835M of company-defined backlog and $214M of new orders. The 2027 target of $1.1B already excludes additional deals. The new capital-allocation priority gives management a path to retain cash if deliveries and collections scale. In the bull case we assume FY2027 revenue of $1,250M, FY2029 revenue of $2,400M and 18% exit adjusted EBITDA margin. The model allows more stock-settled earn-outs in a successful integration. The $14.10 conditional value is an upside case and depends on a 4.5× exit multiple.
 
-1. **The orders are verifiable and have names attached.** The orders Mistral has captured under the ceiling of its $982M U.S. Army LUS IDIQ (the ceiling is not an order, and the captured amount is undisclosed), the $140M combat engineering vehicles program, DZYNE's existing U.S. Air Force and Army relationships, Cyberhawk's PG&E and Shell customers — these are not TAM slides but specific contract vehicles readable in 8-Ks and the earnings release. Backlog of $613M is 1.14x the FY2026 guidance midpoint.
-2. **Pro forma same-portfolio growth is still strong.** Stripping out the acquisition base effect, first-half growth was still 112.4%; management says Q2 pro forma organic growth was +85% and that the FY2026 midpoint implies ">30%" on that basis. In a window where demand is driven by active conflict and inventory replenishment across multiple countries, 30%-plus organic growth is sustainable.
-3. **The balance sheet buys time to execute.** Pro forma net cash is roughly $934M against $6.4M of interest-bearing debt. At the Q2 operating burn rate of $86.081M, cash supports about ten quarters — while management guides platform-level adjusted EBITDA (OAS plus Ondas Sentinel) to break even in Q4 2026 and company-wide in Q4 2027. **Nothing forces the company's hand**, which is the key difference from most small-cap defense-technology names.
-4. **The multiple has already compressed a great deal.** The shares are 47.3% below their 2026-01-08 closing high of $14.01, while revenue went from $30.1M in Q4 2025 to $83.8M in Q2 2026 (+178%). On the FY2026 guidance midpoint, EV/Sales is already down to 6.50x, narrowing the gap to AVAV's 4.73x and KTOS's 4.89x to 35%-60% — a premium that a delivered FY2026 plus another 40% in FY2027 could absorb.
-5. **The warrant strikes are not near-term dilution but a long-dated cap.** At $7.39 the $20.00 and $28.00 strikes are deeply out of the money, and **in none of this report's three scenario exits are they in the money** (see §8). They therefore neither dilute nor deliver cash within the horizon; they simply hand part of the extreme upside to warrant holders.
+**Base case (50%).** We model $1,100M of FY2027 revenue and $1,650M by FY2029, with a 12% adjusted EBITDA exit margin. This allows an order-to-revenue ramp and a partial fall in unit cash costs, together with continued investment and equity compensation. We use 2.5× sales and $300M exit net cash. The $5.97 terminal value is sensitive to the sales multiple and whether fast revenue growth converts to cash for each share outstanding.
 
-**Valuation implication of the upside case:** if FY2026 lands at the $550M top of guidance and FY2029 revenue reaches $1,450M (**a 39.2% three-year CAGR measured from the FY2026 guidance midpoint of $537.5M**; measured instead from the $550M actual landing point it is 38.1%), exiting at 5.0x EV/Sales (slightly above AVAV/KTOS for the growth premium), with roughly 793M exit shares and about $700M of exit net cash, equity value per share is about $10.03 — 35.7% above the 2026-09-18 close of $7.39, or **+9.8% annualized** over 3.28 years. **Note that even the bull case only just reaches the low end of the 8%-10% required return.**
-
-**Bear case (the 30% weight in the scenario grid)**
-
-1. **The full-year guide demands an unusual back-end.** The FY2026 target of $525-550M against first-half revenue of $133.894M and Q3 guidance of $140-155M **implies fourth-quarter revenue of $251.1-261.1M** — a further 68.5%-79.4% sequential increase on Q3, and roughly a tripling of the $83.772M actually delivered in Q2 within two quarters. The second half must produce $391.1-416.1M, 2.92-3.11x the first half. Any slip in a delivery milestone breaks the guide, and the guide is the entire denominator supporting the current valuation.
-2. **The ramp is carried by assets bought weeks ago with no standalone history.** DZYNE closed 2026-07-02, and the 10-Q states plainly that its historical results on a conforming basis "are not available" as of the filing date, with pro forma revenue and earnings deferred to the Q3 10-Q; Cyberhawk's initial accounting (closed 8/10) is likewise "incomplete," so the ASC 805 disclosures cannot be provided. **Investors are being asked to believe that an asset whose financial diligence disclosures are not yet finished will deliver the bulk of the second-half increment.**
-3. **Unit economics have not been shown to scale.** Revenue went from $6.3M in Q2 2025 to $83.8M in Q2 2026 (13x), yet GAAP gross margin fell from 53.1% to 43.1%, adjusted cash operating expense rose from $9.352M to $93.244M (111.3% of revenue), and the adjusted EBITDA loss widened from $5.827M to $50.629M. **So far, scale has produced a larger absolute loss, not leverage.**
-4. **The share count is a dilution machine that is still running.** Shares outstanding went from 206,732,666 at 2025-06-30 to 581,241,996 at 2026-09-14, **+181.2% in fifteen months**. That excludes: the 44,999,998 DZYNE deferred consideration shares that must be delivered on 2027-01-04, roughly $22.5M of additional Gate/Bron shares within nine months plus up to $185M of stock-settled earn-out, the 116,806,574 contingently issuable shares already in the Q2 anti-dilutive table, 27,866,387 options and 33,178,399 RSUs. Fully diluted, that is about 955,350,116 shares — 1.64x the current count, leaving only 244,649,884 shares of headroom under the 1,200,000,000 authorization.
-5. **Goodwill is an unexploded charge.** Goodwill of $661.362M plus intangibles of $583.268M equals 41.6% of total assets, with DZYNE adding another $493.460M. Every acquisition's purchase-price allocation is preliminary, and the 10-K and 10-Q repeatedly warn the final allocation "could differ materially." If the second-half ramp disappoints, the triggers for an impairment test — market capitalization below carrying equity, or a reporting unit missing forecast — are easily met.
-6. **Accounting income runs opposite to shareholder interests.** The $1,043.740M warrant liability is carried at fair value, so a falling share price produces book income — the $639.7M first-half fair-value gain is exactly the result of the price falling from the $16.45 issue level toward $8.24. **The brightest number in the financial statements is generated by the thing shareholders least want.**
-
-**Valuation implication of the downside case:** if FY2026 misses at roughly $450M and FY2029 revenue is only $600M (**a 3.7% three-year CAGR measured from the FY2026 guidance midpoint of $537.5M**; measured instead from the $450M actual landing point it is 10.1%), with the market pricing a stalled, impaired roll-up at 1.5x EV/Sales, roughly 765M exit shares (including one dilutive financing) and about $150M of exit net cash, equity value per share is about $1.37 — 81.4% below $7.39, or **−40.2% annualized** over 3.28 years.
+**Bear case (30%).** Q3 GAAP gross margin fell to 21.8%, Q3 cash used in operations was $140.648M and adjusted EBITDA loss widened sequentially on the Q3 release's comparable presentation. Portfolio-level backlog and pro forma data offer limited visibility into individual acquisition returns. Q3 common equity is close to current market cap and is supported heavily by goodwill and intangibles. Under delayed conversion, weak margins and a 100M-share financing assumption, $750M of FY2029 revenue at 0.9× and $50M exit net cash produce $0.92 per share. This is an adverse scenario without liquidation assumptions. [10-Q](https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm) · [Q3 results](https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm) · [Shareholder letter](https://www.sec.gov/Archives/edgar/data/1646188/000121390026122950/ea031321601ex99-1.htm)
 
 ## 7. Key Uncertainties and Thesis-Breaking Conditions <!-- report-module:uncertainties -->
 
-| # | Uncertainty | What we do not know | When it resolves |
-|---|-------------|---------------------|------------------|
-| 1 | **Deliverability of the backlog** | $613M/$757M is a company-defined measure with no definition, no tenor breakdown and no reconciliation to GAAP RPO; the 10-Q contains no RPO disclosure. We cannot judge how much converts to revenue within twelve months | Mid-November 2026, the Q3 10-Q, against $140-155M guidance; revenue below the low end falsifies the conversion assumption |
-| 2 | **The $250M fourth quarter** | Guidance implies Q4 of $251.1-261.1M, a further 68.5%-79.4% above Q3. We have no visibility into specific delivery milestones or acceptance terms | The FY2026 10-K in late March 2027; the earlier signal is whether management reaffirms the full-year target at the Q3 print |
-| 3 | **DZYNE's true operating quality** | Bought for $878.994M ($204.094M cash + $674.900M equity), creating $493.460M of goodwill, yet historical financials are "not available" and intangible useful lives are "not yet determined" | The Q3 10-Q in mid-November 2026, which first discloses DZYNE pro forma revenue and earnings and further PPA progress |
-| 4 | **Customer A's identity and renewal risk** | 40% of Q2 revenue and 43% of receivables, with no disclosure of identity, country or contract term; Israel is 44.1% of revenue, so Customer A is probably linked to that region but this cannot be confirmed | The concentration table in each quarterly 10-Q; Customer A dropping below 10% (into the "*" bucket) would signal loss or structural change |
-| 5 | **Timing of goodwill impairment** | Goodwill plus intangibles are 41.6% of assets, all PPAs are preliminary, and the company has only one reporting unit (OAS), so impairment testing is very coarse | The FY2026 audit (March 2027) is the first full-year test; market capitalization persistently below the $1,569,992 thousand of carrying equity would be the trigger signal |
-| 6 | **Whether the acquisition cadence stops** | On 2026-08-13 management said explicitly that it expects to execute further acquisitions in 2026, and delivered on 2026-09-14 (Gate/Bron). We cannot predict the use of the remaining roughly $934M of pro forma cash | Every 8-K Item 2.01/3.02; two or more cash acquisitions in a single quarter would require re-computing both pro forma cash and dilution |
-| 7 | **Whether stock-compensation intensity falls back** | First-half SBC is 66.3% of revenue, much of it from the CEO's 13,500,000-unit RSU grant. The remaining 9,000,000 units vest in tranches from March 2027 to March 2029. **Already-locked unrecognized expense totals roughly $403.9M** (unvested options $101.7M over 2.55 years plus unvested RSUs $302.2M over 2.32 years, 10-Q Note 11), which must be booked over about two and a half years even with zero new grants | The SBC line in each quarterly cash-flow statement; if FY2027 SBC does not fall below 15% of revenue, the dilution assumptions must be revised upward |
-| 8 | **Value of the 47.5% Ondas Networks stake** | Carried under the fair-value option ($26.802M at 2026-06-30), with fair-value movements running straight through earnings; the rail dot16 business's standalone performance is no longer consolidated or disclosed | The composition of "other income (expense), net" each quarter; a write-down would mean the $51.5M deconsolidation gain was overstated |
+| Original downgrade clause | Evidence at this review | Judgment |
+|---|---|---|
+| Q3 revenue below $140M or a cut to the FY2026 target | $167.489M reported. FY2026 target raised to at least $550M and reiterated November 23 | Not met |
+| First recognized goodwill impairment | Q3 Note 5 reports no interim impairment indicators and no interim test; November letter gives no impairment charge | Not evidenced in reviewed filings |
+| Equity issuance below $7.39 **and** pro forma cash below $500M | $738.873M observable liquidity bridge. November 18 covers resale of 6,292 already-issued World View shares. The $4.10 market close is distinct from an issuance price | Not met on documented facts; undisclosed Q4 cash remains unknown |
+| Customer A below 10% of quarterly revenue with no replacement | Q3 Customer A 15% of revenue and 22% of receivables; Q3 Customers D and E separately accounted for 21% and 13% of revenue | Not met. Replacement and contract continuity remain unverified |
+| Twelve-month actual shares growth above 25%, excluding deferred DZYNE shares | (591,442,459 ÷ 368,459,664 − 1) × 100 = **60.52%**. The 44,999,998 shares still due are already outside the cover count | **Met** |
 
-**Thesis-breaking conditions (if any of these hold, the cautious stance should be overturned or upgraded):**
-
-- **Upgrade trigger:** Q3 2026 revenue at or above the $155M top of guidance with management maintaining or raising the FY2026 $525-550M target; the adjusted EBITDA loss narrowing sequentially to within $30M and adjusted cash operating expense falling below 80% of revenue. That would simultaneously demonstrate order conversion and operating leverage, and our base-case revenue path would need to be revised upward.
-- **Downgrade trigger:** Q3 2026 revenue below the $140M low end of guidance, or management cutting the FY2026 target; or a cliff in Customer A's share; or a first goodwill impairment; or a new equity issuance priced below $7.39 while pro forma cash is under $500M.
+The original upgrade test also required adjusted EBITDA loss to narrow sequentially to within $30M and DZYNE standalone quality to be verified. The comparable Q3 release shows the loss widened from $46.220M to $59.662M. The Q3 filing's combined nine-acquisition pro forma disclosures cannot establish DZYNE standalone earnings. In Q3 the provisional DZYNE consideration fell from $878.994M to $850.493M while goodwill rose from $493.460M to $536.148M. These changes warrant scrutiny at final purchase accounting. The group has disclosed Regna AI's initially wholly owned structure but the reviewed reports do not quantify funding, accounting treatment or cost transfer. [Q3 filing](https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm) · [Prior-year cover](https://www.sec.gov/Archives/edgar/data/1646188/000121390025109604/ea0264505-10q_ondas.htm) · [Q2 filing](https://www.sec.gov/Archives/edgar/data/1646188/000119312526349288/onds-20260630.htm) · [Q3 results](https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm) · [November 18 filing](https://www.sec.gov/Archives/edgar/data/1646188/000121390026121852/ea0312644-8k_ondas.htm) · [November 23 letter](https://www.sec.gov/Archives/edgar/data/1646188/000121390026122950/ea031321601ex99-1.htm)
 
 ## 8. Valuation and Expectations Gap <!-- report-module:valuation -->
 
-**Choice of method.** In two of the three scenarios Ondas has no usable GAAP earnings by FY2029, and management itself points to Q4 2027 for company-wide adjusted EBITDA break-even. **This report therefore uses EV/Sales as the exit basis**, anchored on peers' current multiples (AVAV 4.73x, KTOS 4.89x). No price target is given anywhere; what follows are assumption ranges, not forecasts.
+EV/Sales is the primary method because the business still posts operating losses and warrant mark-to-market movements materially affect GAAP earnings. The FY2026 and FY2027 targets are management's floors, so the multiples on those denominators are guide-floor illustrations. The EV bridge combines a November close and cover count with the latest reported balance sheet and the documented subsequent PDW cash outlay. It estimates EV on available financial statements, without representing a November cash balance.
 
-**Current multiples (anchor: 2026-09-18 close of $7.39):**
+| Capital or multiple bridge | Computation in USD millions unless indicated | Value |
+|---|---|---:|
+| Common equity market value | 591.442459M shares × $4.10 | $2,424.914M |
+| Reported liquid assets including restricted cash | $262.811M cash + $31.463M restricted cash + $526.062M short-term investments | $820.336M |
+| Unrestricted liquid assets after PDW | $820.336M − $31.463M − $50M | $738.873M |
+| Debt carrying amount | $0.909M + $0.153M notes, plus $0.893M + $4.153M convertibles | $6.108M |
+| Purchase/contingent consideration | $59.259M current + $208.905M long-term | $268.164M |
+| Noncontrolling equity | Carrying value, proxy for consolidated enterprise claim | $3.438M |
+| EV on liquid-asset bridge | $2,424.914M + $6.108M + $268.164M + $3.438M − $738.873M | $1,963.751M |
+| EV before PDW cash adjustment | Matched Q3 unrestricted liquidity of $788.873M | $1,913.751M |
+| Reported TTM sales | FY2025 $50.731M − 9M 2025 $20.620M + 9M 2026 $301.383M | $331.494M |
+| EV/Sales | TTM / FY2026 guide floor / FY2027 guide floor | 5.92× / 3.57× / 1.79× |
+| P/S; P/book | TTM / FY2026 guide floor; parent book equity $2,367.305M | 7.32× / 4.41×; 1.02× |
 
-| Method | Value | Key assumption | Confidence |
-|--------|-------|----------------|------------|
-| Market capitalization | $4,295.4M | 581,241,996 shares (570,552,341 on the 10-Q cover dated 2026-08-11 + 10,689,655 Gate/Bron shares issued 2026-09-14) | High (primary filings) |
-| Enterprise value | $3,495.2M | Market cap + debt $6.408M + contingent consideration $134.076M − pro forma cash $940.665M | Medium (pro forma cash excludes Q3 operating burn) |
-| EV/Sales (TTM $174.103M) | 20.08x | Q3'25 + Q4'25 + Q1'26 + Q2'26; Q4'25 derived as FY2025 less nine months | High |
-| EV/Sales (first half annualized, $267.788M) | 13.05x | H1 2026 × 2 | High |
-| EV/Sales (Q2 annualized, $335.088M) | 10.43x | Q2 2026 × 4 | Medium (seasonality and consolidation timing distort the annualization) |
-| EV/Sales (FY2026E $537.5M) | **6.50x** | Management's 2026-08-13 guidance midpoint | Medium (depends on the Q4 back-end landing) |
-| P/S (TTM) | 24.67x | - | High |
-| P/S (FY2026E) | 7.99x | - | Medium |
-| Peer EV/Sales range | 4.73x-4.89x | AVAV and KTOS on a 2026-09-18 basis | High |
+The $918.632M warrant liability is excluded from debt for this EV treatment. The $56.703M operating lease liabilities are excluded consistently with sales multiples and leaving rent in operating economics. PDW is an investment, so the liquidity bridge excludes its invested cash without crediting a separate investment value. Stemme's roughly $25.1M cash price remained signed and conditional per Note 18. Deducting it only as a stress gives liquidity of $713.773M. $738.873M at the Q3 operating cash-use rate of $140.648M would cover 5.25 quarters before capex, investment or further acquisition obligations. A single quarter is a stress rate and cash use can vary sharply with working capital. [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm) · [Q2 10-Q](https://www.sec.gov/Archives/edgar/data/1646188/000119312526349288/onds-20260630.htm) · [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1646188/000121390026035981/ea0282911-10k_ondas.htm) · [Nasdaq](https://api.nasdaq.com/api/quote/ONDS/info?assetclass=stocks)
 
-**Dilution instrument table (a standalone table as the assignment requires; verifiable basis as of 2026-09-18):**
+| Share instrument | Identified shares or units | Treatment |
+|---|---:|---|
+| November 10 common shares already outstanding | 591,442,459 | Spot denominator; the September 30 balance was 590,159,870 |
+| DZYNE deferred consideration | 44,999,998 | Due January 4, 2027; add once to all exit cases, 7.61% of cover shares |
+| September 30 warrants | 196,256,760 | Includes the two large $20 and $28 strike series; 196,230,207 exercisable and $24.91 weighted average strike |
+| September 30 options | 35,281,310 | $6.93 weighted strike; 5,644,597 vested/exercisable at $3.12 weighted strike |
+| September 30 RSUs | 41,103,736 unvested + 926,508 vested but unreleased | Distinguish award balance from quarter-average EPS treatment |
+| Identified gross share subtotal | 910,010,771 | Illustrative sum of dated cover and Note 11 balances plus DZYNE commitment; does not add the separate EPS contingent pool, which may overlap |
+| Authorized commons / difference from subtotal | 1,200,000,000 / 289,989,229 | Arithmetic residual before other reserved shares; no legal issuance-capacity claim |
+| Q3 EPS disclosure | 150,831,841 contingently issuable shares; 617,640,953 weighted-average basic shares | Period EPS presentation. Do not add these totals to the spot share bridge because exposure can overlap committed consideration |
+| Gate/Bron contingent exposure | $22.5M retained; up to $185M earn-out | Q3 Note 5 separates indemnity retention from collections contingency; earn-out can be cash or common shares at Ondas's election. At $4.10, a hypothetical all-stock $185M is ~45.1M shares |
 
-| Instrument | Shares | Strike / condition | Expiry / delivery | % of current shares |
-|-----------|--------|--------------------|-------------------|---------------------|
-| Common shares outstanding | 581,241,996 | - | - | 100.0% |
-| October 2025 common warrants | 73,920,000 | $20.00 | 2032-10-07 (seven-year term) | 12.7% |
-| January 2026 common warrants | 121,580,548 | $28.00 | 2033-01-12 (seven-year term) | 20.9% |
-| Other warrants (anti-dilutive table total of 196,256,760 less the two above) | 756,212 | Not separately disclosed | Not separately disclosed | 0.1% |
-| *All warrants combined (10-Q Note 11 basis)* | *196,256,760* | *weighted-average exercise price **$24.91*** | *weighted-average remaining term 6.44 years; 196,230,207 already exercisable* | *33.8%* |
-| Contingently issuable shares (Q2 2026 anti-dilutive table) | 116,806,574 | Acquisition earn-outs and milestones | Per each agreement | 20.1% |
-| Options (Q2 2026 anti-dilutive table) | 27,866,387 | weighted-average exercise price **$6.62**; 4,775,812 vested and exercisable at **$3.40** | weighted-average remaining term 8.31 years (7.08 years for the exercisable portion) | 4.8% |
-| Restricted stock units (Q2 2026 anti-dilutive table) | 33,178,399 | Service/performance vesting | Includes the CEO's remaining 9,000,000 units (March 2027 to March 2029) | 5.7% |
-| *Unvested RSUs (10-Q Note 11 basis)* | *33,282,233* | *weighted-average grant-date fair value **$9.87*** | *weighted-average remaining term 2.49 years* | *5.7%* |
-| **Fully diluted total** | **955,350,116** | - | - | **164.4%** |
-| Authorized common shares | 1,200,000,000 | - | - | 206.5% |
-| Remaining authorization headroom | 244,649,884 | - | - | 42.1% |
-| **Committed future issuance not in the table above** | | | | |
-| DZYNE deferred consideration shares | 44,999,998 | Unconditional (per the acquisition agreement) | **2027-01-04** | 7.7% |
-| Gate/Bron additional shares | shares for roughly $22.5M of consideration | Post-closing obligations | By 2027-06-14 (nine months from closing) | roughly 0.5% (converted at $7.39) |
-| Gate/Bron earn-out shares | shares for up to $185.0M of consideration | Two-year milestones, settled in common stock | By 2028-09-14 | up to roughly 4.3% (converted at $7.39) |
-| **ATM program** | **None** | Neither the 10-Q nor the 10-K discloses any at-the-market sales agreement; all 2025-2026 financing was through underwritten offerings | - | - |
+The EV bridge and the scenarios answer different questions. Spot EV includes booked purchase and contingent liabilities. Exit modeled net cash is after assumed cash settlements and exit debt, while modeled acquisition shares represent stock settlement. A given obligation is assigned one settlement route in a scenario. Confirm actual Gate/Bron settlement elections and other earn-out share counts before attributing the reported EPS pool to specific transactions. No case puts the principal $20/$28 warrants in the money. Smaller warrants and proceeds from options are omitted from the grid, with option and RSU issuance already assumed in the share line. The disclosed $136.8M option and $331.9M RSU unrecognized compensation total $468.7M and do not themselves imply a share count. [Q3 10-Q Notes 5 and 11](https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm) · [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1646188/000121390026035981/ea0282911-10k_ondas.htm)
 
-**Unrecognized stock compensation — a hard constraint that sits outside the dilution table.** 10-Q Note 11 discloses that at 2026-06-30 unrecognized expense on unvested options was **$101.7M** (to be recognized over a weighted-average **2.55 years**) and on unvested RSUs **$302.2M** (over a weighted-average **2.32 years**), for a combined **roughly $403.9M**. That means that even if the company stopped granting entirely from today, roughly $404M of stock-compensation expense must still run through the income statement over about two and a half years — equal to 75% of one year's revenue at the FY2026 guidance midpoint of $537.5M. This is the most direct evidence bearing on whether FY2027 stock compensation can fall back below 15% of revenue, and it is the quantitative support for bear-case point 4 in §6.
+### Scenario assumptions and per-share math
 
-**The key judgment on the warrants:** the $20.00 and $28.00 strikes sit 170.6% and 278.9% above the $7.39 price. At this report's three scenario exit values per share ($10.03 / $6.11 / $1.37), **no scenario triggers exercise.** Therefore (a) the 195.5M principal warrants neither dilute nor deliver cash within the horizon and are excluded from the scenario share counts; (b) the $1,043.740M warrant liability is a share-settled, deeply out-of-the-money equity-linked obligation and is **excluded from enterprise value** — including it as debt would put EV at $4,538.9M and EV/FY2026E at 8.45x, which we think overstates the real capital employed; (c) its fair-value movements will keep generating large earnings swings unrelated to operations.
+The horizon from November 27, 2026 to December 31, 2029 is 1,130 days, or 3.094 years (365.25-day years). Terminal equity per share equals (FY2029 sales × exit EV/Sales + terminal net cash) ÷ exit shares. No interim distributions are modeled. Revenue, multiples, future awards, settlements and weights are writer assumptions. The base tracks the issuer's 2027 floor and assumes 22.5% annual growth thereafter. The bull assumes 38.6% annual growth from the higher FY2027 outcome, with credit for strong integrations. The bear assumes about −3.2% a year from a missed FY2027 guide and uses a financing of 100M shares. Its $50M residual net cash is after the modeled financing and operating/settlement needs. The exit net-cash assumptions of $500M/$300M/$50M use $738.873M as the disclosed opening bridge and imply net liquidity use of $238.873M/$438.873M/$688.873M inclusive of exit debt. They are scenario residuals, not cash-flow forecasts.
 
-**Financing history (every equity and convertible financing in 2025-2026, dated):**
+| Scenario | Weight | FY2027 / FY2029 sales | Exit EV/Sales | Exit EV / net cash | Exit shares | Value/share | Total return | CAGR |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Bull | 20% | $1,250M / $2,400M | 4.50× | $10,800M / $500M | 801.442M | $14.10 | +243.9% | +49.07% |
+| Base | 50% | $1,100M / $1,650M | 2.50× | $4,125M / $300M | 741.442M | $5.97 | +45.6% | +12.90% |
+| Bear | 30% | $800M / $750M | 0.90× | $675M / $50M | 791.442M | $0.92 | −77.7% | −38.39% |
+| Weighted | 100% | — | — | — | — | $6.08 | +48.3% | +13.58% on terminal value / +4.75% weighted scenario CAGRs |
 
-| Date | Event | Gross / net | Unit pricing | Dilution consequence |
-|------|-------|-------------|--------------|----------------------|
-| H1 2025 | 2022/2023/2024 convertible series settled in stock | $45.2M principal + $1.9M interest | - | 66,906,644 shares issued |
-| 2025-06-11 | June 2025 Public Offering | Gross $45.999M / net $42.677M | **$1.25** per share (pre-funded $1.2499) | 22,400,000 shares + 4,800,000 over-allotment + 9,600,000 pre-funded warrants (fully exercised within the year) |
-| 2025-08-14 | August 2025 Public Offering | Gross $172.523M / net $162.636M | **$3.25** per share | 46,160,000 + 6,924,000 over-allotment = 53,084,000 shares |
-| 2025-09-10 | September 2025 Offering | Gross $230.000M / net $216.995M | **$5.00** per share | 40,000,000 + 6,000,000 over-allotment = 46,000,000 shares |
-| *Sum of the four 2025 offerings, net* | *$42.677 + $162.636 + $216.995 + $407.208* | *= **$829.516M*** | *pricing $1.25 → $3.25 → $5.00 → $11.50, multiplying 9.2x within four months* | - |
-| Full-year 2025 | Option and warrant exercises | $30.8M | - | - |
-| 2025-10-07 | October 2025 Offering | Gross $425.038M / net $407.208M | $11.50 (one share or pre-funded warrant + two $20.00 warrants) | 19,560,000 shares + 17,400,000 pre-funded warrants (fully exercised within 2025) + 73,920,000 warrants |
-| 2025-12-17 / 2026-01-05 | OAS convertible notes converted | $5.2M principal (including $1.0M from a CEO-affiliated entity) | $0.7189/share (at the OAS level) | Exchanged into parent common stock |
-| 2026-01-12 | January 2026 Offering | Gross $999.996M / net $959.1M | $16.45 (one share or pre-funded warrant + two $28.00 warrants) | 19,000,000 shares + 41,790,274 pre-funded warrants (fully exercised by 2026-06-30) + 121,580,548 warrants |
-| 2026-03-16 | Rotron acquisition consideration | - | - | 3,334,753 shares (fair value $35.1M) + $6.7M cash |
-| 2026-03-17 | Indo Earth Moving acquisition consideration | $33.5M total | - | 2,441,506 shares (fair value $27.5M) + $5.7M cash; $46.2M loss on acquisition recognized |
-| 2026-07-02 | High Point UAS / DZYNE consideration | $878.994M total | - | $204.094M cash + 39,999,998 shares at closing + 44,999,998 shares on 2027-01-04 |
-| 2026-08-10 | Cyberhawk consideration | - | - | $118.2M cash + 581,732 shares |
-| 2026-09-14 | Gate Technologies / Bron Technologies consideration | - | - | $105.0M cash + 10,689,655 shares + $25.0M working-capital adjustment + roughly $22.5M within nine months + up to $185.0M stock earn-out |
+| Exit-share bridge (millions) | Bull | Base | Bear |
+|---|---:|---:|---:|
+| Cover count plus DZYNE commitment | 636.442457 | 636.442457 | 636.442457 |
+| Other stock-settled acquisition obligations | 85 | 45 | 15 |
+| Release/exercise from existing equity awards | 45 | 35 | 25 |
+| Incremental net compensation share issuance | 35 | 25 | 15 |
+| Rescue financing | 0 | 0 | 100 |
+| Total | 801.442457 | 741.442457 | 791.442457 |
 
-**Scenario grid (weights are multiples of 10 summing to 100; holding period 2026-09-21 to 2029-12-31, 1,197 days = 3.277 years):**
+The 8–10% hurdle is compared with both return statistics. Annualizing expected terminal wealth gives 13.58%, while averaging annualized returns across individual paths gives 4.75%, short of the hurdle by 3.25–5.25 percentage points. The two metrics differ because of compounding and should not be interchanged. High upside in the bull case pulls the expected wealth above the hurdle. The projected bear path and the validated dilution guard drive the proposed stance. Confidence in exact valuation outputs is limited by post-quarter cash and contingent share settlement.
 
-| Scenario | Driver assumptions (FY2029 revenue / exit EV/Sales / exit net cash / exit share count) | Value per share | Versus $7.39 | Annualized return | Probability weight |
-|----------|----------------------------------------------------------------------------------------|-----------------|--------------|-------------------|--------------------|
-| Bull case | FY2026 lands at the $550M top; FY2029 revenue of $1,450M, a 39.2% CAGR from the FY2026 guidance midpoint of $537.5M (38.1% from $550M); adjusted EBITDA margin reaches roughly 15% by 2029; exit at **5.0x** (a growth premium to AVAV/KTOS); exit net cash $700M; exit share count 793M (full earn-out delivery plus ongoing equity compensation) | **$10.03** | +35.7% | **+9.8%** | 30% |
-| Base case | FY2026 near the guidance midpoint; FY2029 revenue of $1,181M, a 30.0% CAGR from the FY2026 guidance midpoint of $537.5M; adjusted EBITDA turns positive in 2028 and reaches roughly 8% in 2029; exit at **3.5x** (in line with AVAV/KTOS today); exit net cash $400M; exit share count 742M | **$6.11** | −17.3% | **−5.6%** | 40% |
-| Bear case | FY2026 misses at roughly $450M; FY2029 revenue of $600M, a 3.7% CAGR from the FY2026 guidance midpoint of $537.5M (10.1% from $450M); goodwill impairment and a broken growth narrative; exit at **1.5x**; exit net cash $150M; exit share count 765M (including one dilutive financing of about 100 million shares) | **$1.37** | −81.4% | **−40.2%** | 30% |
-| **Weighted** | - | **$5.86** | **−20.7%** | **−6.8%** | **100%** |
+| Sensitivity (all cases adjusted alike) | Weighted terminal value | CAGR on weighted value | Weighted scenario CAGRs |
+|---|---:|---:|---:|
+| Multiples or sales 20% lower, one factor at a time | $4.93 | +6.16% | −2.06% |
+| Unchanged scenario inputs | $6.08 | +13.58% | +4.75% |
+| Multiples or sales 20% higher, one factor at a time | $7.23 | +20.10% | +10.74% |
+| Add 50M exit shares in each case | $5.71 | +11.29% | +2.63% |
 
-**The probability-weighted annualized return of −6.8% falls 14.8 to 16.8 points below the 8%-10% required return.**
+At the base exit share count and $300M exit net cash, an 8%/10% CAGR requires $5.20/$5.51 per share at exit. Work backward from those unrounded terminal prices, using (required terminal price × 741.442457M shares − $300M) ÷ exit multiple:
 
-**Sensitivity test (this step is what makes the stance robust):**
-
-| Test | Setting | Weighted value per share | Weighted annualized return | Clears the hurdle? |
-|------|---------|--------------------------|----------------------------|--------------------|
-| Base | 5.0x / 3.5x / 1.5x, revenue 1,450/1,181/600 | $5.86 | −6.8% | No |
-| Widen exit multiples | **6.0x / 4.5x / 2.0x**, revenue unchanged | $7.17 | −0.9% | No |
-| Widen revenue paths | Revenue **2,000/1,500/800**, multiples unchanged | $7.62 | +1.0% | No |
-
-**Even lifting every exit multiple by a full turn (the bull case's 6.0x is then 23% above peers) or raising the whole FY2029 revenue path by 27%-38% (implying a 55.0% bull-case three-year CAGR measured from the FY2026 guidance midpoint of $537.5M), the weighted annualized return only reaches −0.9% to +1.0%, still 7 to 9 points short of the 8% hurdle.** The negative skew is not produced by any single assumption, and that is the core basis for the stance.
-
-**What is priced in, and the expectations gap.** Working backwards: to earn 8% (10%) annualized over 3.277 years, value per share must reach $9.51 ($10.10); on the base case's 742M exit shares and $400M of exit net cash, that requires an enterprise value of $6,656M ($7,094M).
-
-| Exit EV/Sales | FY2029 revenue needed for 8% | Implied 2026-2029 CAGR | FY2029 revenue needed for 10% | Implied CAGR |
-|---------------|------------------------------|------------------------|-------------------------------|--------------|
-| 3.5x (today's peer level) | $1,902M | **52.4%** | $2,027M | **55.6%** |
-| 4.5x | $1,479M | **40.1%** | $1,576M | **43.1%** |
-| 5.0x | $1,331M | **35.3%** | $1,419M | **38.2%** |
-
-**The expectations gap in one sentence: $7.39 prices a 2026-2029 revenue CAGR of 35.3%-55.6% depending on the exit multiple, and the starting point of that compounding — the $537.5M FY2026 midpoint — itself requires a fourth quarter of $251.1-261.1M; our base case is a 30.0% CAGR against an exit multiple closer to the peer level of 3.5x.** The disagreement is not directional — we agree revenue keeps growing — but about the product of the slope and the multiple.
+| Exit multiple | FY2029 sales needed for 8% | FY2029 sales needed for 10% |
+|---|---:|---:|
+| 2.0× | $1,779M | $1,891M |
+| 2.5× | $1,423M | $1,513M |
+| 3.0× | $1,186M | $1,261M |
 
 ## 9. Catalysts and Monitoring Checklist <!-- report-module:catalysts -->
 
-| Catalyst | Timing | Impact |
-|----------|--------|--------|
-| Q3 2026 results and 10-Q | Mid-November 2026 (the FY2025 equivalent was filed 2025-11-13) | **Highest weight.** Tested against $140-155M guidance; first disclosure of DZYNE pro forma revenue and earnings; watch whether the adjusted EBITDA loss narrows sequentially as management says |
-| Whether management reaffirms the FY2026 $525-550M target | Same | A cut removes the entire basis of the valuation denominator |
-| Platform-level (OAS + Ondas Sentinel) adjusted EBITDA break-even | Management guides Q4 2026 | The first verifiable evidence of operating leverage |
-| Delivery of the DZYNE deferred consideration shares | **2027-01-04**, 44,999,998 shares | Certain 7.7% dilution with no performance condition |
-| FY2026 annual report and the first full-year goodwill impairment test | Late March 2027 | The first formal examination of roughly $1.15B of goodwill; PPAs should be final by then |
-| Gate/Bron additional share delivery | By 2027-06-14 (nine months from closing) | Shares for roughly $22.5M of consideration |
-| Gate/Bron stock earn-out of up to $185M | By 2028-09-14 (two-year term) | Up to roughly 25 million shares converted at $7.39 |
-| Company-wide adjusted EBITDA break-even | Management guides Q4 2027 | The endgame verification point for the thesis |
-| New acquisition announcements | Ongoing (management stated explicitly that more will come in 2026) | Each one simultaneously changes pro forma cash and the dilution assumptions |
-| Further CEO RSU vesting | 2027-03-10, 2027-06-01, 2028-03-10, 2028-06-01 and 2029-03-10, 1,800,000 shares each | 9,000,000 shares in total; continuing stock-compensation expense and dilution |
+| Evidence to watch | Timing basis | What would change the case |
+|---|---|---|
+| Q4 2026 annual-target delivery | Q4 results and FY2026 10-K | At least $248.617M Q4 revenue required to reach $550M from nine-month $301.383M. Management's standalone Q4 target is above $250M |
+| Operating-platform adjusted EBITDA | Q4 target in the Q3 release | Compare company-defined operating-platform evidence with consolidated results and cash use |
+| DZYNE deferred issuance | January 4, 2027 per Note 5 | Verify actual issuance, the share denominator and year-on-year test after delivery |
+| Annual goodwill review and updated Q3 deal allocations | Next annual filing / measurement-period reporting | Verify impairment and DZYNE allocation changes using issuer accounting |
+| Full-company adjusted EBITDA | Management target Q3 2027 | Verify realized margin and cash effects from the actual reporting period |
 
-**Monitoring checklist (each item corresponds one-to-one with `monitoring[]` in reports.json):**
-
-1. **Backlog conversion** — trigger: Q3 2026 revenue below the $140M low end of guidance, or management cutting the FY2026 target. Latest reading: backlog of $613M at 2026-06-30 ($757M pro forma), $175M of new Q2 orders and $105M more through 8/10; Q3 guidance of $140-155M implies a Q4 of $251.1-261.1M. Next check: the Q3 print (November 2026).
-2. **Separating organic from acquired growth** — trigger: pro forma same-portfolio year-over-year growth falling below 30% (management's own FY2026 basis). Latest reading: H1 2026 pro forma revenue of $156.583M versus $73.737M, +112.4%; management states Q2 pro forma organic growth of +85% and ">30%" implied by the FY2026 midpoint. Next check: the Q3 10-Q, which first includes DZYNE in the pro forma table.
-3. **Operating leverage** — trigger: adjusted cash operating expense failing to fall below 80% of revenue by Q4 2026. Latest reading: Q2 2026 adjusted cash operating expense of $93.244M = 111.3% of revenue (Q2 2025: $9.352M / 149.1%); adjusted EBITDA −$50.629M (−60.4% margin). Next check: the Q3 print.
-4. **Rate of share dilution** — trigger: twelve-month growth in shares outstanding above 25%, excluding the known DZYNE deferred consideration shares. Latest reading: 206,732,666 shares at 2025-06-30 to 581,241,996 at 2026-09-14, +181.2% in fifteen months; fully diluted 955,350,116 with 244,649,884 shares of authorization headroom left. Next check: the share count on the Q3 10-Q cover page.
-5. **Customer concentration** — trigger: Customer A falling below 10% of quarterly revenue, or receivables concentration climbing back above 60%. Latest reading: Customer A at 40% of Q2 2026 revenue, 37% of the first half, and 43% of receivables at 2026-06-30 (73% at 2025-12-31). Next check: the concentration table in the Q3 10-Q.
-6. **Goodwill and intangible impairment** — trigger: recognition of any goodwill impairment, or market capitalization persistently below carrying equity. Latest reading: goodwill $661.362M plus intangibles $583.268M = 41.6% of total assets, with DZYNE adding $493.460M; equity of $1,569.992M against a market capitalization of $4,295.4M (2.74x equity). Next check: the FY2026 annual report (March 2027).
-7. **Cash burn and refinancing** — trigger: pro forma cash falling below $500M, or an equity issuance priced below $7.39. Latest reading: pro forma cash of roughly $940.665M (before Q3 operating burn); Q2 operating cash flow of −$86.081M; interest-bearing debt of only $6.408M. Next check: the cash-flow statement in the Q3 10-Q.
-8. **DZYNE (High Point UAS) integration and purchase-price allocation** — trigger: the DZYNE pro forma revenue and earnings first disclosed in the Q3 10-Q failing to confirm standalone operating quality commensurate with the $878.994M consideration, or a materially adverse change from the preliminary allocation. Latest reading: on 2026-07-02 the company acquired 100% of High Point UAS for $878.994M ($204.094M of cash, including $12.0M in escrow, plus $674.900M of equity — 39,999,998 shares at closing and 44,999,998 shares due 2027-01-04), recognizing goodwill of $493,460 thousand, intangibles of $313.1M ($168.3M of developed technology and $144.8M of customer relationships) and net assets of $385,534 thousand. The 10-Q states that as of the filing date High Point's three- and six-month historical results prepared on a conforming basis "are not available", so pro forma revenue and earnings are deferred to the Q3 10-Q; intangible useful lives are "not yet determined"; and the determination of tax basis and deductible goodwill is "in process and incomplete". Total acquisition-related costs are expected to be roughly $6.9M, of which $1.6M was recognized in Q2. Next check: DZYNE pro forma data and PPA progress in the Q3 10-Q.
+| Monitoring item | Latest supported reading | Open evidence |
+|---|---|---|
+| Backlog conversion | Q3 passed $140M floor and guide was raised. $835M backlog is the issuer's measure | Q4 actuals and evidence of acceptance and cash collection |
+| Same-portfolio growth | Management estimates 64% pro forma organic growth. Nine-acquisition 10-Q data are a different portfolio basis | Comparable issuer decomposition and standalone acquisition economics |
+| Operating leverage | $118.671M / $167.489M = 70.85% for Q3. Q4 threshold remains pending. Comparable adjusted EBITDA loss grew from $46.220M to $59.662M | Consolidated Q4 reconciliation and cash-flow statement |
+| Share dilution | +60.52% year over year on actual cover counts, reading breached | Post-January share count and exact terms for incremental awards and stock payments |
+| Customer concentration | Customer A at 15% of Q3 sales and 22% of Q3 receivables, within the 10%/60% thresholds | Continued disclosure of concentration and any customer replacement |
+| Goodwill | Q3 no recognized impairment; parent market cap ~1.02× Q3 carrying equity at the latest close, persistence untested | Full-year impairment review and subsequent prices |
+| Cash and refinancing | $738.873M bridged liquidity and $140.648M Q3 operating cash use; no below-threshold priced issuance established in the reviewed post-quarter SEC filings | Q4 cash bridge, new issuance price and use of proceeds |
+| DZYNE integration | PPA update provides group-level pro forma data and a bigger goodwill allocation; standalone quality and material adversity remain uncertain | Standalone economics and final purchase accounting |
 
 ## 10. Conclusion <!-- report-module:conclusion -->
 
-**(1) What this report answers.** Ondas is a rare case in this research book of a company built in fourteen months out of capital-markets instruments. The question it answers is not "is defense autonomy a good sector" (we think it is) but **at what price a roll-up that converted high-priced equity issuance and serial cash-and-stock acquisitions into revenue is worth owning**. That question generalizes to any small-cap growth company whose primary growth mechanism is M&A.
+**Proposed stance: bearish-avoid. Conviction: medium.** The lower $4.10 entry improves modeled outcomes, and Q3 confirmed revenue momentum. The base case delivers 12.90% annualized while the bear case loses 77.7% of terminal capital. The probability-weighted scenario CAGRs are 4.75%, and additional dilution or weaker sales could reduce them further. The original downside condition on outstanding shares is independently verified at 60.52%, over a 25% threshold, which supports applying the downgrade now. The stance's direction is grounded in the explicit trigger. Its conviction reflects uncertain DZYNE standalone economics, incomplete post-quarter cash and the range of defensible exit assumptions.
 
-**(2) The expectations gap in one sentence.** $7.39 already prices a 2026-2029 revenue CAGR of 35.3%-55.6% (depending on a 3.5x-5.0x exit multiple), and the starting point of that compounding — the $537.5M FY2026 guidance midpoint — itself requires a fourth quarter of $251.1-261.1M, close to a tripling of the $83.772M actually delivered in Q2 within two quarters; our base case is a 30.0% CAGR at a 3.5x exit multiple.
-
-**(3) Stance and conviction, derived from the scenario weights.** The 30/40/30 grid weights to $5.86 per share, −20.7% against the 2026-09-18 close of $7.39, or **−6.8% annualized** over 3.28 years — **14.8 to 16.8 points below the 8%-10% required return**. Lifting every exit multiple a full turn gives −0.9%; raising the whole FY2029 revenue path by 27%-38% gives +1.0%; **both generous settings remain 7 to 9 points short of the hurdle**, so the negative skew is insensitive to the assumptions. More tellingly, the bull case itself — 30% weight, an implied 39.2% three-year CAGR measured from the FY2026 guidance midpoint of $537.5M — delivers only +9.8% annualized, i.e. it merely reaches the bottom of the hurdle, while the base case is already −5.6% and the bear case −40.2%. A distribution whose upside is only a pass and whose downside loses four-fifths of capital does not support initiating a position. Hence **stance: cautious**.
-
-**Conviction is set to medium rather than high** for three reasons: (a) the negative-skew arithmetic is robust, but the FY2029 revenue path of a roll-up is intrinsically hard to forecast, and the acquisition cadence itself is a variable we cannot model; (b) the starting point of the whole analysis — $613M of backlog — is a company-defined measure never reconciled to GAAP RPO, a lower evidentiary grade than we normally require; (c) DZYNE, which carries the second-half ramp, cannot yet produce standalone historical financials. **Setting conviction to low would be excessive:** the five quantities that determine the conclusion — revenue, gross margin, cash flow, share count and goodwill — all come straight from the 10-Q and the earnings release without derivation.
-
-**A necessary clarification: this is a valuation and capital-structure judgment, not a business-quality judgment.** The orders are real, the customers are real, and the geopolitical demand is real; with roughly $934M of pro forma net cash and only $6.4M of interest-bearing debt, no outcome is forced within the monitoring window. What we object to is not the business but the fact that **at $7.39 investors are paying for a 35%-56% compound growth expectation on an integration story that no complete cycle has yet tested**, while carrying a dilution machine that is still running (fully diluted shares are 1.64x the current count) and $1.24B of goodwill and intangibles equal to 41.6% of total assets.
-
-**(4) Upgrade and downgrade triggers (identical clause by clause to `stanceTriggers` in reports.json).**
-
-- **Upgrade to neutral-watch or constructive:** Q3 2026 revenue at or above the $155M top of guidance with management maintaining the FY2026 $525-550M target; adjusted cash operating expense falling below 80% of revenue and the adjusted EBITDA loss narrowing sequentially to within $30M; Customer A's share no longer rising; and the DZYNE pro forma data first disclosed in the Q3 10-Q confirming that its standalone operating quality is commensurate with the $878.994M consideration.
-- **Downgrade to bearish-avoid:** Q3 2026 revenue below the $140M low end of guidance, or management cutting the FY2026 target; or a first recognized goodwill impairment; or an equity issuance priced below $7.39 while pro forma cash is under $500M; or Customer A falling below 10% of quarterly revenue with no replacement; or twelve-month growth in shares outstanding (excluding the DZYNE deferred consideration shares) exceeding 25%.
+Retain the pre-existing trigger text and its September $7.39 financing threshold as historical terms of the obligation. To reconsider the stance after this proposal, verify the outstanding-share bridge after DZYNE delivery, per-share growth and sustained consolidated operating cash conversion, then recompute downside and relative returns. These are follow-up review questions. The exact existing monitoring thresholds remain documented in metadata and §7.
 
 ## 11. Appendix: Assumptions, Data Gaps and Sources <!-- report-module:appendix -->
+
+**Current basis and evidence.** The Nasdaq quote matches the $4.10 unadjusted November 27 daily close from the chart provider. The Nasdaq holiday schedule sets 13:00 ET as closing time. The historical Nasdaq request returned no completed November 27 row at collection, so the quote date and daily bar were cross-checked. SEC submissions identify Ondas Inc. as CIK 1646188 and the current legal name. The November 23 letter, the November 18 resale filings and both Q3 10-Q covers anchor the most recent disclosed capital inputs. The source cutoff is November 28, 2026. [Nasdaq quote](https://api.nasdaq.com/api/quote/ONDS/info?assetclass=stocks) · [Daily chart](https://query1.finance.yahoo.com/v8/finance/chart/ONDS?period1=1795651200&period2=1795910400&interval=1d&events=history) · [Nasdaq calendar](https://www.nasdaq.com/market-activity/stock-market-holiday-schedule) · [SEC submissions](https://data.sec.gov/submissions/CIK0001646188.json) · [Q3 results](https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm) · [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm) · [Prior cover](https://www.sec.gov/Archives/edgar/data/1646188/000121390025109604/ea0264505-10q_ondas.htm) · [November 18 8-K](https://www.sec.gov/Archives/edgar/data/1646188/000121390026121852/ea0312644-8k_ondas.htm) · [November 23 letter](https://www.sec.gov/Archives/edgar/data/1646188/000121390026122950/ea031321601ex99-1.htm)
+
+**Historical September basis.** The following original coverage material uses the dates and disclosures available for the September 18, 2026 anchor. It documents the September stance and inputs only. The active underwriting assumptions are in §8.
 
 **A. Price and share-count basis**
 
