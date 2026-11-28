@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "coreweave-2026",
+      "signalId": "coreweave-q3-10q-debt-and-lease-schedules-20261112",
+      "type": "facts",
+      "evidenceDate": "2026-11-12",
+      "title": {
+        "en": "CoreWeave disclosed debt principal and lease payment schedules",
+        "zh": "CoreWeave 披露债务本金及租赁付款到期表"
+      },
+      "change": {
+        "en": "Q3 10-Q schedules $13.407 billion of principal and $3.333 billion of undiscounted operating and finance lease payments through December 2027, summing the rest of 2026 and all of 2027.",
+        "zh": "三季度 10-Q 表列截至 2027 年末应偿本金 134.07 亿美元、未折现经营及融资租赁付款 33.33 亿美元，均按 2026 年余下期间和 2027 年合计。"
+      },
+      "meaning": {
+        "en": "The filing details near-term payment timing. It reports a full-year 2028 bucket, leaving the original 24-month stress reading unclear.",
+        "zh": "年度到期表细化了近期付款安排。2028 年按全年披露，原 24 个月压力测试读数仍为 unclear。"
+      },
+      "next": {
+        "en": "Track the payment schedule through September 2028, cash available under signed contracts and liquidity, and recovery assumptions for a three-year GPU life.",
+        "zh": "跟踪截至 2028 年 9 月的付款安排、合同现金和流动性，以及三年 GPU 寿命下的回收假设。"
+      },
+      "id": "research-4da48aad8c3b524bf27f4dabdba379ca6b05da6982edb2708e9ae17e8e897110",
+      "publishedDate": "2026-11-28",
+      "company": "CoreWeave",
+      "ticker": "CRWV"
+    },
+    {
       "reportId": "cameco-2026",
       "signalId": "cameco-key-lake-outage-schedule-20261030",
       "type": "facts",
