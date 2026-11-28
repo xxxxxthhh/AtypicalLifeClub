@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "innolight-2026",
+      "signalId": "innolight-q3-2026-margin-commentary-20261112",
+      "type": "facts",
+      "evidenceDate": "2026-11-12",
+      "title": {
+        "en": "Zhongji Innolight discloses Q3 margin and factors supporting profitability",
+        "zh": "中际旭创官网补充披露 Q3 毛利率及盈利改善因素"
+      },
+      "change": {
+        "en": "The company reported Q3 2026 gross margin of 46.6% on its website and linked better profitability to a larger share of high-end products and greater silicon photonics penetration.",
+        "zh": "公司官网披露 2026 年第三季度毛利率为 46.6%，并指出高端产品占比和硅光渗透率提高推动盈利能力改善。"
+      },
+      "meaning": {
+        "en": "The website figure corroborates the consolidated margin derived from the filings and adds management’s explanation of the improvement. Module-level margin and the effect of pricing remain unresolved.",
+        "zh": "官网数据与此前从财报推算的合并毛利率相符，补充了公司对盈利改善因素的说明。光模块毛利率及价格影响仍待核实。"
+      },
+      "next": {
+        "en": "Look for product-level optical-module margins in the 2026 annual report and any company attribution of margin changes to pricing or product mix.",
+        "zh": "跟踪 2026 年年报的光模块分产品毛利率，以及公司对毛利率变化的价格和产品结构归因。"
+      },
+      "id": "research-7d0744e004ba5f707274923abd169766345aa6e056217e1f4ca0957c3947e12c",
+      "publishedDate": "2026-11-29",
+      "company": "中际旭创",
+      "ticker": "300308.SZ"
+    },
+    {
       "reportId": "eqix-2026",
       "signalId": "equinix-q3-2026-billed-cabinets-mrr-20261028",
       "type": "facts",
