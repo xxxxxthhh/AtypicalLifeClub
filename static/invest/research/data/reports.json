@@ -10496,7 +10496,7 @@
     ],
     "category": "nuclear",
     "date": "2026-07-31",
-    "lastUpdate": "2026-11-18",
+    "lastUpdate": "2026-11-28",
     "file": "/invest/research/reports/view.html?id=cameco-2026",
     "markdownFiles": {
       "zh": "/invest/research/Cameco_深度研究报告_2026-07.md",
@@ -10640,12 +10640,13 @@
           "en": "any disruption forces a cut to the 19.5-21.5M lb (our share) 2026 production guide, or the Q3 Key Lake mill extended shutdown fails to complete on schedule"
         },
         "latest": {
-          "zh": "一个季度内两次中断且均已恢复：McArthur River/Key Lake 于 5 月 10 日因 Smoothstone River 桥梁垮塌中断补给、5 月 27 日恢复满产；Cigar Lake 于 7 月 1 日因 Orano 的 McClean Lake 选厂硫酸装置故障停产、7 月 14 日恢复。合并 1,950-2,150 万磅与 Cigar Lake 1,750-1,800 万磅（100% 口径）展望均未改动；Key Lake 选厂的延长停修排在 2026 Q3",
-          "en": "two disruptions in one quarter, both resolved: McArthur River/Key Lake lost its supply route when the Smoothstone River Bridge partially collapsed on May 10 and returned to full production on May 27; Cigar Lake was suspended on July 1 by the sulfuric acid plant at Orano's McClean Lake mill and resumed on July 14. Neither the consolidated 19.5-21.5M lb outlook nor Cigar Lake's 17.5-18.0M lb (100% basis) outlook was changed; the extended Key Lake mill shutdown is scheduled for Q3 2026"
+          "zh": "三季度 MD&A 显示，Key Lake 选厂停修由第三季度延续至第四季度，新设施正在调试。2026 年权益产量指引由 1,950–2,150 万磅收窄至 1,950–2,050 万磅。 Cameco 将指引收窄归因于临近年底时生产时点更明确。二季度 MD&A 给出停修开始季度及较长的计划停修期，未列明确完工日。两项原条件所需的中断归因与计划完工日仍待证实，读数由阈内改为不明。 来源：https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20News%20Release.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf",
+          "en": "The Q3 MD&A says the Key Lake mill outage carried into Q4, with new infrastructure being commissioned. The 2026 attributable production range narrowed from 19.5–21.5M lb to 19.5–20.5M lb. Cameco attributed the narrower range to greater certainty about production timing near year-end. The Q2 MD&A gave a start quarter and a longer planned outage without giving a completion date. The two original tests still lack disruption attribution and a planned completion date, respectively. The reading moves from within range to unclear. Sources: https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20News%20Release.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf"
         },
         "nextCheck": "2026 Q3 业绩与任何运营更新公告 / Q3 2026 results and any operations update releases",
-        "reading": "within",
-        "readingAsOf": "2026-07-14"
+        "reading": "unclear",
+        "readingAsOf": "2026-10-30",
+        "readingNote": "Cameco 将指引收窄归因于临近年底时生产时点更明确。二季度 MD&A 给出停修开始季度及较长的计划停修期，未列明确完工日。两项原条件所需的中断归因与计划完工日仍待证实，读数由阈内改为不明。 / Cameco attributed the narrower range to greater certainty about production timing near year-end. The Q2 MD&A gave a start quarter and a longer planned outage without giving a completion date. The two original tests still lack disruption attribution and a planned completion date, respectively. The reading moves from within range to unclear."
       }
     ],
     "stanceRationale": {
