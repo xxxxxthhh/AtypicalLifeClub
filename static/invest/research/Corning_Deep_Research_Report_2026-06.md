@@ -1,9 +1,11 @@
 # Corning (GLW) Deep Research Report
 
 Coverage date: 2026-06-29
-Last updated: 2026-10-28
+Last updated: 2026-11-28
 Ticker: NYSE: GLW
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence. All prices and market caps are point-in-time snapshots; financial figures are per company disclosure unless noted otherwise.
+
+> **2026-11-28 monitoring update** At September 30, 2026, the current portion of long-term debt and short-term borrowings was $933M and long-term debt was $7.267B. Combined carrying debt was $8.200B, down from $8.424B at June 30. The current multiple and the AI capital spending cycle still need review. The report retains its historical valuation basis, published stance and conviction. [glw-10q](https://www.sec.gov/Archives/edgar/data/24741/000002474126000279/glw-20260930.htm) · [glw-q2-10q](https://www.sec.gov/Archives/edgar/data/24741/000002474126000255/glw-20260630.htm)
 
 > **Background note:** Corning Incorporated, founded in 1851, is a materials-science company built on 170+ years of glass, ceramics, and optical-physics expertise — it commercialized the first low-loss optical fiber in 1970 and invented Gorilla Glass. This report is **initial coverage**. Read alongside this center's NVIDIA, Broadcom, GE Vernova, Bloom Energy, SanDisk and AAOI reports — Corning is the **fiber/cable and passive-connectivity materials layer** of the AI optical stack, while AAOI is the active optical-module/transceiver exposure. Note that NVIDIA — itself covered here — is now both a Corning customer and, via a securities-purchase/warrant agreement, a prospective Corning shareholder.
 
