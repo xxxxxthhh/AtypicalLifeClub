@@ -1684,7 +1684,7 @@
     "priceSymbol": "NRG",
     "title": "NRG Energy 深度研究报告 - AI 电力需求是否穿透到 merchant gas 与零售电力",
     "titleEn": "NRG Energy Deep Research Report - Does AI Power Demand Reach Merchant Gas and Retail Power?",
-    "summary": "2026-11-10 更新（Mode A 事实增量，无估值重锚）：Q3 2026 调整后 EBITDA $2,013M，首发 2027 指引；以 $4B 向 LS Power 出售 4.9GW 燃气电厂（目标 2027 Q2 交割），2026–2027 回购合计 $3B。估值与立场仍按 2026-07-30 旧口径，待 Mode B 重算。2026-07-07 v5更新：NRG仍是AI基础设施power层的merchant + retail dashboard，价格锚点$133.97（2026-07-02）、市值约$28.3B、EV约$52.2B，约15.1x 2026调整后EPS指引中点、约9.3x 2026调整后EBITDA指引中点。20%牛市/50%基准/30%熊市情景显示合同转化尚未证明而杠杆/回购纪律仍是约束，v5立场迁移为谨慎/中确信。",
+    "summary": "2026-11-29 容量价格监测补录：Q3 10-Q 的 East 经济毛利桥列出 $30M 需求响应增益，合并计入 CPower 收购与较高的 PJM 拍卖价格。2026-11-10 更新（Mode A 事实增量，无估值重锚）：Q3 2026 调整后 EBITDA $2,013M，首发 2027 指引；以 $4B 向 LS Power 出售 4.9GW 燃气电厂（目标 2027 Q2 交割），2026–2027 回购合计 $3B。估值与立场仍按 2026-07-30 旧口径，待 Mode B 重算。2026-07-07 v5更新：NRG仍是AI基础设施power层的merchant + retail dashboard，价格锚点$133.97（2026-07-02）、市值约$28.3B、EV约$52.2B，约15.1x 2026调整后EPS指引中点、约9.3x 2026调整后EBITDA指引中点。20%牛市/50%基准/30%熊市情景显示合同转化尚未证明而杠杆/回购纪律仍是约束，v5立场迁移为谨慎/中确信。",
     "tags": [
       "电力",
       "AI基础设施",
@@ -1693,7 +1693,7 @@
     ],
     "category": "energy",
     "date": "2026-07-05",
-    "lastUpdate": "2026-11-10",
+    "lastUpdate": "2026-11-29",
     "file": "/invest/research/reports/view.html?id=nrg-2026",
     "markdownFiles": {
       "zh": "/invest/research/NRG_Energy_深度研究报告_2026-07.md",
@@ -1708,7 +1708,7 @@
       "2026Q1 收入 $10.26B、GAAP 净利润 $125M、调整后 EBITDA $1.08B、FCFbG -$66M；2026 指引调整后 EBITDA $5.325-5.825B、调整后 EPS $7.90-9.90、FCFbG $2.8-3.3B",
       "当前 $133.97（2026-07-02）、市值约 $28.3B、EV 约 $52.2B；20%牛市/50%基准/30%熊市情景推导为谨慎/中确信，合同转化和去杠杆是关键"
     ],
-    "summaryEn": "2026-11-10 update (Mode A factual increment, no valuation re-anchor): Q3 2026 Adjusted EBITDA was $2,013M with first 2027 guidance; 4.9GW of gas plants are being sold to LS Power for $4B (closing targeted for Q2 2027), and repurchases total $3B across 2026-2027. Valuation and stance stay on the 2026-07-30 basis pending Mode B recomputation. July 7, 2026 v5 update: NRG remains the merchant plus retail dashboard for the AI-infrastructure power layer. The price anchor is $133.97 (Jul 2, 2026), about $28.3B market cap and about $52.2B EV, around 15.1x midpoint 2026 adjusted EPS guidance and 9.3x midpoint 2026 adjusted EBITDA guidance. A 20% bull / 50% base / 30% bear grid shows contract conversion is still unproven while leverage and buyback discipline remain constraints, moving the v5 stance to cautious / medium conviction.",
+    "summaryEn": "2026-11-29 capacity-pricing update: the Q3 10-Q shows a $30M East economic gross-margin benefit from demand response, including the CPower acquisition and higher PJM auction prices. 2026-11-10 update (Mode A factual increment, no valuation re-anchor): Q3 2026 Adjusted EBITDA was $2,013M with first 2027 guidance; 4.9GW of gas plants are being sold to LS Power for $4B (closing targeted for Q2 2027), and repurchases total $3B across 2026-2027. Valuation and stance stay on the 2026-07-30 basis pending Mode B recomputation. July 7, 2026 v5 update: NRG remains the merchant plus retail dashboard for the AI-infrastructure power layer. The price anchor is $133.97 (Jul 2, 2026), about $28.3B market cap and about $52.2B EV, around 15.1x midpoint 2026 adjusted EPS guidance and 9.3x midpoint 2026 adjusted EBITDA guidance. A 20% bull / 50% base / 30% bear grid shows contract conversion is still unproven while leverage and buyback discipline remain constraints, moving the v5 stance to cautious / medium conviction.",
     "chainLayer": "power",
     "coverageTier": "full",
     "chainRole": "dashboard",
@@ -1777,8 +1777,8 @@
           "en": "PJM data-center capacity process, Texas reliability scarcity or capacity auctions lift realized capacity value"
         },
         "latest": {
-          "zh": "Q3 2026（2026-11-09 8-K Ex 99.1）：East 分部调整后 EBITDA $614M（上年 $107M），公司把增长部分归因于自有机组容量价格上升（与收购贡献合并披露）；Texas 分部 $1,018M（上年 $807M），归因于零售利润率上升与有利天气，未提 reliability scarcity；前九个月 Texas $1,615M（$1,618M）。",
-          "en": "Q3 2026 (2026-11-09 8-K Ex 99.1): East segment Adjusted EBITDA was $614M ($107M a year earlier), with part of the increase attributed by the company to higher capacity prices for owned generation (disclosed together with the acquisition contribution); Texas was $1,018M ($807M), attributed to higher retail margins and favorable weather, with no mention of reliability scarcity; nine-month Texas was $1,615M ($1,618M)."
+          "zh": "Q3 10-Q 在 East 经济毛利同比桥中列出一项 $30M 增益，归因于需求响应活动增加，包括收购 CPower 与 2026 年 PJM 拍卖价格提高。8-K 业绩稿同时披露 East 调整后 EBITDA $614M（上年同期 $107M），并把部分改善归于自有发电机组的容量价格提高。 已实现毛利归因直接支持原条件的 PJM 拍卖价格部分，沿用阈内读数。$30M 是合并归因，PJM 价格贡献无法单列。Texas 的披露归因于零售利润率和天气。",
+          "en": "The Q3 10-Q shows a $30M year-over-year benefit in the East economic gross-margin bridge from increased demand response activity, including the CPower acquisition and higher 2026 PJM auction prices. The earnings exhibit reports East adjusted EBITDA of $614M versus $107M and attributes part of the improvement to higher capacity prices for owned generation. The realized gross-margin attribution directly supports the PJM auction-price portion of the original condition and the existing within reading. The $30M is a combined attribution with no standalone auction-price amount. The release attributes the Texas result to retail margins and weather."
         },
         "nextCheck": "2026-09 PJM 数据中心容量采购结果 / PJM September data-center capacity procurement result",
         "nextCheckDate": "2026-10",
