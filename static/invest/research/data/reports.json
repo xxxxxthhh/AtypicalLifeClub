@@ -1799,14 +1799,14 @@
           "en": "retail load, supply costs, customer count and Vivint monthly recurring service margin stay resilient or weaken"
         },
         "latest": {
-          "zh": "Q3 2026（2026-11-09 8-K Ex 99.1）：Vivint Smart Home 调整后 EBITDA $317M（上年 $278M），前九个月 $912M（$817M），公司归因于新增客户增加与单客户月度经常性服务毛利提升；Texas 分部 $1,018M（$807M），归因于零售利润率上升与有利天气，前九个月基本持平（$1,615M 对 $1,618M），抵消上半年暖冬影响。",
-          "en": "Q3 2026 (2026-11-09 8-K Ex 99.1): Vivint Smart Home Adjusted EBITDA was $317M ($278M a year earlier) and $912M for nine months ($817M), attributed to higher new customer adds and higher monthly recurring service margin per customer; Texas was $1,018M ($807M), attributed to higher retail margins and favorable weather, roughly flat for nine months ($1,615M vs $1,618M) after offsetting the mild first-half winter."
+          "zh": "2026 Q3（10-Q 和 8-K Ex 99.1，2026-11-09）：家庭及商业零售售电量为 18,819 GWh 和 28,371 GWh，同比 +9.0% 和 +4.2%。期末零售家庭客户 552.0 万，较 561.0 万同比下降 1.6%；Vivint Smart Home 客户 259.3 万，较 241.4 万同比增长 7.4%（含 Home Protection）。Texas 服务零售负荷的成本下降 16%（1.50 亿美元），East 上升 4%（5,400 万美元）。Vivint 调整后 EBITDA 为 $317M（上年 $278M），发行人归因于新增客户增加与单客户月度经常性服务毛利提升，未量化后者涨幅。",
+          "en": "Q3 2026 (10-Q and 8-K Ex 99.1, 2026-11-09): home and business retail electricity sales were 18,819 GWh and 28,371 GWh, up 9.0% and 4.2% year over year. Quarter-end retail Home customers fell 1.6% to 5.520M from 5.610M, and Vivint Smart Home customers increased 7.4% to 2.593M from 2.414M (including Home Protection). The cost to serve retail load fell 16% ($150M) in Texas and rose 4% ($54M) in the East. Vivint Adjusted EBITDA was $317M ($278M a year earlier), attributed to higher new customer adds and an increase in monthly recurring service margin per customer that the release did not quantify."
         },
         "nextCheck": "2026-Q3 财报的零售与 Vivint 分部结果 / Q3 2026 retail and Vivint segment results",
         "nextCheckDate": "2026-11",
         "reading": "unclear",
         "readingAsOf": "2026-11-09",
-        "readingNote": "Vivint 新增客户与单客户月度服务毛利改善，但不能替代原触发的零售负荷与供电成本。Q3 10-Q 显示 Texas 供电成本下降、负荷增加，而 East 供电成本上升，四变量未呈现一致方向，维持不明。 / Higher Vivint customer adds and monthly service margin per customer do not substitute for the trigger's retail-load and supply-cost variables. The Q3 10-Q shows lower cost to serve and higher load in Texas but higher cost to serve in the East; the four variables do not establish a uniform direction, so the reading remains unclear."
+        "readingNote": "零售售电量上升，期末零售家庭客户下降；Vivint 期末客户和单客户月度经常性服务毛利均上升，Texas 与 East 服务零售负荷的成本方向相反。四项指标合看仍为混合读数，维持不明。 / Retail electricity volumes rose while quarter-end retail Home customer count fell. Vivint quarter-end customers and monthly recurring service margin per customer rose, while the cost to serve retail load moved in opposite directions in Texas and the East. The four indicators give a mixed reading, which remains unclear."
       },
       {
         "id": "leverage-buyback-discipline",
