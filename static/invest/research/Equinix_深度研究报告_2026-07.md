@@ -3,9 +3,11 @@
 > **2026-10-30 监测复核**: 互联收入与净增量支持密度方向，不能独立认证 proximity moat；interconnection-revenue-density 为 unclear。
 
 标的收录日期：2026-07-05
-最近更新日期：2026-10-30
+最近更新日期：2026-11-28
 代码：NASDAQ: EQIX
 免责声明：本报告仅用于信息与研究交流，不构成任何投资建议，请自行完成尽职调查。
+
+> **2026-11-28 监测事实更新** Q3 2026 互联收入 4.65 亿美元，Q2 为 4.53 亿美元，上年同期为 4.22 亿美元。发行人 Q3 演示首次补齐本次监测所缺的期末总量：52.96 万个互联连接，环比净增 6,900 个（物理 5,800 个、虚拟 1,100 个），同比较上年同期 49.94 万个增长约 6.0%。收入和连接总量均增长，支持密度读数。AI、云与网络邻近性各自的贡献未拆分。 本报告沿用原历史估值基础、已发布立场与确信度。 [eqix-q3-deck](https://d1io3yog0oux5.cloudfront.net/_9265c348484ba4c35acb76f7e6f1f241/equinix/db/2183/27073/earnings_presentation/Equinix_Q3_26_Earnings_Presentation_Final.pdf) · [eqix-release](https://www.sec.gov/Archives/edgar/data/1101239/000110123926000178/a991eqix-q326xpr.htm)
 
 ---
 
