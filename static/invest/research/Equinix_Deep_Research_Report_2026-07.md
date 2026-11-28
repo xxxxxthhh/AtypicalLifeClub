@@ -3,9 +3,11 @@
 > **2026-10-30 review of monitoring**: Interconnection revenue and net additions support density but do not independently validate the proximity moat; interconnection-revenue-density is unclear.
 
 Coverage date: 2026-07-05
-Last updated: 2026-10-30
+Last updated: 2026-11-28
 Ticker: NASDAQ: EQIX
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
+
+> **2026-11-28 monitoring update** Q3 2026 interconnection revenue was $465M, versus $453M in Q2 and $422M a year earlier. The Q3 issuer deck fills the period-end count gap: 529,600 interconnections, up 6,900 sequentially (5,800 physical and 1,100 virtual) and about 6.0% year over year from 499,400. Revenue and total connections both grew, supporting the density reading. Contributions from AI, cloud and network proximity were not isolated. The report retains its historical valuation basis, published stance and conviction. [eqix-q3-deck](https://d1io3yog0oux5.cloudfront.net/_9265c348484ba4c35acb76f7e6f1f241/equinix/db/2183/27073/earnings_presentation/Equinix_Q3_26_Earnings_Presentation_Final.pdf) · [eqix-release](https://www.sec.gov/Archives/edgar/data/1101239/000110123926000178/a991eqix-q326xpr.htm)
 
 ---
 

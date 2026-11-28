@@ -1893,7 +1893,7 @@
     ],
     "category": "tech",
     "date": "2026-07-05",
-    "lastUpdate": "2026-10-30",
+    "lastUpdate": "2026-11-28",
     "file": "/invest/research/reports/view.html?id=eqix-2026",
     "markdownFiles": {
       "zh": "/invest/research/Equinix_深度研究报告_2026-07.md",
@@ -1975,8 +1975,8 @@
           "en": "interconnection revenue and total interconnections keep growing, validating the AI/cloud/network proximity moat"
         },
         "latest": {
-          "zh": "Q3 2026（季度截至 2026-09-30；8-K Ex 99.1，2026-10-28）：全球 interconnection revenue $465M，Q3 2025 为 $422M（据新闻稿 reported 与 normalized constant currency 均同比 +10%），Q2 2026 为 $453M；Fabric revenue 同比 +24%；本季净增 interconnections 6,900 个（Q2 2026 为创纪录的 9,700 个）。所读文件未给出期末 interconnections 总数，总量增长由正的净增量推出。",
-          "en": "Q3 2026 (quarter ended 2026-09-30; 8-K Ex 99.1, 2026-10-28): worldwide interconnection revenue was $465M versus $422M in Q3 2025 (+10% YoY on both as-reported and normalized constant-currency bases per the release) and $453M in Q2 2026; Fabric revenue +24% YoY; the quarter added 6,900 net interconnections (Q2 2026: a record 9,700). The documents read give no period-end total interconnection count; growth in the total is inferred from the positive net additions."
+          "zh": "Q3 2026 互联收入 4.65 亿美元，Q2 为 4.53 亿美元，上年同期为 4.22 亿美元。发行人 Q3 演示首次补齐本次监测所缺的期末总量：52.96 万个互联连接，环比净增 6,900 个（物理 5,800 个、虚拟 1,100 个），同比较上年同期 49.94 万个增长约 6.0%。收入和连接总量均增长，支持密度读数。AI、云与网络邻近性各自的贡献未拆分。",
+          "en": "Q3 2026 interconnection revenue was $465M, versus $453M in Q2 and $422M a year earlier. The Q3 issuer deck fills the period-end count gap: 529,600 interconnections, up 6,900 sequentially (5,800 physical and 1,100 virtual) and about 6.0% year over year from 499,400. Revenue and total connections both grew, supporting the density reading. Contributions from AI, cloud and network proximity were not isolated."
         },
         "nextCheck": "2026-Q3 interconnection revenue and platform metrics",
         "nextCheckDate": "2026-10",
