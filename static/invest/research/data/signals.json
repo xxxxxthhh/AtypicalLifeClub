@@ -6071,9 +6071,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:mrr-cabinet-yield"
+    ]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6088,9 +6094,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:xscale-jv-economics"
+    ]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6105,9 +6117,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["GEV"],
-    "reportIds": ["gevernova-2026"],
-    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
+    "tickers": [
+      "GEV"
+    ],
+    "reportIds": [
+      "gevernova-2026"
+    ],
+    "monitoringRefs": [
+      "gevernova-2026:valuation-wind-drag"
+    ]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6130,6 +6148,29 @@
     ],
     "monitoringRefs": [
       "innolight-2026:module-gross-margin"
+    ]
+  },
+  {
+    "id": "neov-secured-funding-and-cash-20261113",
+    "date": "2026-11-13",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "NeoVolta：$20M 担保贷款附认股权证，9 月末现金披露",
+      "en": "NeoVolta: $20M secured loan with warrants and September cash disclosure"
+    },
+    "detail": {
+      "zh": "9 月 4 日签订本金 $20M 的优先担保贷款，并向贷款人发行 1,454,545 份认股权证，行权价 $3.30。9 月末现金及等价物为 $25.97M，另有 $2.81M 受限现金。9 月季度经营及投资活动分别净用现 $6.62M 和 $7.35M。11 月 12 日普通股为 59,103,184 股。截至 9 月 30 日，该 $20M 票据账面净额为 $15.07M，并列为流动负债：公司依据近期成交量预计，按成交量计算的本金偿付将在 12 个月内还清全部票据；合同最低偿付额为 2027 财年剩余期间 $8.75M、2028 财年 $11.25M。贷款要求无限制现金不低于 $5.0M，公司称 9 月 30 日遵守全部契约。公司还预计到 2027 年 6 月 30 日为佐治亚合资公司追加最多 $19M 现金出资，主要来自此前发行的剩余募资款，并可能依靠未来股权和债务融资；公司称 2026 年 3 月的招股说明书涵盖最高 $30M 的 at-the-market 发行，预计用于营运资金。 本次融资带来潜在稀释。10-Q 确认 9 月季度未再完成公开或私募股权发行。单季用现和贷款后现金余额不足以判定是否出现原条件所指的再次增发或现金告急。 https://www.sec.gov/Archives/edgar/data/1748137/000168316826006967/neovolta_8k.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826008635/neovolta_i10q-093026.htm",
+      "en": "On September 4, NeoVolta entered into a $20M senior secured loan and issued lenders 1,454,545 warrants with a $3.30 exercise price. At September 30 it had $25.97M of cash and equivalents plus $2.81M of restricted cash. The September quarter used $6.62M in operating cash and $7.35M in investing cash. Common shares outstanding were 59,103,184 on November 12. At September 30 the $20M note had a net carrying amount of $15.07M and was classified as a current liability because, based on recent trading volume, the company expects its volume-based principal payments to repay the note in full within twelve months; the contractual minimum payments are $8.75M in the rest of fiscal 2027 and $11.25M in fiscal 2028. The loan requires unrestricted cash of at least $5.0M, and the company reported covenant compliance at September 30. The company also anticipates up to $19M of additional cash contributions to the Georgia joint venture through June 30, 2027, to be funded largely from remaining offering proceeds and possibly future equity and debt financings, and says a March 2026 prospectus covers an at-the-market offering of up to $30M that it expects to use for working capital. The financing introduced potential dilution. The 10-Q reports no further public or private equity offering in the September quarter. The quarter’s cash use and post-financing cash balance leave the original renewed equity-issuance or cash-squeeze trigger unclear. https://www.sec.gov/Archives/edgar/data/1748137/000168316826006967/neovolta_8k.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826008635/neovolta_i10q-093026.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "NEOV"
+    ],
+    "reportIds": [
+      "neov-2026"
+    ],
+    "monitoringRefs": [
+      "neov-2026:dilution-runway"
     ]
   }
 ]
