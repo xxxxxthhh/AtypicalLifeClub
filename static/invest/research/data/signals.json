@@ -6048,9 +6048,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:mrr-cabinet-yield"
+    ]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6065,9 +6071,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:xscale-jv-economics"
+    ]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6082,9 +6094,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["GEV"],
-    "reportIds": ["gevernova-2026"],
-    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
+    "tickers": [
+      "GEV"
+    ],
+    "reportIds": [
+      "gevernova-2026"
+    ],
+    "monitoringRefs": [
+      "gevernova-2026:valuation-wind-drag"
+    ]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6107,6 +6125,29 @@
     ],
     "monitoringRefs": [
       "innolight-2026:module-gross-margin"
+    ]
+  },
+  {
+    "id": "marvell-celestial-ai-fy2027-q2-commercialization-20260828",
+    "date": "2026-08-28",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Marvell 披露 Celestial AI 交割至 FY2027 第二季末的收入及盈利未达到重大水平",
+      "en": "Marvell reports immaterial Celestial AI revenue and earnings from closing through FY2027 Q2"
+    },
+    "detail": {
+      "zh": "FY2027 第二季 Form 10-Q 附注 4 披露，Celestial AI 从 2026-02-02 交割至 2026-08-01 季末的收入和盈利均未达到重大水平。发行人 2 月交割公告预计 FY2028 下半年初步贡献收入，FY2028 第四季年化运行率达 5 亿美元、FY2029 第四季达 10 亿美元。10-Q 未证实上述里程碑或具名大客户设计导入提前或延后。来源：https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000025/0001835632-26-000025.pdf https://investor.marvell.com/news-events/press-releases/detail/1005/marvell-completes-acquisition-of-celestial-ai",
+      "en": "FY2027 Q2 Form 10-Q Note 4 says Celestial AI revenue and earnings were immaterial from the 2026-02-02 closing through the 2026-08-01 quarter-end. The February closing release projected initial revenue in H2 FY2028, a $500 million annualized run rate in Q4 FY2028 and $1 billion in Q4 FY2029. The filing does not establish a change in those milestones or the timing of a named large-customer design-in. Sources: https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000025/0001835632-26-000025.pdf https://investor.marvell.com/news-events/press-releases/detail/1005/marvell-completes-acquisition-of-celestial-ai"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "MRVL"
+    ],
+    "reportIds": [
+      "marvell-2026"
+    ],
+    "monitoringRefs": [
+      "marvell-2026:celestial-ai-integration"
     ]
   }
 ]
