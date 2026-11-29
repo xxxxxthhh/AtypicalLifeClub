@@ -6095,9 +6095,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:mrr-cabinet-yield"
+    ]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6112,9 +6118,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:xscale-jv-economics"
+    ]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6129,9 +6141,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["GEV"],
-    "reportIds": ["gevernova-2026"],
-    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
+    "tickers": [
+      "GEV"
+    ],
+    "reportIds": [
+      "gevernova-2026"
+    ],
+    "monitoringRefs": [
+      "gevernova-2026:valuation-wind-drag"
+    ]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6269,6 +6287,29 @@
     ],
     "monitoringRefs": [
       "cadence-2026:hexagon-physical-ai"
+    ]
+  },
+  {
+    "id": "cameco-realized-price-sensitivity-20261030",
+    "date": "2026-10-30",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Cameco 下调 2029–2030 年高现货情景下的铀价估计",
+      "en": "Cameco lowered its high-spot uranium price estimates for 2029–2030"
+    },
+    "detail": {
+      "zh": "在现货 160 美元/磅的情景下，Q3 MD&A 将 2029 年和 2030 年的实现价估计从 Q2 的 101、106 美元/磅降至 98、104 美元/磅，触发原监测条件。公司主要归因于一份合同的计价方法更正，称基础合同组合没有显著变化。Q1 至 Q3 季度实现价较季末长期价指标的缺口分别为 25.29、27.71、30.72 美元/磅（自算），跨交付年度的收敛仍待检验。来源：https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf",
+      "en": "At US$160/lb spot, the Q3 MD&A lowers the 2029 and 2030 realization estimates from US$101 and US$106/lb in Q2 to US$98 and US$104/lb, meeting the original monitoring condition. Cameco attributes this primarily to a pricing-method correction for one contract and says it does not indicate a significant portfolio change. The derived gaps between the quarterly realized price and the quarter-end long-term indicator were US$25.29, US$27.71 and US$30.72/lb across Q1–Q3. Convergence across delivery years remains open. Sources: https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "CCJ"
+    ],
+    "reportIds": [
+      "cameco-2026"
+    ],
+    "monitoringRefs": [
+      "cameco-2026:realized-vs-market-price-gap"
     ]
   }
 ]
