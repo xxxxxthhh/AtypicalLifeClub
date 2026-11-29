@@ -6403,5 +6403,28 @@
     "monitoringRefs": [
       "neov-2026:revenue-collapse"
     ]
+  },
+  {
+    "id": "neov-georgia-august-start-20261113",
+    "date": "2026-11-13",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "NeoVolta 佐治亚工厂错过 8 月底投产节点",
+      "en": "NeoVolta missed the end-August Georgia production-start milestone"
+    },
+    "detail": {
+      "zh": "NeoVolta 在 9 月 17 日称 Pendergrass 首条产线仍处于调试和现场验收测试阶段，预计自然年第四季度开始爬坡。原 8 月底投产节点已推迟。11 月 12 日业绩稿称工厂在 9 月开幕后推进爬坡，9 月季度 10-Q 则称最终认证和投产要等设备安装及调试完成后进行。首次商业投产日期和出货量仍待确认。 https://neovolta.com/blog/neovolta-binding-purchase-infinite-grid-capital https://www.sec.gov/Archives/edgar/data/1748137/000168316826008619/neovolta_ex9901.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826008635/neovolta_i10q-093026.htm",
+      "en": "NeoVolta reported on September 17 that its first Pendergrass line was still in commissioning and Site Acceptance Testing, with ramp-up expected in calendar Q4. The original end-August production-start milestone slipped. The November 12 release describes ramp-up after the September opening, while the September-quarter 10-Q describes final certification and production as following completion of equipment installation and commissioning. The first commercial production date and shipment volume remain unconfirmed. https://neovolta.com/blog/neovolta-binding-purchase-infinite-grid-capital https://www.sec.gov/Archives/edgar/data/1748137/000168316826008619/neovolta_ex9901.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826008635/neovolta_i10q-093026.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "NEOV"
+    ],
+    "reportIds": [
+      "neov-2026"
+    ],
+    "monitoringRefs": [
+      "neov-2026:georgia-factory"
+    ]
   }
 ]
