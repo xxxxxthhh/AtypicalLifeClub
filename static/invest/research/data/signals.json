@@ -5957,9 +5957,15 @@
       "en": "At US$160/lb spot, the Q3 MD&A lowers the 2029 and 2030 realization estimates from US$101 and US$106/lb in Q2 to US$98 and US$104/lb, meeting the original monitoring condition. Cameco attributes this primarily to a pricing-method correction for one contract and says it does not indicate a significant portfolio change. The derived gaps between the quarterly realized price and the quarter-end long-term indicator were US$25.29, US$27.71 and US$30.72/lb across Q1–Q3. Convergence across delivery years remains open. Sources: https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf"
     },
     "crossChecks": [],
-    "tickers": ["CCJ"],
-    "reportIds": ["cameco-2026"],
-    "monitoringRefs": ["cameco-2026:realized-vs-market-price-gap"]
+    "tickers": [
+      "CCJ"
+    ],
+    "reportIds": [
+      "cameco-2026"
+    ],
+    "monitoringRefs": [
+      "cameco-2026:realized-vs-market-price-gap"
+    ]
   },
   {
     "id": "cameco-key-lake-outage-schedule-20261030",
@@ -6112,9 +6118,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:mrr-cabinet-yield"
+    ]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6129,9 +6141,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:xscale-jv-economics"
+    ]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6146,9 +6164,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["GEV"],
-    "reportIds": ["gevernova-2026"],
-    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
+    "tickers": [
+      "GEV"
+    ],
+    "reportIds": [
+      "gevernova-2026"
+    ],
+    "monitoringRefs": [
+      "gevernova-2026:valuation-wind-drag"
+    ]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6355,6 +6379,29 @@
     ],
     "monitoringRefs": [
       "meta-2026:ad-ai-roi"
+    ]
+  },
+  {
+    "id": "neov-fy2026-q4-fy2027-q1-revenue-20261113",
+    "date": "2026-11-13",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "NeoVolta FY2026 Q4 营收降至 13,460 美元，下一季由新平台带动回升",
+      "en": "NeoVolta FY2026 Q4 revenue fell to $13,460 before a platform-led rebound"
+    },
+    "detail": {
+      "zh": "FY2026 Q4 营收为 13,460 美元，较 Q3 的 2,023,718 美元环比下降 99.3%，同比下降 99.7%。历史 Q4 恢复条件未达成。FY2027 Q1 营收回升至 2,786,782 美元，同比下降 58.1%。新住宅第三方所有权平台贡献 2,702,839 美元，占当季 97.0%，住宅产品收入为 83,943 美元。合并口径回升尚不足以确认 FY2027 持续恢复或原有产品恢复。 https://www.sec.gov/Archives/edgar/data/1748137/000168316826003941/neovolta_i10q-033126.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826007324/neovolta_ex9901.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826008635/neovolta_i10q-093026.htm",
+      "en": "FY2026 Q4 revenue was $13,460, down 99.3% sequentially from $2,023,718 and 99.7% year over year. The historical Q4 recovery test failed. FY2027 Q1 revenue rose to $2,786,782, down 58.1% year over year. The new residential third-party ownership platform provided $2,702,839 (97.0%) of the quarter’s revenue. Residential product revenue was $83,943. The consolidated rebound leaves sustained FY2027 and legacy-product recovery unconfirmed. https://www.sec.gov/Archives/edgar/data/1748137/000168316826003941/neovolta_i10q-033126.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826007324/neovolta_ex9901.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826008635/neovolta_i10q-093026.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "NEOV"
+    ],
+    "reportIds": [
+      "neov-2026"
+    ],
+    "monitoringRefs": [
+      "neov-2026:revenue-collapse"
     ]
   }
 ]
