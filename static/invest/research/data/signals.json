@@ -6071,9 +6071,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:mrr-cabinet-yield"
+    ]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6088,9 +6094,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:xscale-jv-economics"
+    ]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6105,9 +6117,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["GEV"],
-    "reportIds": ["gevernova-2026"],
-    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
+    "tickers": [
+      "GEV"
+    ],
+    "reportIds": [
+      "gevernova-2026"
+    ],
+    "monitoringRefs": [
+      "gevernova-2026:valuation-wind-drag"
+    ]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6222,6 +6240,29 @@
     ],
     "monitoringRefs": [
       "kioxia-2026:nand-supply-gap"
+    ]
+  },
+  {
+    "id": "crdo-regular-close-20261127-valuation-rebase",
+    "date": "2026-11-27",
+    "title": {
+      "zh": "Credo 常规收盘触发估值复核",
+      "en": "Credo regular close triggers a valuation review"
+    },
+    "detail": {
+      "zh": "11 月 27 日 Nasdaq 常规收盘 $115.57 低于原 $134 复核线。原 10 月情景终值 $179.50 按剩余 1,057 天年化 +16.43%。保持 2029-10-19 终点并重算，加权终值 $179.14，剩余 1,057 天年化 +16.35%，超过 10%，由谨慎上调至中性观察。熊市亏损 54.3%，集中度、Q1 FCF-SBC 与光学实绩限制确信度。 Q1 四家终端客户占 84%，FCF-SBC 为 −$5.030M。Q2 业绩定于 12 月 1 日美股收盘后发布。来源 https://api.nasdaq.com/api/quote/CRDO/info?assetclass=stocks https://api.nasdaq.com/api/quote/CRDO/historical?assetclass=stocks&fromdate=2026-11-02&todate=2026-11-29&limit=30 https://www.nasdaq.com/market-activity/stock-market-holiday-schedule https://www.sec.gov/Archives/edgar/data/1807794/000162828026060111/crdo-20260801.htm https://www.sec.gov/Archives/edgar/data/1807794/000162828026043303/crdo-20260502.htm https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Schedules-Second-Quarter-Fiscal-Year-2027-Financial-Results-Conference-Call/default.aspx",
+      "en": "The $115.57 November 27 Nasdaq regular close met the original $134 review threshold. The unchanged October grid of $179.50 implies +16.43% annualized over the remaining 1,057 days. The rebuilt grid at the fixed October 19, 2029 exit weights to $179.14, +16.35% annualized over 1,057 days, above the 10% hurdle. The proposal moves from cautious to neutral-watch. The 54.3% bear loss, concentration, Q1 FCF-SBC and unconfirmed optical actuals keep conviction low. In Q1 the top four end customers represented 84% and FCF-SBC was −$5.030M. Q2 results are scheduled for December 1 after the US close. Sources https://api.nasdaq.com/api/quote/CRDO/info?assetclass=stocks https://api.nasdaq.com/api/quote/CRDO/historical?assetclass=stocks&fromdate=2026-11-02&todate=2026-11-29&limit=30 https://www.nasdaq.com/market-activity/stock-market-holiday-schedule https://www.sec.gov/Archives/edgar/data/1807794/000162828026060111/crdo-20260801.htm https://www.sec.gov/Archives/edgar/data/1807794/000162828026043303/crdo-20260502.htm https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Schedules-Second-Quarter-Fiscal-Year-2027-Financial-Results-Conference-Call/default.aspx"
+    },
+    "scope": "report-monitoring",
+    "crossChecks": [],
+    "tickers": [
+      "CRDO"
+    ],
+    "reportIds": [
+      "crdo-2026"
+    ],
+    "monitoringRefs": [
+      "crdo-2026:valuation-hurdle-price"
     ]
   }
 ]
