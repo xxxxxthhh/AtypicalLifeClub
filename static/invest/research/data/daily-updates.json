@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "kioxia-2026",
+      "signalId": "kioxia-nvidia-ssd-memory-extension-20261126",
+      "type": "facts",
+      "evidenceDate": "2026-11-26",
+      "title": {
+        "en": "Kioxia and NVIDIA test SSD-backed GPU memory extension",
+        "zh": "铠侠与 NVIDIA 测试 SSD 扩展 GPU 有效内存"
+      },
+      "change": {
+        "en": "Kioxia disclosed a proof of concept using 144 XD8 SSDs in a GB200 NVL72 rack, with about 1.1 PB of raw SSD capacity. GP2 evaluation samples are planned for select customers by the end of 2027.",
+        "zh": "铠侠披露，双方用 144 块 XD8 SSD 在 GB200 NVL72 做概念验证，原始 SSD 容量约 1.1 PB。GP2 评估样品计划 2027 年底前向部分客户提供。"
+      },
+      "meaning": {
+        "en": "The test demonstrates a technical path for using flash as extended GPU memory. Procurement commitments, shipment volumes and the NAND supply-demand balance remain unverified.",
+        "zh": "实验为把闪存用作 GPU 扩展内存提供技术证据。采购承诺、出货量和 NAND 供需仍待核实。"
+      },
+      "next": {
+        "en": "Track named commercial deployments, procurement disclosures and quarterly revisions to the NAND balance.",
+        "zh": "跟踪具名商用部署、采购披露及季度 NAND 供需修订。"
+      },
+      "id": "research-e73de47789d07da2ec6b871d7026e2220cab5f2e2535f4a8a077475a86caee90",
+      "publishedDate": "2026-11-29",
+      "company": "Kioxia Holdings",
+      "ticker": "285A.T"
+    },
+    {
       "reportId": "nrg-2026",
       "signalId": "nrg-q3-2026-retail-vivint-volume-customers-20261109",
       "type": "facts",
