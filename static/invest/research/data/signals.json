@@ -6071,9 +6071,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:mrr-cabinet-yield"
+    ]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6088,9 +6094,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:xscale-jv-economics"
+    ]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6105,9 +6117,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["GEV"],
-    "reportIds": ["gevernova-2026"],
-    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
+    "tickers": [
+      "GEV"
+    ],
+    "reportIds": [
+      "gevernova-2026"
+    ],
+    "monitoringRefs": [
+      "gevernova-2026:valuation-wind-drag"
+    ]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6222,6 +6240,30 @@
     ],
     "monitoringRefs": [
       "kioxia-2026:nand-supply-gap"
+    ]
+  },
+  {
+    "id": "ase-technology-q3-2026-atm-mix-and-cash-flow-20261029",
+    "date": "2026-10-29",
+    "title": {
+      "zh": "日月光 Q3 ATM 计算占比升至 34%，设备资本开支连续两季高于 EBITDA",
+      "en": "ASE Q3 ATM computing share reached 34%, with equipment capex above EBITDA for two quarters"
+    },
+    "detail": {
+      "zh": "2026-10-29 Form 6-K 业绩稿显示，ATM 计算占比由 Q2 的 30% 升至 Q3 的 34%，经营利润率从 15.7% 升至 20.0%，Q3 毛利率为 30.6%。连续两季经营利润率高于 17% 的条件尚未满足，计算占比回落且毛利率跌破 24% 的条件也未触发。集团业绩简报第 10–11 页显示，Q2、Q3 设备资本开支为 US$1,695M、US$2,104M，分别高于同期 EBITDA 的 US$1,450M、US$1,814M。由业绩稿现金流表推算，两季简单 FCF 分别为 −NT$32,835M、−NT$75,390M。按计息债务扣除现金及流动金融资产推算，净债务由 NT$198,857M 升至 NT$298,523M。ATM 营收两季同比增长 36.3%、51.0%，均高于 20%，组合触发条件未满足。来源：https://www.sec.gov/Archives/edgar/data/1122411/000095010326016324/dp255760_6k.htm https://www.sec.gov/Archives/edgar/data/1122411/000095010326016323/dp255782_6k.htm https://www.sec.gov/Archives/edgar/data/1122411/000095010326011351/dp250868_6k.htm",
+      "en": "The October 29, 2026 Form 6-K release shows that ATM computing mix rose from 30% in Q2 to 34% in Q3 and operating margin rose from 15.7% to 20.0%. Q3 gross margin was 30.6%. The two-quarter operating-margin test above 17% remains unmet, and the lower-mix and sub-24%-gross-margin condition did not fire. Consolidated presentation slides 10–11 show Q2 and Q3 equipment capex of US$1,695M and US$2,104M against EBITDA of US$1,450M and US$1,814M. Simple FCF calculated from the release was −NT$32,835M and −NT$75,390M. Net debt, calculated as interest-bearing debt less cash and current financial assets, rose from NT$198,857M to NT$298,523M. ATM revenue growth was 36.3% and 51.0% YoY, above 20% in both quarters, so the combined trigger did not fire. Sources: https://www.sec.gov/Archives/edgar/data/1122411/000095010326016324/dp255760_6k.htm https://www.sec.gov/Archives/edgar/data/1122411/000095010326016323/dp255782_6k.htm https://www.sec.gov/Archives/edgar/data/1122411/000095010326011351/dp250868_6k.htm"
+    },
+    "crossChecks": [],
+    "scope": "report-monitoring",
+    "tickers": [
+      "ASX"
+    ],
+    "reportIds": [
+      "ase-technology-2026"
+    ],
+    "monitoringRefs": [
+      "ase-technology-2026:computing-mix-and-atm-margin",
+      "ase-technology-2026:capex-and-free-cash-flow"
     ]
   }
 ]
