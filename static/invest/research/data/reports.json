@@ -1648,13 +1648,13 @@
           "en": "Hexagon D&E expands system simulation without diluting margins"
         },
         "latest": {
-          "zh": "2026Q3（2026-10-26）：System Design & Analysis 收入同比 +30%（Q2 为 +37%），公司归因于 PCB 与 advanced packaging 方案、Millennium 平台采用及 physical SDA 组合，SDA 占总收入 16%；新闻稿本季未提及 Hexagon。合并口径 non-GAAP 营业利润率 44.1%（Q2 45.5%、2025 Q3 47.6%），GAAP 营业利润率 26.2%（2025 Q3 31.8%），其中 acquired intangibles 摊销占收入 4.9%（2025 Q3 1.9%）；新闻稿与 CFO commentary 均未把利润率下行归因于 Hexagon D&E，也未单列其利润率，故本触发器仍无法判定。",
-          "en": "Q3 2026 (2026-10-26): System Design & Analysis revenue grew 30% YoY (Q2: 37%), attributed to PCB and advanced-packaging solutions, Millennium platform adoption and the physical SDA portfolio; SDA was 16% of total revenue, and this quarter's release does not mention Hexagon. Consolidated non-GAAP operating margin was 44.1% (Q2 45.5%, Q3 2025 47.6%) and GAAP operating margin 26.2% (Q3 2025 31.8%), with amortization of acquired intangibles at 4.9% of revenue (Q3 2025 1.9%); neither the release nor the CFO commentary attributes the margin decline to Hexagon D&E or isolates its margin, so this trigger still cannot be graded."
+          "zh": "2026Q3（10 月 28 日提交的 10-Q）：Hexagon D&E 扩大了 SD&A 产品组合，收购带来的合同收入主要列入该类别的产品与维护收入。该成本项下并购无形资产摊销由上年同期的 $15.8M 增至 $46.1M，公司将增量主要归因于 D&E 的有限寿命无形资产。公司将合并 GAAP 营业利润率下行归因于近期收购的增量费用超过增量收入、非营利捐赠增加及产品服务组合，并未单列 D&E 对 GAAP 或 non-GAAP 营业利润率的净影响。",
+          "en": "Q3 2026 (Form 10-Q filed October 28): Hexagon D&E expanded the SD&A portfolio, and revenue from acquired contracts was classified mainly as product and maintenance revenue in SD&A. Acquired-intangible amortization in product and maintenance costs rose from $15.8M to $46.1M year over year, mainly from D&E finite-lived intangibles. Cadence attributes the consolidated GAAP operating margin decline to incremental costs from recent acquisitions exceeding incremental revenue, higher nonprofit contributions and product and service mix. It does not isolate D&E's net impact on GAAP or non-GAAP operating margin."
         },
         "nextCheck": "Q4 2026 results (release date not yet issuer-announced)",
         "nextCheckDate": "2026-10",
         "reading": "unclear",
-        "readingAsOf": "2026-10-26"
+        "readingAsOf": "2026-10-28"
       },
       {
         "id": "valuation-execution",
