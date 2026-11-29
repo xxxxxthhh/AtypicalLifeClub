@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "cadence-2026",
+      "signalId": "cadence-hexagon-de-amortization-20261028",
+      "type": "facts",
+      "evidenceDate": "2026-10-28",
+      "title": {
+        "en": "Cadence filing links Hexagon D&E to a broader portfolio and higher amortization",
+        "zh": "Cadence 申报披露 Hexagon D&E 扩大产品组合并推高摊销"
+      },
+      "change": {
+        "en": "The Q3 10-Q says Hexagon D&E expanded the SD&A portfolio and was the main driver of the rise in acquired-intangible amortization in product and maintenance costs from $15.8M to $46.1M.",
+        "zh": "Q3 10-Q 披露 Hexagon D&E 扩大 SD&A 组合，并将产品与维护成本中从 $15.8M 升至 $46.1M 的摊销增量主要归因于 D&E。"
+      },
+      "meaning": {
+        "en": "The filing confirms portfolio expansion and identifies the main source of the amortization increase. It lists several drivers of lower consolidated GAAP operating margin and leaves D&E’s net contribution unquantified.",
+        "zh": "申报确认了产品组合扩张与摊销来源。合并 GAAP 利润率下降有多项原因，D&E 的净贡献仍未单列。"
+      },
+      "next": {
+        "en": "Look for D&E integration outcomes and comparable GAAP and non-GAAP operating margin effects.",
+        "zh": "跟踪 D&E 整合成果及可比较的 GAAP、非 GAAP 营业利润率影响。"
+      },
+      "id": "research-4e7fe4655cc57bf8515d98f5e78f0a4f3409c86cb979c84aa35983e420430bcd",
+      "publishedDate": "2026-11-29",
+      "company": "Cadence Design Systems",
+      "ticker": "CDNS"
+    },
+    {
       "reportId": "ase-technology-2026",
       "signalId": "ase-technology-q3-2026-atm-mix-and-cash-flow-20261029",
       "type": "facts",
