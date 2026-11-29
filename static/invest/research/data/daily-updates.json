@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "eqix-2026",
+      "signalId": "equinix-q4-2026-cabinet-delivery-plan-20261028",
+      "type": "facts",
+      "evidenceDate": "2026-10-28",
+      "title": {
+        "en": "Equinix plans to deliver 13,450 cabinets in Q4",
+        "zh": "Equinix 计划第四季度交付 13,450 个机柜"
+      },
+      "change": {
+        "en": "The October 28 issuer deck puts planned Q4 cabinet deliveries at 13,450.",
+        "zh": "10 月 28 日发行人演示给出了 13,450 个机柜的第四季度交付计划。"
+      },
+      "meaning": {
+        "en": "The quarterly target gives a concrete comparison point for the annual expansion plan. Actual deliveries and project-level constraints still need verification.",
+        "zh": "季度目标为此前披露的年内扩容计划提供了可核对的数量。实际交付及项目层面的约束仍待核实。"
+      },
+      "next": {
+        "en": "Compare actual Q4 deliveries with the plan and check whether power, grid connections, supply chain or capex affected project timing or returns.",
+        "zh": "用第四季度实际交付量对照计划，核对各项目是否因电力、并网、供应链或资本开支出现延迟或回报变化。"
+      },
+      "id": "research-fda195d60e9a4228a65613233d853c1388787c6709b2a7c088cef8cd1ceeb561",
+      "publishedDate": "2026-11-29",
+      "company": "Equinix",
+      "ticker": "EQIX"
+    },
+    {
       "reportId": "cameco-2026",
       "signalId": "cameco-realized-price-sensitivity-20261030",
       "type": "facts",
