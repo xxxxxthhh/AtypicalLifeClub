@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "kla-2026",
+      "signalId": "kla-q1-fy2027-regional-demand-20261029",
+      "type": "facts",
+      "evidenceDate": "2026-10-29",
+      "title": {
+        "en": "KLA revenue in Taiwan and North America grew year over year and fell sequentially",
+        "zh": "KLA 台湾和北美营收同比增长，环比下降"
+      },
+      "change": {
+        "en": "FY2027 Q1 revenue rose 29% YoY in Taiwan and 107% in North America. It fell 10% and 6%, respectively, from the prior quarter.",
+        "zh": "FY2027 Q1 台湾和北美营收分别同比增长 29% 和 107%，环比分别下降 10% 和 6%。"
+      },
+      "meaning": {
+        "en": "KLA attributes the sequential declines mainly to lower leading-edge foundry/logic deliveries. Annual growth came from several end markets.",
+        "zh": "KLA 将环比下降主要归因于先进制程 foundry/logic 交付减少。多类终端市场推动同比增长。"
+      },
+      "next": {
+        "en": "Check customer demand and revenue by end market in the next quarterly disclosures to assess all four AI growth drivers.",
+        "zh": "下一轮核对各终端市场的客户需求和收入披露，评估四项 AI 业务是否同步保持强势。"
+      },
+      "id": "research-f9ad439676dfc94a41bf97c8c103a355ed323abc37df15b408ede08e216f62d3",
+      "publishedDate": "2026-11-29",
+      "company": "KLA",
+      "ticker": "KLAC"
+    },
+    {
       "reportId": "eqix-2026",
       "signalId": "equinix-q4-2026-cabinet-delivery-plan-20261028",
       "type": "facts",
