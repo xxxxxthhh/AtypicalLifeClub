@@ -5957,9 +5957,15 @@
       "en": "At US$160/lb spot, the Q3 MD&A lowers the 2029 and 2030 realization estimates from US$101 and US$106/lb in Q2 to US$98 and US$104/lb, meeting the original monitoring condition. Cameco attributes this primarily to a pricing-method correction for one contract and says it does not indicate a significant portfolio change. The derived gaps between the quarterly realized price and the quarter-end long-term indicator were US$25.29, US$27.71 and US$30.72/lb across Q1–Q3. Convergence across delivery years remains open. Sources: https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf"
     },
     "crossChecks": [],
-    "tickers": ["CCJ"],
-    "reportIds": ["cameco-2026"],
-    "monitoringRefs": ["cameco-2026:realized-vs-market-price-gap"]
+    "tickers": [
+      "CCJ"
+    ],
+    "reportIds": [
+      "cameco-2026"
+    ],
+    "monitoringRefs": [
+      "cameco-2026:realized-vs-market-price-gap"
+    ]
   },
   {
     "id": "cameco-key-lake-outage-schedule-20261030",
@@ -6112,9 +6118,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:mrr-cabinet-yield"
+    ]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6129,9 +6141,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:xscale-jv-economics"
+    ]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6146,9 +6164,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["GEV"],
-    "reportIds": ["gevernova-2026"],
-    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
+    "tickers": [
+      "GEV"
+    ],
+    "reportIds": [
+      "gevernova-2026"
+    ],
+    "monitoringRefs": [
+      "gevernova-2026:valuation-wind-drag"
+    ]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6286,6 +6310,29 @@
     ],
     "monitoringRefs": [
       "cadence-2026:hexagon-physical-ai"
+    ]
+  },
+  {
+    "id": "equinix-q4-2026-cabinet-delivery-plan-20261028",
+    "date": "2026-10-28",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Equinix 计划第四季度交付 13,450 个机柜",
+      "en": "Equinix plans to deliver 13,450 cabinets in Q4"
+    },
+    "detail": {
+      "zh": "10 月 28 日发行人演示第 5 页披露，2026 年预计交付量较年初预期提高约 40%，其中 Q4 计划交付 13,450 个机柜。这个季度目标为产能跟踪提供了量化对照。实际交付以及电力、并网、供应链和资本开支对项目进度或回报的影响仍待核实。 https://d1io3yog0oux5.cloudfront.net/_9265c348484ba4c35acb76f7e6f1f241/equinix/db/2183/27073/earnings_presentation/Equinix_Q3_26_Earnings_Presentation_Final.pdf",
+      "en": "Slide 5 of the October 28 issuer deck says expected 2026 deliveries rose about 40% from the start-of-year plan, with 13,450 cabinets planned for Q4. The quarterly target gives capacity monitoring a specific comparison point. Actual deliveries and the effects of power, grid connections, supply chain and capex on project timing or returns still need verification. https://d1io3yog0oux5.cloudfront.net/_9265c348484ba4c35acb76f7e6f1f241/equinix/db/2183/27073/earnings_presentation/Equinix_Q3_26_Earnings_Presentation_Final.pdf"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:power-capex-availability"
     ]
   }
 ]
