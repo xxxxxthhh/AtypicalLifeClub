@@ -5957,9 +5957,15 @@
       "en": "At US$160/lb spot, the Q3 MD&A lowers the 2029 and 2030 realization estimates from US$101 and US$106/lb in Q2 to US$98 and US$104/lb, meeting the original monitoring condition. Cameco attributes this primarily to a pricing-method correction for one contract and says it does not indicate a significant portfolio change. The derived gaps between the quarterly realized price and the quarter-end long-term indicator were US$25.29, US$27.71 and US$30.72/lb across Q1–Q3. Convergence across delivery years remains open. Sources: https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf"
     },
     "crossChecks": [],
-    "tickers": ["CCJ"],
-    "reportIds": ["cameco-2026"],
-    "monitoringRefs": ["cameco-2026:realized-vs-market-price-gap"]
+    "tickers": [
+      "CCJ"
+    ],
+    "reportIds": [
+      "cameco-2026"
+    ],
+    "monitoringRefs": [
+      "cameco-2026:realized-vs-market-price-gap"
+    ]
   },
   {
     "id": "cameco-key-lake-outage-schedule-20261030",
@@ -6112,9 +6118,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:mrr-cabinet-yield"
+    ]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6129,9 +6141,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:xscale-jv-economics"
+    ]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6146,9 +6164,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["GEV"],
-    "reportIds": ["gevernova-2026"],
-    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
+    "tickers": [
+      "GEV"
+    ],
+    "reportIds": [
+      "gevernova-2026"
+    ],
+    "monitoringRefs": [
+      "gevernova-2026:valuation-wind-drag"
+    ]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6309,6 +6333,29 @@
     ],
     "monitoringRefs": [
       "eqix-2026:power-capex-availability"
+    ]
+  },
+  {
+    "id": "kla-q1-fy2027-regional-demand-20261029",
+    "date": "2026-10-29",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "KLA 台湾和北美营收同比增长，环比下降",
+      "en": "KLA revenue in Taiwan and North America grew year over year and fell sequentially"
+    },
+    "detail": {
+      "zh": "KLA FY2027 Q1 的台湾、北美营收分别同比增长 29% 和 107%，环比分别下降 10% 和 6%。10-Q 将台湾同比增长归因于先进制程 foundry/logic、memory 和先进封装需求，将北美同比增长主要归因于先进制程 foundry/logic 和 memory 需求。两地环比下降的主因均为先进制程 foundry/logic 交付减少。地区营收涵盖多个终端市场，四项 AI 业务是否同步保持强势仍待确认。 https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/klac-20260930.htm",
+      "en": "KLA's Q1 FY2027 revenue rose 29% YoY in Taiwan and 107% YoY in North America and fell 10% and 6% sequentially, respectively. The 10-Q attributes Taiwan's annual growth to leading-edge foundry/logic, memory and advanced-packaging demand and North America's chiefly to leading-edge foundry/logic and memory demand. Lower leading-edge foundry/logic deliveries drove the sequential declines in both regions. Regional revenue combines several end markets, leaving the four-part AI growth condition unresolved. https://www.sec.gov/Archives/edgar/data/319201/000031920126000034/klac-20260930.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "KLAC"
+    ],
+    "reportIds": [
+      "kla-2026"
+    ],
+    "monitoringRefs": [
+      "kla-2026:ai-growth-vectors"
     ]
   }
 ]
