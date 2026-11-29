@@ -1693,7 +1693,7 @@
     ],
     "category": "energy",
     "date": "2026-07-05",
-    "lastUpdate": "2026-11-29",
+    "lastUpdate": "2026-11-30",
     "file": "/invest/research/reports/view.html?id=nrg-2026",
     "markdownFiles": {
       "zh": "/invest/research/NRG_Energy_深度研究报告_2026-07.md",
@@ -1735,13 +1735,13 @@
           "en": "realized adjusted EBITDA, synergies, plant availability and CPower contribution match the $12B deal logic"
         },
         "latest": {
-          "zh": "Q3 2026（8-K Ex 99.1，2026-11-09 盘前）：调整后 EBITDA $2,013M（上年同期 $1,205M）；East 分部 $614M（$107M），公司归因于新收购机组与 CPower 贡献及自有机组容量价格上升，抵消冬季风暴 Fern 期间供电成本与天然气利润下降。同日 8-K 7.01：以 $4B 现金向 LS Power 出售 6 座燃气电厂共 4.9GW（NYISO Ravenswood；ISO-NE Ocean State Power、Wallingford；ERCOT Jack County、Johnson County、R.W. Miller），公司称隐含 2027 年 EV/调整后 EBITDA 8.0 倍，保留全部 PJM 组合与 CPower，目标 2027 Q2 交割，须 HSR、FERC 与 NYSPSC 批准；交割后约 20GW（ERCOT、PJM 各约 10GW）。",
-          "en": "Q3 2026 (8-K Ex 99.1, before the open on 2026-11-09): Adjusted EBITDA was $2,013M (Q3 2025: $1,205M); the East segment was $614M ($107M), which the company attributes to the newly acquired assets and CPower plus higher capacity prices for owned generation, partly offset by higher power supply costs during Winter Storm Fern and lower natural gas margins. Same-day 8-K Item 7.01: NRG agreed to sell six gas plants totalling 4.9GW (NYISO Ravenswood; ISO-NE Ocean State Power and Wallingford; ERCOT Jack County, Johnson County and R.W. Miller) to LS Power for $4B cash, an implied 2027 EV/Adjusted EBITDA of 8.0x per the company, keeping the entire PJM portfolio and CPower; closing is targeted for Q2 2027, subject to HSR, FERC and NYSPSC approval, leaving about 20GW (about 10GW each in ERCOT and PJM)."
+          "zh": "Q3 2026（8-K Ex 99.1，2026-11-09 盘前）：调整后 EBITDA $2,013M（上年同期 $1,205M）；East 分部 $614M（$107M），公司归因于新收购机组与 CPower 贡献及自有机组容量价格上升，抵消冬季风暴 Fern 期间供电成本与天然气利润下降。同日 8-K 7.01：以 $4B 现金向 LS Power 出售 6 座燃气电厂共 4.9GW（NYISO Ravenswood；ISO-NE Ocean State Power、Wallingford；ERCOT Jack County、Johnson County、R.W. Miller），公司称隐含 2027 年 EV/调整后 EBITDA 8.0 倍，保留全部 PJM 组合与 CPower，目标 2027 Q2 交割，须 HSR、FERC 与 NYSPSC 批准；交割后约 20GW（ERCOT、PJM 各约 10GW）。 NRG 的 Q3 2026 10-Q 披露，LS Power 收购组合第三季度贡献收入 9.54 亿美元、税前利润 2.11 亿美元，前九个月分别为 20.25 亿美元和 2.28 亿美元。收入未计按集团组合管理的对冲影响，税前利润计入承接的 LS Power 债务利息。 这给出了收购组合层面的实绩。调整后 EBITDA、已实现协同、机组可用率与 CPower 独立贡献仍缺少可比拆分，原监测判读维持 unclear。",
+          "en": "Q3 2026 (8-K Ex 99.1, before the open on 2026-11-09): Adjusted EBITDA was $2,013M (Q3 2025: $1,205M); the East segment was $614M ($107M), which the company attributes to the newly acquired assets and CPower plus higher capacity prices for owned generation, partly offset by higher power supply costs during Winter Storm Fern and lower natural gas margins. Same-day 8-K Item 7.01: NRG agreed to sell six gas plants totalling 4.9GW (NYISO Ravenswood; ISO-NE Ocean State Power and Wallingford; ERCOT Jack County, Johnson County and R.W. Miller) to LS Power for $4B cash, an implied 2027 EV/Adjusted EBITDA of 8.0x per the company, keeping the entire PJM portfolio and CPower; closing is targeted for Q2 2027, subject to HSR, FERC and NYSPSC approval, leaving about 20GW (about 10GW each in ERCOT and PJM). NRG’s Q3 2026 Form 10-Q reports $954 million of revenue and $211 million of pretax income from the acquired LS Power portfolio in the quarter, and $2,025 million and $228 million, respectively, in the first nine months. Revenue excludes the effects of hedging managed across the company’s portfolio. Pretax income includes interest on assumed LS Power debt. This supplies actual results at the acquired-portfolio level. Comparable figures for adjusted EBITDA, realized synergies, plant availability and standalone CPower contribution remain outstanding, so the monitoring reading stays unclear."
         },
         "nextCheck": "H2 协同、plant availability 与 CPower 拆分 / H2 synergies, plant availability and CPower detail",
         "reading": "unclear",
         "readingAsOf": "2026-11-09",
-        "readingNote": "收购贡献与容量价格混合披露，协同、机组可用率与 CPower 贡献仍未单独量化，无法对照 $12B 交易逻辑，评不明。资产出售的估值影响属 Mode B。 / Acquisition contribution and capacity prices are disclosed together and synergies, plant availability and the CPower contribution are still not quantified separately, so the $12B deal logic cannot be tested; unclear. The valuation effect of the asset sale belongs to Mode B."
+        "readingNote": "这给出了收购组合层面的实绩。调整后 EBITDA、已实现协同、机组可用率与 CPower 独立贡献仍缺少可比拆分，原监测判读维持 unclear。 / This supplies actual results at the acquired-portfolio level. Comparable figures for adjusted EBITDA, realized synergies, plant availability and standalone CPower contribution remain outstanding, so the monitoring reading stays unclear."
       },
       {
         "id": "data-center-contract-conversion",
