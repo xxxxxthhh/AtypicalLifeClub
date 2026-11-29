@@ -6071,9 +6071,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:mrr-cabinet-yield"
+    ]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6088,9 +6094,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:xscale-jv-economics"
+    ]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6105,9 +6117,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["GEV"],
-    "reportIds": ["gevernova-2026"],
-    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
+    "tickers": [
+      "GEV"
+    ],
+    "reportIds": [
+      "gevernova-2026"
+    ],
+    "monitoringRefs": [
+      "gevernova-2026:valuation-wind-drag"
+    ]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6199,6 +6217,29 @@
     ],
     "monitoringRefs": [
       "nrg-2026:retail-vivint-margin"
+    ]
+  },
+  {
+    "id": "kioxia-nvidia-ssd-memory-extension-20261126",
+    "date": "2026-11-26",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "铠侠与 NVIDIA 测试以 SSD 扩展 GPU 有效内存",
+      "en": "Kioxia and NVIDIA test SSD-backed GPU memory extension"
+    },
+    "detail": {
+      "zh": "铠侠 11 月 26 日公告称，双方在 GB200 NVL72 机架中用 SCADA 和 144 块 7.68 TB XD8 SSD 做概念验证，原始 SSD 容量约 1.1 PB。同日另一份公告称，计划于 2027 年底前向部分客户提供 GP2 评估样品。超大规模厂商订单、采购量与 2026–2027 年 NAND 供需仍待核实。https://www.kioxia.com/en-jp/business/news/2026/20261126-1.html https://www.kioxia.com/en-jp/business/news/2026/20261126-2.html",
+      "en": "Kioxia's November 26 release describes an SSD-backed proof of concept using NVIDIA SCADA and 144 7.68 TB XD8 SSDs in a GB200 NVL72 rack, for about 1.1 PB of raw SSD capacity. A separate release says GP2 evaluation samples are planned for select customers by the end of 2027. Hyperscaler orders, procurement volumes and the 2026–2027 NAND balance remain unverified. https://www.kioxia.com/en-jp/business/news/2026/20261126-1.html https://www.kioxia.com/en-jp/business/news/2026/20261126-2.html"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "285A.T"
+    ],
+    "reportIds": [
+      "kioxia-2026"
+    ],
+    "monitoringRefs": [
+      "kioxia-2026:nand-supply-gap"
     ]
   }
 ]
