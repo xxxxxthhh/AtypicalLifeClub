@@ -6426,5 +6426,28 @@
     "monitoringRefs": [
       "neov-2026:georgia-factory"
     ]
+  },
+  {
+    "id": "neov-igc-reservation-versus-orders-20261113",
+    "date": "2026-11-13",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "NeoVolta 确认 5,300 万美元产能预留属于 Infinite Grid 的 1.1 GWh 框架",
+      "en": "NeoVolta links a $53M capacity reservation to Infinite Grid’s 1.1 GWh framework"
+    },
+    "detail": {
+      "zh": "9 月 17 日公司公告将北安大略项目约 5,300 万美元的具约束力产能预留明确关联到原 1.1 GWh 框架。9 月 23 日业绩稿仍将转为具约束力订单和后续订单文件列作里程碑。11 月 13 日公告未披露 1.16 亿美元主采购协议的买方。全量 1.1 GWh 是否转为具约束力采购订单及其与 1.16 亿美元协议的关系，仍需具名买方及订单条款证明。 https://neovolta.com/blog/neovolta-binding-purchase-infinite-grid-capital https://www.sec.gov/Archives/edgar/data/1748137/000168316826007324/neovolta_ex9901.htm https://neovolta.com/blog/neovolta-signs-116m-master-purchase-agreement-to-deliver-battery-energy-storage-",
+      "en": "The September 17 issuer announcement links a binding, approximately $53M capacity reservation for Northern Ontario projects to the original 1.1 GWh framework. The September 23 results still list conversion into binding orders and future order documents as milestones. The November 13 announcement names no buyer for the $116M master purchase agreement. The full 1.1 GWh conversion into binding purchase orders and the relationship to the $116M agreement still require documents identifying the buyer and order terms. https://neovolta.com/blog/neovolta-binding-purchase-infinite-grid-capital https://www.sec.gov/Archives/edgar/data/1748137/000168316826007324/neovolta_ex9901.htm https://neovolta.com/blog/neovolta-signs-116m-master-purchase-agreement-to-deliver-battery-energy-storage-"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "NEOV"
+    ],
+    "reportIds": [
+      "neov-2026"
+    ],
+    "monitoringRefs": [
+      "neov-2026:infinite-grid-conversion"
+    ]
   }
 ]
