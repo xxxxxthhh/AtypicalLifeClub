@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "cameco-2026",
+      "signalId": "cameco-realized-price-sensitivity-20261030",
+      "type": "facts",
+      "evidenceDate": "2026-10-30",
+      "title": {
+        "en": "Cameco lowered its high-spot uranium price estimates for 2029–2030",
+        "zh": "Cameco 下调 2029–2030 年高现货情景下的铀价估计"
+      },
+      "change": {
+        "en": "At US$160/lb spot, the third-quarter estimates for 2029 and 2030 fell from US$101 and US$106/lb to US$98 and US$104/lb.",
+        "zh": "现货为每磅 160 美元时，三季度表将 2029 和 2030 年实现价估计由每磅 101、106 美元降至 98、104 美元。"
+      },
+      "meaning": {
+        "en": "The decrease meets the monitoring condition. Cameco attributed it primarily to a pricing-method correction for one contract and reported no indication of a significant portfolio change.",
+        "zh": "下调符合原监测条件。Cameco 主要归因于一份合同的计价方法更正，基础合同组合的显著变化仍待证实。"
+      },
+      "next": {
+        "en": "Review the structured grade and compare realized prices, long-term indicators, and comparable sensitivity tables in subsequent quarterly filings.",
+        "zh": "复核结构化读数，后续财报继续对照季度实现价、长期价与同口径敏感性表。"
+      },
+      "id": "research-c0537261d1a36f039a1cf2424c5fd8d5ecd36b9444f2cfe6c21cea5be03e82b5",
+      "publishedDate": "2026-11-29",
+      "company": "Cameco Corporation",
+      "ticker": "CCJ"
+    },
+    {
       "reportId": "cadence-2026",
       "signalId": "cadence-hexagon-de-amortization-20261028",
       "type": "facts",
