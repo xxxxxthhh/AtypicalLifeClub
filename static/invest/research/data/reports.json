@@ -11834,14 +11834,14 @@
           "en": "Computing progresses toward 35% while ATM operating margin holds above 17% for two quarters (upgrade evidence), or computing falls while ATM gross margin breaks below 24% (downgrade evidence)"
         },
         "latest": {
-          "zh": "Q3 ATM 营收 NT$151,485 百万，同比 +51.0%；毛利率 30.6%、经营利润率 20.0%。发行人业绩稿已读，但简报计算占比未独立核实。Q2 经营利润率 15.7%，故 20.0% 仅为连续两季超过 17% 条件的第一季。",
-          "en": "Q3 ATM revenue NT$151,485M, +51.0% YoY; gross margin 30.6%, operating margin 20.0%. The issuer release was read but computing mix in the deck was not independently verified. Q2 operating margin was 15.7%, so 20.0% is only the first quarter toward two above 17%."
+          "zh": "2026-10-29 Form 6-K 业绩稿：Q3 ATM 计算业务占比 34%，Q2 为 30%，上年同期为 25%。Q3 ATM 毛利率 30.6%，经营利润率 20.0%，Q2 经营利润率 15.7%。",
+          "en": "October 29, 2026 Form 6-K earnings release: computing represented 34% of Q3 ATM revenue, versus 30% in Q2 and 25% a year earlier. Q3 ATM gross margin was 30.6% and operating margin was 20.0%, versus 15.7% operating margin in Q2."
         },
         "nextCheck": "2026 Q3 业绩与应用组合 / Q3 2026 results and application mix",
         "nextCheckDate": "2026-11",
-        "reading": "unclear",
+        "reading": "within",
         "readingAsOf": "2026-10-29",
-        "readingNote": "计算占比未知，复合条件不评 within；单季经营利润率不构成两季升级证据。 / Computing mix is unverified; the composite stays unclear and one margin print is not two-quarter upgrade evidence."
+        "readingNote": "计算占比由 30% 升至 34%，接近 35%，但 Q2 经营利润率 15.7%，尚无连续两季高于 17%。计算占比上升，毛利率 30.6% 高于 24%，降级条件两腿均未满足。 / Computing rose from 30% to 34%, toward 35%. Q2 operating margin of 15.7% means the two-quarter test above 17% is unmet. The mix rose and gross margin of 30.6% was above 24%, so neither leg of the downgrade condition was met."
       },
       {
         "id": "ownership-outside-tsmc",
@@ -11877,14 +11877,14 @@
           "en": "Equipment capex exceeds EBITDA and simple free cash flow stays negative for two quarters while net debt rises and ATM revenue growth fails to remain above 20%"
         },
         "latest": {
-          "zh": "发行人 2026-10-29 Q3 稿：设备资本开支 US$2,104 百万（封装 991、测试 1,067），EBITDA NT$57,963 百万。Q3 简单 FCF=50,462−125,852=−75,390 百万新台币；九个月=133,863−249,792=−115,929 百万。ATM 营收同比 +51.0%。美元 EBITDA 图表与净债务腿本轮未核。",
-          "en": "Issuer Q3 release, 2026-10-29: equipment capex US$2,104M (packaging 991, testing 1,067), EBITDA NT$57,963M. Q3 simple FCF = 50,462 - 125,852 = -75,390 NT$M; nine months = 133,863 - 249,792 = -115,929 NT$M. ATM revenue grew 51.0% YoY. The US-dollar EBITDA chart and net-debt leg were not verified in this pass."
+          "zh": "2026-10-29 Form 6-K 业绩简报第 11 页（集团口径）：Q2 与 Q3 设备资本开支分别为 US$1,695M、US$2,104M，EBITDA 分别为 US$1,450M、US$1,814M。业绩稿现金流量表推算，Q2、Q3 简单 FCF 分别为 −NT$32,835M、−NT$75,390M。按简报第 10 页总计息债务减现金及流动金融资产推算，净债务从 Q2 末 NT$198,857M 升至 Q3 末 NT$298,523M，简报所列净债务／权益比由 0.47 升至 0.66。ATM 营收同比增速从 36.3% 升至 51.0%。",
+          "en": "October 29, 2026 Form 6-K earnings presentation, slide 11 (consolidated): Q2 and Q3 equipment capex was US$1,695M and US$2,104M, versus EBITDA of US$1,450M and US$1,814M. Simple FCF was −NT$32,835M and −NT$75,390M, calculated from the release cash flow statement. Net debt, calculated as slide 10 total interest-bearing debt less cash and current financial assets, rose from NT$198,857M to NT$298,523M. The reported net-debt-to-equity ratio rose from 0.47 to 0.66. ATM revenue growth rose from 36.3% to 51.0% YoY."
         },
         "nextCheck": "2026 Q3 现金流量表与设备资本开支表 / Q3 2026 cash-flow and equipment-capex tables",
         "nextCheckDate": "2026-11",
         "reading": "within",
         "readingAsOf": "2026-10-29",
-        "readingNote": "合取条件中的 ATM 同比增长不高于 20% 一腿为假（实际 +51.0%），故整条不触发；并非认证资本开支／净债务各腿。 / The conjunction is false because ATM revenue growth did not fail the 20% floor (actual +51.0%); this does not certify the other capex/net-debt legs."
+        "readingNote": "两季设备资本开支均高于 EBITDA，简单 FCF 均为负，净债务环比上升；ATM 营收同比增速两季均高于 20%，整体合取条件未触发。 / Equipment capex exceeded EBITDA and simple FCF was negative in both quarters, and net debt increased sequentially. ATM revenue growth remained above 20% YoY in both quarters, so the combined trigger did not fire."
       },
       {
         "id": "capacity-milestones",

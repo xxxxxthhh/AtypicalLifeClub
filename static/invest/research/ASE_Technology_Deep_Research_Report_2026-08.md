@@ -13,6 +13,8 @@ Disclaimer: This report is for informational and research purposes only. It does
 
 > **2026-10-31 factual update**: Factual update on 2026-10-31: the issuer-distributed, unaudited Q3 release dated 2026-10-29 reports consolidated revenue NT$244,161M (+44.8% YoY, +27.8% QoQ), gross margin 22.1%, operating margin 13.6% and parent net income NT$26,996M. ATM revenue was NT$151,485M (+51.0% YoY, +20.1% QoQ), gross margin 30.6% and operating margin 20.0%. Equipment capex was US$2,104M; EBITDA was NT$57,963M, without comparison through an unverified exchange rate. Simple FCF was NT$50,462M minus NT$125,852M = -NT$75,390M in Q3, and NT$133,863M minus NT$249,792M = -NT$115,929M for nine months. ATM top-five customers were about 46%, top-ten 63%, and one exceeded 10%, without comparable customer identities. The deck and call were inaccessible in this review; computing mix, the US-dollar EBITDA chart and Q4 deck forecasts were excluded. Valuation remains anchored to the historical 2026-08-07 basis; new actuals await Mode B. Price, valuation numbers, stance and conviction are unchanged.
 
+> **2026-11-29 review note**: The October 29 earnings presentation was read in full. Q3 ATM computing mix was 34% (Q2 30%, Q3 2025 25%), US-dollar EBITDA was US$1,814M against equipment capex of US$2,104M, and net debt calculated from slide 10 rose from NT$198,857M to NT$298,523M. For computing-mix-and-atm-margin and capex-and-free-cash-flow these supersede the "unverified", "unclear" and "inaccessible deck" wording in the 2026-10-31 notes. Customer identity and named independent programs remain unverified. Price, valuation numbers, and the published stance and conviction are unchanged.
+
 Historical valuation basis: **One-line thesis:** ASE is the world's largest merchant assembly-and-test platform. Its Q2 2026 computing mix, advanced-packaging portfolio and margins all moved higher, proving that an OSAT can capture valuable AI/HPC work; but ASE still names no accelerator program packaged end-to-end outside TSMC, so it strengthens the case for a merchant architecture participant without proving a separately-owned packaging bottleneck.
 
 Historical valuation basis: **Investment verdict:** **Neutral-watch / medium conviction.** The business is improving and the price already discounts much of that improvement. At the **$37.39** close on 2026-08-07, Q2 basic-to-diluted weighted shares imply an equity-value range of **$82.0-84.2B** and enterprise value of **$88.3-90.5B**, or roughly **15.2-15.6x annualized Q2 EBITDA, 3.7x annualized Q2 revenue and 32.0x annualized diluted ADS EPS**. A reverse test says that a three-year holding period, an 11x exit multiple and an 8% annual return require about **20-21% EBITDA CAGR**. My base case is 15-18%, leaving a mildly negative expectation gap.
@@ -27,8 +29,8 @@ Historical valuation basis: **Investment verdict:** **Neutral-watch / medium con
 | Q2 gross / operating margin | 21.0% / 11.1%; **Q3 2026 (released 2026-10-29): 22.1% / 13.6%** |
 | Q2 parent net income / diluted ADS EPS | NT$21.068B / $0.292; **Q3 2026 (released 2026-10-29): NT$26,996 million / US$0.365** |
 | ATM revenue / gross margin / operating margin | NT$126.148B / 27.3% / 15.7%; **Q3 2026 (released 2026-10-29): NT$151,485 million / 30.6% / 20.0%** |
-| Computing share of ATM | 30%, from 24% a year ago; **Q3 2026: computing mix was not independently verified in this review** |
-| Q2 EBITDA | NT$45.779B (~$1.45B); **Q3 2026 (released 2026-10-29): NT$57,963 million (the inaccessible deck US-dollar conversion was excluded)** |
+| Computing share of ATM | 30% in Q2 2026; **34% in Q3 2026, versus 25% in Q3 2025** |
+| EBITDA | Q2 2026: NT$45,779M (US$1,450M). Q3 2026: NT$57,963M (US$1,814M). US-dollar values are from slide 11 of the October 29 earnings presentation. |
 | Q2 equipment capex | $1.695B: packaging $840M, testing $804M; **Q3 2026 (released 2026-10-29): US$2,104 million: packaging US$991 million, testing US$1,067 million** |
 
 ## 1. Business Overview and Chain Role <!-- report-module:business -->
@@ -157,9 +159,9 @@ Historical valuation basis: **What's priced in and the expectation gap:** $37.39
 
 | Catalyst / monitor | Timing | Current baseline | Stance effect |
 |--------------------|--------|------------------|---------------|
-| Computing share and ATM margin | Quarterly | 30%; 27.3% gross, 15.7% operating; **Q3 2026 (released 2026-10-29): computing mix unverified; 30.6% gross, 20.0% operating** | Joint rise supports upgrade; joint fall supports downgrade |
+| Computing share and ATM margin | Quarterly | Q2 to Q3 2026: computing share 30% → 34%, gross margin 27.3% → 30.6%, operating margin 15.7% → 20.0%. Only Q3 exceeded 17% operating margin. | Joint rise supports upgrade; joint fall supports downgrade |
 | Named ex-TSMC end-to-end program | Event-driven | None disclosed; **Q3 2026 release and deck (2026-10-29): none named** | Triggers `advanced-packaging-ownership` upgrade review |
-| Capex and free cash flow | Quarterly | Q2 capex $1.695B; H1 FCF -NT$40.5B; **Q3 2026 (released 2026-10-29): capex US$2,104 million; nine-month simple FCF about -NT$115,929 million** | Cash conversion determines whether valuation can be earned into |
+| Capex and free cash flow | Quarterly | Q2 and Q3 2026 equipment capex was US$1,695M and US$2,104M against EBITDA of US$1,450M and US$1,814M. Simple FCF was −NT$32,835M and −NT$75,390M, and calculated net debt rose from NT$198,857M to NT$298,523M. ATM revenue grew 36.3% and 51.0% YoY, above 20% in both quarters. | Cash conversion determines whether valuation can be earned into |
 | 310mm panel-line production | H1 2027 | Company target | A delay weakens large-format cost thesis |
 | Kaohsiung / WUS expansion | Q2 2028 / Sep 2029 | NT$17.8B / 113,000 sq m | Tests customer commitment and utilization |
 
