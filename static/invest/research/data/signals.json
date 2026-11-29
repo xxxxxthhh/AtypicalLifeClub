@@ -5957,9 +5957,15 @@
       "en": "At US$160/lb spot, the Q3 MD&A lowers the 2029 and 2030 realization estimates from US$101 and US$106/lb in Q2 to US$98 and US$104/lb, meeting the original monitoring condition. Cameco attributes this primarily to a pricing-method correction for one contract and says it does not indicate a significant portfolio change. The derived gaps between the quarterly realized price and the quarter-end long-term indicator were US$25.29, US$27.71 and US$30.72/lb across Q1–Q3. Convergence across delivery years remains open. Sources: https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf"
     },
     "crossChecks": [],
-    "tickers": ["CCJ"],
-    "reportIds": ["cameco-2026"],
-    "monitoringRefs": ["cameco-2026:realized-vs-market-price-gap"]
+    "tickers": [
+      "CCJ"
+    ],
+    "reportIds": [
+      "cameco-2026"
+    ],
+    "monitoringRefs": [
+      "cameco-2026:realized-vs-market-price-gap"
+    ]
   },
   {
     "id": "cameco-key-lake-outage-schedule-20261030",
@@ -6112,9 +6118,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:mrr-cabinet-yield"
+    ]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6129,9 +6141,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:xscale-jv-economics"
+    ]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6146,9 +6164,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["GEV"],
-    "reportIds": ["gevernova-2026"],
-    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
+    "tickers": [
+      "GEV"
+    ],
+    "reportIds": [
+      "gevernova-2026"
+    ],
+    "monitoringRefs": [
+      "gevernova-2026:valuation-wind-drag"
+    ]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6332,6 +6356,29 @@
     ],
     "monitoringRefs": [
       "kla-2026:ai-growth-vectors"
+    ]
+  },
+  {
+    "id": "meta-q3-2026-ad-metrics-vs-capex-20261021",
+    "date": "2026-10-21",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Meta 第三季度资本开支增速高于收入和广告指标",
+      "en": "Meta’s Q3 capex grew faster than revenue and ad metrics"
+    },
+    "detail": {
+      "zh": "Meta 2026 年第三季度现金流调节表显示，购置物业和设备为 339.42 亿美元，上年同期为 188.29 亿美元，融资租赁本金分别为 9.64 亿和 5.45 亿美元。合计资本开支由 193.74 亿增至 349.06 亿美元，同比增长约 80.2%，超过收入 26%、广告展示量 10% 和平均广告价格 14% 的增速。合并报告营业利润率 20%，低于 35% 门槛，含 98.9 亿美元诉讼费用。按披露口径，本季未达到广告 AI ROI 的正向条件。广告业务营业利润率和持续回报仍待核实。 https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm",
+      "en": "Meta’s Q3 2026 cash-flow reconciliation shows $33.942B in property and equipment purchases plus $0.964B in finance-lease principal, versus $18.829B and $0.545B a year earlier. Combined capex grew about 80.2% YoY from $19.374B to $34.906B, ahead of revenue (+26%), ad impressions (+10%) and average ad price (+14%). Consolidated reported operating margin was 20%, below 35%, and included a $9.89B legal charge. The quarter did not meet the favorable ad AI ROI condition on the disclosed measures. Advertising-only operating margin and sustained returns remain unverified. https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "META"
+    ],
+    "reportIds": [
+      "meta-2026"
+    ],
+    "monitoringRefs": [
+      "meta-2026:ad-ai-roi"
     ]
   }
 ]
