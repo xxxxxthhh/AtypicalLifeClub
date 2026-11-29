@@ -6095,9 +6095,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:mrr-cabinet-yield"
+    ]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6112,9 +6118,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:xscale-jv-economics"
+    ]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6129,9 +6141,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["GEV"],
-    "reportIds": ["gevernova-2026"],
-    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
+    "tickers": [
+      "GEV"
+    ],
+    "reportIds": [
+      "gevernova-2026"
+    ],
+    "monitoringRefs": [
+      "gevernova-2026:valuation-wind-drag"
+    ]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6246,6 +6264,29 @@
     ],
     "monitoringRefs": [
       "kioxia-2026:nand-supply-gap"
+    ]
+  },
+  {
+    "id": "cadence-hexagon-de-amortization-20261028",
+    "date": "2026-10-28",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Cadence 申报披露 Hexagon D&E 扩大产品组合并推高摊销",
+      "en": "Cadence filing links Hexagon D&E to a broader portfolio and higher amortization"
+    },
+    "detail": {
+      "zh": "10 月 28 日提交的 Q3 10-Q 显示，Hexagon D&E 收购扩大了 SD&A 组合，D&E 有限寿命无形资产是产品与维护成本中无形资产摊销由 $15.8M 增至 $46.1M 的主要原因。公司将合并 GAAP 营业利润率下降归因于近期收购费用超过新增收入、非营利捐赠增加及产品服务组合。D&E 对 GAAP 或 non-GAAP 营业利润率的净贡献仍未单列。 https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/cdns-20260930.htm",
+      "en": "The Q3 Form 10-Q filed October 28 says Hexagon D&E broadened the SD&A portfolio. D&E finite-lived intangibles were the main reason acquired-intangible amortization in product and maintenance costs rose to $46.1M from $15.8M. Cadence attributes the consolidated GAAP operating margin decline to costs from recent acquisitions exceeding incremental revenue, higher nonprofit contributions and product and service mix. The filing does not isolate D&E’s net contribution to GAAP or non-GAAP operating margin. https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/cdns-20260930.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "CDNS"
+    ],
+    "reportIds": [
+      "cadence-2026"
+    ],
+    "monitoringRefs": [
+      "cadence-2026:hexagon-physical-ai"
     ]
   }
 ]
