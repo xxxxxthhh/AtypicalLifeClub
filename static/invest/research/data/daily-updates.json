@@ -3,6 +3,58 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "nrg-2026",
+      "signalId": "nrg-lsp-portfolio-q3-contribution-20261109",
+      "type": "facts",
+      "evidenceDate": "2026-11-09",
+      "title": {
+        "en": "NRG discloses the acquired LS Power portfolio’s quarterly pretax contribution",
+        "zh": "NRG 披露 LS Power 收购组合的季度税前贡献"
+      },
+      "change": {
+        "en": "NRG’s Q3 2026 Form 10-Q reports $954 million of revenue and $211 million of pretax income from the acquired LS Power portfolio in the quarter, and $2,025 million and $228 million, respectively, in the first nine months. Revenue excludes the effects of hedging managed across the company’s portfolio. Pretax income includes interest on assumed LS Power debt.",
+        "zh": "NRG 的 Q3 2026 10-Q 披露，LS Power 收购组合第三季度贡献收入 9.54 亿美元、税前利润 2.11 亿美元，前九个月分别为 20.25 亿美元和 2.28 亿美元。收入未计按集团组合管理的对冲影响，税前利润计入承接的 LS Power 债务利息。"
+      },
+      "meaning": {
+        "en": "This supplies actual results at the acquired-portfolio level. Comparable figures for adjusted EBITDA, realized synergies, plant availability and standalone CPower contribution remain outstanding, so the monitoring reading stays unclear.",
+        "zh": "这给出了收购组合层面的实绩。调整后 EBITDA、已实现协同、机组可用率与 CPower 独立贡献仍缺少可比拆分，原监测判读维持 unclear。"
+      },
+      "next": {
+        "en": "Check subsequent disclosures for portfolio adjusted EBITDA, realized synergies, plant availability and standalone CPower contribution.",
+        "zh": "核对后续披露中的收购组合调整后 EBITDA、已实现协同、机组可用率与 CPower 独立贡献。"
+      },
+      "id": "research-214419cf989302a2982e81b3951a8c391d76bdcbee7de7569db1f1d9f1437421",
+      "publishedDate": "2026-11-30",
+      "company": "NRG Energy",
+      "ticker": "NRG"
+    },
+    {
+      "reportId": "seagate-2026",
+      "signalId": "seagate-q1-fy2027-customer-risk-filing-20261029",
+      "type": "facts",
+      "evidenceDate": "2026-10-29",
+      "title": {
+        "en": "Seagate’s quarterly filing describes customer concentration risk without a quarterly single-customer share",
+        "zh": "Seagate 季报披露客户集中风险，单客季度占比待核"
+      },
+      "change": {
+        "en": "The previously unavailable Seagate Q1 FY2027 Form 10-Q is now reviewed. Its risk factors say a limited number of key customers account for a significant portion of revenue, and that reduced demand from key cloud and enterprise customers may cause a significant reduction or cancellation of their purchases, which has in the past and may in the future materially and adversely affect the business; deferral or delay of purchases appears there only as a risk scenario, not as a reported event. The passages reviewed do not quantify a single customer’s quarterly revenue share or identify a specific current-quarter nearline order push-out or cancellation charge.",
+        "zh": "复核了此前未能取得的 Seagate Q1 FY2027 10-Q。风险因素称少数关键客户贡献显著收入份额；关键云与企业客户需求下降可能导致其大幅减少或取消采购，这类情形过去已对公司业务与财务状况产生、将来也可能产生重大不利影响；延迟或推迟采购仅作为风险情景出现，并非已披露事件。所核披露未量化单一客户季度收入占比，也未指明本季度发生近线订单推迟或取消费用的具体事件。"
+      },
+      "meaning": {
+        "en": "The earlier call still provides the allocation baseline: most supply through 2028 and some cloud agreements through 2030. The filing resolves the source-access gap, while the order-event and above-20% single-customer legs remain unverified. The reading stays unclear.",
+        "zh": "此前电话会所述分配期限仍是绝大部分供给至 2028 年、部分云协议至 2030 年。季报补齐了风险披露的来源检视，订单事件与单客超过 20% 的条件仍待核实，判读维持 unclear。"
+      },
+      "next": {
+        "en": "Check subsequent calls, quarterly filings and the annual filing for actual order push-outs, cancellation charges and single-customer revenue shares.",
+        "zh": "核对下一期电话会、季报和年度报告中的实际订单推迟、取消费用及单客收入占比。"
+      },
+      "id": "research-cea92ad3b0941aa49f83d3d4f7f71fd81a48fea8dd33e6feb1f191dde06dc9cb",
+      "publishedDate": "2026-11-30",
+      "company": "Seagate Technology",
+      "ticker": "STX"
+    },
+    {
       "reportId": "neov-2026",
       "signalId": "neov-fy2026-q4-fy2027-q1-revenue-20261113",
       "type": "facts",
