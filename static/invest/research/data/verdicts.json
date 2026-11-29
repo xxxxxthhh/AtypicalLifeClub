@@ -2792,6 +2792,25 @@
       "daysHeld": 38,
       "migration": false,
       "benchmarkSymbol": "SMH"
+    },
+    {
+      "reportId": "crdo-2026",
+      "fromStance": "cautious",
+      "toStance": "neutral-watch",
+      "toConviction": "low",
+      "startDate": "2026-10-19",
+      "startPrice": 169.7,
+      "endDate": "2026-11-29",
+      "endPrice": 115.57,
+      "changePct": -31.9,
+      "benchmarkChangePct": -19.8,
+      "relativePct": -12.1,
+      "bookBenchmarkSymbol": "SMH",
+      "bookBenchmarkChangePct": -19.8,
+      "bookRelativePct": -12.1,
+      "daysHeld": 41,
+      "migration": false,
+      "benchmarkSymbol": "SMH"
     }
   ]
 }
