@@ -6472,5 +6472,28 @@
     "monitoringRefs": [
       "nrg-2026:ls-power-integration"
     ]
+  },
+  {
+    "id": "seagate-q1-fy2027-customer-risk-filing-20261029",
+    "date": "2026-10-29",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Seagate 季报披露客户集中风险，单客季度占比待核",
+      "en": "Seagate’s quarterly filing describes customer concentration risk without a quarterly single-customer share"
+    },
+    "detail": {
+      "zh": "复核了此前未能取得的 Seagate Q1 FY2027 10-Q。风险因素称少数关键客户贡献显著收入份额；关键云与企业客户需求下降可能导致其大幅减少或取消采购，这类情形过去已对公司业务与财务状况产生、将来也可能产生重大不利影响；延迟或推迟采购仅作为风险情景出现，并非已披露事件。所核披露未量化单一客户季度收入占比，也未指明本季度发生近线订单推迟或取消费用的具体事件。 此前电话会所述分配期限仍是绝大部分供给至 2028 年、部分云协议至 2030 年。季报补齐了风险披露的来源检视，订单事件与单客超过 20% 的条件仍待核实，判读维持 unclear。 https://www.sec.gov/Archives/edgar/data/1137789/000113778926000309/stx-20261002.htm",
+      "en": "The previously unavailable Seagate Q1 FY2027 Form 10-Q is now reviewed. Its risk factors say a limited number of key customers account for a significant portion of revenue, and that reduced demand from key cloud and enterprise customers may cause a significant reduction or cancellation of their purchases, which has in the past and may in the future materially and adversely affect the business; deferral or delay of purchases appears there only as a risk scenario, not as a reported event. The passages reviewed do not quantify a single customer’s quarterly revenue share or identify a specific current-quarter nearline order push-out or cancellation charge. The earlier call still provides the allocation baseline: most supply through 2028 and some cloud agreements through 2030. The filing resolves the source-access gap, while the order-event and above-20% single-customer legs remain unverified. The reading stays unclear. https://www.sec.gov/Archives/edgar/data/1137789/000113778926000309/stx-20261002.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "STX"
+    ],
+    "reportIds": [
+      "seagate-2026"
+    ],
+    "monitoringRefs": [
+      "seagate-2026:allocation-visibility"
+    ]
   }
 ]
