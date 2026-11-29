@@ -11418,7 +11418,7 @@
     ],
     "category": "tech",
     "date": "2026-07-31",
-    "lastUpdate": "2026-11-26",
+    "lastUpdate": "2026-11-29",
     "file": "/invest/research/reports/view.html?id=kioxia-2026",
     "markdownFiles": {
       "zh": "/invest/research/Kioxia_深度研究报告_2026-07.md",
@@ -11429,6 +11429,7 @@
     "versionLabel": "2026H1 Initial Coverage",
     "moduleContract": "heading-comment-v1",
     "highlights": [
+      "2026-11-26 铠侠与 NVIDIA 披露约 1.1 PB 原始 SSD 容量的 GPU 有效内存扩展概念验证；GP2 计划于 2027 年底前提供部分客户评估样品，采购与供需数据仍待核实。",
       "Q2 FY2026（2026-10-30 发布）营收 ¥2,480.0B、营业利润 ¥1,994.7B（营业利润率 80.43%，Q1 71.87%）、归母净利润 ¥1,355.7B",
       "Q3 展望（公司预测）营收 ¥2,500.0B、营业利润 ¥1,995.0B，假设 ¥157/美元；业绩稿仍称不提供全年度计划",
       "K3 场地前期工作进行中、计划 FY2029 投产；FY2026 总资本开支计划 ¥470B（下半年 ¥330B），未见设备投资决定",
@@ -11576,10 +11577,13 @@
           "en": "Third-party quarterly revisions flip the 2026/2027 balance toward surplus, or hyperscalers defer storage procurement"
         },
         "latest": {
-          "zh": "TrendForce 估计 2026 年 NAND 供给缺口约 4-5%；公司披露 H1 指引时约 30% 的 Q2 出货价格尚未锁定",
-          "en": "TrendForce estimates a 4-5% NAND supply deficit for 2026; ~30% of Q2 shipment pricing was unlocked when H1 guidance was set"
+          "zh": "铠侠 2026-11-26 披露，铠侠与 NVIDIA 在 GB200 NVL72 机架中用 144 块 7.68 TB XD8 SSD 和 SCADA 测试扩展 GPU 有效内存，原始 SSD 容量约 1.1 PB；GP2 评估样品计划于 2027 年底前提供给部分客户。超大规模厂商订单时间、采购量和 2026–2027 年 NAND 供需平衡仍待核实。",
+          "en": "On 2026-11-26, Kioxia reported that Kioxia and NVIDIA tested SSD-backed GPU memory extension in a GB200 NVL72 rack using SCADA and 144 7.68 TB XD8 SSDs, for about 1.1 PB of raw SSD capacity. GP2 evaluation samples are planned for select customers by the end of 2027. Hyperscaler order timing, procurement volumes and the 2026–2027 NAND balance remain unverified."
         },
-        "nextCheck": "TrendForce/industry revisions (event-driven)"
+        "nextCheck": "TrendForce/industry revisions (event-driven)",
+        "reading": "unclear",
+        "readingAsOf": "2026-11-26",
+        "readingNote": "概念验证提供技术进展。原触发条件仍须核对季度供需预测是否转向过剩，或超大规模厂商是否推迟采购。 / The proof of concept shows technical progress. The original trigger still requires evidence that quarterly forecasts flipped toward surplus or that hyperscalers deferred purchases."
       }
     ]
   },
