@@ -10583,8 +10583,8 @@
           "en": "the quarterly realized price fails to converge toward the long-term indicator as delivery years roll forward, or the company's refreshed sensitivity table lowers the 2029-2030 realizations at high spot prices"
         },
         "latest": {
-          "zh": "2026 Q1 实现价格 66.21 美元/磅，为同日现货 84.25 美元的 79%、长期价 91.50 美元的 72%；2026-03-31 敏感性表显示现货 160 美元时 2026 年实现价仅 70 美元，而 2030 年可达 105 美元——近端被封顶、远端期权完好；本项的两条触发条件目前都还不可观察——收敛需要至少两个季度的实现价格序列，而敏感性表的对比需要一份此前季度的表格，初始覆盖没有，因此本次评为 unclear 而非 within",
-          "en": "Q1 2026 realized US$66.21/lb, 79% of the same-day US$84.25 spot and 72% of the US$91.50 long-term price; the 2026-03-31 sensitivity table shows a US$160 spot producing only US$70 of 2026 realization but US$105 in 2030 - the near end is capped and the far-dated option is intact. Both clauses of this trigger are not yet observable - convergence needs at least two quarters of realized-price prints, and comparing sensitivity tables needs a prior-quarter table that an initiation does not have - so this reads unclear rather than within"
+          "zh": "2026 Q1、Q2、Q3 的季度实现铀价分别为 66.21、67.79、65.78 美元/磅，对应季末长期价指标为 91.50、95.50、96.50 美元/磅。差额分别为 25.29、27.71、30.72 美元/磅（自算）。在现货 160 美元/磅的情景下，Q3 MD&A 将 2029 年和 2030 年的实现价估计从 Q2 的 101、106 美元/磅下调到 98、104 美元/磅。Cameco 主要归因于一份合同的计价方法更正。高现货情景下调触发原条件，结构化读数待复核。跨交付年度是否收敛仍待观察。",
+          "en": "Quarterly realized uranium prices in Q1, Q2 and Q3 2026 were US$66.21, US$67.79 and US$65.78/lb, against quarter-end long-term indicators of US$91.50, US$95.50 and US$96.50/lb. The derived gaps were US$25.29, US$27.71 and US$30.72/lb. At US$160/lb spot, the Q3 MD&A lowers the estimated realizations for 2029 and 2030 from US$101 and US$106/lb in Q2 to US$98 and US$104/lb. Cameco attributes the decreases primarily to a pricing-method correction for one contract. The high-spot revision meets the original trigger and the structured grade is pending review. Convergence across delivery years remains open."
         },
         "nextCheck": "每季 MD&A 的实现价格与刷新后的敏感性表 / quarterly MD&A realized price and refreshed sensitivity table",
         "reading": "unclear",
