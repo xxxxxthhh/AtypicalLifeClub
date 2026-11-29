@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "meta-2026",
+      "signalId": "meta-q3-2026-ad-metrics-vs-capex-20261021",
+      "type": "facts",
+      "evidenceDate": "2026-10-21",
+      "title": {
+        "en": "Meta’s Q3 capex grew faster than revenue and ad metrics",
+        "zh": "Meta 第三季度资本开支增速超过收入和广告指标"
+      },
+      "change": {
+        "en": "Capex including finance-lease principal rose about 80.2% YoY. Revenue, ad impressions and average ad price rose 26%, 10% and 14%, respectively.",
+        "zh": "含融资租赁本金的资本开支同比约增 80.2%，收入、广告展示量和平均广告价格分别增 26%、10% 和 14%。"
+      },
+      "meaning": {
+        "en": "All three growth rates trailed capex and consolidated operating margin was 20%, below 35%. The disclosed quarter missed the favorable condition.",
+        "zh": "三项指标增速均低于资本开支，合并营业利润率为 20%，低于 35% 门槛，本季披露口径未满足正向条件。"
+      },
+      "next": {
+        "en": "Track capex and ad metrics on the same basis in subsequent quarters and look for a separately disclosed ad operating margin.",
+        "zh": "后续按同口径比较资本开支和广告指标，并核对能否单列广告业务利润率。"
+      },
+      "id": "research-9e9b8d8275cefe555e2618ad4810c434d3dfb3d5044353288d82f58b8df4567d",
+      "publishedDate": "2026-11-29",
+      "company": "Meta Platforms",
+      "ticker": "META"
+    },
+    {
       "reportId": "kla-2026",
       "signalId": "kla-q1-fy2027-regional-demand-20261029",
       "type": "facts",
