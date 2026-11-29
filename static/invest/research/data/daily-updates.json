@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "ase-technology-2026",
+      "signalId": "ase-technology-q3-2026-atm-mix-and-cash-flow-20261029",
+      "type": "facts",
+      "evidenceDate": "2026-10-29",
+      "title": {
+        "en": "ASE Q3 ATM computing share reached 34% as equipment capex remained above EBITDA",
+        "zh": "日月光 Q3 ATM 计算占比升至 34%，资本开支继续高于 EBITDA"
+      },
+      "change": {
+        "en": "Q3 ATM computing mix rose from 30% to 34%. Equipment capex exceeded EBITDA and simple free cash flow was negative in Q2 and Q3, while calculated net debt increased.",
+        "zh": "Q3 ATM 计算占比由 30% 升至 34%。Q2、Q3 设备资本开支均高于 EBITDA，简单自由现金流均为负，推算净债务上升。"
+      },
+      "meaning": {
+        "en": "Only Q3 ATM operating margin cleared 17%, and gross margin remained above 24%. ATM revenue growth exceeded 20% YoY in both quarters. Neither combined trigger fired.",
+        "zh": "ATM 经营利润率仅 Q3 高于 17%，毛利率高于 24%。两季 ATM 收入同比增长均高于 20%。两项复合触发器均未触发。"
+      },
+      "next": {
+        "en": "Check the next quarterly ATM application mix, margins, capex, cash flow and net debt.",
+        "zh": "下一季核对 ATM 应用组合、利润率、资本开支、现金流和净债务。"
+      },
+      "id": "research-fa000175de948b3bba2c2142aa135548e1d19d5c85731d2be2aa9a4aad341181",
+      "publishedDate": "2026-11-29",
+      "company": "ASE Technology Holding",
+      "ticker": "ASX"
+    },
+    {
       "reportId": "kioxia-2026",
       "signalId": "kioxia-nvidia-ssd-memory-extension-20261126",
       "type": "facts",
