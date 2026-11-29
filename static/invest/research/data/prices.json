@@ -781,11 +781,11 @@
       "symbol": "CRDO",
       "status": "carried-forward",
       "attemptedAt": "2026-11-28",
-      "baseDate": "2026-10-16",
-      "basePrice": 169.7,
+      "baseDate": "2026-11-27",
+      "basePrice": 115.57,
       "lastDate": "2026-11-27",
       "lastClose": 115.57,
-      "changePct": -31.9,
+      "changePct": 0.0,
       "currency": "USD"
     },
     {

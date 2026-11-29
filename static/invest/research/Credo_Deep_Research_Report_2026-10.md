@@ -1,7 +1,7 @@
 # Credo (CRDO) Deep Research Report
 
 Coverage date: 2026-10-19
-Last updated: 2026-10-19
+Last updated: 2026-11-29
 Ticker: NASDAQ: CRDO
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
@@ -9,28 +9,28 @@ Disclaimer: This report is for informational and research purposes only. It does
 
 ## Executive summary <!-- report-module:overview -->
 
-**One-line thesis:** Credo has converted demand for high-speed connectivity into substantial revenue and profit and is expanding from active electrical cables into optical DSPs, silicon photonics and optical transceivers. At the **$169.70 regular-session close on 2026-10-16**, however, **19.57x EV/TTM revenue and 14.16x this report's FY2027E revenue** still require sustained growth in cash flow per share. It is cheaper than ALAB's same-date 40.21x EV/TTM revenue without yet offering a sufficient margin of safety.
+~~At the 2026-10-16 close of $169.70, the equity traded at 19.57x EV/TTM revenue and 14.16x estimated FY2027 revenue.~~ **2026-11-29 update:** AEC shipments drove more than 90% of Q1 FY2027 year-over-year revenue growth. The optical portfolio is the next test. At the **2026-11-27 Nasdaq regular close of $115.57**, estimated EV is **13.18x TTM revenue and 9.53x report-estimated FY2027E revenue**, using the latest disclosed capital figures.
 
-**Current stance: cautious / medium conviction.** The 20% bull / 50% base / 30% bear grid produces conditional values of $346.71 / $188.49 / $53.05 per share on 2029-10-19. Its weighted terminal value of $179.50 implies **+1.89% annualized**, below this report's 10% hurdle. The probability-weighted average of the individual annualized returns is **-2.48%**; these statistics differ, and neither guarantees an attainable return. Conviction is medium because a single favorable adjustment of one exit-multiple turn or five revenue-CAGR points still misses the hurdle; optical conversion, customer structure and architecture can nevertheless change the distribution.
+~~Cautious / medium conviction at the October anchor, with a weighted 2029 terminal value of $179.50 and +1.89% annualized.~~ **2026-11-29: neutral-watch / low conviction.** The 20% bull / 50% base / 30% bear grid gives $346.16 / $188.10 / $52.84 per share on 2029-10-19. Its $179.14 weighted terminal value implies **+16.35% annualized** over 1,057 days, above the 10% hurdle. The probability-weighted individual annualized return is **+11.28%**. A 10-point shift from bull to bear brings the first measure to +9.38%, while the bear case loses 54.3% and the owner-cash DCF midpoint is $84.54. Those checks limit conviction.
 
-**Catalysts and window:** Over the next 6-12 months, test the company's expectation for more than $500M of FY2027 optical-portfolio revenue, the 1.6T transition and cash conversion; test actual ALC shipments in 2027. The latest reported quarter ended 2026-08-01. Unreported FY2027 Q2 is not treated as an actual result. The investment window extends from late 2026 through 2029. Its role in the interconnect layer is an **architecture check**, rather than inferring an independent supply bottleneck from growth alone.
+**Catalysts and window.** Credo schedules Q2 FY2027 results for **2026-12-01 after the US close**. The latest reported quarter remains Q1, ended 2026-08-01. Measure optical shipments and collections against the issuer’s FY2027 portfolio expectation of more than $500M, then test 2027 ALC shipments. The scenario horizon ends in 2029. [Issuer Q2 announcement](https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Schedules-Second-Quarter-Fiscal-Year-2027-Financial-Results-Conference-Call/default.aspx)
 
 | Key measure | Current anchor and definition |
 |---|---|
-| Share price | $169.70, regular-session US close, 2026-10-16; after-hours excluded |
-| Ordinary shares / market capitalization | 187.951918M, 10-Q cover dated 2026-08-25; implied $31.895B, not a claim about actual October shares |
+| Share price | $115.57, 2026-11-27 regular session, Nasdaq Early Close at 1:00 p.m. ET |
+| Ordinary shares / market capitalization | 187.951918M on the 2026-08-25 Form 10-Q cover, implying $21.722B at the November close. November share count remains undisclosed in the filings used here. |
 | Cash and short-term investments | $764.258M at 2026-08-01, after the DustPhotonics closing |
-| Adjusted net cash / EV | $754.258M / $31.141B; cash less the $10M cash-contingent acquisition liability; no bank-borrowing or bond financing line reported, with lease and procurement obligations discussed separately |
+| Adjusted net cash / EV | $754.258M as of the 2026-08-01 statements / estimated $20.967B at the November close. The bridge subtracts $10M cash-contingent consideration. The filing shows no bank or bond funding line. |
 | FY2026 revenue / GAAP net income | $1,335.116M / $472.279M; fiscal year ended 2026-05-02 |
 | TTM revenue / GAAP net income | $1,591.045M / $538.305M, calculated as FY2026 + Q1FY2027 - Q1FY2026 |
 | TTM CFO / cash capex / cash FCF | $500.355M / $61.757M / $438.598M; FCF means CFO less cash capex |
 | TTM SBC / FCF-SBC sensitivity | $235.162M / $203.436M; the latter is not a company-reported cash-flow measure |
-| Valuation | 19.57x EV/TTM revenue; 14.16x EV/estimated FY2027E revenue; 59.25x market cap/TTM GAAP net income; 71.00x EV/TTM FCF |
-| FCF yield | 1.38%; the sensitivity after an economic charge for SBC is 0.64%, both against ordinary-share market cap |
+| Valuation | 13.18x EV/TTM revenue, 9.53x EV/report-estimated FY2027 revenue, 40.35x market cap/TTM GAAP net income, and 47.81x EV/TTM cash FCF |
+| FCF yield | 2.02% on TTM cash FCF and 0.94% on TTM FCF-SBC, both against estimated ordinary-share market cap |
 | Latest quarter | Q1FY2027 revenue $479.003M, +114.7% year over year and +9.6% sequentially; GAAP / non-GAAP gross margin 64.5% / 68.0% |
 | Customers | Four end customers represented 84% of Q1 revenue; the two largest billing customers were 43% / 28%, a different measure |
 
-Sources: [10-Q](https://www.sec.gov/Archives/edgar/data/1807794/000162828026060111/crdo-20260801.htm), [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1807794/000162828026043303/crdo-20260502.htm), [Q1 release](https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Technology-Group-Holding-Ltd-Reports-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx), [CRDO price history](https://stockanalysis.com/stocks/crdo/history/). All model forecasts are this report's assumptions, not company guidance or consensus. External CAGR estimates without a verifiable period and data source are not used.
+Sources and timing are listed in the appendix. Nasdaq’s dated quote shows the 2026-11-27 primary close and marks the market closed. Its historical endpoint stops at 11-25 in this capture. [Quote](https://api.nasdaq.com/api/quote/CRDO/info?assetclass=stocks) · [Exchange trading calendar](https://www.nasdaq.com/market-activity/stock-market-holiday-schedule)
 
 ## 1. Business overview and segment economics <!-- report-module:business -->
 
@@ -74,7 +74,7 @@ Connectivity is not a single socket. Ethernet scale-out, PCIe/CXL, proprietary s
 | Telemetry / platform control | PILOT; software revenue undisclosed | COSMOS; software revenue undisclosed | Aids deployment and switching costs without proving control of the whole platform |
 | Profit and customer economics | Q1 non-GAAP gross margin 68.0%; SBC/revenue 18.4% | Q2 non-GAAP gross margin 73.7%; customer warrants reduced revenue by $10.2M / 2.60% | Higher ALAB margins are not free of customer concessions; CRDO has substantial equity costs too |
 
-ALAB sources: [Q2 10-Q](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000035/alab-20260630.htm), [Aries7 announcement](https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-announces-aries-7-industrys-first-pcie-7-signal), [existing ALAB report](/invest/research/reports/view.html?id=alab-2026). Its old October 9 valuation is not imported; Section 8 refreshes both prices to the same date. The unnamed ALAB warrant Holder cannot be identified as a specific customer from this filing, and billing-customer and end-customer concentration are not ranked together.
+ALAB sources: [Q2 10-Q](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000035/alab-20260630.htm), [Aries7 announcement](https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-announces-aries-7-industrys-first-pcie-7-signal), [existing ALAB coverage](/invest/research/reports/view.html?id=alab-2026). The operating comparison is dated to the displayed quarters. The old paired valuation is historical and supplies no current ALAB multiple. The filing leaves the warrant holder anonymous, and billing and end-customer concentration use different denominators.
 
 | Competition / substitution path | Conditions for success | CRDO exposure and evidence to monitor |
 |---|---|---|
@@ -145,7 +145,7 @@ The acquisition can reduce external PIC dependence while bringing yield, invento
 
 **Second, optics can expand share of customer spending.** If the company expectation for more than $500M of FY2027 optical revenue becomes verifiable shipment and collection data, growth can broaden beyond predominantly AEC-driven increments. Internal PICs and DSPs can reduce module costs and qualification friction. The necessary condition is that incremental optical profit exceeds displaced copper or externally sold component profit; all additional BOM spending cannot be counted as net new value.
 
-**Third, ALC and memory connectivity can extend the growth runway.** Planned 2027 ALC shipments targeting 50m mean the company need not only defend a few meters of copper. Weaver adds a separate memory-capacity option. Neither has sufficient revenue evidence today; success is allowed in the bull case without separate base-case option value. Bull FY2030E revenue is $7.0B, a 47.1% three-year CAGR from this report's $2.2B FY2027 estimate, with a 10x exit EV/revenue multiple, 35% cash FCF margin and 212M shares. The 2029 conditional value is $346.71, +104.3% from $169.70. It requires growth, profit, architectural expansion and an elevated exit multiple together; 20% weight reflects a possible outcome rather than the default.
+**Third, ALC and memory connectivity can extend the growth runway.** Planned 2027 ALC shipments targeting 50m and the Weaver memory-capacity option still need revenue evidence. The bull case allows both to contribute. At $7.0B FY2030E revenue, a 10x exit EV/revenue multiple, 35% cash FCF margin and 212M exit shares, the conditional 2029 value is $346.16, up 199.5% from $115.57. Growth, architecture adoption and a high exit multiple must coincide for this 20% case.
 
 ## 6. Bear case <!-- report-module:bullBear -->
 
@@ -155,7 +155,7 @@ The acquisition can reduce external PIC dependence while bringing yield, invento
 
 **Third, hedging copper with optics requires investment.** Micro-emitters, SiPho, DSPs, modules and PCIe cross different supply chains and qualification processes. Customers for stand-alone DSPs can become competitors to complete transceivers. Roadmap success does not guarantee the old margin structure, while failure can leave inventory and goodwill. These risks are not erased by a broader product list.
 
-**Fourth, a reasonable business can generate a poor stock return when multiples compress.** Bear FY2030E revenue of $2.8B still exceeds estimated FY2027 revenue, an 8.4% CAGR rather than disappearance. At 4x exit EV/revenue, 20% cash FCF margin and 230M shares, however, the conditional value is $53.05, down 68.7%. The current 19.57x TTM revenue multiple offers limited protection against slower but still profitable growth. The bear receives 30%, not zero, because concentration, capital needs and technological transition have factual foundations; its magnitude is not a claim that a specific design loss has already occurred.
+**Fourth, slower growth with compressed multiples can still generate poor returns.** Bear FY2030E revenue of $2.8B represents 8.4% three-year growth from the FY2027 estimate. At 4x exit EV/revenue, 20% cash FCF margin and 230M shares, the conditional value is $52.84, down 54.3% from $115.57. The 30% weight reflects concentration, capital needs and architecture risk.
 
 ## 7. Key uncertainties and thesis-breaking conditions <!-- report-module:uncertainties -->
 
@@ -168,86 +168,84 @@ The acquisition can reduce external PIC dependence while bringing yield, invento
 | Commercial stage of 1.6T / ALC / SRMO | Specifications and demonstrations; ALC shipment and SRMO approval targeted for 2027 | Customer volume, interoperability, revenue, yield and cash collection; a target is not approval |
 | Dilution and capital spending | 187.95M ordinary shares, unvested/contingent equity, subsequent $102.4M deposits | Quarterly actual shares and cash uses; compare FY2027 ending shares with the 200.25M observation line |
 
-These unknowns can change the probabilities. Medium conviction concerns the evidence for insufficient returns at the present price, not certainty about an eventual architectural winner. Q2 revenue below the $525M guidance floor, non-GAAP gross margin below 65% for two consecutive quarters, a largest end customer above 40%, or FY2027 ending ordinary shares above 200.25M triggers a downgrade review. Thresholds are this report's discipline, not issuer commitments.
+These uncertainties affect the scenario weights. At the new price, concentration, collection and dilution risk warrant low conviction even though the weighted grid clears the hurdle. Review a downgrade if Q2 revenue falls below $525M, non-GAAP gross margin is below 65% for two consecutive quarters, the largest end customer exceeds 40%, or FY2027 ending ordinary shares exceed 200.25M. The Q2 release and related filing are the next evidence.
 
 ## 8. Valuation, reverse growth and scenario returns <!-- report-module:valuation -->
 
-**Common price and equity convention.** The market anchor is the 2026-10-16 regular close. October 19 in Singapore is not a completed new US trading session. Market cap is $169.70 x 187.951918M = $31.895B; EV is $31.895B - $764.258M + $10M cash-contingent consideration = $31.141B. Equity-contingent consideration is not also treated as debt, and operating leases/procurement commitments are not classified as funded debt. Ignoring the $10M liability would produce simplified EV of $31.131B, changing EV/TTM revenue by only about 0.006x; future dilution is materially more important.
+**Market and capital dates.** Nasdaq’s CRDO primary quote reported **$115.57** for Friday 2026-11-27, a completed regular session that closed at 1:00 p.m. ET. November 26 was closed for Thanksgiving. The historical feed’s latest captured bar is November 25 at $106.795. It also shows November 5 at $112.33 and November 6 at $120.51. Each is at or below the original $134 threshold. This independently establishes the price leg for a review. [Nasdaq primary quote](https://api.nasdaq.com/api/quote/CRDO/info?assetclass=stocks) · [Historical closes](https://api.nasdaq.com/api/quote/CRDO/historical?assetclass=stocks&fromdate=2026-11-02&todate=2026-11-29&limit=30) · [Trading calendar](https://www.nasdaq.com/market-activity/stock-market-holiday-schedule)
 
-| Same-date comparison, 2026-10-16 | CRDO | ALAB |
-|---|---:|---:|
-| Regular close | $169.70 | $285.82 |
-| Dated issued-ordinary-share proxy, M | 187.951918, August 25 | 173.485104, July 31 |
-| Ordinary equity market cap, $B | 31.895 | 49.586 |
-| Cash, short-term / marketable securities, $B | 0.764 | 1.253 |
-| EV, $B | 31.141, including $0.010B cash-contingent liability | 48.333 |
-| Latest TTM revenue, $B | 1.591, through August 1 | 1.202, through June 30 |
-| EV/TTM revenue | **19.57x** | **40.21x** |
-| Quarterly non-GAAP gross margin | 68.0% | 73.7% |
-| Equity / customer economics to inspect | Q1 SBC $87.979M and acquisition-contingent equity | Q2 warrant revenue reduction $10.2M; unexercised warrants and SBC |
+| Capital bridge | Input or result | Date and treatment |
+|---|---:|---|
+| Ordinary shares outstanding | 187.951918M | 2026-08-25 Form 10-Q cover, distinct from August 1 period-end 187.768M and quarterly GAAP diluted 194.378M. |
+| Implied ordinary market cap | $21.722B | $115.57 × 187.951918M. The share count is a dated proxy. |
+| Cash and equivalents / short-term investments | $466.869M / $297.389M | 2026-08-01. Cash already reflects $735.619M net DustPhotonics acquisition outflow. |
+| Cash-contingent consideration / adjusted net cash | $10.000M / $754.258M | Cash + investments − cash-contingent consideration. The $300M equity contingent fair value belongs to dilution analysis. No bank or bond funding line is reported in the quarter. |
+| Estimated EV | $20.967B | Market cap less adjusted net cash. Reserve the subsequent $102.4M deposits in a separate liquidity sensitivity: $21.070B EV, 13.24x TTM revenue. |
 
-ALAB TTM revenue is $852.525M - $351.367M + $700.761M = $1,201.919M. Sources: [FY2025 release](https://www.asteralabs.com/news/astera-labs-reports-fourth-quarter-and-full-year-2025-financial-results/), [Q2 10-Q](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000035/alab-20260630.htm), [same-date ALAB history](https://stockanalysis.com/stocks/alab/history/). Both market caps use **issued ordinary shares**, not fully diluted equity. Different quarter ends are not forcibly calendarized. CRDO's 194.378M GAAP / 197.505M non-GAAP quarterly diluted weighted shares and ALAB's 183.340M quarterly diluted shares cannot replace current issued shares. CRDO deserves examination at its lower multiple, but an expensive ALAB is not a fair-value benchmark.
+The filings and company calendar identify Q1 FY2027 as the latest financial report available here. The November balance sheet and ordinary share count remain unknown. Keep the dated inputs visible, and update them after the Q2 filing. The October 16 CRDO/ALAB multiple comparison is historical. See Section 2 for the dated operating comparison. [SEC Q1 filing](https://www.sec.gov/Archives/edgar/data/1807794/000162828026060111/crdo-20260801.htm) · [Issuer filings](https://data.sec.gov/submissions/CIK0001807794.json) · [Issuer Q2 schedule](https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Schedules-Second-Quarter-Fiscal-Year-2027-Financial-Results-Conference-Call/default.aspx)
 
-**FY2027E denominator:** This report's $2.2B comprises Q1 actual revenue of $479M, Q2 guidance midpoint $530M and report estimates of $570M / $621M for Q3/Q4. The last two are not management guidance. A $2.10B-$2.35B range implies 14.83x-13.25x EV/revenue. Annualizing one quarter's non-GAAP EPS of $1.20 to $4.80 is merely multiplication by four, not a formal FY2027 EPS forecast, so it is not used to manufacture a forward P/E.
+**FY2027E denominator.** The $2.2B estimate combines $479M Q1 actual, $530M Q2 guidance midpoint and $570M / $621M report estimates for Q3/Q4. The $2.10B–$2.35B range gives 9.98x–8.92x EV/revenue. Q1 GAAP and non-GAAP diluted EPS were $0.67 and $1.20. The valuation uses TTM GAAP net income and supplies no full-year EPS forecast.
 
-| Valuation method | Explicit inputs | Meaning / limitation |
+| Valuation method | Inputs and output | Interpretation |
 |---|---|---|
-| Current trading multiples | 19.57x EV/TTM revenue; 14.16x EV/report FY2027E revenue; 59.25x market cap/TTM GAAP net income | A profitable business still carrying a substantial growth premium |
-| Cash-flow check | 71.00x EV/TTM FCF; cash FCF yield 1.38%; after-SBC sensitivity 0.64% | Cash generation does not eliminate equity costs; financing-classified license payments remain separate |
-| Three-year exit scenarios | FY2030E revenue $2.8B-$7.0B; 4x-10x exit multiples; future net shares 212M-230M | Conditional 2029 values $53.05-$346.71, not present-day price targets |
-| Owner-cash-flow DCF | Five future rolling 12-month periods with revenue $2.6 / $3.3 / $4.1 / $5.0 / $5.8B; cash-flow margins after an economic cost for new SBC of 19% / 22% / 25% / 27% / 28%; discount rates 10%-12%, perpetual growth 2%-4% | Present values about $69.28-$111.30 per share; 11% / 3% midpoint $85.06 highlights post-growth multiple normalization |
+| Trading multiples | 13.18x EV/TTM revenue, 9.53x EV/FY2027E revenue and 40.35x market cap/TTM GAAP net income | EV $20.967B, TTM revenue $1,591.045M and TTM GAAP net income $538.305M. |
+| Cash flows | 47.81x EV/TTM cash FCF and 2.02% cash FCF yield on market cap, or 0.94% after SBC | TTM CFO $500.355M less capex $61.757M gives $438.598M cash FCF. Subtract $235.162M SBC for the $203.436M sensitivity. |
+| Fixed-date exits | FY2030E revenue $2.8B–$7.0B, exit 4x–10x revenue and 212M–230M future net shares | Conditional 2029-10-19 values of $52.84–$346.16. |
+| Rolling owner-cash DCF | Five model years: revenue $2.6 / $3.3 / $4.1 / $5.0 / $5.8B and economic margins after new SBC 19% / 22% / 25% / 27% / 28% | $68.76–$110.78, including $84.54 at 11% discount rate and 3% perpetual growth. |
 
-The DCF uses 197.505M shares as an existing diluted proxy. New SBC is charged economically, so future awards do not also increase its share denominator. This is not a detailed conventional FCFF forecast: economic cash-flow margins summarize taxes, reinvestment, working capital and equity compensation. Known license and deposit requirements are not assumed free. Starting adjusted net cash of $754.258M is added once; projected cash flow is already discounted and the scenario grid's accumulated cash is not added again. The exit-multiple method instead uses cash FCF margins and future net shares and **does not subtract SBC again**. These are alternative ways to represent equity cost, not values to add or average together.
+The DCF uses the Q1 non-GAAP diluted weighted share count of 197.505M as a proxy and charges future SBC through cash-flow margins. It starts at $651.858M after the new deposit reserve. Technology license payments, reinvestment and working capital are reflected in the economic-margin assumptions. The exit grid uses future net shares to account for dilution and treats the $102.4M deposit separately. Each model counts its own cash bridge once.
 
-| DCF value per share | Perpetual 2% | Perpetual 3% | Perpetual 4% |
+| DCF per share | Perpetual 2% | Perpetual 3% | Perpetual 4% |
 |---|---:|---:|---:|
-| Discount rate 10% | $87.90 | $97.93 | $111.30 |
-| Discount rate 11% | $77.54 | $85.06 | $94.73 |
-| Discount rate 12% | $69.28 | $75.08 | $82.34 |
+| Discount 10% | $87.38 | $97.41 | $110.78 |
+| Discount 11% | $77.02 | $84.54 | $94.21 |
+| Discount 12% | $68.76 | $74.56 | $81.82 |
 
 ## 8.1 Valuation scenario grid <!-- report-module:valuation -->
 
-Returns run from the report date, 2026-10-19, to 2029-10-19: 1,096 days / 3.0007 years. Exit EV capitalizes then-forward FY2030E revenue, not a present-day fair value. The 10% hurdle is this report's required return, not a market observation. It adds two percentage points to an 8% cross-company reference for 84% end-customer concentration, equity costs and optical-integration uncertainty. The +1.89% result also misses 8%; at 8%, the conditional entry line is $142.49, so the conclusion does not depend on the hurdle difference. Exit sales multiples imply approximately 28.6x / 26.7x / 20.0x cash FCF for bull/base/bear, before SBC. Even the base case retains a quality-growth premium rather than holding today's approximately 20x sales indefinitely.
+From the 2026-11-27 close to the fixed 2029-10-19 exit there are **1,057 days / 2.8939 years**. Exit EV is forward FY2030 revenue times the exit multiple. The 10% required return adds two percentage points to the 8% reference for customer concentration, equity costs and optical execution. The exits imply 28.6x / 26.7x / 20.0x cash FCF before equity costs.
 
-| Scenario | FY2030E revenue / FY2027-2030 CAGR | Cash FCF margin / exit EV/revenue | Exit shares / adjusted net cash | Per-share terminal value / versus $169.70 / annualized | Probability |
+| Scenario | FY2030E revenue / FY2027–2030 CAGR | Cash FCF margin / exit EV/revenue | Exit net shares / adjusted cash | Terminal / total return / annualized | Weight |
 |---|---|---|---|---|---|
-| Bull case | $7.0B / 47.1%; AEC and optics grow together and new architectures contribute meaningfully | 35% / 10x | 212M / $3.502B | $346.71 / +104.3% / +26.88% | 20% |
-| Base case | $4.8B / 29.7%; optical expectations convert, AEC growth slows, no separate ALC/Weaver option valuation | 30% / 8x | 217M / $2.502B | $188.49 / +11.1% / +3.56% | 50% |
-| Bear case | $2.8B / 8.4%; share/pricing pressure, delayed optics and persistent equity costs | 20% / 4x | 230M / $1.002B | $53.05 / -68.7% / -32.12% | 30% |
+| Bull: copper and optics scale together | $7.0B / 47.1% | 35% / 10x | 212M / $3.386B | $346.16 / +199.5% / +46.09% | 20% |
+| Base: optics converts and AEC growth slows | $4.8B / 29.7% | 30% / 8x | 217M / $2.419B | $188.10 / +62.8% / +18.33% | 50% |
+| Bear: weaker share or pricing and delayed optics | $2.8B / 8.4% | 20% / 4x | 230M / $0.953B | $52.84 / −54.3% / −23.70% | 30% |
 
-The 20%/50%/30% weighting is a research judgment. Proven shipments, profits and the optical objective support the largest base weight. Missing optical segment actuals, 84% end-customer concentration and capital needs justify a bear weight above the bull. No objective frequency validates the probabilities. Exit shares exceed current ordinary shares by approximately 12.8% bull, 15.5% base and 22.4% bear. Equal-dollar equity awards require more shares at lower prices, and the model allows room for acquisition milestones. Board compensation price hurdles do not become valuation assumptions.
+The 20%/50%/30% weights remain judgment assumptions. Q1 still supports the previous operating ranges: AEC shipment evidence and profitability support the base case, while concentration and unresolved optics and capital returns keep more weight on bear than bull. Exit shares are 12.8% / 15.5% / 22.4% above the dated ordinary-share count and leave room for equity awards and acquisition milestones. The fixed $134 review threshold is preserved. A different implied 10% entry from the rebuilt model is shown separately.
 
 ## 8.2 Valuation cash bridge, reverse expectations and sensitivity <!-- report-module:valuation -->
 
 | Exit cash bridge, $B | Bull | Base | Bear |
 |---|---:|---:|---:|
-| Starting adjusted net cash | 0.754258 | 0.754258 | 0.754258 |
-| Assumed cumulative revenue in three model years | 14.0 | 10.0 | 7.5 |
-| Cumulative cash at the scenario cash FCF margin | 4.900 | 3.000 | 1.500 |
-| Reserve for subsequent new deposits | -0.102400 | -0.102400 | -0.102400 |
-| Other capital allocation, equity-tax and additional-spending budget | -2.050 | -1.150 | -1.150 |
-| Exit adjusted net cash | 3.501858 | 2.501858 | 1.001858 |
+| Dated starting adjusted net cash | 0.754258 | 0.754258 | 0.754258 |
+| Remaining modeled cumulative revenue | 13.668767 | 9.722192 | 7.254247 |
+| Cash from scenario FCF margins | 4.784068 | 2.916658 | 1.450849 |
+| Subsequent deposit reserve | −0.102400 | −0.102400 | −0.102400 |
+| Other allocation, equity tax and excess spending budget | −2.050000 | −1.150000 | −1.150000 |
+| Exit adjusted net cash | 3.385926 | 2.418516 | 0.952707 |
 
-The three model years run from 2026-10-19 to 2027-10-19, then to 2028-10-19 and 2029-10-19. Annual revenues are $3.1 / $4.6 / $6.3B bull, $2.6 / $3.3 / $4.1B base and $2.3 / $2.5 / $2.7B bear. These rolling 12-month model periods are separate from reported actuals through August 2026 and do not add the full historical FY2027 cash period again; the exit capitalizes the subsequent forward FY2030E revenue. Cumulative revenues and budgets are model assumptions, not contracted orders; the budget is not an already-announced new acquisition. Other budgets cover equity-settlement tax cash, possible new acquisitions and investment beyond ordinary cash-margin assumptions, all outside CFO-capex; shares are net of tax withholding/repurchases, and SBC itself is not charged again in cash. Paid deposits and ordinary working capital are embedded in cash margins. The incremental $102.4M is separately reserved without assuming a pre-exit refund. Value per share = (FY2030E revenue x exit multiple + exit adjusted net cash) / exit net shares; accumulated cash is added once. The bridge provides an audit convention rather than a precise prediction of the 2029 balance sheet. Conservatively fixing exit adjusted net cash in every scenario at starting cash less new deposits, $651.858M, and recognizing no incremental cash accumulation gives a $172.09 weighted terminal value and +0.47% annualized, leaving the stance unchanged. The insufficient-return judgment is not manufactured by accumulated cash.
+Keep the 2027, 2028 and 2029 October 19 model endpoints and original annual revenues of $3.1/$4.6/$6.3B, $2.6/$3.3/$4.1B and $2.3/$2.5/$2.7B. Prorate year one by 326/365, removing 39 elapsed days since the October report, and leave the spending budgets intact. The proration omits unverified accumulated cash during those days. Reserve the $102.4M commitment once and assume no refund before exit. Other budgets cover equity tax, possible future acquisitions and spending outside the cash FCF margin. Terminal value = (FY2030E revenue × exit multiple + exit net cash) / exit net shares.
 
-**Priced-in expectations and the gap:** With base-case 8x exit revenue, 217M shares and $2.502B adjusted net cash, retaining today's $169.70 requires **$4.290B FY2030E revenue**, a **24.9% CAGR** from $2.2B FY2027E. Earning 10% annually instead requires **$5.814B and 38.3% CAGR**. This report's $4.8B / 29.7% base exceeds the break-even line but misses the required-return line. The price needs more than continued business growth: it needs faster growth or a higher durable multiple.
+**Reverse expectations.** At the 8x base exit, 217M shares and $2.418516B cash, $115.57 requires $2.833B FY2030E revenue for break-even and $3.828B for a 10% annualized return. These are 8.8% and 20.3% revenue CAGRs from $2.2B FY2027E. Base-case $4.8B / 29.7% clears both.
 
-Weighted value = 20% x $346.7069 + 50% x $188.4878 + 30% x $53.0516 = **$179.50**. Annualizing that expected terminal value gives +1.89%; weighting the individual annualized returns gives -2.48%, exposing distribution asymmetry. With all scenario values fixed, the 10% hurdle corresponds to an entry price around **$134.85**. Monitoring uses $134 to leave rounding room. It is a conditional observation line, not a purchase instruction.
+**Weighted returns.** The grid weights to **$179.14**, or **+16.35% annualized**. Weighting each case’s own annualized return gives **+11.28%**. Entry for 8% and 10% on the weighted terminal value is $143.37 and $135.95, respectively. The original October grid cleared the price-based review condition once verified closes reached $134 or lower. The shortened, recalculated grid is the basis for the November stance. With the original October grid unchanged ($179.50), the 2026-11-27 close implies +16.43% annualized over 1,057 days; the shortened grid changes only the cash bridge. Scenario weights, revenues, exit multiples and exit shares remain unchanged.
 
-| One-variable sensitivity, other values fixed | Weighted terminal value | Annualized weighted-terminal-value return |
+| One-variable sensitivity | Weighted terminal | Weighted-terminal annualized return |
 |---|---:|---:|
-| Original weights and inputs | $179.50 | +1.89% |
-| All exit multiples -1x / +1x | $158.18 / $200.82 | -2.31% / +5.77% |
-| Each scenario's three-year revenue CAGR -5 / +5 percentage points | $161.22 / $199.22 | -1.69% / +5.49% |
-| Bull / base / bear weights 30% / 50% / 20% | $208.87 | +7.17% |
+| Rebuilt grid | $179.14 | +16.35% |
+| All exit multiples −1x / +1x | $157.82 / $200.45 | +11.37% / +20.96% |
+| Each revenue CAGR −5 / +5 points | $160.85 / $198.85 | +12.10% / +20.63% |
+| Bull/base/bear weights 30/50/20 | $208.47 | +22.61% |
+| Bull/base/bear weights 10/50/40 | $149.80 | +9.38% |
+| No accumulated cash after the deposit reserve | $172.09 | +14.75% |
 
-Sensitivity holds the cash bridge and share count fixed to isolate variables; it is not a fully linked reforecast. Two favorable changes together can clear 10%. Caution is therefore a judgment about the current distribution, not a claim that every reasonable model loses money.
+Each row varies the stated assumption alone. The no-cash case sets exit cash to the same $651.858M in every scenario. A lower price improves expected returns while the result remains sensitive to probability, dilution and long-term cash margins.
 
 ## 9. Catalysts, timeline and monitoring <!-- report-module:catalysts -->
 
 | Catalyst / checkpoint | Timing | Testable implication |
 |---|---|---|
-| FY2027 Q2 results | Quarter ends 2026-10-31; publication expected late 2026, with no formal date confirmed in this report's verified sources | Revenue against $525M-$535M guidance, margins, receivables, inventory and cash conversion |
+| FY2027 Q2 results | Quarter ended 2026-10-31. Results scheduled for 2026-12-01 after the US close. | Check actual revenue against $525M–$535M guidance, margins, receivables, inventory and cash conversion. [Issuer announcement](https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Schedules-Second-Quarter-Fiscal-Year-2027-Financial-Results-Conference-Call/default.aspx) |
 | FY2027 optical objective | Fiscal year through 2027-05-01; full-year disclosure expected around mid-2027 | Auditable more-than-$500M combined optical revenue and its profit/cash contribution |
 | ALC / SRMO | ALC shipments planned in 2027; SRMO approval targeted for 2027 | Targets become customer volume, standardization and reliability evidence |
 | Weaver / PCIe / 1.6T | Next 6-18 months | Demonstrations and samples become production; undisclosed revenue is not invented |
@@ -261,15 +259,15 @@ The following five items match structured monitoring. Thresholds are set by this
 | margin-and-owner-cash / Margin and economic cash flow | Non-GAAP gross margin below 65% for two consecutive quarters is negative; FCF-SBC positive for two consecutive quarters is one upgrade prerequisite | 2026-08-01: non-GAAP gross margin 68.0%; Q1 FCF-SBC -$5.030M, TTM +$203.436M | Quarterly, starting with Q2 |
 | end-customer-concentration / End-customer concentration | Largest end customer above 40% is negative; top four at or below 75% is one upgrade prerequisite | 2026-08-01: largest 33%, four customers 84%; the largest billing customer's 43% is not this metric | Each 10-Q / 10-K |
 | dilution-and-capital / Shares and capital allocation | FY2027 ending ordinary shares above 200.25M, approximately +8% from FY2026, is negative | 2026-08-25: 187.951918M shares; subsequent new deposits $102.4M, acquisition-contingent shares subject to milestones | Quarterly and FY2027 year-end |
-| valuation-hurdle-price / Price and return hurdle | With scenario values unchanged, a regular close at or below $134 triggers review for an upgrade to neutral-watch | 2026-10-16: $169.70; weighted terminal value $179.50, annualized +1.89%; 10% hurdle entry $134.85 | Latest completed session; rebuild before relying on changed facts |
+| valuation-hurdle-price / Price and return hurdle | With scenario values unchanged, a regular close at or below $134 triggers review for an upgrade to neutral-watch | 2026-11-27: $115.57, original review condition met with the October grid unchanged ($179.50, +16.43% annualized). The rebuilt grid gives $179.14 and +16.35%. | Latest completed session; rebuild before relying on changed facts |
 
 ## 10. Conclusion <!-- report-module:conclusion -->
 
 CRDO's chain task is testing whether merchant connectivity vendors retain value per end as speed, distance and architecture change, and turn expansion across copper, optics and memory into cash per share. It complements ALAB as an architecture check. Longer-reach optics, rack-level PCIe and fabric switches are priced separately; one vendor cannot simply be declared a replacement for the other.
 
-The expectation gap is a pricing question. At an 8x base exit, preserving the current share price requires 24.9% FY2027-FY2030 revenue CAGR, whereas earning 10% annually requires 38.3%. Our 29.7% base is already strong but yields only approximately +3.56% annually. A 19.57x TTM revenue multiple versus ALAB's 40.21x establishes relative cheapness, not automatic absolute value.
+The $115.57 close implies 13.18x TTM revenue. At an 8x base exit, preserving that price requires 8.8% FY2027–FY2030 revenue CAGR, while earning 10% annually requires 20.3%. The 29.7% base path returns +18.33% annually. The weighted return remains +14.75% with zero incremental exit cash, and falls to +9.38% when ten points of probability move from bull to bear.
 
-The stance is therefore **cautious / medium conviction**. The 20%/50%/30% grid gives $179.50 weighted terminal value and +1.89% annualized, below 10%. A single favorable sensitivity remains below the hurdle, while the bear case loses 68.7% without requiring revenue collapse. Upside is retained without merging company quality and investment attractiveness into one judgment.
+~~October stance: cautious / medium conviction on the historical grid.~~ **2026-11-29: neutral-watch / low conviction.** The lower price and rebuilt return support the move. The 54.3% bear-case loss, $84.54 owner-cash DCF midpoint, 84% end-customer concentration and −$5.030M Q1 FCF-SBC limit conviction. The unreleased Q2 numbers and FY2027 optical actuals remain open.
 
 **Upgrade triggers:** With scenarios unchanged, review an upgrade to neutral-watch after a regular close at or below $134; alternatively, confirmed FY2027 combined optical revenue above $500M, positive FCF-SBC for two consecutive quarters and top-four end-customer concentration at or below 75% must all hold, followed by a rebuilt scenario return of at least 10%, before upgrading. **Downgrade triggers:** Review a downgrade to bearish-avoid if any one occurs: Q2FY2027 revenue below $525M; non-GAAP gross margin below 65% for two consecutive quarters; the largest end customer above 40%; or FY2027 ending ordinary shares above 200.25M. Every trigger requires the corresponding official financial evidence and a full valuation rebuild; a marketing announcement alone is not conversion.
 
@@ -287,9 +285,10 @@ The stance is therefore **cautious / medium conviction**. The 20%/50%/30% grid g
 | [ALC](https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Unveils-1-6T-ZeroFlap-Active-Light-Cable-Industrys-First-Row-Scale-Wide-Parallel-Optical-Interconnect-for-AI-Data-Centers/default.aspx) / [SRMO](https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Launches-Short-Reach-Micro-Emitter-Optics-SRMO-Standardization-for-AI-Data-Center-Scale-Up-and-Scale-Out-Applications/default.aspx) | 2026-10-12 | 2027 objectives and standards stage |
 | [AMD / Weaver](https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Breaks-the-Memory-Wall-Using-AMD-Programmable-Logic-Based-AI-Accelerators/default.aspx) | 2026-10-13 | Working emulation, not volume revenue |
 | [AGM results 8-K](https://www.sec.gov/Archives/edgar/data/1807794/000162828026066139/crdo-20261016.htm) | 2026-10-16 | Voting results; not a new financial statement or share-count anchor |
-| [CRDO history](https://stockanalysis.com/stocks/crdo/history/) / [Yahoo history](https://finance.yahoo.com/quote/CRDO/history/); [ALAB history](https://stockanalysis.com/stocks/alab/history/) | 2026-10-16 regular close | Common $169.70 / $285.82 anchors, excluding after-hours |
+| [Nasdaq CRDO quote](https://api.nasdaq.com/api/quote/CRDO/info?assetclass=stocks) · [Dated history](https://api.nasdaq.com/api/quote/CRDO/historical?assetclass=stocks&fromdate=2026-11-02&todate=2026-11-29&limit=30) · [Exchange calendar](https://www.nasdaq.com/market-activity/stock-market-holiday-schedule) | Nov 27 primary quote, historical checks through Nov 25, and Nov 26 holiday / Nov 27 early close | $115.57 close, plus independent checks of prior $134 threshold crossings |
+| [SEC issuer filing index](https://data.sec.gov/submissions/CIK0001807794.json) · [Credo Q2 announcement](https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Schedules-Second-Quarter-Fiscal-Year-2027-Financial-Results-Conference-Call/default.aspx) | CIK 1807794 / Q2 ended 2026-10-31 | Latest filed financial statements and confirmed Dec 1 reporting schedule |
 | [ALAB Q2 10-Q](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000035/alab-20260630.htm) / [FY2025 results](https://www.asteralabs.com/news/astera-labs-reports-fourth-quarter-and-full-year-2025-financial-results/) | Through 2026-06-30 / 2025-12-31 | Peer TTM, cash, shares and customer warrants |
 
-**Calculation conventions:** Dollar amounts are US dollars; M means million and B billion. TTM = FY2026 + latest Q1 - prior Q1. Cash FCF = CFO - cash PPE purchases, excluding acquisitions and financing-classified technology-license or equity-tax payments. FCF-SBC is an economic-cost sensitivity, not a second cash payment. Ordinary market cap, diluted weighted EPS shares and future model net shares retain separate denominators. DCF cash flows and terminal value are discounted at period end. Terminal value = fifth-period economic cash flow x (1+g)/(discount rate-g); starting adjusted net cash is added once before dividing by 197.505M shares.
+**Calculation conventions.** $M and $B are US dollars in millions and billions. TTM = FY2026 + Q1 FY2027 − Q1 FY2026. Cash FCF = CFO − cash PPE purchases. Acquisition outlays and financing-classified license and equity-tax payments are treated separately. FCF-SBC measures economic cost. Market cap uses disclosed ordinary shares, the DCF uses a quarterly diluted proxy, and the exit grid uses future net shares. DCF terminal value = fifth-period economic cash flow × (1 + growth) / (discount rate − growth), discounted from period five. Add the deposit-adjusted starting net cash once and divide by 197.505M.
 
 **Facts, inference and judgment:** Financial tables, specifications, guidance and transaction terms come from primary sources above; market prices use market-data sources. Product advantages, probabilities, revenue paths, cash margins, exit multiples, share counts and capital budgets are this report's judgments. Product-level profit, durable market share and DustPhotonics ROIC remain unavailable for independent verification. Related coverage: [ALAB](/invest/research/reports/view.html?id=alab-2026), [Marvell](/invest/research/reports/view.html?id=marvell-2026), [Broadcom](/invest/research/reports/view.html?id=broadcom-2026), [Coherent](/invest/research/reports/view.html?id=coherent-2026), [AAOI](/invest/research/reports/view.html?id=aaoi-2026).
