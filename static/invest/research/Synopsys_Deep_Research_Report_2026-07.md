@@ -1,13 +1,15 @@
 # Synopsys Deep Research Report - EDA/IP And Simulation Constraint For AI Silicon Design
 
 Coverage date: 2026-07-05
-Last updated: 2026-08-28
+Last updated: 2026-12-02
 Ticker: NASDAQ: SNPS
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive Summary
+
+> **TSMC design and IP milestones, 2026-09-23.** On 2026-09-23 Synopsys announced design collaboration milestones with TSMC, including certification of digital and analog EDA flows on A14, multi-die design workflows and multiphysics-aware signoff. The release also lists design enablement and tape-out milestones for interface IP including HBM4, and an expanded portfolio of silicon-proven foundation and memory IP. Nine-month FY2026 Design IP revenue was $1,335.0 million, down about 0.72% year over year. The milestones provide engineering evidence for advanced-node design, verification and memory interfaces. The release does not quantify demand for verification, manufacturing software or system integration, adoption of the monitored embedded-memory, security IP and processor categories in custom silicon, or comparable revenue after the Processor IP sale. Check the FY2026 filing for segment demand, customer adoption by IP category and comparability after the Processor IP sale. The July 30, 2026 valuation remains a historical snapshot. The published stance and conviction are unchanged. [Synopsys release](https://news.synopsys.com/2026-09-23-Synopsys-and-TSMC-Partner-to-Accelerate-AI-Systems-Innovation-with-Agentic-AI-and-Advanced-Design) [FY2026 Q3 filing](https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/snps-20260731.htm)
 
 > **Framework role:** Synopsys is the common constraint for the AI-infrastructure EDA/IP layer. The report's job is to test the chain signal, not to turn one company print into a recommendation.
 
