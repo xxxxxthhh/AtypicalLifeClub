@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29",
-  "dataAsOf": "2026-11-27",
+  "generatedAt": "2026-12-01",
+  "dataAsOf": "2026-11-30",
   "benchmark": "SMH",
   "entries": [
     {
@@ -2792,6 +2792,25 @@
       "daysHeld": 38,
       "migration": false,
       "benchmarkSymbol": "SMH"
+    },
+    {
+      "reportId": "cameco-2026",
+      "fromStance": "neutral-watch",
+      "toStance": "neutral-watch",
+      "toConviction": "medium",
+      "startDate": "2026-07-31",
+      "startPrice": 88.23,
+      "endDate": "2026-12-01",
+      "endPrice": 65.64,
+      "changePct": -25.6,
+      "benchmarkChangePct": -23.6,
+      "relativePct": -2.0,
+      "bookBenchmarkSymbol": "SMH",
+      "bookBenchmarkChangePct": -16.9,
+      "bookRelativePct": -8.7,
+      "daysHeld": 123,
+      "migration": false,
+      "benchmarkSymbol": "URA"
     }
   ]
 }
