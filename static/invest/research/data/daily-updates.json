@@ -3,6 +3,58 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "microsoft-2026",
+      "signalId": "microsoft-november-senior-notes-20261104",
+      "type": "facts",
+      "evidenceDate": "2026-11-04",
+      "title": {
+        "en": "Microsoft issues $25 billion principal of senior unsecured notes",
+        "zh": "Microsoft 发行本金合计 250 亿美元的优先无担保票据"
+      },
+      "change": {
+        "en": "Microsoft’s November 4 Form 8-K records ten tranches of senior unsecured notes under an October 29 underwriting agreement. The disclosed principal adds to $25 billion: $23 billion fixed-rate and $2 billion floating-rate. Fixed coupons range from 4.850% to 6.350%, and maturities run from 2028 to 2066.",
+        "zh": "Microsoft 在 11 月 4 日提交的 8-K 披露，根据 10 月 29 日承销协议发行了十档优先无担保票据：固定利率票据合计 230 亿美元，浮动利率票据合计 20 亿美元，各档本金加总为 250 亿美元。固定票息为 4.850%–6.350%，到期日介于 2028 年和 2066 年之间。"
+      },
+      "meaning": {
+        "en": "The issuance adds corporate debt financing. The Form 8-K quantifies no AI-infrastructure allocation and gives no updated operating cash flow, cash capex or trailing free cash flow.",
+        "zh": "这是企业层面的债务融资。8-K 没有分配给 AI 基建的金额，也没有更新经营现金流、现金资本开支或 TTM 自由现金流。"
+      },
+      "next": {
+        "en": "Use the next cash-flow statement to check actual financing flows, interest and the operating-cash-flow-minus-cash-capex reading.",
+        "zh": "在下一期现金流量表复核实际融资现金流、利息和经营现金流减现金资本开支的读数。"
+      },
+      "id": "research-99f43e82446bee6143494767f70a0948257140bc88fd9c212db20a3a10ebc20a",
+      "publishedDate": "2026-12-01",
+      "company": "Microsoft",
+      "ticker": "MSFT"
+    },
+    {
+      "reportId": "oracle-2026",
+      "signalId": "oracle-november-financing-close-20261104",
+      "type": "facts",
+      "evidenceDate": "2026-11-04",
+      "title": {
+        "en": "Oracle closes common stock and $10 billion note offerings",
+        "zh": "Oracle 完成普通股发行及 100 亿美元票据发行"
+      },
+      "change": {
+        "en": "On November 4 Oracle closed an offering of 86,206,897 common shares (a $10 billion offering per the Form 8-K) and issued five note tranches with $10 billion in total principal and coupons of 7.000%–8.650%. The October 28 Investor Day disclosed a $20 billion incremental capital plan for FY2027–FY2030, split evenly between equity and gross debt, excluding refinancing of existing debt and the $20 billion ATM completed in FY2027 Q1.",
+        "zh": "Oracle 于 11 月 4 日完成 86,206,897 股普通股发行（8-K 列示发行规模 100 亿美元），并发行本金共 100 亿美元的五档票据，票面利率为 7.000%–8.650%。10 月 28 日投资者日披露，FY2027–FY2030 增量融资计划为 200 亿美元，其中股权和总债务各 100 亿美元，不含现有债务再融资，也不含 FY2027 Q1 已完成的 200 亿美元 ATM。"
+      },
+      "meaning": {
+        "en": "The filing establishes actual equity issuance and executed debt terms. The principal-weighted coupon is about 7.77% before fees or issuance discounts or premiums. The stated use of net proceeds is general corporate purposes, with no data-center allocation quantified.",
+        "zh": "股债融资均有已完成的发行记录。依据各档本金加权计算的名义票息约 7.77%，不含费用和发行折溢价。8-K 列示净募集资金可用于一般公司用途，未给出数据中心项目的分配金额。"
+      },
+      "next": {
+        "en": "Check the next filing for shares outstanding, net proceeds, actual interest expense and capex guidance before grading the existing financing trigger.",
+        "zh": "核对下一期财报中的股本、净募集金额、实际利息支出和资本开支指引，再与原有融资触发条件比较。"
+      },
+      "id": "research-934d3a722fe4f3ba3dc13d656de6aa732b8715fffc556b66249cc3102a00a94a",
+      "publishedDate": "2026-12-01",
+      "company": "Oracle",
+      "ticker": "ORCL"
+    },
+    {
       "reportId": "nrg-2026",
       "signalId": "nrg-lsp-portfolio-q3-contribution-20261109",
       "type": "facts",
