@@ -5980,15 +5980,9 @@
       "en": "At US$160/lb spot, the Q3 MD&A lowers the 2029 and 2030 realization estimates from US$101 and US$106/lb in Q2 to US$98 and US$104/lb, meeting the original monitoring condition. Cameco attributes this primarily to a pricing-method correction for one contract and says it does not indicate a significant portfolio change. The derived gaps between the quarterly realized price and the quarter-end long-term indicator were US$25.29, US$27.71 and US$30.72/lb across Q1–Q3. Convergence across delivery years remains open. Sources: https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf"
     },
     "crossChecks": [],
-    "tickers": [
-      "CCJ"
-    ],
-    "reportIds": [
-      "cameco-2026"
-    ],
-    "monitoringRefs": [
-      "cameco-2026:realized-vs-market-price-gap"
-    ]
+    "tickers": ["CCJ"],
+    "reportIds": ["cameco-2026"],
+    "monitoringRefs": ["cameco-2026:realized-vs-market-price-gap"]
   },
   {
     "id": "cameco-key-lake-outage-schedule-20261030",
@@ -6141,15 +6135,9 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": [
-      "EQIX"
-    ],
-    "reportIds": [
-      "eqix-2026"
-    ],
-    "monitoringRefs": [
-      "eqix-2026:mrr-cabinet-yield"
-    ]
+    "tickers": ["EQIX"],
+    "reportIds": ["eqix-2026"],
+    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6164,15 +6152,9 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": [
-      "EQIX"
-    ],
-    "reportIds": [
-      "eqix-2026"
-    ],
-    "monitoringRefs": [
-      "eqix-2026:xscale-jv-economics"
-    ]
+    "tickers": ["EQIX"],
+    "reportIds": ["eqix-2026"],
+    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6187,15 +6169,9 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": [
-      "GEV"
-    ],
-    "reportIds": [
-      "gevernova-2026"
-    ],
-    "monitoringRefs": [
-      "gevernova-2026:valuation-wind-drag"
-    ]
+    "tickers": ["GEV"],
+    "reportIds": ["gevernova-2026"],
+    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6543,29 +6519,6 @@
     ]
   },
   {
-    "id": "microsoft-november-senior-notes-20261104",
-    "date": "2026-11-04",
-    "scope": "report-monitoring",
-    "title": {
-      "zh": "Microsoft 发行本金合计 250 亿美元的优先无担保票据",
-      "en": "Microsoft issues $25 billion principal of senior unsecured notes"
-    },
-    "detail": {
-      "zh": "Microsoft 在 11 月 4 日提交的 8-K 披露，根据 10 月 29 日承销协议发行了十档优先无担保票据：固定利率票据合计 230 亿美元，浮动利率票据合计 20 亿美元，各档本金加总为 250 亿美元。固定票息为 4.850%–6.350%，到期日介于 2028 年和 2066 年之间。 这是企业层面的债务融资。8-K 没有分配给 AI 基建的金额，也没有更新经营现金流、现金资本开支或 TTM 自由现金流。 在下一期现金流量表复核实际融资现金流、利息和经营现金流减现金资本开支的读数。 https://www.sec.gov/Archives/edgar/data/789019/000119312526447173/d178557d8k.htm",
-      "en": "Microsoft’s November 4 Form 8-K records ten tranches of senior unsecured notes under an October 29 underwriting agreement. The disclosed principal adds to $25 billion: $23 billion fixed-rate and $2 billion floating-rate. Fixed coupons range from 4.850% to 6.350%, and maturities run from 2028 to 2066. The issuance adds corporate debt financing. The Form 8-K quantifies no AI-infrastructure allocation and gives no updated operating cash flow, cash capex or trailing free cash flow. Use the next cash-flow statement to check actual financing flows, interest and the operating-cash-flow-minus-cash-capex reading. https://www.sec.gov/Archives/edgar/data/789019/000119312526447173/d178557d8k.htm"
-    },
-    "crossChecks": [],
-    "tickers": [
-      "MSFT"
-    ],
-    "reportIds": [
-      "microsoft-2026"
-    ],
-    "monitoringRefs": [
-      "microsoft-2026:fcf-trough"
-    ]
-  },
-  {
     "id": "oracle-openai-funding-statement-20261120",
     "date": "2026-11-20",
     "scope": "report-monitoring",
@@ -6586,6 +6539,29 @@
     ],
     "monitoringRefs": [
       "oracle-2026:capex-financing-burden"
+    ]
+  },
+  {
+    "id": "microsoft-november-senior-notes-20261104",
+    "date": "2026-11-04",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Microsoft 发行本金合计 250 亿美元的优先无担保票据",
+      "en": "Microsoft issues $25 billion principal of senior unsecured notes"
+    },
+    "detail": {
+      "zh": "Microsoft 在 11 月 4 日提交的 8-K 披露，根据 10 月 29 日承销协议发行了十档优先无担保票据：固定利率票据合计 230 亿美元，浮动利率票据合计 20 亿美元，各档本金加总为 250 亿美元。固定票息为 4.850%–6.350%，到期日介于 2028 年和 2066 年之间。 这是企业层面的债务融资。8-K 没有分配给 AI 基建的金额，也没有更新经营现金流、现金资本开支或 TTM 自由现金流。 在下一期现金流量表复核实际融资现金流、利息和经营现金流减现金资本开支的读数。 https://www.sec.gov/Archives/edgar/data/789019/000119312526447173/d178557d8k.htm",
+      "en": "Microsoft’s November 4 Form 8-K records ten tranches of senior unsecured notes under an October 29 underwriting agreement. The disclosed principal adds to $25 billion: $23 billion fixed-rate and $2 billion floating-rate. Fixed coupons range from 4.850% to 6.350%, and maturities run from 2028 to 2066. The issuance adds corporate debt financing. The Form 8-K quantifies no AI-infrastructure allocation and gives no updated operating cash flow, cash capex or trailing free cash flow. Use the next cash-flow statement to check actual financing flows, interest and the operating-cash-flow-minus-cash-capex reading. https://www.sec.gov/Archives/edgar/data/789019/000119312526447173/d178557d8k.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "MSFT"
+    ],
+    "reportIds": [
+      "microsoft-2026"
+    ],
+    "monitoringRefs": [
+      "microsoft-2026:fcf-trough"
     ]
   }
 ]
