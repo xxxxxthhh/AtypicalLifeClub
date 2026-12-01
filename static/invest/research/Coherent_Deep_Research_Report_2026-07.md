@@ -1,13 +1,15 @@
 # Coherent Deep Research Report - Full-Stack Photonics Dashboard for AI Optical Connectivity
 
 Coverage date: 2026-07-04
-Last updated: 2026-11-20
+Last updated: 2026-12-02
 Ticker: NYSE: COHR
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive Summary
+
+> **2026-12-02 PhotonLink monitoring update.** Coherent's November 4 earnings deck says it had secured anchor customers and long-term agreements for both CPO and NPO, with revenue expected to start ramping in calendar Q4 2026. The deck separately gives early 2028 as the expected start of the ramp for the approximately $20 billion agreement. The deck does not establish recognized CPO/NPO revenue or confirm that 1.6T/3.2T/6.4T ZR/ZR+ and optical circuit switching had entered a new revenue phase. The report retains its historical valuation basis and published stance and conviction. [November 4 Form 8-K, Exhibit 99.2](https://www.sec.gov/Archives/edgar/data/820318/000119312526447200/d176836dex992.htm)
 
 > **2026-11-20 factual update** In its November 19 Form 8-K (Item 7.01), Coherent disclosed that its board authorized up to $2.0 billion of common-stock repurchases on November 18, excluding related expenses. The program has no expiry and can be suspended or discontinued. The authorization sets a capital-allocation limit. The 8-K gives no repurchase execution amount, share count or funding source. The November 4 quarterly filing remains the basis for quarterly free cash flow. The published stance and conviction are unchanged. The historical valuation retains the report’s dated basis. [Original filing](https://www.sec.gov/Archives/edgar/data/820318/000119312526467737/d867801d8k.htm)
 
