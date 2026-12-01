@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "oracle-2026",
+      "signalId": "oracle-openai-funding-statement-20261120",
+      "type": "facts",
+      "evidenceDate": "2026-11-20",
+      "title": {
+        "en": "Oracle says funding is in place for its OpenAI contract",
+        "zh": "Oracle 称已落实履行 OpenAI 合同所需资金"
+      },
+      "change": {
+        "en": "Oracle said in a November 20 statement that it had secured the funding needed for its OpenAI contract, including the vendor financing outlined at Investor Day.",
+        "zh": "Oracle 在 11 月 20 日声明称已落实履行 OpenAI 合同所需的全部资金，投资者日所述供应商融资已到位。"
+      },
+      "meaning": {
+        "en": "The statement adds Oracle’s account of funding availability. FY2027 capex and the cost and dilution terms of vendor financing remain unresolved.",
+        "zh": "这补充了 Oracle 对资金可得性的说明。FY2027 资本开支、供应商融资成本及稀释条款仍待核实。"
+      },
+      "next": {
+        "en": "Check the next earnings release and filing for capex guidance and financing terms before grading the existing trigger.",
+        "zh": "在下一期正式财报中核对资本开支指引与融资条款，再测试原监控条件。"
+      },
+      "id": "research-502ecee55562d5950c9939bbda84174aa2d1e9d8d4e6c5cf302073626fd9aaf7",
+      "publishedDate": "2026-12-02",
+      "company": "Oracle",
+      "ticker": "ORCL"
+    },
+    {
       "reportId": "coherent-2026",
       "signalId": "coherent-photonlink-cpo-npo-agreements-20261104",
       "type": "facts",
