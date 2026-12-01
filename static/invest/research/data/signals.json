@@ -6659,5 +6659,29 @@
       "crdo-2026:revenue-and-optics",
       "crdo-2026:margin-and-owner-cash"
     ]
+  },
+  {
+    "id": "marvell-fy27-q3-data-center-revenue-acceleration",
+    "date": "2026-12-01",
+    "title": {
+      "zh": "Marvell FY2027 Q3 数据中心收入同比增长 75%",
+      "en": "Marvell FY2027 Q3 data-center revenue grows 75% year over year"
+    },
+    "detail": {
+      "zh": "2026-12-01：截至 2026-10-31 的 FY2027 Q3，数据中心收入 $2,650.4M，同比 +75%、环比 +22%，占总收入 84%。FY2027 Q1–Q3 数据中心同比增速依次为 27%、46%、75%。本季业绩稿只按终端市场列示收入，AWS、Microsoft 及其他云厂商的定制项目放量仍待独立证据。 https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm https://investor.marvell.com/news-events/press-releases/detail/1031/marvell-technology-inc-reports-second-quarter-of-fiscal-year-2027-financial-results https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000014/q127_8kx522026ex-991.htm",
+      "en": "2026-12-01: FY2027 Q3 data-center revenue was $2,650.4M for the quarter ended October 31, up 75% YoY and 22% QoQ, at 84% of total revenue. Data-center YoY growth was 27%, 46%, and 75% across FY2027 Q1–Q3. The Q3 release reports revenue by end market. Evidence of AWS, Microsoft, and other hyperscaler custom-program ramps remains outstanding. https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm https://investor.marvell.com/news-events/press-releases/detail/1031/marvell-technology-inc-reports-second-quarter-of-fiscal-year-2027-financial-results https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000014/q127_8kx522026ex-991.htm"
+    },
+    "crossChecks": [
+      "chip-vs-downstream"
+    ],
+    "tickers": [
+      "MRVL"
+    ],
+    "reportIds": [
+      "marvell-2026"
+    ],
+    "monitoringRefs": [
+      "marvell-2026:custom-asic-design-wins"
+    ]
   }
 ]
