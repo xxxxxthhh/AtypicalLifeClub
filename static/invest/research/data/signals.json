@@ -5957,9 +5957,15 @@
       "en": "At US$160/lb spot, the Q3 MD&A lowers the 2029 and 2030 realization estimates from US$101 and US$106/lb in Q2 to US$98 and US$104/lb, meeting the original monitoring condition. Cameco attributes this primarily to a pricing-method correction for one contract and says it does not indicate a significant portfolio change. The derived gaps between the quarterly realized price and the quarter-end long-term indicator were US$25.29, US$27.71 and US$30.72/lb across Q1–Q3. Convergence across delivery years remains open. Sources: https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf"
     },
     "crossChecks": [],
-    "tickers": ["CCJ"],
-    "reportIds": ["cameco-2026"],
-    "monitoringRefs": ["cameco-2026:realized-vs-market-price-gap"]
+    "tickers": [
+      "CCJ"
+    ],
+    "reportIds": [
+      "cameco-2026"
+    ],
+    "monitoringRefs": [
+      "cameco-2026:realized-vs-market-price-gap"
+    ]
   },
   {
     "id": "cameco-key-lake-outage-schedule-20261030",
@@ -6112,9 +6118,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:mrr-cabinet-yield"
+    ]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6129,9 +6141,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:xscale-jv-economics"
+    ]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6146,9 +6164,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["GEV"],
-    "reportIds": ["gevernova-2026"],
-    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
+    "tickers": [
+      "GEV"
+    ],
+    "reportIds": [
+      "gevernova-2026"
+    ],
+    "monitoringRefs": [
+      "gevernova-2026:valuation-wind-drag"
+    ]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6516,6 +6540,32 @@
     ],
     "monitoringRefs": [
       "microsoft-2026:fcf-trough"
+    ]
+  },
+  {
+    "id": "neov-mode-b-georgia-capital-20261201",
+    "date": "2026-12-01",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "NeoVolta 复核投产延期、偿债压力与估值",
+      "en": "NeoVolta reviews the delayed start, debt service and valuation"
+    },
+    "detail": {
+      "zh": "8 月底投产条件已触发。按 11 月 30 日 2.06 美元收盘及已申报资本结构重算，市销率为 12.86 倍，EV/营收为 12.23 倍。 FY2026 Q4 的恢复测试失败。FY2027 Q1 反弹主要来自新住宅第三方所有权平台，偿债与爬坡争用现金，本轮建议下调至回避、低确信，交独立复核及所有者裁定。 核实首批佐治亚商业出货、具名订单及回款，以下一期申报核对无限制现金、偿债和新增股本。 https://neovolta.com/blog/neovolta-binding-purchase-infinite-grid-capital https://www.sec.gov/Archives/edgar/data/1748137/000168316826008619/neovolta_ex9901.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826008635/neovolta_i10q-093026.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826007333/neovolta_i10k-063026.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826007324/neovolta_ex9901.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826006967/neovolta_8k.htm https://neovolta.com/blog/neovolta-signs-116m-master-purchase-agreement-to-deliver-battery-energy-storage- https://neovolta.com/blog/neovolta-signs-10m-battery-pack-agreement-with-lion-power-expanding-its-diverse- https://api.nasdaq.com/api/quote/NEOV/historical?assetclass=stocks&fromdate=2026-08-15&todate=2026-11-30&limit=200",
+      "en": "The end-August production trigger was met. Re-anchoring at the November 30 close of $2.06 and filed capital inputs gives 12.86× P/S and 12.23× EV/sales. FY2026 Q4 failed its recovery test. The new residential TPO platform drove the FY2027 Q1 rebound, and debt service competes with the ramp for liquidity. The proposed bearish-avoid stance carries low conviction and remains subject to independent review and the Owner’s decision. Verify first Georgia commercial shipments, named orders and collections, and reconcile unrestricted cash, debt payments and new shares to the next filing. https://neovolta.com/blog/neovolta-binding-purchase-infinite-grid-capital https://www.sec.gov/Archives/edgar/data/1748137/000168316826008619/neovolta_ex9901.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826008635/neovolta_i10q-093026.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826007333/neovolta_i10k-063026.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826007324/neovolta_ex9901.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826006967/neovolta_8k.htm https://neovolta.com/blog/neovolta-signs-116m-master-purchase-agreement-to-deliver-battery-energy-storage- https://neovolta.com/blog/neovolta-signs-10m-battery-pack-agreement-with-lion-power-expanding-its-diverse- https://api.nasdaq.com/api/quote/NEOV/historical?assetclass=stocks&fromdate=2026-08-15&todate=2026-11-30&limit=200"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "NEOV"
+    ],
+    "reportIds": [
+      "neov-2026"
+    ],
+    "monitoringRefs": [
+      "neov-2026:georgia-factory",
+      "neov-2026:revenue-collapse",
+      "neov-2026:dilution-runway",
+      "neov-2026:infinite-grid-conversion"
     ]
   }
 ]
