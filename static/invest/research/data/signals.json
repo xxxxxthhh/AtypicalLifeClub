@@ -5980,9 +5980,15 @@
       "en": "At US$160/lb spot, the Q3 MD&A lowers the 2029 and 2030 realization estimates from US$101 and US$106/lb in Q2 to US$98 and US$104/lb, meeting the original monitoring condition. Cameco attributes this primarily to a pricing-method correction for one contract and says it does not indicate a significant portfolio change. The derived gaps between the quarterly realized price and the quarter-end long-term indicator were US$25.29, US$27.71 and US$30.72/lb across Q1–Q3. Convergence across delivery years remains open. Sources: https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf"
     },
     "crossChecks": [],
-    "tickers": ["CCJ"],
-    "reportIds": ["cameco-2026"],
-    "monitoringRefs": ["cameco-2026:realized-vs-market-price-gap"]
+    "tickers": [
+      "CCJ"
+    ],
+    "reportIds": [
+      "cameco-2026"
+    ],
+    "monitoringRefs": [
+      "cameco-2026:realized-vs-market-price-gap"
+    ]
   },
   {
     "id": "cameco-key-lake-outage-schedule-20261030",
@@ -6135,9 +6141,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:mrr-cabinet-yield"
+    ]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6152,9 +6164,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:xscale-jv-economics"
+    ]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6169,9 +6187,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["GEV"],
-    "reportIds": ["gevernova-2026"],
-    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
+    "tickers": [
+      "GEV"
+    ],
+    "reportIds": [
+      "gevernova-2026"
+    ],
+    "monitoringRefs": [
+      "gevernova-2026:valuation-wind-drag"
+    ]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6562,6 +6586,29 @@
     ],
     "monitoringRefs": [
       "microsoft-2026:fcf-trough"
+    ]
+  },
+  {
+    "id": "oracle-project-jupiter-microgrid-permit-revision-20261015",
+    "date": "2026-10-15",
+    "title": {
+      "zh": "Oracle 提交 Jupiter 微电网排放方案修订",
+      "en": "Oracle proposed a revised emissions plan for the Jupiter microgrid"
+    },
+    "detail": {
+      "zh": "Oracle 与 Yucca Growth Infrastructure 于 2026-10-15 宣布修改 Project Jupiter 微电网的空气许可申请，拟限制燃料电池运行出力。按提案，预计温室气体排放由每年约 880 万吨降至约 570 万吨，降幅约 35%。Oracle 称数据中心规划 IT 容量维持原值。 公告确认供电方案的许可申请发生变化，尚未确认许可获批、燃料管道投运或园区和收入时间表后移。原交付触发条件仍未判明。 继续核对微电网许可、燃料管道投运、园区交付时间表，以及季报中的资本开支和收入节奏。 https://www.oracle.com/news/announcement/project-jupiter-microgrid-cuts-permitted-emissions-by-35-percent-2026-10-15/",
+      "en": "On 2026-10-15 Oracle and Yucca Growth Infrastructure announced a proposed operating cap on fuel-cell output in the Project Jupiter microgrid air permit application. The proposal reduces projected annual greenhouse gas emissions from about 8.8 million to 5.7 million tons, about 35%. Oracle says planned data-center IT capacity is unchanged. The release confirms a change to the power permit application. Permit approval, fuel pipeline commissioning and any shift in campus or revenue timing remain unconfirmed. The delivery trigger remains unclear. Check the microgrid permit, fuel pipeline commissioning, campus delivery schedule and the capex and revenue timing in the next filing. https://www.oracle.com/news/announcement/project-jupiter-microgrid-cuts-permitted-emissions-by-35-percent-2026-10-15/"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "ORCL"
+    ],
+    "reportIds": [
+      "oracle-2026"
+    ],
+    "scope": "report-monitoring",
+    "monitoringRefs": [
+      "oracle-2026:data-center-power-delivery"
     ]
   }
 ]
