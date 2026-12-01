@@ -377,12 +377,12 @@
       "reportId": "neov-2026",
       "symbol": "NEOV",
       "status": "carried-forward",
-      "attemptedAt": "2026-11-29",
-      "baseDate": "2026-08-17",
-      "basePrice": 3.64,
-      "lastDate": "2026-11-27",
-      "lastClose": 1.99,
-      "changePct": -45.3,
+      "attemptedAt": "2026-12-01",
+      "baseDate": "2026-11-30",
+      "basePrice": 2.06,
+      "lastDate": "2026-11-30",
+      "lastClose": 2.06,
+      "changePct": 0.0,
       "currency": "USD"
     },
     {
