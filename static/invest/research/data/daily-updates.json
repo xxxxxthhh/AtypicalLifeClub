@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "coherent-2026",
+      "signalId": "coherent-photonlink-cpo-npo-agreements-20261104",
+      "type": "facts",
+      "evidenceDate": "2026-11-04",
+      "title": {
+        "en": "Coherent reports anchor customers and long-term agreements for both CPO and NPO",
+        "zh": "Coherent 披露 CPO 与 NPO 均已获得首批核心客户和长期协议"
+      },
+      "change": {
+        "en": "The November 4 deck says Coherent secured anchor customers and long-term agreements for both CPO and NPO and expected revenue to ramp from calendar Q4 2026.",
+        "zh": "11 月 4 日演示稿披露 CPO 与 NPO 均已获得首批核心客户和长期协议，预计 2026 年第四季度开始放量。"
+      },
+      "meaning": {
+        "en": "Both packaging routes have customers and long-term agreements. The deck projects an early 2028 ramp for the separately discussed approximately $20 billion agreement. Recognized revenue remains unverified.",
+        "zh": "两种封装路线均有客户和长协。演示稿对单列的约 200 亿美元协议给出 2028 年初放量预期，已确认收入仍待核实。"
+      },
+      "next": {
+        "en": "Check recognized revenue by product and customer deployments for evidence that the ZR/ZR+ speed tiers and optical circuit switching have entered a new revenue phase.",
+        "zh": "查阅按产品划分的已确认收入和客户交付披露，再判断不同速率的 ZR/ZR+ 及光电路交换是否进入新收入阶段。"
+      },
+      "id": "research-5373c7764e002e89c84fc77fbb1c696613a77d41f3a2661ffec521e17ba02fee",
+      "publishedDate": "2026-12-02",
+      "company": "Coherent",
+      "ticker": "COHR"
+    },
+    {
       "reportId": "microsoft-2026",
       "signalId": "microsoft-november-senior-notes-20261104",
       "type": "facts",
