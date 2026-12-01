@@ -5957,9 +5957,15 @@
       "en": "At US$160/lb spot, the Q3 MD&A lowers the 2029 and 2030 realization estimates from US$101 and US$106/lb in Q2 to US$98 and US$104/lb, meeting the original monitoring condition. Cameco attributes this primarily to a pricing-method correction for one contract and says it does not indicate a significant portfolio change. The derived gaps between the quarterly realized price and the quarter-end long-term indicator were US$25.29, US$27.71 and US$30.72/lb across Q1–Q3. Convergence across delivery years remains open. Sources: https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf"
     },
     "crossChecks": [],
-    "tickers": ["CCJ"],
-    "reportIds": ["cameco-2026"],
-    "monitoringRefs": ["cameco-2026:realized-vs-market-price-gap"]
+    "tickers": [
+      "CCJ"
+    ],
+    "reportIds": [
+      "cameco-2026"
+    ],
+    "monitoringRefs": [
+      "cameco-2026:realized-vs-market-price-gap"
+    ]
   },
   {
     "id": "cameco-key-lake-outage-schedule-20261030",
@@ -6112,9 +6118,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:mrr-cabinet-yield"
+    ]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6129,9 +6141,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:xscale-jv-economics"
+    ]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6146,9 +6164,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["GEV"],
-    "reportIds": ["gevernova-2026"],
-    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
+    "tickers": [
+      "GEV"
+    ],
+    "reportIds": [
+      "gevernova-2026"
+    ],
+    "monitoringRefs": [
+      "gevernova-2026:valuation-wind-drag"
+    ]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6516,6 +6540,29 @@
     ],
     "monitoringRefs": [
       "microsoft-2026:fcf-trough"
+    ]
+  },
+  {
+    "id": "coherent-photonlink-cpo-npo-agreements-20261104",
+    "date": "2026-11-04",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Coherent 披露 CPO 与 NPO 均已获得首批核心客户和长期协议",
+      "en": "Coherent reports anchor customers and long-term agreements for both CPO and NPO"
+    },
+    "detail": {
+      "zh": "11 月 4 日演示稿回顾 PhotonLink 发布时披露，CPO 与 NPO 均已获得首批核心客户和长期协议，公司预计收入自 2026 年第四季度起逐步放量。演示稿另列约 200 亿美元的协议，预计相关收入自 2028 年初开始放量。已确认收入及不同速率产品和光电路交换的收入阶段仍待核实。https://www.sec.gov/Archives/edgar/data/820318/000119312526447200/d176836dex992.htm",
+      "en": "Coherent's November 4 deck recaps the PhotonLink launch and says anchor customers and long-term agreements were secured for both CPO and NPO, with revenue expected to begin ramping in calendar Q4 2026. For the separately discussed ~$20 billion agreement, the issuer expects revenue to start ramping in early 2028. Recognized revenue and conversion across the higher-speed products and optical circuit switching remain to be verified. https://www.sec.gov/Archives/edgar/data/820318/000119312526447200/d176836dex992.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "COHR"
+    ],
+    "reportIds": [
+      "coherent-2026"
+    ],
+    "monitoringRefs": [
+      "coherent-2026:cpo-npo-roadmap"
     ]
   }
 ]
