@@ -1,13 +1,15 @@
 # Marvell Technology (MRVL) Deep Research Report
 
 Coverage date: 2026-07-04
-Last updated: 2026-11-29
+Last updated: 2026-12-01
 Ticker: NASDAQ: MRVL
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive Summary
+
+> **FY2027 Q3 · 2026-12-01** FY2027 Q3 data-center revenue was $2,650.4M for the quarter ended October 31, up 75% YoY and 22% QoQ, at 84% of total revenue. Data-center YoY growth was 27%, 46%, and 75% across FY2027 Q1–Q3. The Q3 release reports revenue by end market. Evidence of AWS, Microsoft, and other hyperscaler custom-program ramps remains outstanding. The valuation remains anchored to July 30, 2026. [Q3 earnings exhibit](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm) · [Q2 results](https://investor.marvell.com/news-events/press-releases/detail/1031/marvell-technology-inc-reports-second-quarter-of-fiscal-year-2027-financial-results) · [Q1 earnings exhibit](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000014/q127_8kx522026ex-991.htm)
 
 > **Celestial AI monitoring (2026-11-29).** Marvell's February 2 closing release expected initial Celestial AI revenue in the second half of FY2028, reaching a $500 million annualized run rate in Q4 FY2028 and $1 billion in Q4 FY2029. These are management expectations. Note 4 of the August 28 FY2027 Q2 Form 10-Q says Celestial AI's revenue and earnings from closing through the August 1 quarter-end were immaterial. The filing does not establish a change in milestone timing or the timing of a named large-customer design-in. [Closing release](https://investor.marvell.com/news-events/press-releases/detail/1005/marvell-completes-acquisition-of-celestial-ai) · [Form 10-Q](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000025/0001835632-26-000025.pdf)
 >
