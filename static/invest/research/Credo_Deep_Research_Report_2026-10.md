@@ -1,7 +1,7 @@
 # Credo (CRDO) Deep Research Report
 
 Coverage date: 2026-10-19
-Last updated: 2026-10-19
+Last updated: 2026-12-01
 Ticker: NASDAQ: CRDO
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
@@ -9,11 +9,13 @@ Disclaimer: This report is for informational and research purposes only. It does
 
 ## Executive summary <!-- report-module:overview -->
 
+> **FY2027 Q2 · 2026-12-01** FY2027 Q2 revenue was $540.189M, up 12.8% QoQ and 101.5% YoY, above both the $525M threshold and the $535M guidance ceiling. FY2027 combined optical revenue awaits full-year actuals. FY2027 Q1 and Q2 non-GAAP gross margins were 68.0% and 67.6%, both above 65%. Q1 FCF less SBC was -$5.030M, so Q1–Q2 did not meet the two-positive-quarter test. Q2 standalone operating cash flow and cash capex await the 10-Q. The valuation remains on its historical October 16, 2026 basis. The other financial anchors in the table retain their original dates and definitions. [Q2 earnings exhibit](https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm) · [Q1 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1807794/000162828026060111/crdo-20260801.htm)
+
 **One-line thesis:** Credo has converted demand for high-speed connectivity into substantial revenue and profit and is expanding from active electrical cables into optical DSPs, silicon photonics and optical transceivers. At the **$169.70 regular-session close on 2026-10-16**, however, **19.57x EV/TTM revenue and 14.16x this report's FY2027E revenue** still require sustained growth in cash flow per share. It is cheaper than ALAB's same-date 40.21x EV/TTM revenue without yet offering a sufficient margin of safety.
 
 **Current stance: cautious / medium conviction.** The 20% bull / 50% base / 30% bear grid produces conditional values of $346.71 / $188.49 / $53.05 per share on 2029-10-19. Its weighted terminal value of $179.50 implies **+1.89% annualized**, below this report's 10% hurdle. The probability-weighted average of the individual annualized returns is **-2.48%**; these statistics differ, and neither guarantees an attainable return. Conviction is medium because a single favorable adjustment of one exit-multiple turn or five revenue-CAGR points still misses the hurdle; optical conversion, customer structure and architecture can nevertheless change the distribution.
 
-**Catalysts and window:** Over the next 6-12 months, test the company's expectation for more than $500M of FY2027 optical-portfolio revenue, the 1.6T transition and cash conversion; test actual ALC shipments in 2027. The latest reported quarter ended 2026-08-01. Unreported FY2027 Q2 is not treated as an actual result. The investment window extends from late 2026 through 2029. Its role in the interconnect layer is an **architecture check**, rather than inferring an independent supply bottleneck from growth alone.
+**Catalysts and window:** Over the next 6-12 months, test the company's expectation for more than $500M of FY2027 optical-portfolio revenue, the 1.6T transition and cash conversion; test actual ALC shipments in 2027. The investment window extends from late 2026 through 2029. Its role in the interconnect layer is an **architecture check**, rather than inferring an independent supply bottleneck from growth alone.
 
 | Key measure | Current anchor and definition |
 |---|---|
@@ -27,7 +29,7 @@ Disclaimer: This report is for informational and research purposes only. It does
 | TTM SBC / FCF-SBC sensitivity | $235.162M / $203.436M; the latter is not a company-reported cash-flow measure |
 | Valuation | 19.57x EV/TTM revenue; 14.16x EV/estimated FY2027E revenue; 59.25x market cap/TTM GAAP net income; 71.00x EV/TTM FCF |
 | FCF yield | 1.38%; the sensitivity after an economic charge for SBC is 0.64%, both against ordinary-share market cap |
-| Latest quarter | Q1FY2027 revenue $479.003M, +114.7% year over year and +9.6% sequentially; GAAP / non-GAAP gross margin 64.5% / 68.0% |
+| Latest quarter | FY2027 Q2 revenue $540.189M, +101.5% YoY and +12.8% QoQ; GAAP / non-GAAP gross margin 63.9% / 67.6% |
 | Customers | Four end customers represented 84% of Q1 revenue; the two largest billing customers were 43% / 28%, a different measure |
 
 Sources: [10-Q](https://www.sec.gov/Archives/edgar/data/1807794/000162828026060111/crdo-20260801.htm), [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1807794/000162828026043303/crdo-20260502.htm), [Q1 release](https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Technology-Group-Holding-Ltd-Reports-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx), [CRDO price history](https://stockanalysis.com/stocks/crdo/history/). All model forecasts are this report's assumptions, not company guidance or consensus. External CAGR estimates without a verifiable period and data source are not used.
@@ -247,7 +249,7 @@ Sensitivity holds the cash bridge and share count fixed to isolate variables; it
 
 | Catalyst / checkpoint | Timing | Testable implication |
 |---|---|---|
-| FY2027 Q2 results | Quarter ends 2026-10-31; publication expected late 2026, with no formal date confirmed in this report's verified sources | Revenue against $525M-$535M guidance, margins, receivables, inventory and cash conversion |
+| FY2027 Q2 results | Quarter ended October 31, 2026; earnings released December 1, 2026 | $540.189M revenue exceeded the $525M–$535M guide; standalone cash flow awaits the 10-Q |
 | FY2027 optical objective | Fiscal year through 2027-05-01; full-year disclosure expected around mid-2027 | Auditable more-than-$500M combined optical revenue and its profit/cash contribution |
 | ALC / SRMO | ALC shipments planned in 2027; SRMO approval targeted for 2027 | Targets become customer volume, standardization and reliability evidence |
 | Weaver / PCIe / 1.6T | Next 6-18 months | Demonstrations and samples become production; undisclosed revenue is not invented |
@@ -257,8 +259,8 @@ The following five items match structured monitoring. Thresholds are set by this
 
 | Monitoring ID / metric | Trigger | Latest reading | Next check |
 |---|---|---|---|
-| revenue-and-optics / Revenue and optical conversion | Q2FY2027 revenue below $525M is negative; FY2027 combined optical revenue above $500M is positive | 2026-09-01: Q1 revenue $479.003M, Q2 guidance $525M-$535M; April optical expectation above $500M, without a full-year actual | Q2 results, expected late 2026; FY2027 full year |
-| margin-and-owner-cash / Margin and economic cash flow | Non-GAAP gross margin below 65% for two consecutive quarters is negative; FCF-SBC positive for two consecutive quarters is one upgrade prerequisite | 2026-08-01: non-GAAP gross margin 68.0%; Q1 FCF-SBC -$5.030M, TTM +$203.436M | Quarterly, starting with Q2 |
+| revenue-and-optics / Revenue and optical conversion | Q2FY2027 revenue below $525M is negative; FY2027 combined optical revenue above $500M is positive | 2026-12-01: FY2027 Q2 revenue was $540.189M, up 12.8% QoQ and 101.5% YoY, above both the $525M threshold and the $535M guidance ceiling. FY2027 combined optical revenue awaits full-year actuals. | Q2 results, expected late 2026; FY2027 full year |
+| margin-and-owner-cash / Margin and economic cash flow | Non-GAAP gross margin below 65% for two consecutive quarters is negative; FCF-SBC positive for two consecutive quarters is one upgrade prerequisite | 2026-12-01: FY2027 Q1 and Q2 non-GAAP gross margins were 68.0% and 67.6%, both above 65%. Q1 FCF less SBC was -$5.030M, so Q1–Q2 did not meet the two-positive-quarter test. Q2 standalone operating cash flow and cash capex await the 10-Q. | Quarterly, starting with Q2 |
 | end-customer-concentration / End-customer concentration | Largest end customer above 40% is negative; top four at or below 75% is one upgrade prerequisite | 2026-08-01: largest 33%, four customers 84%; the largest billing customer's 43% is not this metric | Each 10-Q / 10-K |
 | dilution-and-capital / Shares and capital allocation | FY2027 ending ordinary shares above 200.25M, approximately +8% from FY2026, is negative | 2026-08-25: 187.951918M shares; subsequent new deposits $102.4M, acquisition-contingent shares subject to milestones | Quarterly and FY2027 year-end |
 | valuation-hurdle-price / Price and return hurdle | With scenario values unchanged, a regular close at or below $134 triggers review for an upgrade to neutral-watch | 2026-10-16: $169.70; weighted terminal value $179.50, annualized +1.89%; 10% hurdle entry $134.85 | Latest completed session; rebuild before relying on changed facts |
