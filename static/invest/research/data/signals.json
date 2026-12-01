@@ -6518,5 +6518,28 @@
     "monitoringRefs": [
       "oracle-2026:capex-financing-burden"
     ]
+  },
+  {
+    "id": "microsoft-november-senior-notes-20261104",
+    "date": "2026-11-04",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Microsoft 发行本金合计 250 亿美元的优先无担保票据",
+      "en": "Microsoft issues $25 billion principal of senior unsecured notes"
+    },
+    "detail": {
+      "zh": "Microsoft 在 11 月 4 日提交的 8-K 披露，根据 10 月 29 日承销协议发行了十档优先无担保票据：固定利率票据合计 230 亿美元，浮动利率票据合计 20 亿美元，各档本金加总为 250 亿美元。固定票息为 4.850%–6.350%，到期日介于 2028 年和 2066 年之间。 这是企业层面的债务融资。8-K 没有分配给 AI 基建的金额，也没有更新经营现金流、现金资本开支或 TTM 自由现金流。 在下一期现金流量表复核实际融资现金流、利息和经营现金流减现金资本开支的读数。 https://www.sec.gov/Archives/edgar/data/789019/000119312526447173/d178557d8k.htm",
+      "en": "Microsoft’s November 4 Form 8-K records ten tranches of senior unsecured notes under an October 29 underwriting agreement. The disclosed principal adds to $25 billion: $23 billion fixed-rate and $2 billion floating-rate. Fixed coupons range from 4.850% to 6.350%, and maturities run from 2028 to 2066. The issuance adds corporate debt financing. The Form 8-K quantifies no AI-infrastructure allocation and gives no updated operating cash flow, cash capex or trailing free cash flow. Use the next cash-flow statement to check actual financing flows, interest and the operating-cash-flow-minus-cash-capex reading. https://www.sec.gov/Archives/edgar/data/789019/000119312526447173/d178557d8k.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "MSFT"
+    ],
+    "reportIds": [
+      "microsoft-2026"
+    ],
+    "monitoringRefs": [
+      "microsoft-2026:fcf-trough"
+    ]
   }
 ]
