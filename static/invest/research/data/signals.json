@@ -5980,9 +5980,15 @@
       "en": "At US$160/lb spot, the Q3 MD&A lowers the 2029 and 2030 realization estimates from US$101 and US$106/lb in Q2 to US$98 and US$104/lb, meeting the original monitoring condition. Cameco attributes this primarily to a pricing-method correction for one contract and says it does not indicate a significant portfolio change. The derived gaps between the quarterly realized price and the quarter-end long-term indicator were US$25.29, US$27.71 and US$30.72/lb across Q1–Q3. Convergence across delivery years remains open. Sources: https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf"
     },
     "crossChecks": [],
-    "tickers": ["CCJ"],
-    "reportIds": ["cameco-2026"],
-    "monitoringRefs": ["cameco-2026:realized-vs-market-price-gap"]
+    "tickers": [
+      "CCJ"
+    ],
+    "reportIds": [
+      "cameco-2026"
+    ],
+    "monitoringRefs": [
+      "cameco-2026:realized-vs-market-price-gap"
+    ]
   },
   {
     "id": "cameco-key-lake-outage-schedule-20261030",
@@ -6135,9 +6141,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:mrr-cabinet-yield"
+    ]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6152,9 +6164,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:xscale-jv-economics"
+    ]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6169,9 +6187,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["GEV"],
-    "reportIds": ["gevernova-2026"],
-    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
+    "tickers": [
+      "GEV"
+    ],
+    "reportIds": [
+      "gevernova-2026"
+    ],
+    "monitoringRefs": [
+      "gevernova-2026:valuation-wind-drag"
+    ]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6609,6 +6633,31 @@
     "monitoringRefs": [
       "synopsys-2026:design-automation-growth",
       "synopsys-2026:design-ip-pullthrough"
+    ]
+  },
+  {
+    "id": "credo-fy27-q2-revenue-and-gross-margin",
+    "date": "2026-12-01",
+    "title": {
+      "zh": "Credo FY2027 Q2 收入高于指引，非 GAAP 毛利率 67.6%",
+      "en": "Credo FY2027 Q2 revenue exceeds guidance at 67.6% non-GAAP gross margin"
+    },
+    "detail": {
+      "zh": "2026-12-01：FY2027 Q2 实际收入 $540.189M，环比 +12.8%、同比 +101.5%，高于 $525M 门槛和 $535M 指引上限。FY2027 光学组合收入仍待全财年实际披露。 2026-12-01：FY2027 Q1／Q2 非 GAAP 毛利率为 68.0%／67.6%，两季均高于 65%。Q1 FCF-SBC 为 -$5.030M，Q1–Q2 组合未达到连续两季为正的条件。Q2 单季经营现金流及现金资本支出待 10-Q。 https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm https://www.sec.gov/Archives/edgar/data/1807794/000162828026060111/crdo-20260801.htm",
+      "en": "2026-12-01: FY2027 Q2 revenue was $540.189M, up 12.8% QoQ and 101.5% YoY, above both the $525M threshold and the $535M guidance ceiling. FY2027 combined optical revenue awaits full-year actuals. 2026-12-01: FY2027 Q1 and Q2 non-GAAP gross margins were 68.0% and 67.6%, both above 65%. Q1 FCF less SBC was -$5.030M, so Q1–Q2 did not meet the two-positive-quarter test. Q2 standalone operating cash flow and cash capex await the 10-Q. https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm https://www.sec.gov/Archives/edgar/data/1807794/000162828026060111/crdo-20260801.htm"
+    },
+    "crossChecks": [
+      "interconnect-fanout-constraint"
+    ],
+    "tickers": [
+      "CRDO"
+    ],
+    "reportIds": [
+      "crdo-2026"
+    ],
+    "monitoringRefs": [
+      "crdo-2026:revenue-and-optics",
+      "crdo-2026:margin-and-owner-cash"
     ]
   }
 ]
