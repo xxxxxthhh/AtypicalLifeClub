@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29",
+  "generatedAt": "2026-12-01",
   "dataAsOf": "2026-11-27",
   "benchmark": "SMH",
   "entries": [
@@ -2125,6 +2125,25 @@
       "bookBenchmarkChangePct": 5.4,
       "bookRelativePct": 65.5,
       "daysHeld": 18,
+      "migration": false,
+      "benchmarkSymbol": "XLU"
+    },
+    {
+      "reportId": "neov-2026",
+      "fromStance": "cautious",
+      "toStance": "bearish-avoid",
+      "toConviction": "low",
+      "startDate": "2026-08-18",
+      "startPrice": 3.64,
+      "endDate": "2026-12-01",
+      "endPrice": 2.06,
+      "changePct": -43.4,
+      "benchmarkChangePct": -1.0,
+      "relativePct": -42.4,
+      "bookBenchmarkSymbol": "SMH",
+      "bookBenchmarkChangePct": -21.2,
+      "bookRelativePct": -22.2,
+      "daysHeld": 105,
       "migration": false,
       "benchmarkSymbol": "XLU"
     },
