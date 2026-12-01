@@ -4,6 +4,58 @@
   "entries": [
     {
       "reportId": "oracle-2026",
+      "signalId": "oracle-project-jupiter-microgrid-permit-revision-20261015",
+      "type": "facts",
+      "evidenceDate": "2026-10-15",
+      "title": {
+        "en": "Oracle proposed a revised emissions plan for the Jupiter microgrid",
+        "zh": "Oracle 提交 Jupiter 微电网排放方案修订"
+      },
+      "change": {
+        "en": "On 2026-10-15 Oracle and Yucca Growth Infrastructure announced a proposed operating cap on fuel-cell output in the Project Jupiter microgrid air permit application. The proposal reduces projected annual greenhouse gas emissions from about 8.8 million to 5.7 million tons, about 35%. Oracle says planned data-center IT capacity is unchanged.",
+        "zh": "Oracle 与 Yucca Growth Infrastructure 于 2026-10-15 宣布修改 Project Jupiter 微电网的空气许可申请，拟限制燃料电池运行出力。按提案，预计温室气体排放由每年约 880 万吨降至约 570 万吨，降幅约 35%。Oracle 称数据中心规划 IT 容量维持原值。"
+      },
+      "meaning": {
+        "en": "The release confirms a change to the power permit application. Permit approval, fuel pipeline commissioning and any shift in campus or revenue timing remain unconfirmed. The delivery trigger remains unclear.",
+        "zh": "公告确认供电方案的许可申请发生变化，尚未确认许可获批、燃料管道投运或园区和收入时间表后移。原交付触发条件仍未判明。"
+      },
+      "next": {
+        "en": "Check the microgrid permit, fuel pipeline commissioning, campus delivery schedule and the capex and revenue timing in the next filing.",
+        "zh": "继续核对微电网许可、燃料管道投运、园区交付时间表，以及季报中的资本开支和收入节奏。"
+      },
+      "id": "research-c48bc10539d2c27c10e56319da220d417beeed6d13f558fdf2e26ee13eb75394",
+      "publishedDate": "2026-12-02",
+      "company": "Oracle",
+      "ticker": "ORCL"
+    },
+    {
+      "reportId": "synopsys-2026",
+      "signalId": "synopsys-tsmc-a14-eda-and-hbm4-ip-20260923",
+      "type": "facts",
+      "evidenceDate": "2026-09-23",
+      "title": {
+        "en": "Synopsys disclosed TSMC A14 EDA certification and HBM4 IP milestones",
+        "zh": "Synopsys 公布台积电 A14 EDA 认证及 HBM4 IP 里程碑"
+      },
+      "change": {
+        "en": "On 2026-09-23 Synopsys announced design collaboration milestones with TSMC, including certification of digital and analog EDA flows on A14, multi-die design workflows and multiphysics-aware signoff. The release also lists design enablement and tape-out milestones for interface IP including HBM4, and an expanded portfolio of silicon-proven foundation and memory IP. Nine-month FY2026 Design IP revenue was $1,335.0 million, down about 0.72% year over year.",
+        "zh": "Synopsys 于 2026-09-23 公布与台积电的设计合作进展，包括 A14 数字及模拟 EDA 流程认证、多芯粒设计工作流和多物理场签核。 公告还列出 HBM4 等接口 IP 的设计套件与流片里程碑，以及硅验证的基础和存储器 IP 组合扩展。FY2026 前九个月 Design IP 收入为 13.350 亿美元，同比下降约 0.72%。"
+      },
+      "meaning": {
+        "en": "The milestones provide engineering evidence for advanced-node design, verification and memory interfaces. The release does not quantify demand for verification, manufacturing software or system integration, adoption of the monitored embedded-memory, security IP and processor categories in custom silicon, or comparable revenue after the Processor IP sale.",
+        "zh": "这些进展为先进制程设计、验证和存储接口提供了工程层面的证据。公告未量化验证、制造软件或系统集成需求，也未交代触发条件所列嵌入式存储器、安全 IP 与处理器在客户定制芯片的采用程度，或出售处理器 IP 后的可比收入。"
+      },
+      "next": {
+        "en": "Check the FY2026 filing for segment demand, customer adoption by IP category and comparability after the Processor IP sale.",
+        "zh": "核对 FY2026 年报中的分部需求、按 IP 类别披露的客户采用情况及出售处理器 IP 前后的可比口径。"
+      },
+      "id": "research-055fc50a1e2c9354f8fe1f75758745b0d57d0f0ebc686f3012d45052e5430b11",
+      "publishedDate": "2026-12-02",
+      "company": "Synopsys",
+      "ticker": "SNPS"
+    },
+    {
+      "reportId": "oracle-2026",
       "signalId": "oracle-openai-funding-statement-20261120",
       "type": "facts",
       "evidenceDate": "2026-11-20",
