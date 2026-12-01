@@ -1,13 +1,15 @@
 # Oracle (ORCL) Deep Research Report
 
 Coverage date: 2026-07-04
-Last updated: 2026-12-01
+Last updated: 2026-12-02
 Ticker: NYSE: ORCL
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive Summary
+
+> **November 20 financing statement.** Oracle said it had secured all the funding needed to fulfill its OpenAI contract and that the financing outlined at Investor Day, including vendor financing, was in place. The statement supplied no vendor financing amounts, costs or dilution terms and gave no updated FY2027 capex guidance. The capex and financing burden test remains unresolved. Check the next filing for capex guidance and financing terms. The September 23, 2026 valuation remains a historical snapshot. The published stance and conviction are unchanged. [Oracle statement](https://www.oracle.com/news/announcement/oracle-statement-2026-11-20/)
 
 > **2026-11-04 financing update** · On November 4 Oracle closed an offering of 86,206,897 common shares (a $10 billion offering per the Form 8-K) and issued five note tranches with $10 billion in total principal and coupons of 7.000%–8.650%. The October 28 Investor Day disclosed a $20 billion incremental capital plan for FY2027–FY2030, split evenly between equity and gross debt, excluding refinancing of existing debt and the $20 billion ATM completed in FY2027 Q1. The filing establishes actual equity issuance and executed debt terms. The principal-weighted coupon is about 7.77% before fees or issuance discounts or premiums. The stated use of net proceeds is general corporate purposes, with no data-center allocation quantified. Check the next filing for shares outstanding, net proceeds, actual interest expense and capex guidance before grading the existing financing trigger. The report retains its historical September 23, 2026 valuation basis. The published stance and conviction are unchanged. [SEC filing 1](https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538dex991.htm) [SEC filing 2](https://www.sec.gov/Archives/edgar/data/1341439/000119312526447507/d131790d8k.htm)
 
