@@ -5980,9 +5980,15 @@
       "en": "At US$160/lb spot, the Q3 MD&A lowers the 2029 and 2030 realization estimates from US$101 and US$106/lb in Q2 to US$98 and US$104/lb, meeting the original monitoring condition. Cameco attributes this primarily to a pricing-method correction for one contract and says it does not indicate a significant portfolio change. The derived gaps between the quarterly realized price and the quarter-end long-term indicator were US$25.29, US$27.71 and US$30.72/lb across Q1–Q3. Convergence across delivery years remains open. Sources: https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf"
     },
     "crossChecks": [],
-    "tickers": ["CCJ"],
-    "reportIds": ["cameco-2026"],
-    "monitoringRefs": ["cameco-2026:realized-vs-market-price-gap"]
+    "tickers": [
+      "CCJ"
+    ],
+    "reportIds": [
+      "cameco-2026"
+    ],
+    "monitoringRefs": [
+      "cameco-2026:realized-vs-market-price-gap"
+    ]
   },
   {
     "id": "cameco-key-lake-outage-schedule-20261030",
@@ -6135,9 +6141,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:mrr-cabinet-yield"
+    ]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6152,9 +6164,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:xscale-jv-economics"
+    ]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6169,9 +6187,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["GEV"],
-    "reportIds": ["gevernova-2026"],
-    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
+    "tickers": [
+      "GEV"
+    ],
+    "reportIds": [
+      "gevernova-2026"
+    ],
+    "monitoringRefs": [
+      "gevernova-2026:valuation-wind-drag"
+    ]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6539,6 +6563,29 @@
     ],
     "monitoringRefs": [
       "microsoft-2026:fcf-trough"
+    ]
+  },
+  {
+    "id": "oracle-openai-funding-statement-20261120",
+    "date": "2026-11-20",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Oracle 称已落实履行 OpenAI 合同所需资金",
+      "en": "Oracle says funding is in place for its OpenAI contract"
+    },
+    "detail": {
+      "zh": "Oracle 在 11 月 20 日声明中称，已落实履行 OpenAI 合同所需的全部资金，投资者日所述融资包括供应商融资均已到位。声明未披露供应商融资的金额、成本或稀释条款，也未更新 FY2027 资本开支指引。现有资本开支与融资负担触发条件仍待核实。来源：https://www.oracle.com/news/announcement/oracle-statement-2026-11-20/",
+      "en": "In its November 20 statement, Oracle said it had secured all funding needed to fulfill its OpenAI contract and that the financing outlined at Investor Day, including vendor financing, was in place. The statement supplied no vendor financing amounts, costs or dilution terms and gave no updated FY2027 capex guidance. The existing capex and financing burden trigger remains unresolved. Source: https://www.oracle.com/news/announcement/oracle-statement-2026-11-20/"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "ORCL"
+    ],
+    "reportIds": [
+      "oracle-2026"
+    ],
+    "monitoringRefs": [
+      "oracle-2026:capex-financing-burden"
     ]
   }
 ]
