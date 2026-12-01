@@ -1,13 +1,15 @@
 # Microsoft (MSFT) Deep Research Report
 
 Coverage date: 2026-07-31
-Last updated: 2026-10-29
+Last updated: 2026-12-01
 Ticker: NASDAQ: MSFT
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive Summary
+
+> **2026-11-04 financing update** · Microsoft’s November 4 Form 8-K records ten tranches of senior unsecured notes under an October 29 underwriting agreement. The disclosed principal adds to $25 billion: $23 billion fixed-rate and $2 billion floating-rate. Fixed coupons range from 4.850% to 6.350%, and maturities run from 2028 to 2066. The issuance adds corporate debt financing. The Form 8-K quantifies no AI-infrastructure allocation and gives no updated operating cash flow, cash capex or trailing free cash flow. Use the next cash-flow statement to check actual financing flows, interest and the operating-cash-flow-minus-cash-capex reading. The report retains its historical July 30, 2026 valuation basis. The published stance and conviction are unchanged. [SEC filing 1](https://www.sec.gov/Archives/edgar/data/789019/000119312526447173/d178557d8k.htm)
 
 > **Framework note:** This report is a demand anchor in the AI-infrastructure book's demand-risk layer. Microsoft is the single largest AI-capex buyer in the world, yet until now this book scored GPU, HBM, power, and optical scarcity without covering the balance sheet most of that spending lands on. The core read-through is **Azure AI revenue versus capex absorption**: if Azure keeps converting a $100B+ run-rate at 40%+ growth while free cash flow stays intact, the demand narratives behind NVIDIA, AMD, Broadcom, SK hynix, Micron, Vertiv, GE Vernova, CoreWeave, and Nebius get their strongest single confirmation. If Azure decelerates while capex keeps climbing, or the OpenAI-heavy order book impairs, the entire chain's scarcity assumptions must be retested from the top down.
 
@@ -50,7 +52,7 @@ Microsoft reports in three segments, and in FY2026 all three exist to feed or mo
 | Azure (fiscal-year) | FY2026 above $100B revenue, +41% | First disclosure of Azure crossing $100B in a fiscal year | The largest single AI-revenue base in the world; the book's core absorption denominator |
 | GitHub / developer AI | GitHub Copilot 50M+ users | Developer lock-in for the AI toolchain | Leading indicator for inference demand beyond chat |
 
-Two structural points distinguish Microsoft from the other demand-layer names. First, the funding stack: FY2026 operating cash flow of $182.935B covered $115.9B of cash capex with roughly $67B left over, so the AI build is financed from operations, not from debt or equity like Oracle (~$40B planned external financing) or the neoclouds. Second, the order book: commercial remaining performance obligation reached $678B (+84%), roughly twice annual revenue — contracted, not hoped-for, demand. The asterisk is concentration: in January 2026 Microsoft indicated about 45% of the then-$625B RPO was tied to OpenAI, making one AI lab the largest single line of credit-sensitive backlog in the industry; management noted this quarter that sequential RPO growth was driven mainly by customers outside the large AI-model developers.
+Two structural points distinguish Microsoft from the other demand-layer names. First, the funding stack: FY2026 operating cash flow of $182.935B covered $115.9B of cash capex with roughly $67B left over, which documents FY2026 operating cash coverage of capital spending. The November financing disclosure above supplies the subsequent corporate funding context. Second, the order book: commercial remaining performance obligation reached $678B (+84%), roughly twice annual revenue — contracted, not hoped-for, demand. The asterisk is concentration: in January 2026 Microsoft indicated about 45% of the then-$625B RPO was tied to OpenAI, making one AI lab the largest single line of credit-sensitive backlog in the industry; management noted this quarter that sequential RPO growth was driven mainly by customers outside the large AI-model developers.
 
 ## 2. Industry & Competitive Position
 
