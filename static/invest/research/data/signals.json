@@ -5957,9 +5957,15 @@
       "en": "At US$160/lb spot, the Q3 MD&A lowers the 2029 and 2030 realization estimates from US$101 and US$106/lb in Q2 to US$98 and US$104/lb, meeting the original monitoring condition. Cameco attributes this primarily to a pricing-method correction for one contract and says it does not indicate a significant portfolio change. The derived gaps between the quarterly realized price and the quarter-end long-term indicator were US$25.29, US$27.71 and US$30.72/lb across Q1–Q3. Convergence across delivery years remains open. Sources: https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf"
     },
     "crossChecks": [],
-    "tickers": ["CCJ"],
-    "reportIds": ["cameco-2026"],
-    "monitoringRefs": ["cameco-2026:realized-vs-market-price-gap"]
+    "tickers": [
+      "CCJ"
+    ],
+    "reportIds": [
+      "cameco-2026"
+    ],
+    "monitoringRefs": [
+      "cameco-2026:realized-vs-market-price-gap"
+    ]
   },
   {
     "id": "cameco-key-lake-outage-schedule-20261030",
@@ -6112,9 +6118,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:mrr-cabinet-yield"
+    ]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6129,9 +6141,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:xscale-jv-economics"
+    ]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6146,9 +6164,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["GEV"],
-    "reportIds": ["gevernova-2026"],
-    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
+    "tickers": [
+      "GEV"
+    ],
+    "reportIds": [
+      "gevernova-2026"
+    ],
+    "monitoringRefs": [
+      "gevernova-2026:valuation-wind-drag"
+    ]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6470,6 +6494,29 @@
     ],
     "monitoringRefs": [
       "seagate-2026:allocation-visibility"
+    ]
+  },
+  {
+    "id": "oracle-november-financing-close-20261104",
+    "date": "2026-11-04",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Oracle 完成普通股发行及 100 亿美元票据发行",
+      "en": "Oracle closes common stock and $10 billion note offerings"
+    },
+    "detail": {
+      "zh": "Oracle 于 11 月 4 日完成 86,206,897 股普通股发行（8-K 列示发行规模 100 亿美元），并发行本金共 100 亿美元的五档票据，票面利率为 7.000%–8.650%。10 月 28 日投资者日披露，FY2027–FY2030 增量融资计划为 200 亿美元，其中股权和总债务各 100 亿美元，不含现有债务再融资，也不含 FY2027 Q1 已完成的 200 亿美元 ATM。 股债融资均有已完成的发行记录。依据各档本金加权计算的名义票息约 7.77%，不含费用和发行折溢价。8-K 列示净募集资金可用于一般公司用途，未给出数据中心项目的分配金额。 核对下一期财报中的股本、净募集金额、实际利息支出和资本开支指引，再与原有融资触发条件比较。 https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538dex991.htm https://www.sec.gov/Archives/edgar/data/1341439/000119312526447507/d131790d8k.htm",
+      "en": "On November 4 Oracle closed an offering of 86,206,897 common shares (a $10 billion offering per the Form 8-K) and issued five note tranches with $10 billion in total principal and coupons of 7.000%–8.650%. The October 28 Investor Day disclosed a $20 billion incremental capital plan for FY2027–FY2030, split evenly between equity and gross debt, excluding refinancing of existing debt and the $20 billion ATM completed in FY2027 Q1. The filing establishes actual equity issuance and executed debt terms. The principal-weighted coupon is about 7.77% before fees or issuance discounts or premiums. The stated use of net proceeds is general corporate purposes, with no data-center allocation quantified. Check the next filing for shares outstanding, net proceeds, actual interest expense and capex guidance before grading the existing financing trigger. https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538dex991.htm https://www.sec.gov/Archives/edgar/data/1341439/000119312526447507/d131790d8k.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "ORCL"
+    ],
+    "reportIds": [
+      "oracle-2026"
+    ],
+    "monitoringRefs": [
+      "oracle-2026:capex-financing-burden"
     ]
   }
 ]
