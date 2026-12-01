@@ -1,13 +1,15 @@
 # Marvell Technology（MRVL）深度研究报告
 
 标的收录日期：2026-07-04
-最近更新日期：2026-11-29
+最近更新日期：2026-12-01
 代码：NASDAQ: MRVL
 免责声明：本报告仅用于信息与研究交流，不构成任何投资建议，请自行完成尽职调查。
 
 ---
 
 ## 执行摘要
+
+> **FY2027 Q3 · 2026-12-01** 截至 2026-10-31 的 FY2027 Q3，数据中心收入 $2,650.4M，同比 +75%、环比 +22%，占总收入 84%。FY2027 Q1–Q3 数据中心同比增速依次为 27%、46%、75%。本季业绩稿只按终端市场列示收入，AWS、Microsoft 及其他云厂商的定制项目放量仍待独立证据。 估值沿用 2026-07-30 的历史基准。 [Q3 业绩附件](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm) · [Q2 业绩稿](https://investor.marvell.com/news-events/press-releases/detail/1031/marvell-technology-inc-reports-second-quarter-of-fiscal-year-2027-financial-results) · [Q1 业绩附件](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000014/q127_8kx522026ex-991.htm)
 
 > **Celestial AI 监测（2026-11-29）。** Marvell 在 2 月 2 日交割公告中预计，Celestial AI 自 FY2028 下半年开始贡献收入，FY2028 第四季的年化收入运行率达到 5 亿美元，FY2029 第四季达到 10 亿美元。上述数字为管理层预期。8 月 28 日提交的 FY2027 第二季 Form 10-Q 附注 4 披露，从交割至 8 月 1 日季末，Celestial AI 的收入和盈利均未达到重大水平。该申报未证实收入里程碑或具名大客户设计导入提前或延后。[交割公告](https://investor.marvell.com/news-events/press-releases/detail/1005/marvell-completes-acquisition-of-celestial-ai) · [Form 10-Q](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000025/0001835632-26-000025.pdf)
 >

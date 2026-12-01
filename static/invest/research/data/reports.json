@@ -9664,8 +9664,8 @@
     "priceSymbol": "MRVL",
     "title": "Marvell Technology 深度研究报告 - Broadcom 之外的 custom ASIC 与光互连架构校验",
     "titleEn": "Marvell Technology Deep Research Report - Custom ASIC and Optical Interconnect Check Beyond Broadcom",
-    "summary": "2026-11-29 监测更新：Marvell 2026-02-02 交割公告预计 Celestial AI 自 FY2028 下半年开始贡献收入，FY2028 第四季年化运行率达 5 亿美元、FY2029 第四季达 10 亿美元（管理层预期）；2026-08-28 提交的 FY2027 第二季 10-Q 附注 4 披露，交割至 2026-08-01 季末的收入和盈利均未达到重大水平，未证实收入里程碑或具名大客户设计导入提前或延后。 2026-11-03 — 并购（8-K Item 1.01，2026-11-02；协议日 2026-11-01）：Marvell 与 Lumentum 签署最终协议，以全股票方式收购 Lumentum，固定换股比例为每股 Lumentum 换 4.500 股 Marvell，Matt Murphy 续任董事长兼 CEO，含 Lumentum CEO Michael Hurlston 在内的三名 Lumentum 董事将进入 Marvell 董事会。公司预计 2028 年上半年交割，尚需双方股东批准（含增加授权股本的章程修订）、HSR 及其他监管批准、S-4 生效等条件；协议外部日为 2027-11-01，在监管批准未取得等情形下可延至 2028-08-01。交易尚未完成。 同一联合新闻稿（8-K Ex 99.1，0001193125-26-442714）称 FY2027 Q3 初步收入与此前指引一致，维持中值（2026-08-27 指引 $3.150B），区间由 ±5% 收窄至 ±2%；未给分部或客户拆分。 估值、网格与立场仍按 2026-07-30 历史基础，均以独立公司为前提；并购条款待 Mode B 重算，价格、估值数字、立场和确信度本包未更新。",
-    "summaryEn": "2026-11-29 monitoring update: Marvell's 2026-02-02 closing release expects initial Celestial AI revenue in the second half of FY2028, with a $500M annualized run rate in Q4 FY2028 and $1B in Q4 FY2029 (management expectations); Note 4 of the FY2027 Q2 Form 10-Q filed 2026-08-28 says Celestial AI revenue and earnings from closing through the 2026-08-01 quarter-end were immaterial, and does not establish earlier or later milestones or a named large-customer design-in. 2026-11-03 — Merger (8-K Item 1.01, 2026-11-02; agreement dated 2026-11-01): Marvell and Lumentum signed a definitive agreement for Marvell to acquire Lumentum in an all-stock transaction at a fixed 4.500 Marvell shares per Lumentum share; Matt Murphy remains Chairman and CEO, and three Lumentum directors including CEO Michael Hurlston will join the Marvell board. The companies expect closing in the first half of calendar 2028, subject to both stockholder votes (including a charter amendment increasing authorized shares), HSR and other regulatory approvals, S-4 effectiveness and other conditions; the outside date is 2027-11-01, extendable to 2028-08-01 in certain circumstances where required regulatory approvals are outstanding. The transaction has not closed. The same joint release (8-K Ex 99.1, 0001193125-26-442714) reports FY2027 Q3 preliminary revenue consistent with prior guidance, keeping the midpoint (the $3.150B guide of 2026-08-27) and narrowing the range from +/-5% to +/-2%; it gives no segment or customer split. Valuation, the grid and the stance remain on the 2026-07-30 historical basis , all on a standalone premise; the merger terms await Mode B recomputation, and price, valuation figures, stance and conviction are not updated in this package.",
+    "summary": "2026-12-01 FY2027 Q3：数据中心收入 $2,650.4M，同比 +75%、环比 +22%，占总收入 84%。业绩稿未拆分具体云厂商的定制芯片项目收入。 2026-11-29 监测更新：Marvell 2026-02-02 交割公告预计 Celestial AI 自 FY2028 下半年开始贡献收入，FY2028 第四季年化运行率达 5 亿美元、FY2029 第四季达 10 亿美元（管理层预期）；2026-08-28 提交的 FY2027 第二季 10-Q 附注 4 披露，交割至 2026-08-01 季末的收入和盈利均未达到重大水平，未证实收入里程碑或具名大客户设计导入提前或延后。 2026-11-03 — 并购（8-K Item 1.01，2026-11-02；协议日 2026-11-01）：Marvell 与 Lumentum 签署最终协议，以全股票方式收购 Lumentum，固定换股比例为每股 Lumentum 换 4.500 股 Marvell，Matt Murphy 续任董事长兼 CEO，含 Lumentum CEO Michael Hurlston 在内的三名 Lumentum 董事将进入 Marvell 董事会。公司预计 2028 年上半年交割，尚需双方股东批准（含增加授权股本的章程修订）、HSR 及其他监管批准、S-4 生效等条件；协议外部日为 2027-11-01，在监管批准未取得等情形下可延至 2028-08-01。交易尚未完成。 同一联合新闻稿（8-K Ex 99.1，0001193125-26-442714）称 FY2027 Q3 初步收入与此前指引一致，维持中值（2026-08-27 指引 $3.150B），区间由 ±5% 收窄至 ±2%；未给分部或客户拆分。 估值、网格与立场仍按 2026-07-30 历史基础，均以独立公司为前提；并购条款待 Mode B 重算，价格、估值数字、立场和确信度本包未更新。",
+    "summaryEn": "December 1 FY2027 Q3 results: data-center revenue reached $2,650.4M, up 75% YoY and 22% QoQ, at 84% of total revenue. The release does not break out custom-chip revenue by hyperscaler program. 2026-11-29 monitoring update: Marvell's 2026-02-02 closing release expects initial Celestial AI revenue in the second half of FY2028, with a $500M annualized run rate in Q4 FY2028 and $1B in Q4 FY2029 (management expectations); Note 4 of the FY2027 Q2 Form 10-Q filed 2026-08-28 says Celestial AI revenue and earnings from closing through the 2026-08-01 quarter-end were immaterial, and does not establish earlier or later milestones or a named large-customer design-in. 2026-11-03 — Merger (8-K Item 1.01, 2026-11-02; agreement dated 2026-11-01): Marvell and Lumentum signed a definitive agreement for Marvell to acquire Lumentum in an all-stock transaction at a fixed 4.500 Marvell shares per Lumentum share; Matt Murphy remains Chairman and CEO, and three Lumentum directors including CEO Michael Hurlston will join the Marvell board. The companies expect closing in the first half of calendar 2028, subject to both stockholder votes (including a charter amendment increasing authorized shares), HSR and other regulatory approvals, S-4 effectiveness and other conditions; the outside date is 2027-11-01, extendable to 2028-08-01 in certain circumstances where required regulatory approvals are outstanding. The transaction has not closed. The same joint release (8-K Ex 99.1, 0001193125-26-442714) reports FY2027 Q3 preliminary revenue consistent with prior guidance, keeping the midpoint (the $3.150B guide of 2026-08-27) and narrowing the range from +/-5% to +/-2%; it gives no segment or customer split. Valuation, the grid and the stance remain on the 2026-07-30 historical basis , all on a standalone premise; the merger terms await Mode B recomputation, and price, valuation figures, stance and conviction are not updated in this package.",
     "tags": [
       "AI计算",
       "自定义ASIC",
@@ -9674,7 +9674,7 @@
     ],
     "category": "tech",
     "date": "2026-07-04",
-    "lastUpdate": "2026-11-29",
+    "lastUpdate": "2026-12-01",
     "file": "/invest/research/reports/view.html?id=marvell-2026",
     "markdownFiles": {
       "zh": "/invest/research/Marvell_深度研究报告_2026-07.md",
@@ -9685,7 +9685,7 @@
     "versionLabel": "2026H1 Initial Coverage",
     "highlights": [
       "2026-11-01 签署最终协议：全股票收购 Lumentum，固定比例 4.500 股 Marvell／股 Lumentum，公司预计 2028 年上半年交割，尚需双方股东与监管批准；交易未完成",
-      "FY2027 Q3 初步收入与指引一致：维持 $3.150B 中值，区间由 ±5% 收窄至 ±2%；分部与客户拆分未披露",
+      "FY2027 Q3 实际净收入 $3,155.2M；数据中心收入 $2,650.4M，同比 +75%，云厂商定制项目的放量进度待证实。",
       "FY2027 Q2（2026-08-27 公布）：净收入 $2,739.3M、Data center $2,171.5M（同比 +46%，前一季 +27%）；公司把 Custom 业务的显著加速定在 FY2027 下半年，Q2 强度归因于 Connectivity",
       "估值仍按 2026-07-30 历史基础；并购条款待 Mode B，价格、估值数字、立场和确信度未更新。"
     ],
@@ -9694,7 +9694,7 @@
     "chainRole": "architecture-check",
     "stance": "cautious",
     "priceAsOf": "2026-07-30",
-    "reportedPeriod": "FY2027 Q2 monitoring / 2026-07-30 valuation frame",
+    "reportedPeriod": "FY2027 Q3 monitoring / 2026-07-30 valuation frame",
     "related": [
       "broadcom-2026",
       "nvidia-2026",
@@ -9716,13 +9716,13 @@
           "en": "FY2027 data-center revenue accelerates each quarter and AWS / Microsoft / additional hyperscaler programs ramp"
         },
         "latest": {
-          "zh": "2026-08-27 提交的 Form 8-K（事项 2.02／9.01，accession 0001835632-26-000022）附件 99.1：FY2027 Q2（截至 2026-08-01）净收入 $2,739.3M（同比 +37%、环比 +13%），Data center 收入 $2,171.5M（同比 +46%、环比 +18%、占比 79%）；对照上一季同表，FY2027 Q1 Data center $1,832.7M 同比 +27%，故数据中心同比增速在 FY2027 前两季由 27% 升至 46%。FY2027 Q3 指引净收入 $3.150B ±5%。评级：unclear。本项触发是一个合取——「FY2027 数据中心收入逐季加速」**且**「AWS / Microsoft / 其他 hyperscaler 项目放量」。第一个合取项已由发行人自己的 end-market 表坐实；**第二个合取项被同一份新闻稿反向指向**：董事长兼 CEO 把本季 Data Center 强度归因于 **Connectivity**，并把 Custom 业务的「显著加速」明确定在 **FY2027 下半年**，新闻稿也未按客户或按 Custom／Connectivity 拆分收入。2026-08-18 披露的 Google 采购挂钩权证其档位自 FY2027 Q3 起才按采购解锁，本新闻稿全文未提及该权证，故本季结构上不可能提供采购挂钩的放量证据。一腿坐实、另一腿被发行人自陈尚未发生，整体维持 unclear。",
-          "en": "Exhibit 99.1 to the Form 8-K filed 2026-08-27 (Items 2.02 and 9.01, accession 0001835632-26-000022): FY2027 Q2 (quarter ended 2026-08-01) net revenue was $2,739.3M (+37% year over year, +13% sequentially) and Data center revenue $2,171.5M (+46% year over year, +18% sequentially, 79% of total). Against the same table in the prior quarter, FY2027 Q1 Data center revenue was $1,832.7M at +27% year over year, so the data-center year-over-year growth rate rose from 27% to 46% across the first two quarters of fiscal 2027. FY2027 Q3 guidance is net revenue of $3.150B +/- 5%. Reading: unclear. This item's trigger is a conjunction - FY2027 data-center revenue accelerating each quarter **and** AWS / Microsoft / additional hyperscaler programs ramping. The first conjunct is established by the issuer's own end-market table; **the second is pointed the other way by the same release**: the Chairman and CEO attributes this quarter's Data Center strength to **Connectivity** and dates the 'significant acceleration' in the Custom business to the **second half of fiscal 2027**, and the release splits revenue neither by customer nor between Custom and Connectivity. The purchase-linked Google warrant disclosed 2026-08-18 has tranches that only begin vesting on purchases from FY2027 Q3, and the release does not mention the warrant at all, so this quarter structurally cannot supply purchase-linked ramp evidence. With one conjunct established and the other stated by the issuer as not yet occurring, the aggregate stays unclear."
+          "zh": "2026-12-01：截至 2026-10-31 的 FY2027 Q3，数据中心收入 $2,650.4M，同比 +75%、环比 +22%，占总收入 84%。FY2027 Q1–Q3 数据中心同比增速依次为 27%、46%、75%。本季业绩稿只按终端市场列示收入，AWS、Microsoft 及其他云厂商的定制项目放量仍待独立证据。",
+          "en": "2026-12-01: FY2027 Q3 data-center revenue was $2,650.4M for the quarter ended October 31, up 75% YoY and 22% QoQ, at 84% of total revenue. Data-center YoY growth was 27%, 46%, and 75% across FY2027 Q1–Q3. The Q3 release reports revenue by end market. Evidence of AWS, Microsoft, and other hyperscaler custom-program ramps remains outstanding."
         },
         "nextCheck": "FY2027 Q3 财报与 Custom 拆分披露 / FY2027 Q3 results and any Custom split disclosure",
         "nextCheckDate": "2026-12",
         "reading": "unclear",
-        "readingAsOf": "2026-08-27"
+        "readingAsOf": "2026-12-01"
       },
       {
         "id": "aws-microsoft-concentration",
