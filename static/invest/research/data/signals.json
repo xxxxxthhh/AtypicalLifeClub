@@ -5957,9 +5957,15 @@
       "en": "At US$160/lb spot, the Q3 MD&A lowers the 2029 and 2030 realization estimates from US$101 and US$106/lb in Q2 to US$98 and US$104/lb, meeting the original monitoring condition. Cameco attributes this primarily to a pricing-method correction for one contract and says it does not indicate a significant portfolio change. The derived gaps between the quarterly realized price and the quarter-end long-term indicator were US$25.29, US$27.71 and US$30.72/lb across Q1–Q3. Convergence across delivery years remains open. Sources: https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf"
     },
     "crossChecks": [],
-    "tickers": ["CCJ"],
-    "reportIds": ["cameco-2026"],
-    "monitoringRefs": ["cameco-2026:realized-vs-market-price-gap"]
+    "tickers": [
+      "CCJ"
+    ],
+    "reportIds": [
+      "cameco-2026"
+    ],
+    "monitoringRefs": [
+      "cameco-2026:realized-vs-market-price-gap"
+    ]
   },
   {
     "id": "cameco-key-lake-outage-schedule-20261030",
@@ -6112,9 +6118,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:mrr-cabinet-yield"
+    ]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6129,9 +6141,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:xscale-jv-economics"
+    ]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6146,9 +6164,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["GEV"],
-    "reportIds": ["gevernova-2026"],
-    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
+    "tickers": [
+      "GEV"
+    ],
+    "reportIds": [
+      "gevernova-2026"
+    ],
+    "monitoringRefs": [
+      "gevernova-2026:valuation-wind-drag"
+    ]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6516,6 +6540,31 @@
     ],
     "monitoringRefs": [
       "microsoft-2026:fcf-trough"
+    ]
+  },
+  {
+    "id": "cameco-mode-b-valuation-review-20261201",
+    "date": "2026-12-01",
+    "scope": "report-monitoring",
+    "title": {
+      "en": "Cameco reassesses valuation after the uranium-price sensitivity trigger",
+      "zh": "Cameco 铀价敏感性触发后的估值与立场复核"
+    },
+    "detail": {
+      "en": "2026-12-01 valuation and stance review. At the 2026-11-30 NYSE close of US$65.64, equity value was US$28.59B and enterprise value was C$40.95B, or 23.3× September trailing adjusted EBITDA. The Q3 table lowers 2029/2030 high-spot realizations by US$3/2 per lb and meets the original monitoring condition. The 20/50/30 scenario grid implies US$73.62 and +5.7% annualized toward 2028 year-end. Maintain neutral-watch, medium conviction. Contract terms, outage causation and Westinghouse agreements remain open. Sources: https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf https://api.nasdaq.com/api/quote/CCJ/historical?assetclass=stocks&fromdate=2026-10-01&todate=2026-11-30&limit=50 https://www.cameco.com/invest/stock-information https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2026-11-27&end_date=2026-11-30 https://www.sec.gov/Archives/edgar/data/1009001/000119312526450176/d817484dsuppl.htm https://www.sec.gov/Archives/edgar/data/1009001/000119312526447681/d183354dex991.htm",
+      "zh": "2026-12-01 估值与立场复核。按 2026-11-30 美股收盘 65.64 美元，市值 285.9 亿美元、企业价值 409.5 亿加元，为截至 9 月追溯调整后 EBITDA 的 23.3 倍。Q3 敏感性表下调 2029／2030 年高现货实现价 3／2 美元/磅，满足原监测条件。20/50/30 情景加权至 2028 年末为每股 73.62 美元，年化 +5.7%。维持中性观察、中确信。新签约条款、停修归因及 Westinghouse 最终协议待核。 来源：https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf https://api.nasdaq.com/api/quote/CCJ/historical?assetclass=stocks&fromdate=2026-10-01&todate=2026-11-30&limit=50 https://www.cameco.com/invest/stock-information https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2026-11-27&end_date=2026-11-30 https://www.sec.gov/Archives/edgar/data/1009001/000119312526450176/d817484dsuppl.htm https://www.sec.gov/Archives/edgar/data/1009001/000119312526447681/d183354dex991.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "CCJ"
+    ],
+    "reportIds": [
+      "cameco-2026"
+    ],
+    "monitoringRefs": [
+      "cameco-2026:realized-vs-market-price-gap",
+      "cameco-2026:q2-2026-print",
+      "cameco-2026:mine-supply-reliability"
     ]
   }
 ]
