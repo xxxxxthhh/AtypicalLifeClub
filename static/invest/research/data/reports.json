@@ -10492,8 +10492,8 @@
     },
     "title": "Cameco 深度研究报告 - 核燃料循环对核电基荷叙事的上游约束检验",
     "titleEn": "Cameco Deep Research Report - Upstream Constraint Check on the Nuclear Baseload Story",
-    "summary": "2026-10-31 — 2026 Q3（季度截至 2026-09-30，2026-10-30 以 Form 6-K 发布）收入 6.19 亿加元、净利润 0.43 亿加元、调整后净亏损 0.02 亿加元、调整后 EBITDA 2.67 亿加元；铀分部权益产量 350 万磅、交付 560 万磅、平均实现价格 65.78 美元/磅（91.76 加元/磅）、调整后 EBITDA 1.79 亿加元。Westinghouse 权益份额净亏损 0.24 亿加元、调整后 EBITDA 1.43 亿加元，前九个月 4.27 亿加元，2026 年 3.70-4.30 亿美元权益份额指引维持。2026 年权益产量指引由 1,950-2,150 万磅收窄至 1,950-2,050 万磅（McArthur River/Key Lake 1,000-1,150 → 1,000-1,050 万磅权益），交付由 2,900-3,200 万磅收窄至 2,950-3,050 万磅，单位销售成本指引上调至 67.00-70.00 加元/磅；Key Lake 选厂检修停产延续至 Q4、新设施调试中。2026-09-30 交付承诺仍为 2026-2030 年年均约 2,800 万磅（2029-2030 低于均值）；Cameco 转载的 2026-09-30 长期价 96.50 美元/磅、现货 89.63 美元/磅。估值、价格锚、情景网格、立场与确信度仍按 2026-07-30 历史基础，Q3 实绩待 Mode B。",
-    "summaryEn": "2026-10-31 — Q3 2026 (quarter ended 2026-09-30, furnished on Form 6-K 2026-10-30): revenue C$619M, net earnings C$43M, an adjusted net loss of C$2M and adjusted EBITDA of C$267M; the uranium segment produced 3.5M lb (our share), delivered 5.6M lb at an average realized price of US$65.78/lb (C$91.76/lb) and earned C$179M of adjusted EBITDA. Westinghouse contributed an our-share net loss of C$24M and adjusted EBITDA of C$143M (C$427M for nine months), with the US$370-430M our-share 2026 guide maintained. The 2026 production outlook was narrowed from 19.5-21.5M lb to 19.5-20.5M lb our share (McArthur River/Key Lake 10.0-11.5M to 10.0-10.5M lb our share), deliveries from 29-32M lb to 29.5-30.5M lb, and unit cost of sales guidance raised to C$67.00-70.00/lb; the Key Lake mill outage carried into Q4 with commissioning underway. Commitments at 2026-09-30 still average about 28M lb/year for 2026-2030 (2029-2030 below average); Cameco-reported prices at 2026-09-30 were US$96.50/lb long-term and US$89.63/lb spot. Valuation, the price anchor, the scenario grid, stance and conviction remain on the 2026-07-30 historical basis; Q3 actuals await Mode B.",
+    "summary": "2026-12-01 估值与立场复核。按 2026-11-30 美股收盘 65.64 美元，市值 285.9 亿美元、企业价值 409.5 亿加元，为截至 9 月追溯调整后 EBITDA 的 23.3 倍。Q3 敏感性表下调 2029／2030 年高现货实现价 3／2 美元/磅，满足原监测条件。20/50/30 情景加权至 2028 年末为每股 73.62 美元，年化 +5.7%。维持中性观察、中确信。新签约条款、停修归因及 Westinghouse 最终协议待核。",
+    "summaryEn": "2026-12-01 valuation and stance review. At the 2026-11-30 NYSE close of US$65.64, equity value was US$28.59B and enterprise value was C$40.95B, or 23.3× September trailing adjusted EBITDA. The Q3 table lowers 2029/2030 high-spot realizations by US$3/2 per lb and meets the original monitoring condition. The 20/50/30 scenario grid implies US$73.62 and +5.7% annualized toward 2028 year-end. Maintain neutral-watch, medium conviction. Contract terms, outage causation and Westinghouse agreements remain open.",
     "tags": [
       "核能",
       "铀",
@@ -10502,7 +10502,7 @@
     ],
     "category": "nuclear",
     "date": "2026-07-31",
-    "lastUpdate": "2026-11-28",
+    "lastUpdate": "2026-12-01",
     "file": "/invest/research/reports/view.html?id=cameco-2026",
     "markdownFiles": {
       "zh": "/invest/research/Cameco_深度研究报告_2026-07.md",
@@ -10512,15 +10512,15 @@
     "versionType": "initial",
     "versionLabel": "2026H1 Initial Coverage",
     "highlights": [
-      "2026 Q3（2026-10-30 发布）：收入 6.19 亿加元、调整后 EBITDA 2.67 亿加元；铀实现价格 65.78 美元/磅；权益产量指引收窄至 1,950-2,050 万磅、交付 2,950-3,050 万磅，Key Lake 停修延续至 Q4；Westinghouse 3.70-4.30 亿美元权益份额指引维持；2026-09-30 长期价 96.50、现货 89.63 美元/磅",
-      "估值仍按 2026-07-30 历史基础；新实绩待 Mode B，价格、估值数字、立场和确信度未更新。"
+      "2026-11-30 股价 65.64 美元，企业价值 409.5 亿加元，追溯调整后 EBITDA 倍数 23.3 倍。",
+      "Q3 高现货情景下调触发原监测条件。20/50/30 加权期末 73.62 美元，年化 +5.7%，维持中性观察、中确信。"
     ],
     "chainLayer": "resources",
     "coverageTier": "full",
     "chainRole": "common-constraint",
     "stance": "neutral-watch",
     "conviction": "medium",
-    "priceAsOf": "2026-07-30",
+    "priceAsOf": "2026-11-30",
     "reportedPeriod": "Q3 2026",
     "related": [
       "oklo-2026",
@@ -10548,7 +10548,8 @@
         "nextCheck": "2026 Q3 业绩与 MD&A（约 2026 年 11 月）/ Q3 2026 results and MD&A (around November 2026)",
         "nextCheckDate": "2026-11",
         "reading": "within",
-        "readingAsOf": "2026-07-31"
+        "readingAsOf": "2026-07-31",
+        "readingNote": "本项保留二季度事件本身的阈内读数。若把年度指引一项延伸至 Q3，产量上限从 2,150 万降至 2,050 万磅、中值减少 50 万磅，下限及收入指引未变。 / The original Q2 event remains within. If the annual-guide clause also covers Q3, the production ceiling fell from 21.5M to 20.5M lb and the midpoint fell 0.5M lb, with the floor and revenue guidance unchanged."
       },
       {
         "id": "term-vs-spot-spread",
@@ -10584,12 +10585,13 @@
           "en": "the quarterly realized price fails to converge toward the long-term indicator as delivery years roll forward, or the company's refreshed sensitivity table lowers the 2029-2030 realizations at high spot prices"
         },
         "latest": {
-          "zh": "2026 Q1、Q2、Q3 的季度实现铀价分别为 66.21、67.79、65.78 美元/磅，对应季末长期价指标为 91.50、95.50、96.50 美元/磅。差额分别为 25.29、27.71、30.72 美元/磅（自算）。在现货 160 美元/磅的情景下，Q3 MD&A 将 2029 年和 2030 年的实现价估计从 Q2 的 101、106 美元/磅下调到 98、104 美元/磅。Cameco 主要归因于一份合同的计价方法更正。高现货情景下调触发原条件，结构化读数待复核。跨交付年度是否收敛仍待观察。",
-          "en": "Quarterly realized uranium prices in Q1, Q2 and Q3 2026 were US$66.21, US$67.79 and US$65.78/lb, against quarter-end long-term indicators of US$91.50, US$95.50 and US$96.50/lb. The derived gaps were US$25.29, US$27.71 and US$30.72/lb. At US$160/lb spot, the Q3 MD&A lowers the estimated realizations for 2029 and 2030 from US$101 and US$106/lb in Q2 to US$98 and US$104/lb. Cameco attributes the decreases primarily to a pricing-method correction for one contract. The high-spot revision meets the original trigger and the structured grade is pending review. Convergence across delivery years remains open."
+          "en": "At US$160/lb spot, the Q3 MD&A reduced modeled 2029 and 2030 realized prices from US$101 and US$106/lb to US$98 and US$104/lb. The respective US$3 and US$2 cuts meet the second clause as of 2026-10-30. Cameco attributes them primarily to a pricing calculation for one contract. The quarterly gap widened to US$30.72/lb in Q3, with convergence across delivery years still open.",
+          "zh": "在现货 160 美元/磅时，三季度 MD&A 将 2029、2030 实现价模拟值从 101、106 美元/磅下调至 98、104 美元/磅。分别下调 3、2 美元/磅，于 2026-10-30 满足第二项原条件。公司主要归因于一份合同的计价修正。三季度实现价差扩至 30.72 美元/磅，跨交付年是否收敛待观察。"
         },
         "nextCheck": "每季 MD&A 的实现价格与刷新后的敏感性表 / quarterly MD&A realized price and refreshed sensitivity table",
-        "reading": "unclear",
-        "readingAsOf": "2026-05-05"
+        "reading": "breached",
+        "readingAsOf": "2026-10-30",
+        "readingNote": "在现货 160 美元/磅时，三季度 MD&A 将 2029、2030 实现价模拟值从 101、106 美元/磅下调至 98、104 美元/磅。分别下调 3、2 美元/磅，于 2026-10-30 满足第二项原条件。公司主要归因于一份合同的计价修正。三季度实现价差扩至 30.72 美元/磅，跨交付年是否收敛待观察。 / At US$160/lb spot, the Q3 MD&A reduced modeled 2029 and 2030 realized prices from US$101 and US$106/lb to US$98 and US$104/lb. The respective US$3 and US$2 cuts meet the second clause as of 2026-10-30. Cameco attributes them primarily to a pricing calculation for one contract. The quarterly gap widened to US$30.72/lb in Q3, with convergence across delivery years still open."
       },
       {
         "id": "contract-book-depth",
@@ -10656,8 +10658,8 @@
       }
     ],
     "stanceRationale": {
-      "zh": "以 88.23 美元（2026-07-30 收盘）计，市场已经把 CCJ 从 1 月 28 日的 134.09 美元下调了 34.2%，而同期铀现货月均价只从 94.28 美元降到 85.00 美元（约 −9.9%）——股权重估幅度约为商品的三倍半，因此单纯的『泡沫』论据已经弱了很多。但折价本身不等于机会：按截至 2026-06-30 的追溯十二个月计约 152x 追溯报告盈利、约 102x 追溯调整后净利润、约 29.9x 企业价值/追溯调整后 EBITDA，加上约 15.6x 2026 年指引收入与 0.19% 的股息率，仍然假设实现价格会按期向长期价收敛、Westinghouse 的能源部计划会转化。30/40/30 的对称网格是结论而不是骑墙：两侧差在时点与证据质量而非概率——支撑上行的一切（2029-2030 空档、95.50 美元的长期价、800 亿美元的 AP1000 计划）都标注在 2028 年之后且以尚未签署的合同为前提；支撑下行的一切（倍数、上调后中值仍低于上年的 2026 年收入指引、现货每涨 5 美元反而使调整后净利润下降、被撤回的 Westinghouse 五年展望）已经印在 2026 年的备案文件里。因此初始立场为中性观察而非偏多；是中性观察而非谨慎，则因为一级矿体与净现金资产负债表消除了『谨慎』本应隐含的下行尾部。",
-      "en": "At US$88.23 (2026-07-30 close) the market has already marked CCJ down 34.2% from US$134.09 on January 28, while the monthly average uranium spot price fell only from US$94.28 to US$85.00 (about -9.9%) - the equity de-rated roughly three and a half times as much as the commodity, so the simple froth argument is much weaker than it was. But the de-rating is not by itself an opportunity: ~152x trailing reported earnings, ~102x trailing adjusted net earnings and ~29.9x EV/trailing adjusted EBITDA on the twelve months ended 2026-06-30, plus ~15.6x guided 2026 revenue and a 0.19% dividend yield, still assume that realized prices converge toward the term price on schedule and that Westinghouse's DOE program converts. The symmetric 30/40/30 grid is the finding rather than a hedge: the two sides differ in timing and evidence quality, not probability - everything supporting the upside (the 2029-2030 slots, the US$95.50 term price, the US$80B AP1000 program) is dated 2028 or later and conditional on contracts not yet signed, while everything supporting the downside (the multiple, 2026 revenue guidance whose midpoint is still below the prior year even after being raised, adjusted net earnings falling when spot rises US$5/lb, the withdrawn five-year Westinghouse outlook) is already printed in filings dated 2026. Hence neutral-watch rather than constructive - and neutral-watch rather than cautious, because tier-one orebodies and a roughly net-cash balance sheet remove the downside tail a cautious rating should imply."
+      "zh": "2026-12-01 估值与立场复核。按 2026-11-30 美股收盘 65.64 美元，市值 285.9 亿美元、企业价值 409.5 亿加元，为截至 9 月追溯调整后 EBITDA 的 23.3 倍。Q3 敏感性表下调 2029／2030 年高现货实现价 3／2 美元/磅，满足原监测条件。20/50/30 情景加权至 2028 年末为每股 73.62 美元，年化 +5.7%。维持中性观察、中确信。新签约条款、停修归因及 Westinghouse 最终协议待核。 股价较 7 月历史价格锚下跌 25.6%，降低了增长溢价，但高现货实现价下调与产量上限收窄抵消部分估值改善。模型年化回报低于 8% 示例门槛，且仍有上行与下行两尾。",
+      "en": "2026-12-01 valuation and stance review. At the 2026-11-30 NYSE close of US$65.64, equity value was US$28.59B and enterprise value was C$40.95B, or 23.3× September trailing adjusted EBITDA. The Q3 table lowers 2029/2030 high-spot realizations by US$3/2 per lb and meets the original monitoring condition. The 20/50/30 scenario grid implies US$73.62 and +5.7% annualized toward 2028 year-end. Maintain neutral-watch, medium conviction. Contract terms, outage causation and Westinghouse agreements remain open. A 25.6% decline from the July anchor lowered the growth premium. Reduced high-spot realizations and the narrower production range offset part of that improvement. The modeled annualized price return falls below the illustrative 8% hurdle, with meaningful outcomes on both sides."
     },
     "stanceTriggers": {
       "upgrade": {
@@ -10688,6 +10690,12 @@
         "stance": "neutral-watch",
         "conviction": "medium",
         "price": 88.23
+      },
+      {
+        "date": "2026-12-01",
+        "stance": "neutral-watch",
+        "conviction": "medium",
+        "price": 65.64
       }
     ]
   },
