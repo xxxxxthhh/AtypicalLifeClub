@@ -5980,9 +5980,15 @@
       "en": "At US$160/lb spot, the Q3 MD&A lowers the 2029 and 2030 realization estimates from US$101 and US$106/lb in Q2 to US$98 and US$104/lb, meeting the original monitoring condition. Cameco attributes this primarily to a pricing-method correction for one contract and says it does not indicate a significant portfolio change. The derived gaps between the quarterly realized price and the quarter-end long-term indicator were US$25.29, US$27.71 and US$30.72/lb across Q1–Q3. Convergence across delivery years remains open. Sources: https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf"
     },
     "crossChecks": [],
-    "tickers": ["CCJ"],
-    "reportIds": ["cameco-2026"],
-    "monitoringRefs": ["cameco-2026:realized-vs-market-price-gap"]
+    "tickers": [
+      "CCJ"
+    ],
+    "reportIds": [
+      "cameco-2026"
+    ],
+    "monitoringRefs": [
+      "cameco-2026:realized-vs-market-price-gap"
+    ]
   },
   {
     "id": "cameco-key-lake-outage-schedule-20261030",
@@ -6135,9 +6141,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:mrr-cabinet-yield"
+    ]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6152,9 +6164,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:xscale-jv-economics"
+    ]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6169,9 +6187,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["GEV"],
-    "reportIds": ["gevernova-2026"],
-    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
+    "tickers": [
+      "GEV"
+    ],
+    "reportIds": [
+      "gevernova-2026"
+    ],
+    "monitoringRefs": [
+      "gevernova-2026:valuation-wind-drag"
+    ]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6658,6 +6682,29 @@
     ],
     "monitoringRefs": [
       "marvell-2026:custom-asic-design-wins"
+    ]
+  },
+  {
+    "id": "tempus-personalis-closing-and-funding-20261201",
+    "date": "2026-12-01",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Tempus 完成 Personalis 收购并提取 5 亿美元贷款",
+      "en": "Tempus closes Personalis acquisition and draws $500M"
+    },
+    "detail": {
+      "zh": "Tempus 于 2026-12-01 完成 Personalis 收购，支付约 6 亿美元现金及价值约 9 亿美元的 A 类普通股。11 月 30 日合计提取 5 亿美元贷款，其中定期贷款 3.85 亿美元，循环贷款 1.15 亿美元。交割净债务及实际稀释幅度待对账。 https://www.sec.gov/Archives/edgar/data/1717115/000119312526483808/d165481d8k.htm https://www.sec.gov/Archives/edgar/data/1717115/000119312526483808/d165481dex991.htm",
+      "en": "Tempus closed the Personalis acquisition on December 1, 2026, paying about $600M in cash and issuing about $900M worth of Class A stock. On November 30 it drew $500M, comprising $385M in term loans and $115M in revolving loans. Closing net debt and actual dilution still require reconciliation. https://www.sec.gov/Archives/edgar/data/1717115/000119312526483808/d165481d8k.htm https://www.sec.gov/Archives/edgar/data/1717115/000119312526483808/d165481dex991.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "TEM"
+    ],
+    "reportIds": [
+      "tempus-ai-2026"
+    ],
+    "monitoringRefs": [
+      "tempus-ai-2026:personalis-closing-liquidity"
     ]
   }
 ]
