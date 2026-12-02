@@ -3,6 +3,58 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "mp-2026",
+      "signalId": "mp-q2-q3-2026-export-control-disclosure-20261106",
+      "type": "facts",
+      "evidenceDate": "2026-11-06",
+      "title": {
+        "en": "MP Materials' quarterly filings disclose no delay attributed to export controls",
+        "zh": "MP Materials 两份季报未披露归因于出口管制的项目延误"
+      },
+      "change": {
+        "en": "Both quarterly filings put Independence magnet equipment in final commissioning and expected 10X commissioning to begin in 2028.",
+        "zh": "两份季报均把 Independence 磁体设备列为调试最后阶段，并预计 10X 于 2028 年开始调试。"
+      },
+      "meaning": {
+        "en": "The two filings disclose no project delay or cost increase attributed to the June 22 export-control listing. Actual feedstock procurement effects remain unclear.",
+        "zh": "两次申报都没有披露与 6 月 22 日出口管制列名有关的延误或成本上升。实际原料采购影响仍不明。"
+      },
+      "next": {
+        "en": "Check later filings for explicit attribution of any cost or timing impact at Independence, at 10X or in heavy rare earth feedstock procurement.",
+        "zh": "核对后续申报是否明确披露 Independence、10X 或重稀土原料采购的成本或进度影响及其归因。"
+      },
+      "id": "research-c49377d825ea0b704f282ac44b1970dfe86bdc203a8a3f2c6d2ab68e634a9907",
+      "publishedDate": "2026-12-02",
+      "company": "MP Materials",
+      "ticker": "MP"
+    },
+    {
+      "reportId": "vistra-2026",
+      "signalId": "vistra-pjm-clearing-price-comparison-20261109",
+      "type": "facts",
+      "evidenceDate": "2026-11-09",
+      "title": {
+        "en": "Vistra's PJM cleared volume rose as the clearing price fell about 2.5%",
+        "zh": "Vistra 在 PJM 两轮竞拍的中标量增加，清算价下降约 2.5%"
+      },
+      "change": {
+        "en": "The PJM clearing price fell from $333.44/MW-day to $325.00/MW-day across two auctions, while Vistra cleared 10,924 MW versus about 10,566 MW previously.",
+        "zh": "两轮 PJM 清算价由 $333.44/MW-day 降至 $325.00/MW-day，Vistra 中标容量由约 10,566 MW 增至 10,924 MW。"
+      },
+      "meaning": {
+        "en": "The two forward delivery years provide direct price and cleared-volume observations. Data-center demand attribution and the comparable Texas capacity premium remain unverified.",
+        "zh": "不同远期交付年的结果为价格下移和中标容量增加提供直接证据。数据中心需求的贡献及 Texas 可比容量溢价仍待核实。"
+      },
+      "next": {
+        "en": "Check the next PJM clearing results and comparable issuer disclosures on data-center contracts and Texas capacity revenues.",
+        "zh": "核对下一轮 PJM 清算结果及发行人对数据中心合同和 Texas 容量收益的可比披露。"
+      },
+      "id": "research-6144769f9da82b048089f5cc64a3b06c6dd53f195b51111b25d2eab8c5108a00",
+      "publishedDate": "2026-12-02",
+      "company": "Vistra",
+      "ticker": "VST"
+    },
+    {
       "reportId": "vistra-2026",
       "signalId": "vistra-meta-ppa-uprate-breakdown-20261109",
       "type": "facts",

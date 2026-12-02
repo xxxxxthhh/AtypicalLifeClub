@@ -6,6 +6,13 @@
     <description>Company research updates from Atypical Life Club.</description>
     <language>zh-CN</language>
     <item>
+      <title>MP Materials 深度研究报告 - 稀土磁材对 AI 基建的约束检验与政府托底的真实代价 / MP Materials Deep Research Report - Rare-Earth Magnets as an AI-Buildout Constraint, and What the Government Floor Actually Cost</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=mp-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=mp-2026#mp-2026@2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-11-27 — 随后提交的 Q3 10-Q 确认年度净资本开支仍指引 $500M–$600M，期末流动性 $1,337.911M，并披露截至 9 月末已收到对应 2025 Q4 与 2026 上半年 PPA 收入的约 $110.9M。 2026-11-06 — Q3 2026（季度截至 2026-09-30；8-K Ex 99.1 业绩稿，2026-11-05 盘后；10-Q 尚未提交）收入 $147.7M（同比 +176%）另加价格保护协议（PPA）收入 $8.1M（Q2 为 $17.58M）；NdPr 产量 1,018 吨（+41%）、销量 1,020 吨（+94%）。Materials 分部收入 $133.5M（含向一家美国航空航天与国防客户出售 SEG+ 的 $31.6M；分部收入合计需抵销内部交易 $4.507M 才得到合并收入）、分部调整后 EBITDA $47.8M，扣除 PPA 约 $39.7M（推算）；Magnetics 分部收入 $18.6M（全部为磁材前驱体）、分部调整后 EBITDA $5.3M。合并调整后 EBITDA $41.1M，净亏损 $20.7M。9-30 现金及短期投资 $1,337.9M、长期债务 $936.3M；九个月经营现金流 −$7.8M、购置固定资产 $420.3M。公司称已完成 GM 磁体认证，可销售磁体交付与收入从第四季度开始。 估值与立场仍按 2026-07-30 历史基础；Q3 实绩待 Mode B 重算，价格、估值数字、立场和确信度本包未更新。</description>
+    </item>
+    <item>
       <title>Synopsys 深度研究报告 - AI 芯片设计的 EDA/IP 与仿真约束 / Synopsys Deep Research Report - EDA/IP And Simulation Constraint For AI Silicon Design</title>
       <link>https://atypicallife.club/invest/research/reports/view.html?id=synopsys-2026</link>
       <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=synopsys-2026#synopsys-2026@2026-12-02</guid>
@@ -235,13 +242,6 @@
       <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=reddit-2026#reddit-2026@2026-11-27</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
       <description>2026-11-27 回购监测：Q3 10-Q 披露回购 669,959 股，期末 A 类与 B 类流通股数合计环比增加 0.41%，两季条件仍待 Q4 期末读数。2026-11-19 立场复核：由 constructive 下调至 neutral-watch（中性观察）/ 低确信度。预先承诺的降级条件“美国 DAUq 连续两个季度环比下滑”随 2026-10-29 Q3 2026 业绩逐字命中：美国 DAUq Q1、Q2、Q3 依次为 5,350 万、5,320 万、5,070 万（Q1–Q3 各季 Exhibit 99.1 业绩稿；Q3 股东信第 3 页亦列出该序列）（环比 −0.6%、−4.7%，同比 −2%；breached），因此翻转。其余降级腿均未触发：Q3 收入 $895.0M（同比 +53%，高于 $860-870M 指引），Q4 收入指引 $1,000-1,030M（中值 $1,015M，高于约 $979.6M 阈值）；Q3 美国 ARPU $13.82（同比 +53%，阈值 +25%）；Q3 调整后 EBITDA $402.3M、利润率 44.9%（上年 40.3%），Q2 亦同比扩张；公司未披露 Google 协议续约或不续约。股东信称 Q3 搜索引流明显下滑、季末加速并延续至 Q4 初，若 10 月趋势持续，Q4 总 DAUq 可能较 1.3 亿下降低双位数百分比；同期美国登录 DAUq 由 2,310 万升至 2,340 万。估值网格不重算：2026-10-01 锚点 $149.53 下的 30/50/20 网格加权每股 $200.44、年化 +13.9%，保留为历史锚点，不作为维持理由；2026-11-18 收盘 $94.09，较锚点 −37.1%。回到 constructive 须同一季度同时满足：美国 DAUq 环比增长且美国登录 DAUq 不低于 2,340 万；收入不低于该季公司指引下沿；美国收入（美国 DAUq×美国 ARPU）同比不低于 +25%。首次覆盖 2026-08-01，立场补录 2026-10-02。</description>
-    </item>
-    <item>
-      <title>MP Materials 深度研究报告 - 稀土磁材对 AI 基建的约束检验与政府托底的真实代价 / MP Materials Deep Research Report - Rare-Earth Magnets as an AI-Buildout Constraint, and What the Government Floor Actually Cost</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=mp-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=mp-2026#mp-2026@2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2026-11-27 — 随后提交的 Q3 10-Q 确认年度净资本开支仍指引 $500M–$600M，期末流动性 $1,337.911M，并披露截至 9 月末已收到对应 2025 Q4 与 2026 上半年 PPA 收入的约 $110.9M。 2026-11-06 — Q3 2026（季度截至 2026-09-30；8-K Ex 99.1 业绩稿，2026-11-05 盘后；10-Q 尚未提交）收入 $147.7M（同比 +176%）另加价格保护协议（PPA）收入 $8.1M（Q2 为 $17.58M）；NdPr 产量 1,018 吨（+41%）、销量 1,020 吨（+94%）。Materials 分部收入 $133.5M（含向一家美国航空航天与国防客户出售 SEG+ 的 $31.6M；分部收入合计需抵销内部交易 $4.507M 才得到合并收入）、分部调整后 EBITDA $47.8M，扣除 PPA 约 $39.7M（推算）；Magnetics 分部收入 $18.6M（全部为磁材前驱体）、分部调整后 EBITDA $5.3M。合并调整后 EBITDA $41.1M，净亏损 $20.7M。9-30 现金及短期投资 $1,337.9M、长期债务 $936.3M；九个月经营现金流 −$7.8M、购置固定资产 $420.3M。公司称已完成 GM 磁体认证，可销售磁体交付与收入从第四季度开始。 估值与立场仍按 2026-07-30 历史基础；Q3 实绩待 Mode B 重算，价格、估值数字、立场和确信度本包未更新。</description>
     </item>
     <item>
       <title>Micron Technology 深度研究报告 - AI memory 周期的 HBM/DRAM/NAND 仪表盘 / Micron Technology Deep Research Report - HBM, DRAM, and NAND Dashboard for the AI Memory Cycle</title>
