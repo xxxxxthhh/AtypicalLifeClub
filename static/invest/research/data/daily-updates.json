@@ -3,6 +3,58 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "oklo-2026",
+      "signalId": "oklo-nrc-licensing-q3-filing-20261106",
+      "type": "facts",
+      "evidenceDate": "2026-11-06",
+      "title": {
+        "en": "Oklo clarifies Aurora-ID’s NRC progress",
+        "zh": "Oklo 补正 Aurora-ID 的 NRC 许可进度"
+      },
+      "change": {
+        "en": "The Q3 filing confirms the NRC approved the principal design criteria topical report in April 2026 and says Oklo is still evaluating future NRC applications.",
+        "zh": "三季度 10-Q 确认 NRC 于 2026 年 4 月批准主要设计准则专题报告。同时披露继续评估未来 NRC 申请。"
+      },
+      "meaning": {
+        "en": "DOE authorization remains the primary route. The topical approval and new rule provide context, while a new project-specific milestone in the period remains unconfirmed.",
+        "zh": "DOE 授权仍是主要项目路径。已完成的专题审批和新规则提供许可背景，本期项目新里程碑仍未证实。"
+      },
+      "next": {
+        "en": "Track a named application, acceptance for review, or a project-specific NRC decision.",
+        "zh": "跟踪具名 NRC 申请、审查受理或项目许可决定。"
+      },
+      "id": "research-20d0c4bedabd95e007d053e4e189d71a576c662a52a0cb7f3a8a4e985c764ee2",
+      "publishedDate": "2026-12-02",
+      "company": "Oklo Inc.",
+      "ticker": "OKLO"
+    },
+    {
+      "reportId": "onds-2026",
+      "signalId": "ondas-q3-2026-customer-concentration-20261112",
+      "type": "facts",
+      "evidenceDate": "2026-11-12",
+      "title": {
+        "en": "Ondas updates Q3 revenue and receivables concentration",
+        "zh": "Ondas 更新 Q3 收入与应收集中度"
+      },
+      "change": {
+        "en": "Customer A accounted for 15% of Q3 revenue and 22% of period-end receivables. Customer B accounted for 12% of receivables.",
+        "zh": "客户 A 占 Q3 收入 15% 和期末应收账款 22%。客户 B 占期末应收 12%。"
+      },
+      "meaning": {
+        "en": "The reported anonymous customer shares stay within the existing revenue and single-customer receivables thresholds. The filing does not establish cross-period identities.",
+        "zh": "按本期匿名标签，收入占比与单户应收均在原监测阈值以内。跨期客户身份未披露。"
+      },
+      "next": {
+        "en": "Compare quarterly revenue shares and period-end receivables shares in the next filing.",
+        "zh": "下份正式申报逐项比较单季收入和期末应收占比。"
+      },
+      "id": "research-6955f8fdf5002b841926c457ff31775efa24caa43eeca1f58f46fefd969c2908",
+      "publishedDate": "2026-12-02",
+      "company": "Ondas Inc.",
+      "ticker": "ONDS"
+    },
+    {
       "reportId": "nebius-2026",
       "signalId": "nebius-q3-anonymous-customer-mix-20261112",
       "type": "facts",
