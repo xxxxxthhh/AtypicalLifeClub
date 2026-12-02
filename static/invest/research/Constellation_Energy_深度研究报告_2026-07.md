@@ -13,6 +13,8 @@
 >
 > **2026-11-10 监测复核**：crane-restart-regulatory 阈内；nuclear-ppa-execution（价格未披露）、pjm-capacity-pricing（尚无采购价格结果）、debt-capex-discipline 不明。来源：[8-K Ex 99.1](https://www.sec.gov/Archives/edgar/data/1868275/000186827526000116/ceg-20261109991.htm)、[Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1868275/000186827526000119/ceg-20260930.htm)。电话会与 Ex 99.2 未逐项复核。
 >
+> **前九个月现金流桥接**：经营现金流减资本开支为 $1,518M（$4,979M 减 $3,461M），上年同期为 $1,469M（$3,432M 减 $1,963M），同比增加 $49M。该差额由报表推算，未另扣单列的并购价款。净债务较年初明显增加，期间 Calpine 纳入合并报表。披露未拆分各项目的现金流及融资影响，`debt-capex-discipline` 的完整触发条件仍不明。[Q3 附件](https://www.sec.gov/Archives/edgar/data/1868275/000186827526000116/ceg-20261109991.htm)
+>
 > **估值边界（2026-11-10，Mode A）：**估值与立场仍按 2026-07-30 历史基础（$263.56）；新的 2026 EPS 指引、Q3 债务与 RISEC 待 Mode B 重算，价格、估值数字、立场和确信度本包未更新。ai-power-valuation-risk 本包未更新。发布后首个完整交易时段是 2026-11-09。
 
 > **框架角色：** Constellation Energy 是 AI 基建 电力与能源 层的公共约束。本报告的任务是验证链条信号，而不是把单一公司数据直接变成投资建议。
