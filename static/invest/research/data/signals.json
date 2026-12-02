@@ -6003,9 +6003,15 @@
       "en": "At US$160/lb spot, the Q3 MD&A lowers the 2029 and 2030 realization estimates from US$101 and US$106/lb in Q2 to US$98 and US$104/lb, meeting the original monitoring condition. Cameco attributes this primarily to a pricing-method correction for one contract and says it does not indicate a significant portfolio change. The derived gaps between the quarterly realized price and the quarter-end long-term indicator were US$25.29, US$27.71 and US$30.72/lb across Q1–Q3. Convergence across delivery years remains open. Sources: https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf"
     },
     "crossChecks": [],
-    "tickers": ["CCJ"],
-    "reportIds": ["cameco-2026"],
-    "monitoringRefs": ["cameco-2026:realized-vs-market-price-gap"]
+    "tickers": [
+      "CCJ"
+    ],
+    "reportIds": [
+      "cameco-2026"
+    ],
+    "monitoringRefs": [
+      "cameco-2026:realized-vs-market-price-gap"
+    ]
   },
   {
     "id": "cameco-key-lake-outage-schedule-20261030",
@@ -6158,9 +6164,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:mrr-cabinet-yield"
+    ]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6175,9 +6187,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:xscale-jv-economics"
+    ]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6192,9 +6210,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["GEV"],
-    "reportIds": ["gevernova-2026"],
-    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
+    "tickers": [
+      "GEV"
+    ],
+    "reportIds": [
+      "gevernova-2026"
+    ],
+    "monitoringRefs": [
+      "gevernova-2026:valuation-wind-drag"
+    ]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6727,6 +6751,29 @@
     ],
     "monitoringRefs": [
       "vistra-2026:cogentrix-integration"
+    ]
+  },
+  {
+    "id": "mp-q2-q3-2026-export-control-disclosure-20261106",
+    "date": "2026-11-06",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "MP Materials 两份季报未披露归因于出口管制的项目延误",
+      "en": "MP Materials' quarterly filings disclose no delay attributed to export controls"
+    },
+    "detail": {
+      "zh": "2026 Q2 和 Q3 10-Q 均称 Independence 磁体设备进入调试最后阶段，10X 在建并预计 2028 年开始调试。Q3 披露 Mountain Pass 开始进一步精炼 SEG+，预计 2026 年底前开始生产分离后的铽和镝。Q3 把重稀土设施和 Independence 扩建列为累计建设支出增加的部分原因。两份申报均未将三个监测环节的延误或成本上升归因于 6 月 22 日中国出口管制列名。实际原料采购影响仍不明。 https://www.sec.gov/Archives/edgar/data/1801368/000180136826000048/mp-20260630.htm https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm",
+      "en": "The Q2 and Q3 2026 Forms 10-Q put Independence magnet equipment in the final stages of commissioning and 10X under construction with commissioning expected to start in 2028. In Q3, Mountain Pass began further refining SEG+ and expected to start producing separated terbium and dysprosium by year-end 2026. The Q3 filing lists the heavy rare earth facility and the Independence expansion among the drivers of higher year-to-date construction spending. Neither filing attributes a delay or cost increase across the three monitored areas to the June 22 Chinese export-control listing. Actual feedstock procurement effects remain unclear. https://www.sec.gov/Archives/edgar/data/1801368/000180136826000048/mp-20260630.htm https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "MP"
+    ],
+    "reportIds": [
+      "mp-2026"
+    ],
+    "monitoringRefs": [
+      "mp-2026:china-export-control-listing"
     ]
   }
 ]
