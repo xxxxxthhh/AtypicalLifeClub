@@ -1,13 +1,15 @@
 # Oklo Inc. (NYSE: OKLO) Deep Research Report
 
 Coverage date: 2026-02-10
-Last updated: 2026-11-18
+Last updated: 2026-12-02
 Ticker: NYSE: OKLO
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## 2026H1 Full Rerun Summary
+
+> **NRC licensing monitoring (source filed 2026-11-06).** Oklo's Q3 Form 10-Q says the NRC approved the Aurora-ID principal design criteria topical report in April 2026. This corrects the August summary’s description of NRC activity. The filing identifies DOE authorization as Aurora-ID’s primary route and describes ongoing NRC engagement and evaluation of future applications. It also notes the NRC’s October 26 rule, scheduled to take effect on November 25, for using information from previously DOE-authorized reactors in NRC applications. The rule offers a route for future applications. A new project-specific licensing milestone or a stall in the current period remains unverified. The historical 2026-08-07 valuation basis continues to apply. [Q3 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1849056/000162828026071319/oklo-20260930.htm)
 
 > **2026-11-18 Fuel supply factual update**
 >
