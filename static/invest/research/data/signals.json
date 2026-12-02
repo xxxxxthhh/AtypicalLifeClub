@@ -6982,5 +6982,28 @@
     "monitoringRefs": [
       "amd-2026:meta-6gw-ramp"
     ]
+  },
+  {
+    "id": "amkor-q3-net-debt-trailing-ebitda-20261027",
+    "date": "2026-10-27",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Amkor 九月末净债务约为滚动 EBITDA 的 0.06 倍",
+      "en": "Amkor September-end net debt was about 0.06 times trailing EBITDA"
+    },
+    "detail": {
+      "zh": "据 Amkor 三季度 10-Q，9 月末债务账面额 24.672 亿美元，现金及现金等价物 16.030 亿美元，短期投资 7.732 亿美元，按三项原值相减得净债务约 9,104 万美元。以发行人披露的 2025 年四季度 EBITDA 约 3.69 亿美元，加上按 2026 年前三季度合并净利润、利息费用、所得税费用及折旧摊销重算的约 11.19 亿美元，得滚动 EBITDA 约 14.88 亿美元。 以债务账面额减现金及短期投资计算，净债务约为滚动 EBITDA 的 0.06 倍，低于约 1.5 倍阈值。全年资本开支指引约 25 亿美元。全年及下半年实绩与 FY2027 指引仍待披露，复合读数维持不明确。 来源: https://www.sec.gov/Archives/edgar/data/1047127/000104712726000052/amkr-20260930.htm · https://www.sec.gov/Archives/edgar/data/1047127/000104712726000049/amkr9302026erex-991.htm · https://www.sec.gov/Archives/edgar/data/1047127/000104712726000007/amkr123125erex-991.htm",
+      "en": "Amkor's Q3 Form 10-Q reports September-end carrying debt of US$2.4672 billion, cash and equivalents of US$1.6030 billion and short-term investments of US$773.2 million. Subtracting the unrounded liquidity figures gives about US$91.04 million of net debt. The issuer's approximately US$369 million of Q4 2025 EBITDA plus approximately US$1.119 billion recomputed from nine-month 2026 consolidated net income, interest expense, income tax expense and depreciation and amortization gives trailing EBITDA of about US$1.488 billion. Using carrying debt less cash and short-term investments, net debt was about 0.06 times trailing EBITDA, below the roughly 1.5 times threshold. Full-year capex guidance was about US$2.5 billion. Full-year and H2 actual capex and FY2027 guidance remain outstanding, so the composite reading stays unclear. Sources: https://www.sec.gov/Archives/edgar/data/1047127/000104712726000052/amkr-20260930.htm · https://www.sec.gov/Archives/edgar/data/1047127/000104712726000049/amkr9302026erex-991.htm · https://www.sec.gov/Archives/edgar/data/1047127/000104712726000007/amkr123125erex-991.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "AMKR"
+    ],
+    "reportIds": [
+      "amkr-2026"
+    ],
+    "monitoringRefs": [
+      "amkr-2026:capex-and-free-cash-flow"
+    ]
   }
 ]
