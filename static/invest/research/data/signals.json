@@ -6959,5 +6959,28 @@
     "monitoringRefs": [
       "almonty-2026:offtake-collections"
     ]
+  },
+  {
+    "id": "amd-meta-helios-testing-shipment-scope-20261027",
+    "date": "2026-10-27",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "AMD 披露 Meta 已安装并测试首批 Helios 机架",
+      "en": "AMD reports initial Helios racks in testing at Meta"
+    },
+    "detail": {
+      "zh": "AMD 2 月 24 日公告将 2026 年下半年的时间目标表述为支持首个 1 GW 部署的货物开始出货。10 月 27 日公告明确首批 Helios 机架已在 Meta 安装并处于测试阶段，更广泛部署仍是后续安排。 公告证实具名客户的现场测试。交付量、是否属于首个 1 GW 的合同批次，以及完整部署的进度仍缺少量化证据，原监测读数维持不明确。 来源: https://ir.amd.com/news-events/press-releases/detail/1279/amd-and-meta-announce-expanded-strategic-partnership-to-deploy-6-gigawatts-of-amd-gpus · https://ir.amd.com/news-events/press-releases/detail/1302/amd-and-meta-advance-strategic-partnership-to-power-metas-superintelligence-infrastructure",
+      "en": "AMD's February 24 announcement schedules the start of shipments supporting the first 1 GW deployment for H2 2026. Its October 27 announcement specifies that initial Helios racks were installed and being tested at Meta, with broader deployment still ahead. The announcement confirms on-site testing at the named customer. It supplies no quantified shipments, link to a contracted batch supporting the first 1 GW, or progress toward the full deployment. The original monitoring reading remains unclear. Sources: https://ir.amd.com/news-events/press-releases/detail/1279/amd-and-meta-announce-expanded-strategic-partnership-to-deploy-6-gigawatts-of-amd-gpus · https://ir.amd.com/news-events/press-releases/detail/1302/amd-and-meta-advance-strategic-partnership-to-power-metas-superintelligence-infrastructure"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "AMD"
+    ],
+    "reportIds": [
+      "amd-2026"
+    ],
+    "monitoringRefs": [
+      "amd-2026:meta-6gw-ramp"
+    ]
   }
 ]
