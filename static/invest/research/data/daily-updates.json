@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "bloom-energy-2026",
+      "signalId": "bloom-energy-q3-2026-revenue-margin-cash-20261022",
+      "type": "facts",
+      "evidenceDate": "2026-10-22",
+      "title": {
+        "en": "Bloom Energy Q3 free cash flow was negative $180.634M",
+        "zh": "Bloom Energy Q3 自由现金流为负 1.80634 亿美元"
+      },
+      "change": {
+        "en": "Bloom reported $27.147M of operating cash outflow and $153.487M of purchases of property, plant and equipment, yielding free cash flow of −$180.634M on that definition.",
+        "zh": "公司报告经营现金净流出 2,714.7 万美元，购置物业、厂房和设备支出 1.53487 亿美元，据此复算自由现金流为负 1.80634 亿美元。"
+      },
+      "meaning": {
+        "en": "Contract assets, receivables and inventories absorbed cash. The release provides no quarterly operating cash flow target or project-level collection schedule for assessing the production ramp.",
+        "zh": "合同资产、应收账款和存货变动占用现金。公司未提供可判断产能爬坡兑现的季度经营现金流目标或逐项目回款时间。"
+      },
+      "next": {
+        "en": "Follow next-quarter operating cash flow and check project-level shipments, acceptance and collections.",
+        "zh": "跟踪下一季经营现金流，并核对逐项目出货、验收与回款。"
+      },
+      "id": "research-9bc78b21f0a5757b8d955e1ee0761d08498358cce46de26f458e641faa74d5a3",
+      "publishedDate": "2026-12-03",
+      "company": "Bloom Energy",
+      "ticker": "BE"
+    },
+    {
       "reportId": "amzn-2026",
       "signalId": "amazon-q3-2026-anthropic-aws-commitments-20261030",
       "type": "facts",
