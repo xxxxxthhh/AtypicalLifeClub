@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "amzn-2026",
+      "signalId": "amazon-q3-2026-anthropic-aws-commitments-20261030",
+      "type": "facts",
+      "evidenceDate": "2026-10-30",
+      "title": {
+        "en": "Amazon reports $578B in long-term commitments and details Anthropic holdings",
+        "zh": "Amazon 长期履约义务增至 5,780 亿美元，并披露 Anthropic 投资余额"
+      },
+      "change": {
+        "en": "The two disclosed Anthropic positions totaled $238.7B at September 30, up $48.3B from June. Long-term commitments, primarily related to AWS, reached about $578B, up 16.5% sequentially.",
+        "zh": "Amazon 9 月末两类 Anthropic 投资合计 2,387 亿美元，较 6 月末增加 483 亿。主要与 AWS 相关的长期履约义务约 5,780 亿美元，环比 +16.5%。"
+      },
+      "meaning": {
+        "en": "Amazon discloses the size of the Anthropic positions. Its share of AWS backlog remains unknown. Commitments grew, and the filing lacks the cohort data to establish a sustained conversion divergence.",
+        "zh": "Anthropic 头寸规模已披露，客户在 AWS backlog 的份额仍未知。履约义务继续增长，现有披露不足以判定同批合同的持续转化背离。"
+      },
+      "next": {
+        "en": "Check the next filing for both investment balances, customer-level commitments and AWS revenue conversion.",
+        "zh": "跟踪下期两类头寸余额、任何分客户履约义务披露和 AWS 收入转化。"
+      },
+      "id": "research-b3fb2a715833a9d872d106dabc822052e9c6857906379bde369e8aca381237d9",
+      "publishedDate": "2026-12-03",
+      "company": "Amazon",
+      "ticker": "AMZN"
+    },
+    {
       "reportId": "almonty-2026",
       "signalId": "almonty-offtake-q3-working-capital-20261112",
       "type": "facts",
