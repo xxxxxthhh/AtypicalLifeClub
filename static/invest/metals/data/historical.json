@@ -61,7 +61,7 @@
       }
     },
     "lookback_days": 730,
-    "last_updated": "2026-12-02T08:28:50.806169",
+    "last_updated": "2026-12-02T22:27:08.011268",
     "total_metals": 5,
     "total_etfs": 9,
     "knownSplits": [
@@ -1058,93 +1058,109 @@
         "rowsAdjusted": 0,
         "state": "applied",
         "appliedAt": "2026-12-02T08:28:49.703065"
+      },
+      {
+        "symbol": "PPLT",
+        "date": "2026-05-18",
+        "ratio": 10.0,
+        "rowsAdjusted": 0,
+        "state": "applied",
+        "appliedAt": "2026-12-02T22:27:06.349359"
+      },
+      {
+        "symbol": "PALL",
+        "date": "2026-05-18",
+        "ratio": 5.0,
+        "rowsAdjusted": 0,
+        "state": "applied",
+        "appliedAt": "2026-12-02T22:27:06.490584"
       }
     ]
   },
   "current": {
     "GC=F": {
-      "price": 3627.7,
-      "change": -38.1,
-      "changePct": -1.04,
-      "date": "2026-12-01"
+      "price": 3686.1001,
+      "change": 58.4001,
+      "changePct": 1.61,
+      "date": "2026-12-02"
     },
     "SI=F": {
-      "price": 42.798,
-      "change": -0.12,
-      "changePct": -0.28,
-      "date": "2026-12-01"
+      "price": 44.74,
+      "change": 1.942,
+      "changePct": 4.54,
+      "date": "2026-12-02"
     },
     "PL=F": {
-      "price": 1294.8,
-      "change": -5.3,
-      "changePct": -0.41,
-      "date": "2026-12-01"
+      "price": 1318.9,
+      "change": 24.1,
+      "changePct": 1.86,
+      "date": "2026-12-02"
     },
     "PA=F": {
-      "price": 882.8,
-      "change": 7.0,
-      "changePct": 0.8,
-      "date": "2026-12-01"
+      "price": 966.5,
+      "change": 83.7,
+      "changePct": 9.48,
+      "date": "2026-12-02"
     },
     "HG=F": {
-      "price": 5.504,
-      "change": 0.042,
-      "changePct": 0.77,
-      "date": "2026-12-01"
+      "price": 5.659,
+      "change": 0.155,
+      "changePct": 2.82,
+      "date": "2026-12-02"
     },
     "COPX": {
-      "price": 63.3,
-      "change": 0.87,
-      "changePct": 1.39,
-      "date": "2026-12-01"
+      "price": 63.7,
+      "change": 0.4,
+      "changePct": 0.63,
+      "date": "2026-12-02"
     },
     "GLD": {
-      "price": 330.62,
-      "change": -1.53,
-      "changePct": -0.46,
-      "date": "2026-12-01"
+      "price": 335.41,
+      "change": 4.79,
+      "changePct": 1.45,
+      "date": "2026-12-02"
     },
     "SLV": {
-      "price": 39.02,
-      "change": 0.22,
-      "changePct": 0.57,
-      "date": "2026-12-01"
+      "price": 40.25,
+      "change": 1.23,
+      "changePct": 3.15,
+      "date": "2026-12-02"
     },
     "CPER": {
-      "price": 33.15,
-      "change": 0.17,
-      "changePct": 0.52,
-      "date": "2026-12-01"
+      "price": 33.65,
+      "change": 0.5,
+      "changePct": 1.51,
+      "date": "2026-12-02"
     },
     "DBB": {
-      "price": 22.58,
-      "change": 0.18,
-      "changePct": 0.8,
-      "date": "2026-12-01"
+      "price": 22.78,
+      "change": 0.2,
+      "changePct": 0.89,
+      "date": "2026-12-02"
     },
     "REMX": {
-      "price": 47.99,
-      "change": 2.08,
-      "changePct": 4.53,
-      "date": "2026-12-01"
+      "price": 48.74,
+      "change": 0.75,
+      "changePct": 1.56,
+      "date": "2026-12-02"
     },
     "LIT": {
-      "price": 56.81,
-      "change": 0.65,
-      "changePct": 1.16,
-      "date": "2026-12-01"
+      "price": 56.53,
+      "change": -0.28,
+      "changePct": -0.49,
+      "date": "2026-12-02"
     },
     "PPLT": {
-      "price": 11.86,
-      "change": 0.0,
-      "changePct": 0.0,
-      "date": "2026-12-01"
+      "price": 12.12,
+      "change": 0.26,
+      "changePct": 2.19,
+      "date": "2026-12-02"
     },
     "PALL": {
-      "price": 16.29,
-      "change": 0.22,
-      "changePct": 1.37,
-      "date": "2026-12-01"
+      "price": 17.51,
+      "change": 1.22,
+      "changePct": 7.49,
+      "date": "2026-12-02"
     }
   },
   "metals": {
@@ -4688,6 +4704,11 @@
         "date": "2026-12-01",
         "close": 3627.7,
         "volume": 132637
+      },
+      {
+        "date": "2026-12-02",
+        "close": 3686.1001,
+        "volume": 128919
       }
     ],
     "SI=F": [
@@ -8230,6 +8251,11 @@
         "date": "2026-12-01",
         "close": 42.798,
         "volume": 891
+      },
+      {
+        "date": "2026-12-02",
+        "close": 44.74,
+        "volume": 53098
       }
     ],
     "PL=F": [
@@ -11772,6 +11798,11 @@
         "date": "2026-12-01",
         "close": 1294.8,
         "volume": 12
+      },
+      {
+        "date": "2026-12-02",
+        "close": 1318.9,
+        "volume": 21310
       }
     ],
     "PA=F": [
@@ -15309,6 +15340,11 @@
         "date": "2026-12-01",
         "close": 882.8,
         "volume": 7
+      },
+      {
+        "date": "2026-12-02",
+        "close": 966.5,
+        "volume": 10134
       }
     ],
     "HG=F": [
@@ -18851,6 +18887,11 @@
         "date": "2026-12-01",
         "close": 5.504,
         "volume": 2517
+      },
+      {
+        "date": "2026-12-02",
+        "close": 5.659,
+        "volume": 37987
       }
     ]
   },
@@ -22385,6 +22426,11 @@
         "date": "2026-12-01",
         "close": 63.3,
         "volume": 3075200
+      },
+      {
+        "date": "2026-12-02",
+        "close": 63.7,
+        "volume": 2589807
       }
     ],
     "GLD": [
@@ -25917,6 +25963,11 @@
         "date": "2026-12-01",
         "close": 330.62,
         "volume": 9387500
+      },
+      {
+        "date": "2026-12-02",
+        "close": 335.41,
+        "volume": 7780562
       }
     ],
     "SLV": [
@@ -29449,6 +29500,11 @@
         "date": "2026-12-01",
         "close": 39.02,
         "volume": 27859700
+      },
+      {
+        "date": "2026-12-02",
+        "close": 40.25,
+        "volume": 23079660
       }
     ],
     "CPER": [
@@ -32981,6 +33037,11 @@
         "date": "2026-12-01",
         "close": 33.15,
         "volume": 234300
+      },
+      {
+        "date": "2026-12-02",
+        "close": 33.65,
+        "volume": 198763
       }
     ],
     "DBB": [
@@ -36513,6 +36574,11 @@
         "date": "2026-12-01",
         "close": 22.58,
         "volume": 301900
+      },
+      {
+        "date": "2026-12-02",
+        "close": 22.78,
+        "volume": 248191
       }
     ],
     "REMX": [
@@ -40045,6 +40111,11 @@
         "date": "2026-12-01",
         "close": 47.99,
         "volume": 952700
+      },
+      {
+        "date": "2026-12-02",
+        "close": 48.74,
+        "volume": 664043
       }
     ],
     "LIT": [
@@ -43577,6 +43648,11 @@
         "date": "2026-12-01",
         "close": 56.81,
         "volume": 169600
+      },
+      {
+        "date": "2026-12-02",
+        "close": 56.53,
+        "volume": 196570
       }
     ],
     "PPLT": [
@@ -47109,6 +47185,11 @@
         "date": "2026-12-01",
         "close": 11.86,
         "volume": 2146100
+      },
+      {
+        "date": "2026-12-02",
+        "close": 12.12,
+        "volume": 2646721
       }
     ],
     "PALL": [
@@ -50641,6 +50722,11 @@
         "date": "2026-12-01",
         "close": 16.29,
         "volume": 1021400
+      },
+      {
+        "date": "2026-12-02",
+        "close": 17.51,
+        "volume": 2258166
       }
     ]
   }
