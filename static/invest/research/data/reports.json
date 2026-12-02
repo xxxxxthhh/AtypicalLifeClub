@@ -8529,14 +8529,14 @@
           "en": "PJM/Texas data-center load pushes capacity prices or dispatchable generation value higher, or the capacity premium fades quickly"
         },
         "latest": {
-          "zh": "Q3 2026 业绩稿（2026-11-06）：Ongoing Operations 调整后 EBITDA $2,378M，较上年同期 $1,581M 增加 $797M，公司归因于已实现电价与容量价格上升、Lotus 电厂三个月贡献以及 Martin Lake 1 号机组恢复运行，所以增幅并非全部来自价格。分部：Texas $1,227M（上年 $784M）、East $979M（$719M）。另与 New Era Energy and Digital 签 Odessa 燃气电厂 20 年、207MW 购电协议。容量溢价没有快速回落，评级为阈内。证据边界：业绩稿未拆分价格与 Lotus 贡献，也未给出 PJM／ERCOT 容量价格本身。",
-          "en": "Q3 2026 results release (2026-11-06): Ongoing Operations Adjusted EBITDA was $2,378M, up $797M from $1,581M, which the company attributes to higher realized energy and capacity prices, three months of Lotus plant contribution and Martin Lake Unit 1 returning to service, so the increase is not purely price. By segment: Texas $1,227M (Q3 2025: $784M), East $979M ($719M). Vistra also signed a 20-year, 207MW power purchase agreement with New Era Energy and Digital at its Odessa gas plant. The capacity premium did not fade quickly, so the item is graded within. Evidence limits: the release does not split price from the Lotus contribution and gives no PJM or ERCOT capacity prices themselves."
+          "zh": "Vistra 2026-11-09 提交的 Q3 10-Q 列示，2028/29 交付年 PJM 竞拍以 $325.00/MW-day 清算，公司中标 10,924 MW。2025-12-17 的 8-K 披露，2027/28 交付年中标约 10,566 MW，加权清算价 $333.44/MW-day。两轮清算价格下降约 2.5%，中标容量增加约 3.4%。Q3 10-Q 将 East 较高的已实现容量价格和 Texas 较高的已实现电能利润列为前九个月收入减燃料成本改善的不同因素。竞拍价格属于不同远期交付年，这些披露无法分离数据中心负荷对价格的贡献，也未量化 Texas 对应的容量溢价，整体触发读数为不明。",
+          "en": "Vistra's Q3 Form 10-Q, filed 2026-11-09, shows 10,924 MW cleared for PJM delivery year 2028/29 at $325.00/MW-day. Its 2025-12-17 Form 8-K reported about 10,566 MW cleared for 2027/28 at a weighted average of $333.44/MW-day. The clearing price fell about 2.5% and cleared volume rose about 3.4%. The Q3 Form 10-Q separately lists higher realized East capacity prices and higher realized Texas energy margins among the drivers of improved nine-month revenue net of fuel. The auctions cover different forward delivery years. The disclosures do not isolate data-center demand's effect on prices or quantify a comparable Texas capacity premium, leaving the overall trigger reading unclear."
         },
         "nextCheck": "PJM/Texas 容量价格",
         "nextCheckDate": "2026-09",
-        "reading": "within",
-        "readingAsOf": "2026-11-06",
-        "readingNote": "已实现电价与容量价格上升被列为 Q3 EBITDA 增长主因之一，溢价未回落。 / Higher realized energy and capacity prices are named among the main Q3 EBITDA drivers; the premium did not fade."
+        "reading": "unclear",
+        "readingAsOf": "2026-11-09",
+        "readingNote": "两轮 PJM 清算价下降约 2.5%，无法由此确认数据中心需求归因或整体容量溢价走势。 / The PJM clearing price fell about 2.5% across the two auctions. Demand attribution and the broader capacity premium remain unverified."
       },
       {
         "id": "leverage-fcf-discipline",
