@@ -2133,13 +2133,13 @@
           "en": "do both Nebius (near net cash) and CoreWeave (levered) keep converting ARR/backlog at high utilization"
         },
         "latest": {
-          "zh": "2026 年二季度（2026-08-12 提交的两份 6-K）：Nebius 收入 $582.3M，对一季度 $399.0M 与去年同期 $105.1M；调整后 EBITDA 由 -$21.0M 转正至 $236.2M。CoreWeave 同季收入 $2,575M、同比 +112%，RPO $103.7B。两家公司都确认了收入增长，但 Nebius 未重述 ARR、CoreWeave 的 backlog 仍约为单季收入 40 倍，且两家公司均不披露利用率。Nebius 现金 $8,042.1M 对非流动债务 $8,499.0M，也已由近净现金转为近净债务持平。读数为 unclear：触发条件要求两家公司在高利用率下持续转化 ARR/backlog，本期只证明了收入增长，未证明 ARR/backlog 转化与高利用率两项必要条件。",
-          "en": "Q2 2026 (two Forms 6-K furnished August 12, 2026): Nebius revenue was $582.3M versus $399.0M in Q1 and $105.1M a year earlier, and adjusted EBITDA turned positive at $236.2M from -$21.0M. CoreWeave reported same-quarter revenue of $2,575M, up 112% YoY, with RPO of $103.7B. Both companies showed recognized-revenue growth, but Nebius did not restate ARR, CoreWeave backlog remained about 40 times quarterly revenue, and neither company discloses utilization. Nebius cash of $8,042.1M against non-current debt of $8,499.0M also moved it from near net cash to approximately net-debt-flat. Reading: unclear. The trigger requires both companies to keep converting ARR/backlog at high utilization; the current evidence establishes revenue growth but not the two necessary ARR/backlog-conversion and high-utilization conditions."
+          "zh": "2026 年三季度（11 月 12 日股东信）：Nebius 9 月末 ARR 为 $6.4B，高于 6 月末的 $3.0B，环比约增 113%；RPO 从 $37.5B 增至 $38.7B，环比约增 3.2%。管理层原预计 12 月 ARR 为 $7B–$9B，现预计次年 2 月超过 $7B。ARR 是单月收入年化，期末 RPO 是未履约合同额，两者的变动都无法直接衡量合同转成收入的比例。原触发条件要求 Nebius 和 CoreWeave 均在高利用率下持续转化，仍缺可比利用率和转化率，读数为 unclear。",
+          "en": "Q3 2026 (November 12 shareholder letter): Nebius ended September with ARR of $6.4B, up about 113% from $3.0B at the end of June, and RPO of $38.7B, up about 3.2% from $37.5B. Management had guided to $7B–$9B of ARR in December and now expects to exceed $7B in February. ARR annualizes one month's revenue and ending RPO measures unsatisfied contract obligations. Neither change directly measures the rate of conversion to revenue. The original trigger requires sustained conversion at high utilization at both Nebius and CoreWeave. Comparable utilization and conversion rates remain unavailable, so the reading is unclear."
         },
         "nextCheck": "2026-Q3 财报与资产负债表 / Q3 results and balance sheet",
         "nextCheckDate": "2026-11",
         "reading": "unclear",
-        "readingAsOf": "2026-08-12"
+        "readingAsOf": "2026-11-12"
       },
       {
         "id": "concentration-convergence",
@@ -2154,13 +2154,13 @@
           "en": "Microsoft+Meta revenue share keeps rising toward CoreWeave's current high-concentration profile (top two customers were 62% in Q2 2026)"
         },
         "latest": {
-          "zh": "2026 年二季度（2026-08-12 提交的两份 6-K）：两份文件均未披露客户层面的收入占比，也未量化微软或 Meta 的本期收入贡献；微软最高约 $19.4B、Meta 最高约 $27B 是公司披露的合约上限、爬坡至 2027 年，并非已实现收入。读数为 unclear：Nebius 不公布触发条件所需的微软＋Meta 收入占比。为避免继续使用已失效的“CoreWeave 单一客户 >60%”基准，触发条件已改为对照 CoreWeave 2026Q2 前两大客户合计 62% 的当前高集中度画像；此文本校正不改变本期评级。",
-          "en": "Q2 2026 (two Forms 6-K furnished August 12, 2026): neither document discloses customer-level revenue shares or quantifies Microsoft or Meta revenue in the period. The issuer-disclosed ceilings of up to about $19.4B for Microsoft and $27B for Meta ramp into 2027 and are not recognized revenue. Reading: unclear because Nebius does not publish the Microsoft-plus-Meta revenue share required by the trigger. To avoid retaining the obsolete CoreWeave greater-than-60% single-customer benchmark, the trigger is corrected to compare with CoreWeave's current high-concentration profile of 62% for its top two customers in Q2 2026; that text correction does not change the current grade."
+          "zh": "2026 年三季度（11 月 12 日 6-K 财务报表附件 99.2）：匿名客户 E、D、C 分别贡献季度营收的 33%、22%、15%，前两大合计 55%，三家合计 70%（按披露的整数百分比加总）。申报未披露客户名称，无法计算微软与 Meta 的合计份额或趋势，也无法将 55% 与原触发条件中 CoreWeave 的 62% 直接作同口径比较。读数维持 unclear。",
+          "en": "Q3 2026 (November 12 Form 6-K financial statements, Exhibit 99.2): anonymized Customers E, D and C accounted for 33%, 22% and 15% of quarterly revenue. The largest two sum to 55% and all three to 70%, using the reported whole percentages. The filing does not identify those customers. Microsoft's and Meta's combined share and trend are therefore unknown, and the anonymous 55% cannot be compared like for like to CoreWeave's 62% benchmark in the original trigger. The reading remains unclear."
         },
         "nextCheck": "2026-Q3 集中度披露 / Q3 concentration disclosures",
         "nextCheckDate": "2026-11",
         "reading": "unclear",
-        "readingAsOf": "2026-08-12"
+        "readingAsOf": "2026-11-12"
       },
       {
         "id": "earnings-quality-ex-marks",
