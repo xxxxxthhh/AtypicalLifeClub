@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "salesforce-2026",
+      "signalId": "salesforce-crpo-growth-basis-fy27q2-correction-20260826",
+      "type": "facts",
+      "evidenceDate": "2026-08-26",
+      "title": {
+        "en": "Salesforce cRPO growth comparison corrected",
+        "zh": "Salesforce 更正 cRPO 同比增速口径"
+      },
+      "change": {
+        "en": "Reported cRPO growth was 16%, 14% and 14% year over year in FY2026 Q4 and FY2027 Q1 and Q2, respectively. Constant-currency growth was 13%, 13% and 14%.",
+        "zh": "FY2026 Q4 与 FY2027 Q1、Q2 的 cRPO 报告口径同比为 +16%、+14%、+14%，固定汇率口径为 +13%、+13%、+14%。"
+      },
+      "meaning": {
+        "en": "FY2027 Q2 growth was level with Q1 on a reported basis and remained above the 12% monitoring threshold.",
+        "zh": "FY2027 Q2 的报告口径增速与 Q1 持平，仍高于 12% 的监测阈值。"
+      },
+      "next": {
+        "en": "Recheck the 12% threshold against the reported year-over-year figure in the FY2027 Q3 earnings release.",
+        "zh": "待 FY2027 Q3 正式业绩公布后，以同口径实际同比复核 12% 阈值。"
+      },
+      "id": "research-1b064b3d10983b840d13d452bb0b8490507f193aedb11a6463476de7052b09c6",
+      "publishedDate": "2026-12-03",
+      "company": "Salesforce",
+      "ticker": "CRM"
+    },
+    {
       "reportId": "oklo-2026",
       "signalId": "oklo-nrc-licensing-q3-filing-20261106",
       "type": "facts",
