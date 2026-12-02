@@ -3,6 +3,84 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "almonty-2026",
+      "signalId": "almonty-offtake-q3-working-capital-20261112",
+      "type": "facts",
+      "evidenceDate": "2026-11-12",
+      "title": {
+        "en": "Almonty Q3 offtake check adds receivables, inventories and deferred revenue",
+        "zh": "Almonty 三季度承购监测补入应收、存货与递延收入"
+      },
+      "change": {
+        "en": "Almonty's Q3 statements show September-end consolidated trade receivables of C$13.928 million and current inventories of C$8.976 million, up from C$13.128 million and C$8.664 million at June-end. Current inventories remained below C$9.418 million at year-end 2025. Quarter-end deferred revenue was C$5.948 million, which management links to the timing of shipments and customer receipt around quarter-end. Sangdong segment revenue was C$122,000 in Q3.",
+        "zh": "Almonty 三季度报表显示，9 月末合并贸易应收为 1,392.8 万加元、流动存货为 897.6 万加元，高于 6 月末的 1,312.8 万和 866.4 万加元。9 月末流动存货仍低于 2025 年底的 941.8 万加元。3 季度递延收入期末余额为 594.8 万加元，管理层将其与季末发运和客户收货的跨季时点相联系。三季度 Sangdong 分部收入为 12.2 万加元。"
+      },
+      "meaning": {
+        "en": "Consolidated receivables and inventories rose C$800,000 and C$312,000 sequentially. The release also reports post-quarter loading of the first Sangdong concentrate container for shipment to an unnamed overseas customer. These disclosures do not attribute the loading, receivables or overdue balances to Plansee/GTP, or compare actual deliveries with contractual cadence. The offtake and collection reading remains unclear.",
+        "zh": "合并应收与存货分别环比增加 80.0 万及 31.2 万加元。业绩稿还披露季后首箱 Sangdong 精矿已装载，拟运给未具名海外客户。上述披露未将装载、应收或逾期余额归到 Plansee/GTP，也未给出实际交付与约定节奏的对照，承购回款读数仍不明确。"
+      },
+      "next": {
+        "en": "Check Plansee/GTP deliveries against contractual cadence, receivables ageing and cash collections.",
+        "zh": "复核 Plansee/GTP 实际交付量、合同交付节奏、应收账龄和现金回款。"
+      },
+      "id": "research-97fd931273ce51d8eaa77e52d277094cf0e32b6a1c89ba49b1b5ce3ae0a53a93",
+      "publishedDate": "2026-12-03",
+      "company": "Almonty Industries",
+      "ticker": "ALM"
+    },
+    {
+      "reportId": "amd-2026",
+      "signalId": "amd-meta-helios-testing-shipment-scope-20261027",
+      "type": "facts",
+      "evidenceDate": "2026-10-27",
+      "title": {
+        "en": "AMD reports initial Helios racks in testing at Meta",
+        "zh": "AMD 披露 Meta 已安装并测试首批 Helios 机架"
+      },
+      "change": {
+        "en": "AMD's February 24 announcement schedules the start of shipments supporting the first 1 GW deployment for H2 2026. Its October 27 announcement specifies that initial Helios racks were installed and being tested at Meta, with broader deployment still ahead.",
+        "zh": "AMD 2 月 24 日公告将 2026 年下半年的时间目标表述为支持首个 1 GW 部署的货物开始出货。10 月 27 日公告明确首批 Helios 机架已在 Meta 安装并处于测试阶段，更广泛部署仍是后续安排。"
+      },
+      "meaning": {
+        "en": "The announcement confirms on-site testing at the named customer. It supplies no quantified shipments, link to a contracted batch supporting the first 1 GW, or progress toward the full deployment. The original monitoring reading remains unclear.",
+        "zh": "公告证实具名客户的现场测试。交付量、是否属于首个 1 GW 的合同批次，以及完整部署的进度仍缺少量化证据，原监测读数维持不明确。"
+      },
+      "next": {
+        "en": "Check for issuer confirmation of the first contracted shipments explicitly attributed to Meta's first 1 GW deployment and the actual scale.",
+        "zh": "复核发行人明确归属于 Meta 首个 1 GW 部署的首次合同出货及实际规模。"
+      },
+      "id": "research-7660afdc0195faac90517862678f30aeb7bb2d654182f2fa98296b69a589dffe",
+      "publishedDate": "2026-12-03",
+      "company": "AMD",
+      "ticker": "AMD"
+    },
+    {
+      "reportId": "amkr-2026",
+      "signalId": "amkor-q3-net-debt-trailing-ebitda-20261027",
+      "type": "facts",
+      "evidenceDate": "2026-10-27",
+      "title": {
+        "en": "Amkor September-end net debt was about 0.06 times trailing EBITDA",
+        "zh": "Amkor 九月末净债务约为滚动 EBITDA 的 0.06 倍"
+      },
+      "change": {
+        "en": "Amkor's Q3 Form 10-Q reports September-end carrying debt of US$2.4672 billion, cash and equivalents of US$1.6030 billion and short-term investments of US$773.2 million. Subtracting the unrounded liquidity figures gives about US$91.04 million of net debt. The issuer's approximately US$369 million of Q4 2025 EBITDA plus approximately US$1.119 billion recomputed from nine-month 2026 consolidated net income, interest expense, income tax expense and depreciation and amortization gives trailing EBITDA of about US$1.488 billion.",
+        "zh": "据 Amkor 三季度 10-Q，9 月末债务账面额 24.672 亿美元，现金及现金等价物 16.030 亿美元，短期投资 7.732 亿美元，按三项原值相减得净债务约 9,104 万美元。以发行人披露的 2025 年四季度 EBITDA 约 3.69 亿美元，加上按 2026 年前三季度合并净利润、利息费用、所得税费用及折旧摊销重算的约 11.19 亿美元，得滚动 EBITDA 约 14.88 亿美元。"
+      },
+      "meaning": {
+        "en": "Using carrying debt less cash and short-term investments, net debt was about 0.06 times trailing EBITDA, below the roughly 1.5 times threshold. Full-year capex guidance was about US$2.5 billion. Full-year and H2 actual capex and FY2027 guidance remain outstanding, so the composite reading stays unclear.",
+        "zh": "以债务账面额减现金及短期投资计算，净债务约为滚动 EBITDA 的 0.06 倍，低于约 1.5 倍阈值。全年资本开支指引约 25 亿美元。全年及下半年实绩与 FY2027 指引仍待披露，复合读数维持不明确。"
+      },
+      "next": {
+        "en": "Check FY2026 actual full-year and H2 cash capex and the first FY2027 capex guidance.",
+        "zh": "以 FY2026 实绩复核全年和下半年现金资本开支，并核对首份 FY2027 资本开支指引。"
+      },
+      "id": "research-56ab4634c8102bce684bb0ba4d14f0ce7db9947552aeb76ba1a1a332b5064895",
+      "publishedDate": "2026-12-03",
+      "company": "Amkor Technology",
+      "ticker": "AMKR"
+    },
+    {
       "reportId": "airbnb-2026",
       "signalId": "abnb-q3-2026-take-rate-ai-agents-call-20261105",
       "type": "facts",
