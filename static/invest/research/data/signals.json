@@ -6821,5 +6821,28 @@
     "monitoringRefs": [
       "nebius-2026:concentration-convergence"
     ]
+  },
+  {
+    "id": "nebius-q3-arr-rpo-timing-20261112",
+    "date": "2026-11-12",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Nebius Q3 ARR 达 $6.4B，超过 $7B 的预期推至次年 2 月",
+      "en": "Nebius reaches $6.4B in Q3 ARR and shifts the expected $7B threshold to February"
+    },
+    "detail": {
+      "zh": "11 月 12 日股东信披露，Nebius 9 月末 ARR 为 $6.4B，6 月末为 $3.0B。RPO 由 $37.5B 增至 $38.7B。管理层原预计 12 月 ARR 为 $7B–$9B，现预计次年 2 月超过 $7B。ARR 由单月收入年化，期末 RPO 是未履约合同额。两家公司在高利用率下持续转化的条件仍无可比利用率和转化率作证，读数为 unclear。 https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm",
+      "en": "The November 12 shareholder letter reports $6.4B of September-end ARR versus $3.0B in June, and $38.7B of RPO versus $37.5B. Management previously guided to $7B–$9B of December ARR and now expects to exceed $7B in February. ARR annualizes one month's revenue and ending RPO measures unsatisfied obligations. Comparable utilization and conversion rates are still needed for both companies, so the trigger remains unclear. https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "NBIS"
+    ],
+    "reportIds": [
+      "nebius-2026"
+    ],
+    "monitoringRefs": [
+      "nebius-2026:model-vs-balance-sheet"
+    ]
   }
 ]
