@@ -1,13 +1,15 @@
 # Advanced Micro Devices (AMD) Deep Research Report
 
 Coverage date: 2026-02-04
-Last updated: 2026-11-20
+Last updated: 2026-12-03
 Ticker: NASDAQ: AMD
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## June 22, 2026 Full Rerun Summary <!-- report-module:overview -->
+
+> **2026-12-03 · AMD reports initial Helios racks in testing at Meta (evidence dated 2026-10-27).** AMD's February 24 announcement schedules the start of shipments supporting the first 1 GW deployment for H2 2026. Its October 27 announcement specifies that initial Helios racks were installed and being tested at Meta, with broader deployment still ahead. The announcement confirms on-site testing at the named customer. It supplies no quantified shipments, link to a contracted batch supporting the first 1 GW, or progress toward the full deployment. The original monitoring reading remains unclear. The report retains its historical valuation basis. The published stance and conviction are unchanged. [Source 1](https://ir.amd.com/news-events/press-releases/detail/1279/amd-and-meta-announce-expanded-strategic-partnership-to-deploy-6-gigawatts-of-amd-gpus) · [Source 2](https://ir.amd.com/news-events/press-releases/detail/1302/amd-and-meta-advance-strategic-partnership-to-power-metas-superintelligence-infrastructure)
 
 > **2026-11-20 factual update** AMD’s November 16 Form 8-K/A (Item 3.02) discloses that the World Labs acquisition closed on November 13 and that AMD issued 14,978,322 common shares to former World Labs holders. The filing restates the approximately $8.2 billion in stock consideration agreed at signing, subject to adjustment, and confirms the shares issued at closing. The World Labs transaction moved from announced to closed. The amendment addresses World Labs and supplies no Taalas closing, ROCm migration, rack-level price-performance or shipment data. The published stance and conviction are unchanged. The historical valuation retains the report’s dated basis. [Original filing](https://www.sec.gov/Archives/edgar/data/2488/000119312526462340/d105780d8ka.htm)
 
