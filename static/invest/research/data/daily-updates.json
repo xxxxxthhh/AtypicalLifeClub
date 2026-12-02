@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "tempus-ai-2026",
+      "signalId": "tempus-personalis-closing-and-funding-20261201",
+      "type": "facts",
+      "evidenceDate": "2026-12-01",
+      "title": {
+        "en": "Tempus closes Personalis acquisition and draws $500M",
+        "zh": "Tempus 完成 Personalis 收购并提取 5 亿美元贷款"
+      },
+      "change": {
+        "en": "Personalis closed. Tempus confirmed approximately $600M cash and $900M worth of Class A stock as consideration, and $500M of aggregate loan draws.",
+        "zh": "Personalis 完成交割。Tempus 确认支付约 6 亿美元现金及价值约 9 亿美元的 A 类普通股，提款合计 5 亿美元。"
+      },
+      "meaning": {
+        "en": "The previously disclosed facilities have now been drawn. Closing net debt and actual dilution still need to be reconciled against post-close disclosures.",
+        "zh": "先前披露的信贷承诺已实际提款。交割净债务及实际稀释仍需与交割后数据核对。"
+      },
+      "next": {
+        "en": "Reconcile shares, cash, debt and the scope of consolidation in the first post-closing filing.",
+        "zh": "核对首份交割后申报的股本、现金、债务和并表范围。"
+      },
+      "id": "research-ae064ef13e64474223da6a2eb1b9c7c1810a32ddd1309ffd85125922ca4052fe",
+      "publishedDate": "2026-12-02",
+      "company": "Tempus AI",
+      "ticker": "TEM"
+    },
+    {
       "reportId": "crdo-2026",
       "signalId": "credo-fy27-q2-revenue-and-gross-margin",
       "type": "facts",
