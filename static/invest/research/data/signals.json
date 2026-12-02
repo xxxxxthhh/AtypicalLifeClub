@@ -1,5 +1,28 @@
 [
   {
+    "id": "vistra-meta-ppa-uprate-breakdown-20261109",
+    "date": "2026-11-09",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Vistra 披露 Meta 核电协议各厂增容规模与预计交付批次",
+      "en": "Vistra details Meta nuclear uprates by plant and projected delivery milestones"
+    },
+    "detail": {
+      "zh": "Vistra 第三季度 10-Q 于 2026-11-09 提交。20 年期 Meta 协议覆盖既有出力及容量 2,176 MW（Perry 1,268 MW、Davis-Besse 908 MW）与增容 433 MW（Perry 213 MW、Davis-Besse 80 MW、Beaver Valley 140 MW），合计 2,609 MW。预计既有部分于 2026 年末开始交付、2027 年底全量交付；增容部分预计到 2031 年开始交付、到 2034 年底全量交付。增容开支取决于监管审批、工程评估与资本分配。合同价格未披露，增容审批和实际交付尚待核实。来源：https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm",
+      "en": "Vistra’s Q3 Form 10-Q, filed November 9, 2026, shows that the 20-year Meta PPAs cover 2,176 MW from existing generation (1,268 MW from Perry and 908 MW from Davis-Besse) and 433 MW of uprates (213 MW at Perry, 80 MW at Davis-Besse and 140 MW at Beaver Valley), totaling 2,609 MW. Vistra expects existing generation to start delivery in late 2026 and reach full delivery by year-end 2027, and uprates to start delivery by 2031 and reach full delivery by year-end 2034. Uprate spending depends on regulatory approvals, engineering evaluations and capital allocation. The filing gives no contract price, evidence of uprate approvals or actual deliveries. Source: https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "VST"
+    ],
+    "reportIds": [
+      "vistra-2026"
+    ],
+    "monitoringRefs": [
+      "vistra-2026:meta-nuclear-ppa"
+    ]
+  },
+  {
     "id": "tsmc-q3-2026-results-q4-guide",
     "date": "2026-10-15",
     "title": {
@@ -5980,15 +6003,9 @@
       "en": "At US$160/lb spot, the Q3 MD&A lowers the 2029 and 2030 realization estimates from US$101 and US$106/lb in Q2 to US$98 and US$104/lb, meeting the original monitoring condition. Cameco attributes this primarily to a pricing-method correction for one contract and says it does not indicate a significant portfolio change. The derived gaps between the quarterly realized price and the quarter-end long-term indicator were US$25.29, US$27.71 and US$30.72/lb across Q1–Q3. Convergence across delivery years remains open. Sources: https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf"
     },
     "crossChecks": [],
-    "tickers": [
-      "CCJ"
-    ],
-    "reportIds": [
-      "cameco-2026"
-    ],
-    "monitoringRefs": [
-      "cameco-2026:realized-vs-market-price-gap"
-    ]
+    "tickers": ["CCJ"],
+    "reportIds": ["cameco-2026"],
+    "monitoringRefs": ["cameco-2026:realized-vs-market-price-gap"]
   },
   {
     "id": "cameco-key-lake-outage-schedule-20261030",
@@ -6141,15 +6158,9 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": [
-      "EQIX"
-    ],
-    "reportIds": [
-      "eqix-2026"
-    ],
-    "monitoringRefs": [
-      "eqix-2026:mrr-cabinet-yield"
-    ]
+    "tickers": ["EQIX"],
+    "reportIds": ["eqix-2026"],
+    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6164,15 +6175,9 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": [
-      "EQIX"
-    ],
-    "reportIds": [
-      "eqix-2026"
-    ],
-    "monitoringRefs": [
-      "eqix-2026:xscale-jv-economics"
-    ]
+    "tickers": ["EQIX"],
+    "reportIds": ["eqix-2026"],
+    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6187,15 +6192,9 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": [
-      "GEV"
-    ],
-    "reportIds": [
-      "gevernova-2026"
-    ],
-    "monitoringRefs": [
-      "gevernova-2026:valuation-wind-drag"
-    ]
+    "tickers": ["GEV"],
+    "reportIds": ["gevernova-2026"],
+    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6728,29 +6727,6 @@
     ],
     "monitoringRefs": [
       "vistra-2026:cogentrix-integration"
-    ]
-  },
-  {
-    "id": "vistra-meta-ppa-uprate-breakdown-20261109",
-    "date": "2026-11-09",
-    "scope": "report-monitoring",
-    "title": {
-      "zh": "Vistra 披露 Meta 核电协议各厂增容规模与预计交付批次",
-      "en": "Vistra details Meta nuclear uprates by plant and projected delivery milestones"
-    },
-    "detail": {
-      "zh": "Vistra 第三季度 10-Q 于 2026-11-09 提交。20 年期 Meta 协议覆盖既有出力及容量 2,176 MW（Perry 1,268 MW、Davis-Besse 908 MW）与增容 433 MW（Perry 213 MW、Davis-Besse 80 MW、Beaver Valley 140 MW），合计 2,609 MW。预计既有部分于 2026 年末开始交付、2027 年底全量交付；增容部分预计到 2031 年开始交付、到 2034 年底全量交付。增容开支取决于监管审批、工程评估与资本分配。合同价格未披露，增容审批和实际交付尚待核实。来源：https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm",
-      "en": "Vistra’s Q3 Form 10-Q, filed November 9, 2026, shows that the 20-year Meta PPAs cover 2,176 MW from existing generation (1,268 MW from Perry and 908 MW from Davis-Besse) and 433 MW of uprates (213 MW at Perry, 80 MW at Davis-Besse and 140 MW at Beaver Valley), totaling 2,609 MW. Vistra expects existing generation to start delivery in late 2026 and reach full delivery by year-end 2027, and uprates to start delivery by 2031 and reach full delivery by year-end 2034. Uprate spending depends on regulatory approvals, engineering evaluations and capital allocation. The filing gives no contract price, evidence of uprate approvals or actual deliveries. Source: https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm"
-    },
-    "crossChecks": [],
-    "tickers": [
-      "VST"
-    ],
-    "reportIds": [
-      "vistra-2026"
-    ],
-    "monitoringRefs": [
-      "vistra-2026:meta-nuclear-ppa"
     ]
   }
 ]
