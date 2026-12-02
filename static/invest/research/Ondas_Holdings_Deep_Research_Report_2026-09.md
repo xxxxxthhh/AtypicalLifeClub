@@ -1,11 +1,13 @@
 # Ondas Inc. (formerly Ondas Holdings Inc., NASDAQ: ONDS) Deep Research Report
 
 Coverage date: 2026-09-21
-Last updated: 2026-11-24
+Last updated: 2026-12-02
 Ticker: NASDAQ: ONDS
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
+
+> **2026-11-12 Q3 filing: customer concentration.** Note 2 reports that Customer A represented 15% of Q3 revenue, with Customers D and E at 21% and 13%. At September 30, the only customers at or above 10% of receivables were A at 22% and B at 12%. The disclosed Q3 readings stay within the monitor’s thresholds. The filing uses anonymous customer labels and does not establish identities across filings. The historical 2026-09-18 valuation basis continues to apply. [Q3 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm)
 
 > **2026-11-12 — Ondas shares outstanding rise 60.52% year over year.** The two Form 10-Q covers show 368,459,664 and 591,442,459 common shares outstanding on November 10, 2025 and November 10, 2026 respectively. The calculated 60.52% increase exceeds the monitor’s 25% threshold. The 2026 Form 10-Q lists 44,999,998 deferred DZYNE consideration shares for delivery on January 4, 2027. They are excluded from the comparison, which uses the actual cover-page share counts. The historical 2026-09-18 valuation anchor and the published stance and conviction remain in place. [Source 1](https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm) · [Source 2](https://www.sec.gov/Archives/edgar/data/1646188/000121390025109604/ea0264505-10q_ondas.htm)
 
