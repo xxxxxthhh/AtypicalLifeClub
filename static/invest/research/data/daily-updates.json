@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "airbnb-2026",
+      "signalId": "abnb-q3-2026-take-rate-ai-agents-call-20261105",
+      "type": "facts",
+      "evidenceDate": "2026-11-05",
+      "title": {
+        "en": "Airbnb reports limited referrals from third-party AI agents",
+        "zh": "Airbnb 电话会披露第三方 AI 代理引流有限"
+      },
+      "change": {
+        "en": "Implied take rates were 13.2% in Q2 and 17.6% in Q3. Management reported little referral traffic and even fewer bookings from Muse and Instinct, with referrals broadly flat over four weeks.",
+        "zh": "Q2 和 Q3 的隐含抽佣率分别为 13.2% 和 17.6%。管理层称 Muse 和 Instinct 引流有限、预订更少，过去四周引流大致持平。"
+      },
+      "meaning": {
+        "en": "Both rates were above 12.7%, and the reviewed disclosures did not attribute an overall Airbnb traffic or bookings slowdown to third-party agents.",
+        "zh": "两季抽佣率高于 12.7%，所读披露未将 Airbnb 整体流量或预订放缓归因于第三方代理。"
+      },
+      "next": {
+        "en": "Track the next reported take rate and management’s attribution of any change in traffic or bookings.",
+        "zh": "继续观察下次财报的抽佣率及管理层对第三方代理的归因。"
+      },
+      "id": "research-2f3f1ecf242568fa31416667b9a363eb71e1114b34058cfb664cedecfba70b8b",
+      "publishedDate": "2026-12-03",
+      "company": "Airbnb",
+      "ticker": "ABNB"
+    },
+    {
       "reportId": "salesforce-2026",
       "signalId": "salesforce-crpo-growth-basis-fy27q2-correction-20260826",
       "type": "facts",
