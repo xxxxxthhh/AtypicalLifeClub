@@ -28,6 +28,14 @@ Disclaimer: This report is for informational and research purposes only. It does
 >
 > The report retains its historical valuation basis dated 2026-07-30. Current financial denominators require separate review. The published stance and conviction are unchanged. [SEC filing](https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm) [Earnings release](https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-1.htm)
 
+> **Q3 2026 monitoring addendum (evidence dated 2026-11-12)**
+>
+> **Customer concentration.** The financial statements identify three customers only by letter. E, D and C accounted for 33%, 22% and 15% of quarterly revenue. Adding the reported percentages gives 55% for the largest two and 70% for all three. The filing leaves the Microsoft and Meta share and its trend unresolved, so the original condition remains unclear. [Financial statements](https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm)
+>
+> **ARR and backlog.** The shareholder letter reported September-end ARR of $6.4B versus $3.0B in June and RPO of $38.7B versus $37.5B. Management shifted the timing for exceeding $7B of ARR from its prior December guidance range of $7B–$9B to February. ARR annualizes a single month of revenue, and ending RPO is the amount of unsatisfied obligations. The trigger still requires comparable utilization and evidence of conversion to revenue at both Nebius and CoreWeave. The reading remains unclear. [Shareholder letter](https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm)
+>
+> The report retains the historical valuation basis dated 2026-07-30. The published stance and conviction are unchanged.
+
 ## Executive Summary
 
 **One-line thesis:** Nebius is the "clean" neocloud — hyper-growth (Q1 2026 revenue **+684%**, AI-cloud ARR **$1.92B** exiting Q1), **positive** adjusted EBITDA and **$2.3B of operating cash flow**, funded by ~**$9.3B of cash**, customer prepayments and convertibles rather than CoreWeave-style GPU-collateralized leverage — but it is priced for perfection (~**17-19x** EV/2026E revenue), its GAAP profit is an accounting artifact of a non-cash ClickHouse mark, and it is quietly accumulating the **same** hyperscaler concentration (Microsoft + Meta) and **same** NVIDIA circularity it is supposed to be the diversified answer to.
