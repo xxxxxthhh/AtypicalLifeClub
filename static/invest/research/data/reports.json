@@ -8485,13 +8485,14 @@
           "en": "capacity, price, regulatory and delivery cadence for Perry, Davis-Besse and Beaver Valley uprates becomes clearer"
         },
         "latest": {
-          "zh": "2026-08-07 Q2 财报：2026 与 2027 指引均明确*不含* Meta 已签 PPA 的贡献，并说明其中一部分预计自 2027 年起计入调整后 EBITDA。这是新增的时间口径；Perry、Davis-Besse、Beaver Valley uprates 的容量、价格与监管进度本次未披露，仍停留在公开报道的约 2.2GW 口径。",
-          "en": "2026-08-07 Q2 release: both the 2026 and 2027 guidance ranges explicitly *exclude* the signed Meta PPAs, and state that part of them is expected to contribute to Adjusted EBITDA from 2027. That adds delivery timing only; capacity, price and regulatory cadence for the Perry, Davis-Besse and Beaver Valley uprates were not disclosed, so the about-2.2GW figure remains public reporting rather than company disclosure."
+          "zh": "2026-11-09 Q3 10-Q：20 年期 Meta 协议覆盖 2,176 MW 既有容量（Perry 1,268 MW、Davis-Besse 908 MW）和 433 MW 增容（Perry 213 MW、Davis-Besse 80 MW、Beaver Valley 140 MW），合计 2,609 MW。公司预计既有部分于 2026 年末开始交付、2027 年底全量交付；增容部分预计到 2031 年开始交付、到 2034 年底全量交付。",
+          "en": "November 9 Q3 Form 10-Q: the 20-year Meta PPAs cover 2,176 MW of existing capacity (1,268 MW from Perry and 908 MW from Davis-Besse) and 433 MW of uprates (213 MW at Perry, 80 MW at Davis-Besse and 140 MW at Beaver Valley), totaling 2,609 MW. Vistra expects initial delivery from existing capacity in late 2026 and full delivery by year-end 2027, and initial uprate delivery by 2031 and full delivery by year-end 2034."
         },
         "nextCheck": "PPA 与 uprate 进度 / PPA and uprate progress",
         "nextCheckDate": "2026-12",
         "reading": "unclear",
-        "readingAsOf": "2026-08-07"
+        "readingAsOf": "2026-11-09",
+        "readingNote": "机组容量和预计交付节奏已明确。合同价格未披露，增容开支仍取决于监管审批、工程评估和资本分配决策；尚无增容获批或实际交付的证据。 / Plant-level capacity and projected delivery are clearer. Contract pricing remains undisclosed, and uprate spending depends on regulatory approvals, engineering evaluations and capital allocation decisions. Uprate approvals and actual deliveries remain unverified. Source: https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm"
       },
       {
         "id": "cogentrix-integration",
