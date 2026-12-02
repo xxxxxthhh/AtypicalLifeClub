@@ -8441,7 +8441,7 @@
     ],
     "category": "tech",
     "date": "2026-07-04",
-    "lastUpdate": "2026-11-27",
+    "lastUpdate": "2026-12-02",
     "file": "/invest/research/reports/view.html?id=vistra-2026",
     "markdownFiles": {
       "zh": "/invest/research/Vistra_深度研究报告_2026-07.md",
@@ -8506,14 +8506,14 @@
           "en": "the about $4B net-purchase-price deal (public seller-side reporting also frames it near $4.7B total consideration) closes on time and converts about 5,500MW of gas capacity into data-center/capacity-market value, or suffers delays and missed synergies"
         },
         "latest": {
-          "zh": "2026-11-05 8-K（Item 2.01）与 2026-11-06 业绩稿：Cogentrix 收购于 2026-10-30 完成，对价为现金约 $2.2B（已扣除营运资本、所得现金及承担约 $1.7B 债务等调整）加 5,000,000 股 Vistra 普通股（约定价每股 $185，卖方锁定至 2027-01-30），取得约 5,500MW 燃气装机；10–11 月已偿还约 $1.7B 承担债务。按本项自身触发条件评级：正向分支要求按期交割且把约 5,500MW 转化为数据中心或容量市场收益，交割已发生，但转化尚无披露；负向分支（延期或协同落空）也未出现。评级为不明。证据边界：原定交割时间表与协同目标未在本次文件中给出，业绩稿也未说明 2026／2027 指引是否包含 Cogentrix。",
-          "en": "2026-11-05 8-K (Item 2.01) and 2026-11-06 results release: the Cogentrix acquisition closed on 2026-10-30 for about $2.2B of cash (net of adjustments for working capital, acquired cash and the assumption of about $1.7B of debt) plus 5,000,000 Vistra shares at an agreed $185 per share (seller lock-up to 2027-01-30), adding about 5,500MW of gas capacity; about $1.7B of the assumed debt was repaid in October and November. Graded strictly against this item own trigger: the positive branch requires an on-time close and conversion of about 5,500MW into data-center or capacity-market value — the close happened, but no conversion has been disclosed; the negative branch (delays or missed synergies) has not appeared either. Graded unclear. Evidence limits: neither filing restates the original closing timetable or synergy targets; new guidance is not substituted into valuation arithmetic."
+          "zh": "Vistra 1 月 5 日预计于 2026 年中至年底交割，10 月 30 日公告确认交易在原定窗口内完成，取得约 5,500 MW 燃气装机。既有 8-K 列示交割现金约 $2.2B（含营运资本、所得现金及承担约 $1.7B 债务等调整）和 5,000,000 股 Vistra 普通股（约定价 $185、卖方锁定至 2027-01-30）。11 月 9 日提交的第三季度 10-Q 附注 2 披露 11 月 5 日偿还 $1.7B 承接债务，并指向 2026 年 10-K 中的收购会计与备考业绩披露。原触发条件中的交割时间已确认，仍缺少可归因于 Cogentrix 电厂的数据中心合同、容量市场收益或可核对的协同实绩，整体读数为不明。",
+          "en": "Vistra's January 5 announcement expected a mid-to-late-2026 close. Its October 30 release confirms closing within that window and the addition of about 5,500 MW of gas-fired capacity. The existing Form 8-K reports about $2.2B in closing cash consideration, reflecting adjustments including working capital, acquired cash and about $1.7B of assumed debt, plus 5,000,000 Vistra shares at an agreed $185 per share and a seller lock-up through January 30, 2027. Note 2 of the Q3 Form 10-Q filed November 9 records repayment of the $1.7B in assumed debt on November 5 and points to the 2026 Form 10-K for acquisition accounting and pro forma results. The timetable leg is confirmed. Data-center contracts, capacity-market proceeds or realized synergies attributable to Cogentrix still need evidence, so the overall reading remains unclear."
         },
         "nextCheck": "交易完成与协同指引 / close and synergy guidance",
         "nextCheckDate": "2026-12",
         "reading": "unclear",
-        "readingAsOf": "2026-11-06",
-        "readingNote": "已交割，但 5,500MW 转化腿未观测。 / Closed, but the 5,500MW conversion leg is not observed."
+        "readingAsOf": "2026-11-09",
+        "readingNote": "已按期交割，仍待核实 5,500 MW 转化。 / Closed within the announced window. Conversion of the 5,500 MW still needs evidence."
       },
       {
         "id": "gas-capacity-market",

@@ -1,13 +1,15 @@
 # Vistra (VST) Deep Research Report
 
 Coverage date: 2026-07-04
-Last updated: 2026-11-27
+Last updated: 2026-12-02
 Ticker: NYSE: VST
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive Summary
+
+> **Cogentrix closing timetable.** Vistra projected a mid-to-late-2026 close on January 5 and confirmed closing on October 30, within that window. The acquired portfolio adds about 5,500 MW of gas-fired capacity. Note 2 of the Q3 Form 10-Q points to the 2026 Form 10-K for acquisition accounting and pro forma results. The closing leg is confirmed. The contribution of Cogentrix plants to data-center contracts or capacity-market proceeds still needs evidence. The valuation uses the July 30, 2026 historical basis. The published stance and conviction are unchanged. [Original announcement](https://investor.vistracorp.com/2026-01-05-Vistra-Adds-to-its-Industry-Leading-Generation-Portfolio-with-Acquisition-of-Cogentrix) · [Closing announcement](https://investor.vistracorp.com/2026-10-30-Vistra-Completes-Acquisition-of-Cogentrix-Energy,-Expanding-Diverse-Generation-Fleet) · [Q3 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm)
 
 > **2026-11-27 monitoring update.** Vistra’s Q3 Form 10-Q, filed 2026-11-09, adds the September 30 balance sheet. In millions of dollars, current and noncurrent long-term debt totaled $21,146M, the forward repurchase obligation was $622M, short-term borrowings and receivables financing were both zero, and cash and cash equivalents were $2,743M. On the same basis as the June review, those obligations less cash totaled $19,025M versus $20,073M at June 30, down 5.2%. Nine-month operating cash flow less capital spending, including nuclear fuel and LTSA prepayments, was $2,011M ($4,330M less $2,319M) versus $722M a year earlier ($2,638M less $1,916M). This calculation differs from the company’s adjusted FCFbG measure. The balance sheet predates the October 30 Cogentrix close. Note 2 records repayment of the $1.7B assumed debt on November 5 using cash and facility borrowings, and points to the 2026 Form 10-K for acquisition-date balances and supplemental pro forma results. The post-close leverage and cash-flow test remains open. The historical valuation basis and the published stance and conviction are unchanged. Sources: [Q3 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm), [Q2 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1692819/000169281926000019/vistra-20260630.htm).
 
