@@ -1,7 +1,7 @@
 # MP Materials (MP) Deep Research Report
 
 Coverage date: 2026-07-31
-Last updated: 2026-11-27
+Last updated: 2026-12-02
 Ticker: NYSE: MP
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
@@ -24,6 +24,10 @@ Disclaimer: This report is for informational and research purposes only. It does
 > The November 6, 2026 Form 10-Q confirms $8.109M of Q3 PPA income based on the shortfall from $110/kg to the quarterly weighted benchmark. Most of the accrual pertained to third-party sales. The benchmark itself is undisclosed. Materials segment adjusted EBITDA was $47.828M, or $39.719M excluding PPA (derived). Consolidated adjusted EBITDA of $41.138M remained above Q1 2026’s $36.6M. Neither downside path was met on the reported quarter. The 10-Q identifies the $31.6M SEG+ transaction as a one-time bill-and-hold sale. Its profit contribution was not separately disclosed, so the quarter does not establish durable one-for-one substitution.
 >
 > The report retains its historical valuation basis dated 2026-07-30. Current financial denominators require separate review. The published stance and conviction are unchanged. [SEC filing](https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm)
+
+> **2026-12-02 monitoring follow-up (Q2 and Q3 Form 10-Qs).** Both filings place Independence magnet equipment in the final stages of commissioning and 10X under construction with commissioning expected to begin in 2028. In Q3, Mountain Pass began further refining SEG+ and expected to start producing separated terbium and dysprosium by year-end 2026. The Q3 filing cites the heavy rare earth facility and the Independence expansion among the drivers of higher year-to-date construction spending. Neither filing attributes a delay or cost increase at Independence, 10X or in heavy rare earth feedstock sourcing to the June 22 Chinese export-control listing. The disclosure trigger was not met in these filings, and actual procurement effects remain unclear. [Q2 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1801368/000180136826000048/mp-20260630.htm) · [Q3 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1801368/000180136826000057/mp-20260930.htm)
+>
+> The report retains its historical valuation basis dated 2026-07-30. The published stance and conviction are unchanged.
 
 
 

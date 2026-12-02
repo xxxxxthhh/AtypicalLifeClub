@@ -10715,7 +10715,7 @@
     ],
     "category": "energy",
     "date": "2026-07-31",
-    "lastUpdate": "2026-11-27",
+    "lastUpdate": "2026-12-02",
     "file": "/invest/research/reports/view.html?id=mp-2026",
     "markdownFiles": {
       "zh": "/invest/research/MP_Materials_深度研究报告_2026-07.md",
@@ -10822,12 +10822,12 @@
           "en": "MP discloses a schedule delay or cost increase at Independence, the 10X or in HREE feedstock sourcing attributable to Chinese export controls"
         },
         "latest": {
-          "zh": "中国商务部于 2026-06-22 将 MP Materials、USA Rare Earth 及另外八家美国实体列入两用物项出口管制名单，禁止自中国向其出口两用物项并立即生效（来源为路透、彭博、Benchmark Mineral Intelligence 等媒体报道）。MP 此前已于 2025 年 7 月停止全部对华销售，因此该措施限制的是流入方向——磁体制造设备、烧结炉与重稀土原料；MP 的 10-K 记载 DoW 已同意协助为 10X 采购重稀土原料。评级为读数不明：MP 未就此提交 8-K、未量化任何影响，也没有可对照的备案披露，因此在下一份 10-Q 之前无法按本项自身的触发条件评级。",
-          "en": "China's Ministry of Commerce added MP Materials, USA Rare Earth and eight other US entities to its dual-use export-control list on 2026-06-22, prohibiting exports of dual-use items from China to them with immediate effect (source: Reuters, Bloomberg and Benchmark Mineral Intelligence coverage). MP had already ceased all sales to China in July 2025, so the measure restricts the inbound direction - magnet-making equipment, sintering furnaces and heavy-rare-earth feedstock; MP's 10-K records that the DoW has agreed to assist in procuring HREE feedstock for the 10X. Graded unclear: MP has filed no 8-K, has quantified no impact and there is no filed disclosure to compare against, so this item cannot be graded against its own trigger before the next 10-Q."
+          "zh": "复核 2026 Q2（2026-08-07 申报）与 Q3（2026-11-06 申报）两份 10-Q。两期均称 Independence 的磁体设备进入调试最后阶段、10X 在建并预计 2028 年开始调试。Q3 披露 Mountain Pass 开始进一步精炼 SEG+，预计 2026 年底前开始生产分离后的铽和镝。Q3 列示重稀土设施和 Independence 扩建为累计建设支出增加的原因之一。两份申报均未将 Independence、10X 或重稀土原料采购的进度延误或成本上升归因于 2026-06-22 的中国出口管制列名。披露型触发条件在这两次申报中未出现，实际采购影响仍不明。",
+          "en": "Reviewed the Q2 2026 Form 10-Q filed 2026-08-07 and the Q3 Form 10-Q filed 2026-11-06. Both filings place Independence magnet equipment in the final stages of commissioning and 10X under construction with commissioning expected to begin in 2028. In Q3, Mountain Pass began further refining SEG+ and expected to start producing separated terbium and dysprosium by year-end 2026. The Q3 filing cites the heavy rare earth facility and the Independence expansion among the drivers of higher year-to-date construction spending. Neither filing attributes a delay or cost increase at Independence, 10X or in heavy rare earth feedstock sourcing to the 2026-06-22 Chinese export-control listing. The disclosure trigger was not met in these two filings, and actual procurement effects remain unclear."
         },
         "nextCheck": "2026 Q2 与 Q3 的 10-Q 中任何归因于出口管制的进度或成本披露（事件驱动）/ any schedule or cost disclosure attributed to export controls in the Q2 and Q3 2026 10-Qs (event-driven)",
         "reading": "unclear",
-        "readingAsOf": "2026-06-22"
+        "readingAsOf": "2026-11-06"
       },
       {
         "id": "capex-funding-to-10x",
