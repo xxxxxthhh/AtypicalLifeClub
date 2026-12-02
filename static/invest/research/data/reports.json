@@ -4289,7 +4289,7 @@
     ],
     "category": "energy",
     "date": "2026-02-19",
-    "lastUpdate": "2026-11-28",
+    "lastUpdate": "2026-12-03",
     "file": "/invest/research/reports/view.html?id=almonty-2026",
     "markdownFiles": {
       "zh": "/invest/research/Almonty_Industries_深度研究报告_2026-02.md",
@@ -4383,13 +4383,13 @@
           "en": "offtake deliveries and customer payments land on the contracted cadence, or Plansee/GTP collections slip and inventory builds"
         },
         "latest": {
-          "zh": "2026 年二季度报表（2026-08-12 随 6-K 提交）首次给出可核对的营运资本证据：应收账款 C$13,128 千元（2025 年末 C$3,085 千元），存货 C$8,664 千元（2025 年末 C$9,418 千元，为下降而非积压），递延收入 2026-06-30 为零（2026-03-31 为 C$3,442 千元，已在二季度确认），上半年经营活动现金流 +C$31,606 千元（2025 上半年 −C$14,917 千元）；按二季度收入 C$42,989 千元折算，应收周转约 28 天。合并层面看不到回款延迟或存货积压。但触发条件点名的是 Plansee/GTP：公司未按交易对手拆分交付量、合约节奏达成率或应收账龄，且分部附注显示 Sangdong 上半年收入仅 C$120 千元，意味着 Sangdong 侧的承购交付尚未形成有意义的履约与回款记录。读数为 unclear：缺的是交易对手层面的交付量对合约节奏、应收账龄，以及 Sangdong 承购的首个规模化交付批次。",
-          "en": "The Q2 2026 statements (furnished on Form 6-K filed August 12, 2026) give the first checkable working-capital evidence: trade receivables of C$13,128 thousand (year-end 2025: C$3,085 thousand), inventories of C$8,664 thousand (year-end 2025: C$9,418 thousand, a decline rather than a build), deferred revenue of nil at June 30, 2026 (C$3,442 thousand at March 31, 2026, recognized in Q2), and H1 operating cash flow of +C$31,606 thousand (H1 2025: -C$14,917 thousand); against Q2 revenue of C$42,989 thousand that is roughly 28 days of receivables. At the consolidated level there is no visible collection slip or inventory build. But the trigger names Plansee/GTP specifically, and the company does not split delivery volumes, contracted-cadence attainment or receivables ageing by counterparty, while the segment note shows H1 Sangdong revenue of only C$120 thousand, meaning the Sangdong side of the offtake has no meaningful delivery or collection record yet. Reading: unclear. The missing evidence is counterparty-level delivery volume against contracted cadence, receivables ageing, and a first at-scale Sangdong offtake delivery."
+          "zh": "Almonty 三季度报表显示，9 月末合并贸易应收为 1,392.8 万加元、流动存货为 897.6 万加元，高于 6 月末的 1,312.8 万和 866.4 万加元。9 月末流动存货仍低于 2025 年底的 941.8 万加元。3 季度递延收入期末余额为 594.8 万加元，管理层将其与季末发运和客户收货的跨季时点相联系。三季度 Sangdong 分部收入为 12.2 万加元。 合并应收与存货分别环比增加 80.0 万及 31.2 万加元。业绩稿还披露季后首箱 Sangdong 精矿已装载，拟运给未具名海外客户。上述披露未将装载、应收或逾期余额归到 Plansee/GTP，也未给出实际交付与约定节奏的对照，承购回款读数仍不明确。 来源: https://almonty.com/third-quarter-2026-financial-results/ · https://almonty.com/wp-content/uploads/2026/11/Almonty_FS_Q3_Sep_30_2026__FINAL_SEDAR_EDGAR__2_of_2.pdf · https://almonty.com/wp-content/uploads/2026/08/Almonty_FS_Q2_Jun_30_2026_FINAL__SEDAR.pdf · https://almonty.com/wp-content/uploads/2026/11/Almonty_MDA__Q3-26__September_30_2026__FINAL__SEDAR_EDGAR_2_of_2.pdf",
+          "en": "Almonty's Q3 statements show September-end consolidated trade receivables of C$13.928 million and current inventories of C$8.976 million, up from C$13.128 million and C$8.664 million at June-end. Current inventories remained below C$9.418 million at year-end 2025. Quarter-end deferred revenue was C$5.948 million, which management links to the timing of shipments and customer receipt around quarter-end. Sangdong segment revenue was C$122,000 in Q3. Consolidated receivables and inventories rose C$800,000 and C$312,000 sequentially. The release also reports post-quarter loading of the first Sangdong concentrate container for shipment to an unnamed overseas customer. These disclosures do not attribute the loading, receivables or overdue balances to Plansee/GTP, or compare actual deliveries with contractual cadence. The offtake and collection reading remains unclear. Sources: https://almonty.com/third-quarter-2026-financial-results/ · https://almonty.com/wp-content/uploads/2026/11/Almonty_FS_Q3_Sep_30_2026__FINAL_SEDAR_EDGAR__2_of_2.pdf · https://almonty.com/wp-content/uploads/2026/08/Almonty_FS_Q2_Jun_30_2026_FINAL__SEDAR.pdf · https://almonty.com/wp-content/uploads/2026/11/Almonty_MDA__Q3-26__September_30_2026__FINAL__SEDAR_EDGAR_2_of_2.pdf"
         },
         "nextCheck": "交易对手层面的承购交付、应收账龄与 Sangdong 首个规模化交付 / counterparty-level offtake deliveries, receivables ageing and the first at-scale Sangdong delivery",
         "nextCheckDate": "2026-11",
         "reading": "unclear",
-        "readingAsOf": "2026-08-17"
+        "readingAsOf": "2026-11-12"
       },
       {
         "id": "financing-dilution",
