@@ -3,6 +3,58 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "nebius-2026",
+      "signalId": "nebius-q3-anonymous-customer-mix-20261112",
+      "type": "facts",
+      "evidenceDate": "2026-11-12",
+      "title": {
+        "en": "Nebius's two largest anonymous customers accounted for 55% of Q3 revenue",
+        "zh": "Nebius Q3 前两大匿名客户合计贡献 55% 营收"
+      },
+      "change": {
+        "en": "Anonymous customers E, D and C accounted for 33%, 22% and 15% of quarterly revenue, putting the top two at 55% using the reported percentages.",
+        "zh": "匿名客户 E、D、C 分别贡献季度营收的 33%、22%、15%，按披露比例计算前两大合计 55%。"
+      },
+      "meaning": {
+        "en": "The filing quantifies anonymous concentration and leaves the combined Microsoft and Meta revenue share and trend unresolved.",
+        "zh": "申报量化了匿名客户集中度，微软与 Meta 的合计份额和趋势仍待核实。"
+      },
+      "next": {
+        "en": "Check the next filing for named customers or an explicit mapping and comparable revenue shares.",
+        "zh": "查下一次申报是否提供客户身份映射及同口径收入份额。"
+      },
+      "id": "research-645c48a955655734114bec33b717e0038fbfd593f21077657a6b4912432d2658",
+      "publishedDate": "2026-12-02",
+      "company": "Nebius Group",
+      "ticker": "NBIS"
+    },
+    {
+      "reportId": "nebius-2026",
+      "signalId": "nebius-q3-arr-rpo-timing-20261112",
+      "type": "facts",
+      "evidenceDate": "2026-11-12",
+      "title": {
+        "en": "Nebius reaches $6.4B in Q3 ARR and shifts the expected $7B threshold to February",
+        "zh": "Nebius Q3 ARR 达 $6.4B，超过 $7B 的预期推至次年 2 月"
+      },
+      "change": {
+        "en": "September-end ARR rose to $6.4B from $3.0B and RPO rose to $38.7B from $37.5B. Management now expects ARR above $7B in February after previously guiding to $7B–$9B in December.",
+        "zh": "9 月末 ARR 从 $3.0B 增至 $6.4B，RPO 从 $37.5B 增至 $38.7B。管理层现预计次年 2 月 ARR 超过 $7B，原指引为 12 月 $7B–$9B。"
+      },
+      "meaning": {
+        "en": "Annualized monthly revenue and ending unsatisfied obligations show changes in scale. The trigger still requires evidence of sustained high-utilization conversion at both companies.",
+        "zh": "单月年化收入和期末未履约金额显示规模变化，原触发条件仍缺两家公司在高利用率下持续转化的证据。"
+      },
+      "next": {
+        "en": "Check subsequent revenue disclosure, the RPO conversion bridge and comparable utilization at both companies.",
+        "zh": "检查公司后续收入披露、RPO 履约桥接及两家公司的可比利用率。"
+      },
+      "id": "research-17fdd76d5a3ee1d2944430566a6e46f231792c38226b0e5734f66eef0e2275c6",
+      "publishedDate": "2026-12-02",
+      "company": "Nebius Group",
+      "ticker": "NBIS"
+    },
+    {
       "reportId": "mp-2026",
       "signalId": "mp-q2-q3-2026-export-control-disclosure-20261106",
       "type": "facts",
