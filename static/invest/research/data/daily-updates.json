@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "vistra-2026",
+      "signalId": "vistra-cogentrix-closing-window-20261109",
+      "type": "facts",
+      "evidenceDate": "2026-11-09",
+      "title": {
+        "en": "Vistra closed Cogentrix within its announced window",
+        "zh": "Vistra 在原定窗口内完成 Cogentrix 交割"
+      },
+      "change": {
+        "en": "The original announcement expected a mid-to-late-2026 close. Vistra confirmed closing on October 30, adding about 5,500 MW of gas-fired capacity.",
+        "zh": "原交易公告预计 2026 年中至年底完成收购，交割公告确认 10 月 30 日已完成，取得约 5,500 MW 燃气装机。"
+      },
+      "meaning": {
+        "en": "Closing met the announced schedule. Plant-level data-center contracts or capacity-market proceeds still need evidence.",
+        "zh": "交割时间符合预期，电厂层面的数据中心合同或容量市场收益仍待核实。"
+      },
+      "next": {
+        "en": "Check the 2026 Form 10-K for acquisition accounting and pro forma results, then track contracts or capacity proceeds attributable to Cogentrix plants.",
+        "zh": "核对 2026 年 10-K 的收购会计和备考业绩，并跟踪可归因于 Cogentrix 电厂的合同或容量收益。"
+      },
+      "id": "research-b5c349c5e9f85ef5fa20d1dd491a9a0e5313be267ef1b304d7b1979e46a0ae4c",
+      "publishedDate": "2026-12-02",
+      "company": "Vistra",
+      "ticker": "VST"
+    },
+    {
       "reportId": "tempus-ai-2026",
       "signalId": "tempus-personalis-closing-and-funding-20261201",
       "type": "facts",
