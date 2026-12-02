@@ -6819,7 +6819,7 @@
     ],
     "category": "tech",
     "date": "2026-02-04",
-    "lastUpdate": "2026-11-20",
+    "lastUpdate": "2026-12-03",
     "file": "/invest/research/reports/view.html?id=amd-2026",
     "markdownFiles": {
       "zh": "/invest/research/AMD_深度研究报告_2026-02.md",
@@ -6857,8 +6857,8 @@
           "en": "the first 1GW ships on schedule in H2 2026 — the core H2 test"
         },
         "latest": {
-          "zh": "2026-11-03 Q3 2026 业绩稿：公司称 Anthropic、Meta、Microsoft、OpenAI、Oracle Cloud Infrastructure 已在首批 Helios 机架上运行模型和负载，MI450 系列已上市。这是发行人对部署状态的描述；稿内与演示稿都没有已出货吉瓦数，也没有 Meta 首个 1GW 的完成情况，电话会未读。 2026-11-04 Q3 10-Q：两家客户的认股权证截至 2026-09-26 均无股份归属或可行权；归属取决于采购里程碑、股价目标及技术和商业条件，所以未归属不等于未出货。10-Q 未给出已出货吉瓦数。",
-          "en": "2026-11-03 Q3 2026 release: the company says Anthropic, Meta, Microsoft, OpenAI and Oracle Cloud Infrastructure are running models and workloads on the first Helios racks, and that the MI450 Series has launched. This is the issuer describing deployment status; neither the release nor the slides give shipped gigawatts or the completion status of the first Meta 1GW, and the call was not read. 2026-11-04 Q3 10-Q: no warrant shares for either customer had vested or become exercisable as of 2026-09-26; vesting depends on purchase milestones, stock-price targets and technical and commercial conditions, so non-vesting does not mean non-shipment. The 10-Q gives no shipped-gigawatt figure."
+          "zh": "2026-11-03 Q3 2026 业绩稿：公司称 Anthropic、Meta、Microsoft、OpenAI、Oracle Cloud Infrastructure 已在首批 Helios 机架上运行模型和负载，MI450 系列已上市。这是发行人对部署状态的描述；稿内与演示稿都没有已出货吉瓦数，也没有 Meta 首个 1GW 的完成情况。 2026-11-04 Q3 10-Q：两家客户的认股权证截至 2026-09-26 均无股份归属或可行权；归属取决于采购里程碑、股价目标及技术和商业条件，所以未归属不等于未出货。10-Q 未给出已出货吉瓦数。 AMD 2 月 24 日公告将 2026 年下半年的时间目标表述为支持首个 1 GW 部署的货物开始出货。10 月 27 日公告明确首批 Helios 机架已在 Meta 安装并处于测试阶段，更广泛部署仍是后续安排。 公告证实具名客户的现场测试。交付量、是否属于首个 1 GW 的合同批次，以及完整部署的进度仍缺少量化证据，原监测读数维持不明确。 来源: https://ir.amd.com/news-events/press-releases/detail/1279/amd-and-meta-announce-expanded-strategic-partnership-to-deploy-6-gigawatts-of-amd-gpus · https://ir.amd.com/news-events/press-releases/detail/1302/amd-and-meta-advance-strategic-partnership-to-power-metas-superintelligence-infrastructure",
+          "en": "2026-11-03 Q3 2026 release: the company says Anthropic, Meta, Microsoft, OpenAI and Oracle Cloud Infrastructure are running models and workloads on the first Helios racks, and that the MI450 Series has launched. This is the issuer describing deployment status; neither the release nor the slides give shipped gigawatts or the completion status of the first Meta 1GW. 2026-11-04 Q3 10-Q: no warrant shares for either customer had vested or become exercisable as of 2026-09-26; vesting depends on purchase milestones, stock-price targets and technical and commercial conditions, so non-vesting does not mean non-shipment. The 10-Q gives no shipped-gigawatt figure. AMD's February 24 announcement schedules the start of shipments supporting the first 1 GW deployment for H2 2026. Its October 27 announcement specifies that initial Helios racks were installed and being tested at Meta, with broader deployment still ahead. The announcement confirms on-site testing at the named customer. It supplies no quantified shipments, link to a contracted batch supporting the first 1 GW, or progress toward the full deployment. The original monitoring reading remains unclear. Sources: https://ir.amd.com/news-events/press-releases/detail/1279/amd-and-meta-announce-expanded-strategic-partnership-to-deploy-6-gigawatts-of-amd-gpus · https://ir.amd.com/news-events/press-releases/detail/1302/amd-and-meta-advance-strategic-partnership-to-power-metas-superintelligence-infrastructure"
         },
         "nextCheck": "2026-H2 出货确认 / H2 shipment confirmation",
         "reading": "unclear",
