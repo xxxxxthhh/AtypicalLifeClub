@@ -12218,7 +12218,7 @@
     ],
     "category": "tech",
     "date": "2026-09-21",
-    "lastUpdate": "2026-11-24",
+    "lastUpdate": "2026-12-02",
     "coverageTier": "full",
     "file": "/invest/research/reports/view.html?id=onds-2026",
     "markdownFiles": {
@@ -12348,11 +12348,13 @@
           "en": "Customer A falling below 10% of quarterly revenue with no replacement, or receivables concentration climbing back above 60%"
         },
         "latest": {
-          "zh": "2026Q2 10-Q Note 2：客户 A 占 Q2 2026 收入 40%、H1 2026 收入 37%（2025 年同期客户 A 19%、客户 B 27%、客户 C 50%）；客户 A 占 2026-06-30 应收账款 43%，2025-12-31 为 73%。地区上以色列占 H1 2026 收入 44.1%（$59.058M），欧洲 23.5%、北美 15.4%。证据边界：公司未披露客户 A 的身份、国别或合同期限，因此无法确认其与以色列收入的关系。",
-          "en": "Q2 2026 10-Q Note 2: Customer A was 40% of Q2 2026 revenue and 37% of first-half revenue (a year earlier Customer A was 19%, Customer B 27% and Customer C 50%); Customer A was 43% of accounts receivable at 2026-06-30, down from 73% at 2025-12-31. Geographically Israel was 44.1% of first-half 2026 revenue ($59.058M), Europe 23.5% and North America 15.4%. Evidence limits: the company discloses neither Customer A's identity nor its country or contract term, so its relationship to the Israeli revenue cannot be confirmed."
+          "zh": "2026-11-12 提交的 Q3 10-Q 附注 2 显示，客户 A 占单季收入 15%，高于 10% 阈值，客户 D 与 E 分别占 21% 和 13%。2026-09-30 应收账款占比达到 10% 的只有客户 A（22%）与 B（12%），无单一客户达到原 60% 阈值。按本期表内匿名标签，原两项下行条件均未触发，读数为阈内。跨期客户身份和收入替代关系未得到确认。 https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm",
+          "en": "Note 2 of the Q3 Form 10-Q filed November 12 reports Customer A at 15% of quarterly revenue, above the 10% threshold. Customers D and E were at 21% and 13%. The only customers at or above 10% of September 30 receivables were A (22%) and B (12%), leaving every individual disclosed share below the 60% threshold. The reading is within on the filing’s anonymous labels. Cross-period customer identity and replacement relationships remain unverified. https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm"
         },
         "nextCheck": "Q3 2026 10-Q 的集中度表 / the concentration table in the Q3 2026 10-Q",
-        "nextCheckDate": "2026-11"
+        "nextCheckDate": "2026-11",
+        "reading": "within",
+        "readingAsOf": "2026-11-12"
       },
       {
         "id": "goodwill-impairment",
