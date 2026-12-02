@@ -6867,5 +6867,28 @@
     "monitoringRefs": [
       "oklo-2026:nrc-licensing"
     ]
+  },
+  {
+    "id": "ondas-q3-2026-customer-concentration-20261112",
+    "date": "2026-11-12",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Ondas 三季报披露客户 A 占单季收入 15%、期末应收 22%",
+      "en": "Ondas reports Customer A at 15% of Q3 revenue and 22% of period-end receivables"
+    },
+    "detail": {
+      "zh": "2026-11-12 提交的 Q3 10-Q 附注 2 显示，客户 A 占单季收入 15%，高于 10% 阈值，客户 D 与 E 分别占 21% 和 13%。2026-09-30 应收账款占比达到 10% 的只有客户 A（22%）与 B（12%），无单一客户达到原 60% 阈值。按本期表内匿名标签，原两项下行条件均未触发，读数为阈内。跨期客户身份和收入替代关系未得到确认。 https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm",
+      "en": "Note 2 of the Q3 Form 10-Q filed November 12 reports Customer A at 15% of quarterly revenue, above the 10% threshold. Customers D and E were at 21% and 13%. The only customers at or above 10% of September 30 receivables were A (22%) and B (12%), leaving every individual disclosed share below the 60% threshold. The reading is within on the filing’s anonymous labels. Cross-period customer identity and replacement relationships remain unverified. https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "ONDS"
+    ],
+    "reportIds": [
+      "onds-2026"
+    ],
+    "monitoringRefs": [
+      "onds-2026:customer-concentration"
+    ]
   }
 ]
