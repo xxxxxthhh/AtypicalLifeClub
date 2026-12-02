@@ -5928,9 +5928,12 @@
           "en": "Trainium deployment materially outruns the current commitment cadence and displaces merchant-GPU share inside AWS, or conversely Trainium commitments are delayed, cut, or cancelled"
         },
         "latest": {
-          "zh": "官方财报稿：芯片业务年化收入运行率超过 $25B、三位数增长；Anthropic 与 OpenAI 各自做出多年期多吉瓦级 Trainium 承诺；Graviton5 全面上市、覆盖前 1,000 大 EC2 客户的 98%、收入承诺环比增长近 3 倍。据电话会报道，Trainium 收入承诺超过 $225B，OpenAI 承诺约 2 GW 并自 2027 年起爬坡。尚无可用于分级的部署量或份额披露",
-          "en": "official release: the chips business exceeded a $25B annual revenue run rate at triple-digit growth; Anthropic and OpenAI each made multi-year, multi-gigawatt Trainium commitments; Graviton5 reached general availability at 98% of the top 1,000 EC2 customers with revenue commitments up nearly 3x sequentially. Per call coverage, Trainium revenue commitments exceed $225B and OpenAI committed to roughly 2 GW ramping from 2027. No deployment-volume or share disclosure exists yet to grade against"
+          "zh": "2026-12-01 Amazon 披露，Anthropic 的 Claude 模型运行在超过 100 万颗 Trainium2 芯片上，Trainium 承载 Amazon Bedrock 的大部分流量。公司重申 OpenAI 自 2027 年起的 2 GW Trainium 容量承诺，并计划于 2027 年下半年推出 Trainium4。此前电话会报道的逾 2,250 亿美元为收入承诺。",
+          "en": "On December 1, 2026, Amazon said Anthropic’s Claude models run on more than one million Trainium2 chips and Trainium powers a majority of Amazon Bedrock traffic. Amazon reiterated OpenAI’s 2 GW Trainium capacity commitment starting in 2027 and expects Trainium4 availability in the second half of 2027. The previously reported figure above $225B refers to revenue commitments."
         },
+        "reading": "unclear",
+        "readingAsOf": "2026-12-01",
+        "readingNote": "已有具名客户的部署量，但缺少可比的承诺进度和 AWS 整体商用 GPU 份额。OpenAI 的容量仍属承诺，Amazon 这篇公告未披露承诺推迟、缩减或取消。原条件尚无法判定。 / The disclosure quantifies deployment for one named customer. A comparable commitment schedule and AWS-wide merchant GPU share are unavailable. OpenAI’s capacity remains a commitment, and the announcement gives no evidence of delays, cuts or cancellations. The original condition remains unresolved.",
         "nextCheck": "Trainium 部署披露与 OpenAI 自 2027 年起的爬坡 / Trainium deployment disclosures and the OpenAI ramp from 2027"
       }
     ],
