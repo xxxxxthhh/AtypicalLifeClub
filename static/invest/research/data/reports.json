@@ -7425,7 +7425,7 @@
     ],
     "category": "nuclear",
     "date": "2026-02-10",
-    "lastUpdate": "2026-11-18",
+    "lastUpdate": "2026-12-02",
     "file": "/invest/research/reports/view.html?id=oklo-2026",
     "markdownFiles": {
       "zh": "/invest/research/Oklo_深度研究报告_2026-02.md",
@@ -7546,12 +7546,12 @@
           "en": "licensing milestones advance or stall — the primary gate"
         },
         "latest": {
-          "zh": "2026-08-07 提交的 Q2 2026 10-Q：里程碑推进，但路径需分清。首堆 Aurora-INL 走的是 **DOE** 授权而非 NRC 许可——DOE 已于 2026-06-11 批准其初步文件化安全分析（PDSA）。DOE 另于 2026-07-23 批准 Groves 同位素试验堆启动，该堆已于 2026-08-05 达到首次临界（DOE 反应堆试点计划下首个在私有土地上临界的反应堆），但它是同位素试验堆、不是 Aurora 电源堆。NRC 侧目前仅有：爱达荷放射化学实验室的材料许可，以及田纳西燃料回收设施的预申请阶段沟通。",
-          "en": "Q2 2026 Form 10-Q filed 2026-08-07: milestones advanced, but the pathways must be kept distinct. The first powerhouse, Aurora-INL, is being pursued under **DOE** authorization rather than NRC licensing — DOE approved its Preliminary Documented Safety Analysis on 2026-06-11. DOE separately granted startup authorization for the Groves Isotope Test Reactor on 2026-07-23, and Groves achieved first criticality on 2026-08-05 (the first reactor under the DOE Reactor Pilot Program to reach criticality on private land) — but Groves is a radioisotope test reactor, not an Aurora powerhouse. On the NRC side there is so far only a materials licence for the Idaho Radiochemistry Laboratory and pre-application engagement on the Tennessee fuel-recycling facility."
+          "zh": "Oklo 2026-11-06 提交的 Q3 10-Q 披露，NRC 于 2026 年 4 月批准了 Aurora-ID 的主要设计准则专题报告。申报将 DOE 授权列为该项目的主要路径，并披露公司仍在与 NRC 沟通、评估未来申请。NRC 于 10 月 26 日发布、计划于 11 月 25 日生效的规则为未来 NRC 申请利用此前经 DOE 授权反应堆的资料提供路径。本期项目层面的新许可里程碑或受阻情况待验证，读数为不明。 https://www.sec.gov/Archives/edgar/data/1849056/000162828026071319/oklo-20260930.htm",
+          "en": "Oklo’s Q3 Form 10-Q, filed November 6, says the NRC approved the principal design criteria topical report for Aurora-ID in April 2026. The filing identifies DOE authorization as the project’s primary route and describes ongoing NRC engagement and evaluation of future applications. An NRC rule published October 26, scheduled to take effect November 25, provides a route for using information from previously DOE-authorized reactors in future NRC applications. A new project-specific licensing milestone or stall in the current period remains unverified, so the reading is unclear. https://www.sec.gov/Archives/edgar/data/1849056/000162828026071319/oklo-20260930.htm"
         },
         "nextCheck": "NRC 里程碑 / NRC milestones",
-        "reading": "within",
-        "readingAsOf": "2026-08-07"
+        "reading": "unclear",
+        "readingAsOf": "2026-11-06"
       },
       {
         "id": "first-reactor-cost-timeline",
