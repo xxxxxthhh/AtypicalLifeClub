@@ -1,7 +1,7 @@
 # Airbnb (NASDAQ: ABNB) Deep Research Report
 
 Coverage date: 2026-02-13
-Last updated: 2026-11-28
+Last updated: 2026-12-03
 Ticker: NASDAQ: ABNB
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
@@ -16,6 +16,8 @@ Disclaimer: This report is for informational and research purposes only. It does
 > **[June 25, 2026 Update — historical, superseded by the August 7, 2026 version above]** Valuation refresh and Q1 2026 earnings incorporation. Key changes: Stock price rose from ~$119 to ~~$142.90~~ (+20%), market cap from ~$71.4B to ~~$85.7B~~. Q1 2026 revenue grew +17.9% YoY (beating 14-16% guidance), but earnings grew only +3.9% (margin compression). TTM P/E expanded from ~29x to ~~35.4x~~, P/S from ~5.9x to 6.8x, P/FCF from ~15.5x to ~~26.9x~~ (TTM levered FCF ~~$3.19B~~ vs FY2025 $4.6B). Valuation has materially expanded, shifting the core tension from "can growth re-accelerate?" to "has the price already priced in the optimism?" Q1 delivered on the growth re-acceleration promise, but margin and FCF quality warrant monitoring.
 
 ## Executive Summary
+
+> **2026-12-03 monitoring update:** Airbnb reported implied take rates of 13.2% in Q2 and 17.6% in Q3, both above 12.7%. In the November 5 earnings call, management described little referral traffic and even fewer bookings from Muse and Instinct, with referral traffic broadly flat over the prior four weeks. The reviewed disclosures did not attribute an overall Airbnb traffic or bookings slowdown to third-party AI agents. The `take-rate-ai-agents` reading remains `within`; the historical valuation basis, published stance and conviction are unchanged. [Q2 shareholder letter](https://s26.q4cdn.com/656283129/files/doc_financials/2026/q2/Airbnb-Q2-2026-Shareholder-Letter-FINAL-1.pdf) [Q3 shareholder letter](https://s26.q4cdn.com/656283129/files/doc_financials/2026/q3/Airbnb-Q3-2026-Shareholder-Letter-FINAL.pdf) [Q3 call transcript](https://s26.q4cdn.com/656283129/files/content_files/Airbnb-Q3-2026-Earnings-Call-Transcript.pdf)
 
 > **2026-11-28 regulatory monitoring update:** In its [November 5 Q3 2026 Form 10-Q, Note 9](https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/abnb-20260930.htm), Airbnb states that in May it entered into an agreement to obtain a EUR 70 million ($80 million) surety bond under a court order. The bond suspends enforcement of the proposed EUR 65 million ($76 million) Spanish short-term rental fine and covers related interest pending resolution. Airbnb disputes the fine and the applicability of the rules and says the potential loss is neither probable nor estimable. The Q3 disclosures reviewed identify no major-market short-term rental ban or cap that Airbnb describes as material, so `regulation-supply` remains within its threshold. The historical valuation basis still applies, and the published stance and conviction are unchanged.
 
