@@ -6775,5 +6775,28 @@
     "monitoringRefs": [
       "mp-2026:china-export-control-listing"
     ]
+  },
+  {
+    "id": "vistra-pjm-clearing-price-comparison-20261109",
+    "date": "2026-11-09",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Vistra 在 PJM 两轮竞拍的中标量增加，清算价下降约 2.5%",
+      "en": "Vistra's PJM cleared volume rose as the clearing price fell about 2.5%"
+    },
+    "detail": {
+      "zh": "Q3 10-Q 列示 Vistra 在 2028/29 交付年以 $325.00/MW-day 中标 10,924 MW。前一交付年为约 10,566 MW，加权价 $333.44/MW-day。两轮比较中标容量增加约 3.4%，价格下降约 2.5%。同一 10-Q 分别列示 East 较高的已实现容量价格和 Texas 较高的已实现电能利润，均为前九个月收入减燃料成本改善的因素。数据中心对价格的贡献和 Texas 可比容量溢价仍待核实。 https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm https://www.sec.gov/Archives/edgar/data/1692819/000119312525322976/d933668d8k.htm",
+      "en": "Vistra's Q3 Form 10-Q shows 10,924 MW cleared at $325.00/MW-day for delivery year 2028/29. It had cleared about 10,566 MW at a weighted average of $333.44/MW-day for 2027/28. Across the two auctions, cleared volume rose about 3.4% and the price fell about 2.5%. The Q3 filing gives higher realized East capacity prices and higher realized Texas energy margins as separate drivers of improved nine-month revenue net of fuel. The two disclosures do not isolate the contribution from data-center demand or give a comparable Texas capacity premium. https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm https://www.sec.gov/Archives/edgar/data/1692819/000119312525322976/d933668d8k.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "VST"
+    ],
+    "reportIds": [
+      "vistra-2026"
+    ],
+    "monitoringRefs": [
+      "vistra-2026:gas-capacity-market"
+    ]
   }
 ]
