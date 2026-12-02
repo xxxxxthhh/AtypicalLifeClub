@@ -5980,9 +5980,15 @@
       "en": "At US$160/lb spot, the Q3 MD&A lowers the 2029 and 2030 realization estimates from US$101 and US$106/lb in Q2 to US$98 and US$104/lb, meeting the original monitoring condition. Cameco attributes this primarily to a pricing-method correction for one contract and says it does not indicate a significant portfolio change. The derived gaps between the quarterly realized price and the quarter-end long-term indicator were US$25.29, US$27.71 and US$30.72/lb across Q1–Q3. Convergence across delivery years remains open. Sources: https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf"
     },
     "crossChecks": [],
-    "tickers": ["CCJ"],
-    "reportIds": ["cameco-2026"],
-    "monitoringRefs": ["cameco-2026:realized-vs-market-price-gap"]
+    "tickers": [
+      "CCJ"
+    ],
+    "reportIds": [
+      "cameco-2026"
+    ],
+    "monitoringRefs": [
+      "cameco-2026:realized-vs-market-price-gap"
+    ]
   },
   {
     "id": "cameco-key-lake-outage-schedule-20261030",
@@ -6135,9 +6141,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:mrr-cabinet-yield"
+    ]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6152,9 +6164,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:xscale-jv-economics"
+    ]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6169,9 +6187,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["GEV"],
-    "reportIds": ["gevernova-2026"],
-    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
+    "tickers": [
+      "GEV"
+    ],
+    "reportIds": [
+      "gevernova-2026"
+    ],
+    "monitoringRefs": [
+      "gevernova-2026:valuation-wind-drag"
+    ]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6681,6 +6705,29 @@
     ],
     "monitoringRefs": [
       "tempus-ai-2026:personalis-closing-liquidity"
+    ]
+  },
+  {
+    "id": "vistra-cogentrix-closing-window-20261109",
+    "date": "2026-11-09",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Vistra 在原定窗口内完成 Cogentrix 交割",
+      "en": "Vistra closed Cogentrix within its announced window"
+    },
+    "detail": {
+      "zh": "Vistra 1 月 5 日预计交易于 2026 年中至年底交割，10 月 30 日公告确认已完成交割，涉及约 5,500 MW 燃气装机。11 月 9 日提交的第三季度 10-Q 附注 2 指向 2026 年 10-K 中的收购会计与备考业绩披露。交割时间符合预期，仍待核实 Cogentrix 电厂对应的数据中心合同或容量市场收益。 https://investor.vistracorp.com/2026-01-05-Vistra-Adds-to-its-Industry-Leading-Generation-Portfolio-with-Acquisition-of-Cogentrix https://investor.vistracorp.com/2026-10-30-Vistra-Completes-Acquisition-of-Cogentrix-Energy,-Expanding-Diverse-Generation-Fleet https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm",
+      "en": "Vistra's January 5 announcement expected a mid-to-late-2026 close. Its October 30 release confirms the acquisition closed with about 5,500 MW of gas-fired capacity. Note 2 of the Q3 Form 10-Q filed November 9 points to the 2026 Form 10-K for acquisition accounting and pro forma results. The close was on schedule. Data-center contracts or capacity-market proceeds attributable to Cogentrix plants still need to be verified. https://investor.vistracorp.com/2026-01-05-Vistra-Adds-to-its-Industry-Leading-Generation-Portfolio-with-Acquisition-of-Cogentrix https://investor.vistracorp.com/2026-10-30-Vistra-Completes-Acquisition-of-Cogentrix-Energy,-Expanding-Diverse-Generation-Fleet https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "VST"
+    ],
+    "reportIds": [
+      "vistra-2026"
+    ],
+    "monitoringRefs": [
+      "vistra-2026:cogentrix-integration"
     ]
   }
 ]
