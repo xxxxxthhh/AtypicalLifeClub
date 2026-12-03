@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "lam-research-2026",
+      "signalId": "lam-research-september-2026-systems-demand-20261022",
+      "type": "facts",
+      "evidenceDate": "2026-10-22",
+      "title": {
+        "en": "Lam Research September-quarter Systems revenue rose 34.9% sequentially, with HBM and advanced-logic process adoption detailed on the call",
+        "zh": "Lam Research 9 月季度 Systems 收入环比增长 34.9%，电话会补充 HBM 与先进逻辑工艺进展"
+      },
+      "change": {
+        "en": "The 10-Q reports $5.733B in September-quarter Systems revenue, up 34.9% sequentially and 61.6% year over year. Management attributed about 80% of calendar-year-to-date Systems revenue growth to foundry/logic and DRAM combined.",
+        "zh": "10-Q 列示 9 月季度 Systems 收入 $5.733B，环比 +34.9%、同比 +61.6%。管理层称 foundry/logic 和 DRAM 合计贡献年初至今约 80% 的 Systems 收入增量。"
+      },
+      "meaning": {
+        "en": "Aether is ramping in HBM production and Syndion won advanced-logic and HBM TSV applications. The revenue increase and reported deployments support the quarterly process-intensity reading. The separate HBM and advanced-logic revenue contributions are undisclosed.",
+        "zh": "Aether 已在 HBM 量产中爬坡，Syndion 获得先进逻辑及 HBM TSV 项目。收入增长和实际导入支持该季工艺强度读数，HBM 和先进逻辑各自收入贡献仍未单列。"
+      },
+      "next": {
+        "en": "Check December-quarter Systems revenue and evidence of further production adoption.",
+        "zh": "核对 12 月季度 Systems 收入及后续量产导入。"
+      },
+      "id": "research-55987e5f9f9c24ea2ff7d0286272b617e76d13b368abb81584a872de77b225aa",
+      "publishedDate": "2026-12-04",
+      "company": "Lam Research",
+      "ticker": "LRCX"
+    },
+    {
       "reportId": "crdo-2026",
       "signalId": "credo-fy27-q2-ordinary-shares-and-customer-concentration",
       "type": "facts",
