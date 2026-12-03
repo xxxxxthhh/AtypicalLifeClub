@@ -155,7 +155,7 @@
       "company": "Arista Networks",
       "expectedDate": "2026-11-03",
       "precision": "day",
-      "status": "issuer-confirmed",
+      "status": "stale",
       "session": "after-close",
       "sourceUrl": "https://www.arista.com/en/company/news/press-release/24817-pr-20261006",
       "sourceType": "issuer-ir",
