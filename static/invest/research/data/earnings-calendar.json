@@ -868,7 +868,7 @@
       "company": "Cerebras Systems",
       "expectedDate": "2026-11-12",
       "precision": "day",
-      "status": "issuer-confirmed",
+      "status": "stale",
       "session": "after-close",
       "sourceUrl": "https://investors.cerebras.ai/news-releases/news-release-details/cerebras-systems-announces-date-third-quarter-2026-financial",
       "sourceType": "issuer-ir",
