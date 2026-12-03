@@ -1,12 +1,14 @@
 # Lumentum (LITE) Deep Research Report — Laser Economics, Architecture Migration and Growth Pricing
 
 Coverage date: 2026-10-19
-Last updated: 2026-11-27
+Last updated: 2026-12-03
 Ticker: NASDAQ: LITE
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 Reporting period: FY2026, ended 2026-06-27, incorporating issuer updates available through 2026-10-19. Common price anchor: the completed U.S. regular-session close on 2026-10-16. Dollar amounts are USD millions (M) unless specified; B denotes billions. Actual results, company objectives and research assumptions are identified separately.
 
 ## Executive Summary <!-- report-module:overview -->
+
+> **2026-12-01 · Marvell and Lumentum file a preliminary merger S-4.** The preliminary December 1 Form S-4 retains the fixed ratio of 4.500 Marvell common shares for each Lumentum common share. Marvell said the same day that it was targeting closing by calendar year-end 2027. The preliminary filing is the completed step. Calendar year-end is a management objective, subject to both stockholder votes, regulatory approvals, effectiveness of the registration statement and other conditions. The report retains its historical valuation basis. [Original filing 1](https://www.sec.gov/Archives/edgar/data/1835632/000110465926133358/tm2630233-1_s4.htm) · [Original filing 2](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm)
 
 > **2026-11-27 · Lumentum Q1 FY2027 customer concentration and quarterly diluted shares** (2026-11-03)
 > For the quarter ended September 26, 2026, the two largest end customers accounted for 37% and 11% of net revenue (22% and 21% a year earlier). Form 10-Q Note 3 used 101.7M weighted-average diluted shares for GAAP EPS. The earnings release used 101.0M for non-GAAP EPS. The 37% share crosses the 35% customer threshold. The two share counts are period-weighted EPS denominators. The working fully diluted share count and cash-retention condition still require separate evidence. Use a same-date capitalization and cash-retention bridge to test the 104M condition and adjudicate how the concentration leg relates to the original compound trigger. Primary sources [1](https://www.sec.gov/Archives/edgar/data/1633978/000162828026069615/lite-20260926.htm) · [2](https://www.sec.gov/Archives/edgar/data/1633978/000162828026068655/lite_ex991xq1fy27.htm)
