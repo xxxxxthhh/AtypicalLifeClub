@@ -880,7 +880,7 @@
       "company": "Rocket Lab",
       "expectedDate": "2026-11-09",
       "precision": "day",
-      "status": "issuer-confirmed",
+      "status": "stale",
       "session": "after-close",
       "sourceUrl": "https://investors.rocketlabcorp.com/node/13431/pdf",
       "sourceType": "issuer-ir",
