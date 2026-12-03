@@ -563,7 +563,7 @@
       "company": "Quanta Services, Inc.",
       "expectedDate": "2026-10-29",
       "precision": "day",
-      "status": "issuer-confirmed",
+      "status": "stale",
       "session": "before-open",
       "sourceUrl": "https://investors.quantaservices.com/news-events/press-releases/detail/406/quanta-services-announces-third-quarter-2026-earnings-release-webcast-schedule",
       "sourceType": "issuer-ir",
