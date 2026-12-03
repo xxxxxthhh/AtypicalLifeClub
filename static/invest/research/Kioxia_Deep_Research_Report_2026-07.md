@@ -3,9 +3,11 @@
 > **2026-10-31 review of monitoring**: Q2 FY2026 (released 2026-10-30) operating margin rose to 80.43% from Q1's 71.87%, so peak-margin-mean-reversion is within; capacity-discipline stays unclear (K3 site preparation and a capex plan, but no equipment-investment decision and no Samsung / SK / YMTC evidence in this window); h1-guidance-delivery, capital-returns-execution and nand-supply-gap are not re-graded in this factual pass.
 
 Coverage date: 2026-07-31
-Last updated: 2026-11-29
+Last updated: 2026-12-03
 Ticker: TSE: 285A
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence. All prices and market caps are point-in-time snapshots; financial figures follow the company's disclosed basis.
+
+> **2026-11-25 · Kioxia Holdings discloses an intragroup dividend.** The November 25 notice says consolidated subsidiary Kioxia Corporation resolved to pay the parent ¥2.2149 trillion. The parent expected receipt on November 27. Kioxia says the dividend is operating income in the parent-only statements with no effect on consolidated earnings. The notice does not confirm a payment to external shareholders. The report retains its historical valuation basis. [Original filing 1](https://ssl4.eir-parts.net/doc/285A/tdnet/2922022/00.pdf)
 
 > **Background and fiscal-year note:** Kioxia is the former Toshiba Memory — the semiconductor memory business of Toshiba, which invented NAND flash in 1987. It was carved out of Toshiba in 2017, acquired in 2018 by a Bain Capital-led consortium for about $18 billion, and listed on the Tokyo Stock Exchange in December 2024 at ¥1,455 per share. The fiscal year ends in March. In this report, **FY2025** means the fiscal year ended March 31, 2026; **Q1 FY2026** means the April-June 2026 quarter (the company's "FY ending March 2027, Q1"), reported **after the close on 2026-07-31** — the latest quarter as of writing. This is **initial coverage**. Read alongside this hub's SanDisk, SK hynix, and Micron reports — Kioxia and SanDisk share NAND fab output through the Flash Ventures joint venture (extended to 2034), making them twin exposures on the same AI storage value chain.
 
