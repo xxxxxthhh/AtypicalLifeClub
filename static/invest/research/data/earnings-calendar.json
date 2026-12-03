@@ -144,7 +144,7 @@
       "company": "Nebius Group",
       "expectedDate": "2026-11-12",
       "precision": "day",
-      "status": "issuer-confirmed",
+      "status": "stale",
       "session": "before-open",
       "sourceUrl": "https://nebius.com/newsroom/nebius-group-announces-date-of-third-quarter-2026-results-and-conference-call",
       "sourceType": "issuer-ir",
