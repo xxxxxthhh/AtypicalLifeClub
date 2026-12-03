@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "crdo-2026",
+      "signalId": "credo-fy27-q2-ordinary-shares-and-customer-concentration",
+      "type": "facts",
+      "evidenceDate": "2026-12-02",
+      "title": {
+        "en": "Credo Q2 shares outstanding and end-customer concentration",
+        "zh": "Credo Q2 流通股数与终端客户集中度"
+      },
+      "change": {
+        "en": "Credo had 188.862M ordinary shares outstanding on October 31, up from 187.768M on August 1. End customer A accounted for 51% of quarterly revenue.",
+        "zh": "10 月 31 日期末流通普通股为 188.862M，8 月 1 日期末为 187.768M。终端客户 A 占季度收入 51%。"
+      },
+      "meaning": {
+        "en": "The largest end customer crossed the 40% threshold. The exact top-four share remains unverified. The share-count threshold applies at FY2027 year-end.",
+        "zh": "最大终端客户占比越过 40% 门槛，前四家占比仍待核实。股数门槛以 FY2027 年末为准。"
+      },
+      "next": {
+        "en": "Recheck end-customer concentration at the next filing and test the share-count threshold using the FY2027 annual report.",
+        "zh": "用下一份财报复核客户集中数据，并用 FY2027 年报核对期末普通股数。"
+      },
+      "id": "research-ff88f8c978d05b29a68d3ae857dc9b8a1f6735aa9b985640958d0d1cff39a146",
+      "publishedDate": "2026-12-04",
+      "company": "Credo",
+      "ticker": "CRDO"
+    },
+    {
       "reportId": "onds-2026",
       "signalId": "ondas-q3-2026-dzyne-ppa-20261112",
       "type": "facts",
