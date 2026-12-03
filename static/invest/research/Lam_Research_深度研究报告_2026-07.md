@@ -1,7 +1,7 @@
 # Lam Research 深度研究报告 - AI 内存与先进逻辑的刻蚀/沉积校验
 
 标的收录日期：2026-07-05
-最近更新日期：2026-10-22
+最近更新日期：2026-12-04
 代码：NASDAQ: LRCX
 免责声明：本报告仅用于信息与研究交流，不构成任何投资建议，请自行完成尽职调查。
 
@@ -147,9 +147,11 @@
 
 ## 9. 催化与监测
 
+> **2026-12-04 补充 9 月季度监测（证据日期为 2026-10-21 和 2026-10-22）。** 10-Q 列示 Systems revenue 为 $5.733B，6 月季度为 $4.250B，上年同期为 $3.548B。按申报原数计算，环比增长 34.9%，同比增长 61.6%。申报将环比增量主要归因于 foundry 和存储设备支出。10 月 21 日电话会上，管理层称 foundry/logic 和 DRAM 合计贡献 2026 年初至今约 80% 的 Systems revenue 增量，同时称 Aether 已在 HBM 量产中爬坡，Syndion 获得先进逻辑及 HBM TSV 项目。实际 Systems 收入增长与工艺导入支持 9 月季度的工艺强度读数。公开材料未单列 HBM 与先进逻辑各自的收入贡献。下次以 12 月季度业绩和进一步量产导入为准。估值保留 2026-07-30 历史口径，已发布的立场与确信度维持原样。[10-Q](https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm) · [发行人官网电话会逐字稿](https://investor.lamresearch.com/content/dam/investor/image/LRCX-USQ_Transcript_2026-10-21.pdf)
+
 | 监测项 | 最新读数 | 触发器 | 下次检查 |
 | --- | --- | --- | --- |
-| 刻蚀/沉积 AI 需求 | ~~Systems revenue $3.731B~~ ~~Systems revenue $4.250B（6 月季度；环比 +14%、同比 +24%）~~ **Systems revenue $5.733B（9 月季度；环比 +35%、同比 +62%，上年同期 $3.548B）；新闻稿未归因于 HBM 或先进逻辑（reading：unclear，截至 2026-10-21）** | Systems revenue 继续增长，验证 HBM/先进逻辑 process intensity | 12 月季度业绩（季度截至 2026-12-27；发行人尚未公布发布日期） |
+| 刻蚀/沉积 AI 需求 | ~~Systems revenue $3.731B~~ ~~Systems revenue $4.250B（6 月季度；环比 +14%、同比 +24%）~~ **9 月季度 Systems revenue 为 $5.733B（环比 +34.9%、同比 +61.6%）。管理层称，foundry/logic 与 DRAM 合计贡献年初至今约 80% 的 Systems revenue 增量。Aether 已在 HBM 量产中爬坡，Syndion 获得先进逻辑及 HBM TSV 项目（reading：within，截至 2026-10-22）。** | Systems revenue 继续增长，验证 HBM/先进逻辑 process intensity | 12 月季度业绩（季度截至 2026-12-27；发行人尚未公布发布日期） |
 | China/Korea/Taiwan mix | ~~Q revenue mix: China 34%、Korea 23%、Taiwan 23%~~ ~~6 月季度：Taiwan 27%、China 26%、Korea 20%、Japan 9%、US 9%~~ **9 月季度：China 35%、Korea 20%、Taiwan 18%、Japan 9%、US 8%、东南亚 6%、欧洲 4%；按四舍五入后的占比推算，中国收入由约 $1.75B 升至约 $2.88B，Taiwan 由约 $1.82B 降至约 $1.48B；新闻稿无出口管制更新（reading：unclear，截至 2026-10-21）** | 中国收入或出口限制转弱，或 Korea/Taiwan HBM/逻辑需求不再补位 | 12 月季度业绩（季度截至 2026-12-27；发行人尚未公布发布日期） |
 | Deferred revenue 与日本验收 | ~~Deferred revenue $2.22B；Japan future revenue shipments 约 $434M~~ ~~Deferred revenue 升至 $2.43B；日本 future-revenue shipments 约 $490.2M~~ **Deferred revenue 升至 $2.66B；待验收日本出货的预计未来收入约 $468.3M（6 月季度 $490.2M）；未披露可供检验「按计划」的验收计划（reading：unclear，截至 2026-10-21）** | 对日本 future revenue shipments 按计划验收并确认收入 | 12 月季度业绩（季度截至 2026-12-27；发行人尚未公布发布日期） |
 | 6 月季度指引兑现 | ~~June-quarter guide: revenue $6.60B +/- $400M、operating margin 36.5% +/- 1pct~~ ~~6 月季度实报营收 $6.72B（+30% Y/Y）、non-GAAP op margin 38.4%、non-GAAP EPS $1.82，均高于指引；9 月季度指引营收 $8.10B +/- $400M、non-GAAP EPS $2.15 +/- $0.15~~ **6 月季度已满足本触发器（营收 $6.72B、non-GAAP op margin 38.4%）；9 月季度实报营收 $8.22B、non-GAAP EPS $2.20 再次高于 $8.10B / $2.15 指引中点，non-GAAP op margin 40.2%；12 月季度指引营收 $8.60B +/- $400M、op margin 40.5% +/- 1%、EPS $2.33 +/- $0.15（历史reading：within，截至 2026-07-30；9月实报不重定义6月触发器）** | 收入接近 $6.60B 中点且 operating margin 接近 36.5% | 6月条件已于2026-07-30满足；12月新证据不重定义历史触发器 |
