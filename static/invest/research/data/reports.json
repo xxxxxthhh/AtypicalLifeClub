@@ -1693,7 +1693,7 @@
     ],
     "category": "energy",
     "date": "2026-07-05",
-    "lastUpdate": "2026-11-30",
+    "lastUpdate": "2026-12-04",
     "file": "/invest/research/reports/view.html?id=nrg-2026",
     "markdownFiles": {
       "zh": "/invest/research/NRG_Energy_深度研究报告_2026-07.md",
@@ -1821,13 +1821,13 @@
           "en": "net debt / adjusted EBITDA fails to move toward the <3.0x target, or buybacks crowd out credit quality"
         },
         "latest": {
-          "zh": "2026-11-09 Q3 业绩稿与 10-Q：截至 2026-10-31 已回购 $977M（2026 年计划 $1.0B）；公司计划 2026–2027 年合计回购 $3B，其中增量 $1B 预计在 2026 Q4 结束前开始（早于 2027 Q2 资产出售交割）；交割后再减债 $2B「以维持当前杠杆水平」，2027 年计划减债合计 $3B。2026-09-30 一年内到期长期债务及融资租赁 $1,079M＋长期债务及融资租赁 $21,844M＝$22,923M（2025 年末 $16,443M），现金 $148M，总流动性 $6,027M。2026 调整后 EBITDA 指引 $5,325–5,825M 维持；2027 首发 $5,500–6,000M（未计入资产出售）。",
-          "en": "2026-11-09 Q3 release and 10-Q: $977M of shares had been repurchased through 2026-10-31 (2026 plan $1.0B); the company plans $3B of repurchases across 2026-2027, including an incremental $1B expected to begin before the end of Q4 2026 (ahead of the Q2 2027 asset-sale closing); after closing it plans a further $2B of debt reduction 'to maintain the Company's current leverage profile', for $3B of planned 2027 debt reduction. At 2026-09-30, current long-term debt and finance leases of $1,079M plus long-term debt and finance leases of $21,844M total $22,923M (year-end 2025: $16,443M), with $148M of cash and $6,027M of total liquidity. 2026 Adjusted EBITDA guidance of $5,325-5,825M is reaffirmed; 2027 is initiated at $5,500-6,000M (excluding the asset sale)."
+          "zh": "2026-11-09 Q3 业绩稿与 10-Q：截至 9 月末已回购 $963M，10 月再回购 $14M，累计 $977M（2026 年计划 $1.0B）。截至 9 月末原授权余额为 $2,344M；董事会于 11 月 6 日追加 $1B 授权。公司计划 2026–2027 年合计回购 $3B，增量回购预计在 2026 Q4 结束前启动，早于目标为 2027 Q2 的资产出售交割。公司称股东回报取决于信用指标等条件，并计划交割后再减债 $2B 以维持当前杠杆水平，2027 年计划减债合计 $3B。9 月末债务及融资租赁为 $22,923M（2025 年末 $16,443M），现金 $148M，总流动性 $6,027M。2026 调整后 EBITDA 指引维持在 $5,325–5,825M；2027 首发指引为 $5,500–6,000M（未计资产出售）。",
+          "en": "November 9 Q3 release and Form 10-Q: NRG repurchased $963M through September 30 and another $14M in October, for $977M in total (2026 plan: $1.0B). At September 30, $2,344M remained under the existing authorization. The board authorized another $1B on November 6. NRG plans $3B of repurchases across 2026–2027 and expects the incremental program to start before the end of Q4 2026, ahead of the targeted Q2 2027 asset-sale closing. NRG says capital returns depend in part on satisfactory credit metrics and plans $2B in additional debt reduction after closing to maintain its current leverage profile, for total planned debt reduction of $3B in 2027. At September 30, debt and finance leases were $22,923M (year-end 2025: $16,443M), cash was $148M and total liquidity was $6,027M. Adjusted EBITDA guidance remains $5,325–5,825M for 2026, with initial 2027 guidance of $5,500–6,000M excluding the asset sale."
         },
         "nextCheck": "H2 debt、FCFbG 与资本配置 / H2 debt, FCFbG and capital allocation",
         "reading": "unclear",
         "readingAsOf": "2026-11-09",
-        "readingNote": "审阅文件未给出公司口径 net debt／adjusted EBITDA，无法判断是否向 <3.0x 下降；公司表述为「维持」而非下降，且增量回购早于出售所得。条件未能确认成立或不成立，评不明。 / The reviewed documents give no company-basis net debt / adjusted EBITDA, so movement toward <3.0x cannot be judged; the company's wording is 'maintain' rather than reduce, and the incremental buyback precedes the sale proceeds. The condition can be neither confirmed nor ruled out, so unclear."
+        "readingNote": "10-Q 区分了已执行回购、剩余授权和追加授权。增量授权的实际执行、可比公司口径净债务／调整后 EBITDA 是否向 <3.0x 下降，以及回购对信用质量的影响仍待验证。 / The Form 10-Q distinguishes executed repurchases, remaining authorization and additional authorization. Actual execution of the incremental program, movement toward <3.0x on a comparable company basis, and the effect of repurchases on credit quality remain unverified."
       }
     ],
     "conviction": "medium",

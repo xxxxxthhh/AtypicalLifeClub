@@ -1,7 +1,7 @@
 # NRG Energy Deep Research Report - Does AI Power Demand Reach Merchant Gas and Retail Power?
 
 Coverage date: 2026-07-05
-Last updated: 2026-11-30
+Last updated: 2026-12-04
 Ticker: NYSE: NRG
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
@@ -24,6 +24,8 @@ Disclaimer: This report is for informational and research purposes only. It does
 > **Valuation boundary (2026-11-10, Mode A):** valuation and stance remain on the 2026-07-30 historical basis; Q3 actuals, the new guidance and the asset sale's effect on the generation mix, EBITDA and capital allocation await Mode B recomputation, and price, valuation figures, stance and conviction are not updated in this package. The first full post-release session is 2026-11-09.
 
 > **2026-11-30 monthly monitoring addendum.** NRG’s Q3 2026 Form 10-Q reports $954 million of revenue and $211 million of pretax income from the acquired LS Power portfolio in the quarter, and $2,025 million and $228 million, respectively, in the first nine months. Revenue excludes the effects of hedging managed across the company’s portfolio. Pretax income includes interest on assumed LS Power debt. This supplies actual results at the acquired-portfolio level. Comparable figures for adjusted EBITDA, realized synergies, plant availability and standalone CPower contribution remain outstanding, so the monitoring reading stays unclear. The report uses its historical 2026-07-30 valuation basis. The published stance and conviction stand. [SEC filing](https://www.sec.gov/Archives/edgar/data/1013871/000101387126000025/nrg-20260930.htm)
+
+> **2026-12-04 buyback monitoring addendum.** NRG’s November 9 Form 10-Q reports $963 million of repurchases through September 30 and another $14 million through October 31, for $977 million in total. At September 30, $2.344 billion remained under the existing authorization. The board authorized another $1 billion on November 6. The company expected the incremental program to start by year-end 2026, ahead of the targeted asset-sale closing in Q2 2027, and said capital returns are subject to satisfactory credit metrics. Actual execution of the incremental program and its effect on credit quality and net debt to adjusted EBITDA remain unverified. The report retains its historical 2026-07-30 valuation basis. The published stance and conviction are unchanged. [Form 10-Q](https://www.sec.gov/Archives/edgar/data/1013871/000101387126000025/nrg-20260930.htm) [Earnings release](https://www.sec.gov/Archives/edgar/data/1013871/000101387126000022/nrgq32026ex991.htm)
 
 > **Framework role:** NRG Energy is the dashboard for the AI-infrastructure power and energy layer. The report's job is to test the chain signal, not to turn one company print into a recommendation.
 
