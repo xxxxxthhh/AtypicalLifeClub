@@ -434,13 +434,13 @@
       "reportId": "jinpan-2026",
       "company": "金盘科技",
       "timezone": "Asia/Shanghai",
-      "expectedDate": null,
-      "precision": "unknown",
-      "status": "unknown",
+      "expectedDate": "2027-03",
+      "precision": "month",
+      "status": "estimated",
       "session": "not-applicable",
-      "sourceUrl": null,
-      "sourceType": "none",
-      "verifiedAt": "2026-10-26"
+      "sourceUrl": "https://stockanalysis.com/quote/sha/688676/statistics/",
+      "sourceType": "monitoring",
+      "verifiedAt": "2026-12-03"
     },
     {
       "reportId": "paypal-2026",
