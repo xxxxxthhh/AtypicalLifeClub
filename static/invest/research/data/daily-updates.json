@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "lumentum-2026",
+      "signalId": "lumentum-ocs-customer-sourcing-20261202",
+      "type": "facts",
+      "evidenceDate": "2026-12-02",
+      "title": {
+        "en": "Lumentum describes internal sourcing at a large OCS customer",
+        "zh": "Lumentum 披露一家大型 OCS 客户的内部供应情况"
+      },
+      "change": {
+        "en": "On December 2, the CEO said a large OCS customer has an internal source and that Lumentum could capture most of that customer’s OCS share.",
+        "zh": "12 月 2 日，首席执行官称一家大型 OCS 客户有内部供应来源，并表示 Lumentum 有望取得该客户的大部分 OCS 份额。"
+      },
+      "meaning": {
+        "en": "This is management’s share expectation for one customer. Actual share, deliveries and incremental revenue remain unquantified, and the monitoring reading remains unclear.",
+        "zh": "这是管理层对单一客户份额的预期。实际份额、交付和新增收入仍待披露，原监控读数仍为 unclear。"
+      },
+      "next": {
+        "en": "Check subsequent OCS deliveries against the original objectives and schedule, and verify the initial CPO shipment date separately.",
+        "zh": "将 OCS 后续实际交付与原目标及时间表对照，另核 CPO 首批出货日期。"
+      },
+      "id": "research-a027da05221c6bdc580fb22f483fe7d7ea5aef7f63ccc7cf7783998a18f035e4",
+      "publishedDate": "2026-12-04",
+      "company": "Lumentum",
+      "ticker": "LITE"
+    },
+    {
       "reportId": "nrg-2026",
       "signalId": "nrg-buyback-execution-and-authorization-20261109",
       "type": "facts",
