@@ -13356,7 +13356,7 @@
       "光连接"
     ],
     "date": "2026-10-19",
-    "lastUpdate": "2026-12-01",
+    "lastUpdate": "2026-12-03",
     "file": "/invest/research/reports/view.html?id=crdo-2026",
     "markdownFiles": {
       "zh": "/invest/research/Credo_深度研究报告_2026-10.md",
@@ -13458,11 +13458,14 @@
           "en": "Non-GAAP gross margin below 65% for two consecutive quarters is negative; FCF-SBC positive for two consecutive quarters is one upgrade prerequisite"
         },
         "latest": {
-          "zh": "2026-12-01：FY2027 Q1／Q2 非 GAAP 毛利率为 68.0%／67.6%，两季均高于 65%。Q1 FCF-SBC 为 -$5.030M，Q1–Q2 组合未达到连续两季为正的条件。Q2 单季经营现金流及现金资本支出待 10-Q。",
-          "en": "2026-12-01: FY2027 Q1 and Q2 non-GAAP gross margins were 68.0% and 67.6%, both above 65%. Q1 FCF less SBC was -$5.030M, so Q1–Q2 did not meet the two-positive-quarter test. Q2 standalone operating cash flow and cash capex await the 10-Q."
+          "zh": "Q1 与 Q2 非 GAAP 毛利率分别为 68.0% 和 67.6%。按两份 10-Q 的现金流量表差额，Q2 FCF 扣股权激励为正 1985.4 万美元，Q1 为负 503.0 万美元。低毛利率触发条件未出现，连续两季正值条件未满足。",
+          "en": "Q1 and Q2 non-GAAP gross margins were 68.0% and 67.6%. Subtracting the Q1 Form 10-Q from the six-month figures yields Q2 FCF less SBC of +$19.854M, versus −$5.030M in Q1. The low-margin trigger did not occur and the two-positive-quarter requirement is unmet."
         },
         "nextCheck": "每季，先看 Q2 / Quarterly, starting with Q2",
-        "nextCheckDate": "2026-12"
+        "nextCheckDate": "2026-12",
+        "reading": "within",
+        "readingAsOf": "2026-12-02",
+        "readingNote": "Q1 与 Q2 非 GAAP 毛利率分别为 68.0% 和 67.6%。按两份 10-Q 的现金流量表差额，Q2 FCF 扣股权激励为正 1985.4 万美元，Q1 为负 503.0 万美元。低毛利率触发条件未出现，连续两季正值条件未满足。 / Q1 and Q2 non-GAAP gross margins were 68.0% and 67.6%. Subtracting the Q1 Form 10-Q from the six-month figures yields Q2 FCF less SBC of +$19.854M, versus −$5.030M in Q1. The low-margin trigger did not occur and the two-positive-quarter requirement is unmet."
       },
       {
         "id": "end-customer-concentration",
@@ -13477,8 +13480,8 @@
           "en": "Largest end customer above 40% is negative; top four at or below 75% is one upgrade prerequisite"
         },
         "latest": {
-          "zh": "2026-08-01：最大 33%，四家 84%；签单客户最大 43% 不是该指标",
-          "en": "2026-08-01: largest 33%, four customers 84%; the largest billing customer's 43% is not this metric"
+          "zh": "FY2027 Q2 10-Q 的终端客户口径显示最大匿名客户占收入 51%，超过 40% 门槛。另两家各为 12%，第四家低于 10%。前三家披露值合计 75%，不足以核定前四家的精确占比。",
+          "en": "The FY2027 Q2 Form 10-Q end-customer view reports a 51% share for the largest anonymous end customer, above the 40% threshold. Two others contributed 12% each and the fourth less than 10%. The first three disclosed shares sum to 75%, and the exact top-four share is unavailable."
         },
         "nextCheck": "每季 10-Q／10-K / Each 10-Q / 10-K",
         "nextCheckDate": "2026-12"
