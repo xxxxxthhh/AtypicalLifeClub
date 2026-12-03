@@ -200,7 +200,7 @@
       "company": "Corning",
       "expectedDate": "2026-10-27",
       "precision": "day",
-      "status": "issuer-confirmed",
+      "status": "stale",
       "session": "before-open",
       "sourceUrl": "https://investor.corning.com/news-and-events/events-and-presentations/event-details/2026/Corning-Incorporated-Quarter-3-2026-Earnings-Call-2026-PqCAFWCqa4/default.aspx",
       "sourceType": "issuer-ir",
