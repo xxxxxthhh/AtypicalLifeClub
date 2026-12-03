@@ -312,7 +312,7 @@
       "company": "Airbnb",
       "expectedDate": "2026-11-05",
       "precision": "day",
-      "status": "issuer-confirmed",
+      "status": "stale",
       "session": "after-close",
       "sourceUrl": "https://www.prnewswire.com/news-releases/airbnb-to-announce-third-quarter-2026-results-302895691.html",
       "sourceType": "issuer-ir",
