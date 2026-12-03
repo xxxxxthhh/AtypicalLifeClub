@@ -3,6 +3,58 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "tsmc-2026",
+      "signalId": "tsmc-customer-concentration-20261113",
+      "type": "facts",
+      "evidenceDate": "2026-11-13",
+      "title": {
+        "en": "TSMC's ten largest customers accounted for 78% of FY2025 revenue and 87% of September 2026 receivables",
+        "zh": "台积电前十大客户占 2025 财年净营收 78%，占 2026 年 9 月末应收账款 87%"
+      },
+      "change": {
+        "en": "The top ten accounted for 78% of FY2025 net revenue, versus 76% in FY2024. They separately accounted for 87% of September 2026 receivables.",
+        "zh": "前十大客户占 FY2025 净营收 78%，FY2024 为 76%。2026 年 9 月末另占应收账款 87%。"
+      },
+      "meaning": {
+        "en": "Annual sales concentration and period-end receivables concentration are different metrics. Neither establishes whether AI customer schedules affected advanced-node utilization.",
+        "zh": "全年销售集中度和期末应收账款集中度是不同指标，均无法单独验证少数 AI 客户排产是否扰动先进制程产能利用。"
+      },
+      "next": {
+        "en": "Check issuer disclosures linking major-customer schedules to advanced-node utilization in the same period.",
+        "zh": "核对发行人披露的主要客户排产与同期先进制程利用率。"
+      },
+      "id": "research-7dac4f6055ec4fd55688e42afcaf6f5904a1cd63d41bcd41ed2ae995bf25000d",
+      "publishedDate": "2026-12-04",
+      "company": "Taiwan Semiconductor Manufacturing Company",
+      "ticker": "TSM"
+    },
+    {
+      "reportId": "tsmc-2026",
+      "signalId": "tsmc-overseas-fab-margin-context-20261113",
+      "type": "facts",
+      "evidenceDate": "2026-11-13",
+      "title": {
+        "en": "TSMC Q3 consolidated gross margin was 66.4%; overseas fab cost pass-through remains open",
+        "zh": "台积电第三季合并毛利率为 66.4%，海外晶圆厂成本转嫁待核实"
+      },
+      "change": {
+        "en": "Quarterly gross profit divided by net revenue gives a Q3 consolidated gross margin of 66.4%. Note 28 describes overseas fab subsidies.",
+        "zh": "以季报合并毛利除以净营收得第三季毛利率 66.4%。附注 28 列出海外厂补助用途。"
+      },
+      "meaning": {
+        "en": "The consolidated quarter was above the 60% monitoring threshold. The three regions’ pricing pass-through and structural margin effects are still unquantified.",
+        "zh": "当季合并数据高于 60% 的监测门槛，但尚无法量化三地成本转嫁和长期毛利率影响。"
+      },
+      "next": {
+        "en": "Track ramp costs, pricing pass-through and management’s margin breakdown for the three regions.",
+        "zh": "跟踪三地爬坡成本、定价转嫁及管理层毛利率拆分。"
+      },
+      "id": "research-fa9e9f52d55dcd010c5b6676ffe9a706e983d24653a44517ccf62eadc8731638",
+      "publishedDate": "2026-12-04",
+      "company": "Taiwan Semiconductor Manufacturing Company",
+      "ticker": "TSM"
+    },
+    {
       "reportId": "lumentum-2026",
       "signalId": "lumentum-ocs-customer-sourcing-20261202",
       "type": "facts",
