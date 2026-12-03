@@ -12,9 +12,15 @@
       "en": "The FY2025 Form 20-F puts the ten largest customers at 78% of net revenue versus 76% in FY2024. The largest two accounted for 19% and 17% versus 22% and 12%. At September 2026, the top ten accounted for 87% of receivables, versus 85% a year earlier and 84% at December 2025. Revenue and receivables measure different things. The filings leave customer identities, schedule changes and resulting advanced-node utilization unverified. Sources: https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm · https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
     },
     "crossChecks": [],
-    "tickers": ["TSM"],
-    "reportIds": ["tsmc-2026"],
-    "monitoringRefs": ["tsmc-2026:customer-concentration"]
+    "tickers": [
+      "TSM"
+    ],
+    "reportIds": [
+      "tsmc-2026"
+    ],
+    "monitoringRefs": [
+      "tsmc-2026:customer-concentration"
+    ]
   },
   {
     "id": "tsmc-overseas-fab-margin-context-20261113",
@@ -29,9 +35,15 @@
       "en": "TSMC's Q3 financial statements show NT$992.38 billion gross profit and NT$1,494.24 billion net revenue, implying 66.4% gross margin. Note 28 describes overseas fab subsidies. The quarter was above 60% on a consolidated basis. Site-level ramp cost pass-through and structural margin remain unverified. Source: https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
     },
     "crossChecks": [],
-    "tickers": ["TSM"],
-    "reportIds": ["tsmc-2026"],
-    "monitoringRefs": ["tsmc-2026:overseas-fab-margin-drag"]
+    "tickers": [
+      "TSM"
+    ],
+    "reportIds": [
+      "tsmc-2026"
+    ],
+    "monitoringRefs": [
+      "tsmc-2026:overseas-fab-margin-drag"
+    ]
   },
   {
     "id": "nrg-buyback-execution-and-authorization-20261109",
@@ -6084,9 +6096,15 @@
       "en": "At US$160/lb spot, the Q3 MD&A lowers the 2029 and 2030 realization estimates from US$101 and US$106/lb in Q2 to US$98 and US$104/lb, meeting the original monitoring condition. Cameco attributes this primarily to a pricing-method correction for one contract and says it does not indicate a significant portfolio change. The derived gaps between the quarterly realized price and the quarter-end long-term indicator were US$25.29, US$27.71 and US$30.72/lb across Q1–Q3. Convergence across delivery years remains open. Sources: https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf"
     },
     "crossChecks": [],
-    "tickers": ["CCJ"],
-    "reportIds": ["cameco-2026"],
-    "monitoringRefs": ["cameco-2026:realized-vs-market-price-gap"]
+    "tickers": [
+      "CCJ"
+    ],
+    "reportIds": [
+      "cameco-2026"
+    ],
+    "monitoringRefs": [
+      "cameco-2026:realized-vs-market-price-gap"
+    ]
   },
   {
     "id": "cameco-key-lake-outage-schedule-20261030",
@@ -6239,9 +6257,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:mrr-cabinet-yield"
+    ]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6256,9 +6280,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:xscale-jv-economics"
+    ]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6273,9 +6303,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["GEV"],
-    "reportIds": ["gevernova-2026"],
-    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
+    "tickers": [
+      "GEV"
+    ],
+    "reportIds": [
+      "gevernova-2026"
+    ],
+    "monitoringRefs": [
+      "gevernova-2026:valuation-wind-drag"
+    ]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6869,9 +6905,15 @@
       "en": "Exhibit 99.2 to the November 12 Form 6-K reports that anonymous Customers E, D and C accounted for 33%, 22% and 15% of Q3 revenue. The reported whole percentages sum to 55% for the largest two and 70% for all three. The filing omits customer names, leaving Microsoft and Meta's combined share and trend unresolved. The original trigger remains unclear. https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm"
     },
     "crossChecks": [],
-    "tickers": ["NBIS"],
-    "reportIds": ["nebius-2026"],
-    "monitoringRefs": ["nebius-2026:concentration-convergence"]
+    "tickers": [
+      "NBIS"
+    ],
+    "reportIds": [
+      "nebius-2026"
+    ],
+    "monitoringRefs": [
+      "nebius-2026:concentration-convergence"
+    ]
   },
   {
     "id": "nebius-q3-arr-rpo-timing-20261112",
@@ -6886,9 +6928,15 @@
       "en": "The November 12 shareholder letter reports $6.4B of September-end ARR versus $3.0B in June, and $38.7B of RPO versus $37.5B. Management previously guided to $7B–$9B of December ARR and now expects to exceed $7B in February. ARR annualizes one month's revenue and ending RPO measures unsatisfied obligations. Comparable utilization and conversion rates are still needed for both companies, so the trigger remains unclear. https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm"
     },
     "crossChecks": [],
-    "tickers": ["NBIS"],
-    "reportIds": ["nebius-2026"],
-    "monitoringRefs": ["nebius-2026:model-vs-balance-sheet"]
+    "tickers": [
+      "NBIS"
+    ],
+    "reportIds": [
+      "nebius-2026"
+    ],
+    "monitoringRefs": [
+      "nebius-2026:model-vs-balance-sheet"
+    ]
   },
   {
     "id": "oklo-nrc-licensing-q3-filing-20261106",
@@ -7095,6 +7143,29 @@
     ],
     "monitoringRefs": [
       "lumentum-2026:architecture-ramp"
+    ]
+  },
+  {
+    "id": "nvidia-remote-access-export-controls-20261130",
+    "date": "2026-11-30",
+    "title": {
+      "zh": "NVIDIA 开始落实美国远程访问出口管制",
+      "en": "NVIDIA begins implementing U.S. remote-access export controls"
+    },
+    "detail": {
+      "zh": "BIS 临时最终规则于 2026-11-19 生效，对符合条件、经第三国数据中心向包括中国在内的受限地区企业提供先进算力的安排新增出口管制要求。NVIDIA 于 11 月 30 日称正落实新规，并将要求非美国 neocloud 服务商使用 Fleet Intelligence 核验设备身份和位置。直接对华出货许可和中国数据中心收入能否持续恢复仍待核实，整体监测读数维持 unclear。 https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23529.pdf",
+      "en": "The BIS interim final rule took effect on November 19, 2026, adding controls for covered third-country data centers that remotely provide advanced compute to companies in restricted jurisdictions including China. On November 30 NVIDIA said it was implementing the rule and would require non-U.S. neocloud providers to use Fleet Intelligence to verify equipment identity and location. Direct-export licensing to China and a sustained recovery in China Data Center revenue still require verification. The overall monitoring reading remains unclear. https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23529.pdf"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "NVDA"
+    ],
+    "reportIds": [
+      "nvidia-2026"
+    ],
+    "scope": "report-monitoring",
+    "monitoringRefs": [
+      "nvidia-2026:china-structural-loss"
     ]
   }
 ]
