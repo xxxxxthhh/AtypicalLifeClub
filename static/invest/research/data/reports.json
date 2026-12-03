@@ -5174,7 +5174,7 @@
     ],
     "category": "energy",
     "date": "2026-02-11",
-    "lastUpdate": "2026-11-28",
+    "lastUpdate": "2026-12-03",
     "file": "/invest/research/reports/view.html?id=bloom-energy-2026",
     "markdownFiles": {
       "zh": "/invest/research/Bloom_Energy_深度研究报告_2026-02.md",
@@ -5266,14 +5266,14 @@
           "en": "margins or operating cash flow miss during the capacity ramp"
         },
         "latest": {
-          "zh": "Q3 非 GAAP 毛利率由 Q2 的 34.3% 升至 34.5%；经营现金流由净流入 2.264 亿美元转为净流出 2,714.7 万美元。业绩稿没有可用于判定低于预期的季度经营现金流目标。",
-          "en": "Q3 non-GAAP gross margin was 34.5%, up from 34.3% in Q2. Operating cash flow fell from +$226.4M to -$27.1M. The release supplies no specific quarterly operating cash flow target for a miss comparison."
+          "zh": "Q3 非 GAAP 毛利率由 Q2 的 34.3% 升至 34.5%，经营现金流由净流入 2.26432 亿美元转为净流出 2,714.7 万美元。合同资产、应收账款和存货变动分别占用 4.30348 亿、1.75235 亿和 1.70401 亿美元。扣除购置物业、厂房和设备支出 1.53487 亿美元后，自由现金流为负 1.80634 亿美元。业绩稿未给出季度经营现金流目标或逐项目验收和回款时间。",
+          "en": "Q3 non-GAAP gross margin rose to 34.5% from 34.3% in Q2, while operating cash flow fell to −$27.147M from +$226.432M. Contract assets, accounts receivable and inventories used $430.348M, $175.235M and $170.401M, respectively. Subtracting $153.487M of purchases of property, plant and equipment gives free cash flow of −$180.634M. The release provides no quarterly operating cash flow target or project-level acceptance and collection timetable."
         },
         "nextCheck": "季度利润率与现金流 / quarterly margins & cash flow",
         "nextCheckDate": "2026-11",
         "reading": "unclear",
         "readingAsOf": "2026-10-22",
-        "readingNote": "Q3 非 GAAP 毛利率由 Q2 的 34.3% 升至 34.5%；经营现金流由净流入 2.264 亿美元转为净流出 2,714.7 万美元。业绩稿没有可用于判定低于预期的季度经营现金流目标。 / Q3 non-GAAP gross margin was 34.5%, up from 34.3% in Q2. Operating cash flow fell from +$226.4M to -$27.1M. The release supplies no specific quarterly operating cash flow target for a miss comparison."
+        "readingNote": "Q3 经营现金流与自由现金流均为负。季度经营现金流目标及逐项目验收和回款时间未披露，无法判定是否低于产能爬坡预期。 / Q3 operating and free cash flow were both negative. The release gives no quarterly operating cash flow target or project-level acceptance and collection timetable to judge delivery against ramp expectations."
       }
     ],
     "conviction": "medium",
