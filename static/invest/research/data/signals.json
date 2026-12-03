@@ -12,9 +12,15 @@
       "en": "The FY2025 Form 20-F puts the ten largest customers at 78% of net revenue versus 76% in FY2024. The largest two accounted for 19% and 17% versus 22% and 12%. At September 2026, the top ten accounted for 87% of receivables, versus 85% a year earlier and 84% at December 2025. Revenue and receivables measure different things. The filings leave customer identities, schedule changes and resulting advanced-node utilization unverified. Sources: https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm · https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
     },
     "crossChecks": [],
-    "tickers": ["TSM"],
-    "reportIds": ["tsmc-2026"],
-    "monitoringRefs": ["tsmc-2026:customer-concentration"]
+    "tickers": [
+      "TSM"
+    ],
+    "reportIds": [
+      "tsmc-2026"
+    ],
+    "monitoringRefs": [
+      "tsmc-2026:customer-concentration"
+    ]
   },
   {
     "id": "tsmc-overseas-fab-margin-context-20261113",
@@ -29,9 +35,15 @@
       "en": "TSMC's Q3 financial statements show NT$992.38 billion gross profit and NT$1,494.24 billion net revenue, implying 66.4% gross margin. Note 28 describes overseas fab subsidies. The quarter was above 60% on a consolidated basis. Site-level ramp cost pass-through and structural margin remain unverified. Source: https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
     },
     "crossChecks": [],
-    "tickers": ["TSM"],
-    "reportIds": ["tsmc-2026"],
-    "monitoringRefs": ["tsmc-2026:overseas-fab-margin-drag"]
+    "tickers": [
+      "TSM"
+    ],
+    "reportIds": [
+      "tsmc-2026"
+    ],
+    "monitoringRefs": [
+      "tsmc-2026:overseas-fab-margin-drag"
+    ]
   },
   {
     "id": "nrg-buyback-execution-and-authorization-20261109",
@@ -6107,9 +6119,15 @@
       "en": "At US$160/lb spot, the Q3 MD&A lowers the 2029 and 2030 realization estimates from US$101 and US$106/lb in Q2 to US$98 and US$104/lb, meeting the original monitoring condition. Cameco attributes this primarily to a pricing-method correction for one contract and says it does not indicate a significant portfolio change. The derived gaps between the quarterly realized price and the quarter-end long-term indicator were US$25.29, US$27.71 and US$30.72/lb across Q1–Q3. Convergence across delivery years remains open. Sources: https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf"
     },
     "crossChecks": [],
-    "tickers": ["CCJ"],
-    "reportIds": ["cameco-2026"],
-    "monitoringRefs": ["cameco-2026:realized-vs-market-price-gap"]
+    "tickers": [
+      "CCJ"
+    ],
+    "reportIds": [
+      "cameco-2026"
+    ],
+    "monitoringRefs": [
+      "cameco-2026:realized-vs-market-price-gap"
+    ]
   },
   {
     "id": "cameco-key-lake-outage-schedule-20261030",
@@ -6262,9 +6280,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:mrr-cabinet-yield"
+    ]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6279,9 +6303,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:xscale-jv-economics"
+    ]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6296,9 +6326,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["GEV"],
-    "reportIds": ["gevernova-2026"],
-    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
+    "tickers": [
+      "GEV"
+    ],
+    "reportIds": [
+      "gevernova-2026"
+    ],
+    "monitoringRefs": [
+      "gevernova-2026:valuation-wind-drag"
+    ]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6892,9 +6928,15 @@
       "en": "Exhibit 99.2 to the November 12 Form 6-K reports that anonymous Customers E, D and C accounted for 33%, 22% and 15% of Q3 revenue. The reported whole percentages sum to 55% for the largest two and 70% for all three. The filing omits customer names, leaving Microsoft and Meta's combined share and trend unresolved. The original trigger remains unclear. https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm"
     },
     "crossChecks": [],
-    "tickers": ["NBIS"],
-    "reportIds": ["nebius-2026"],
-    "monitoringRefs": ["nebius-2026:concentration-convergence"]
+    "tickers": [
+      "NBIS"
+    ],
+    "reportIds": [
+      "nebius-2026"
+    ],
+    "monitoringRefs": [
+      "nebius-2026:concentration-convergence"
+    ]
   },
   {
     "id": "nebius-q3-arr-rpo-timing-20261112",
@@ -6909,9 +6951,15 @@
       "en": "The November 12 shareholder letter reports $6.4B of September-end ARR versus $3.0B in June, and $38.7B of RPO versus $37.5B. Management previously guided to $7B–$9B of December ARR and now expects to exceed $7B in February. ARR annualizes one month's revenue and ending RPO measures unsatisfied obligations. Comparable utilization and conversion rates are still needed for both companies, so the trigger remains unclear. https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm"
     },
     "crossChecks": [],
-    "tickers": ["NBIS"],
-    "reportIds": ["nebius-2026"],
-    "monitoringRefs": ["nebius-2026:model-vs-balance-sheet"]
+    "tickers": [
+      "NBIS"
+    ],
+    "reportIds": [
+      "nebius-2026"
+    ],
+    "monitoringRefs": [
+      "nebius-2026:model-vs-balance-sheet"
+    ]
   },
   {
     "id": "oklo-nrc-licensing-q3-filing-20261106",
@@ -7118,6 +7166,29 @@
     ],
     "monitoringRefs": [
       "lumentum-2026:architecture-ramp"
+    ]
+  },
+  {
+    "id": "ondas-q3-2026-liquidity-bridge-20261118",
+    "date": "2026-11-18",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Ondas 三季度现金桥纳入实际经营消耗",
+      "en": "Ondas Q3 liquidity bridge incorporates actual operating cash use"
+    },
+    "detail": {
+      "zh": "2026-09-30 现金及等价物 $262.811M、受限现金 $31.463M、短期投资 $526.062M，合计 $820.336M。用前九月经营现金流 −$278.027M 减上半年 −$137.379M，得 Q3 −$140.648M。仅从期末合计扣除已完成的 PDW 投资 $50M 及计划中的 Stemme 现金对价约 $25.1M，得约 $745.2M（另扣受限现金约 $713.8M）。 两种备考口径均高于 $500M，均为基于季末的计算，未覆盖其后全部现金变动。Gate/Bron 的 10,689,655 股对价按收购会计公允价值 $77.286M 折算约 $7.23/股，9 月协议 8-K 披露固定股数，未列每股融资价格。11 月 18 日 8-K 涉及先前取得股份的转售登记。低价增发分项仍待核实。 核对下一份现金流与并购交割披露，以及新发行的协议定价、用途和实际发行情况。 https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm · https://www.sec.gov/Archives/edgar/data/1646188/000119312526349288/onds-20260630.htm · https://www.sec.gov/Archives/edgar/data/1646188/000121390026099531/ea0304980-8k_ondas.htm · https://www.sec.gov/Archives/edgar/data/1646188/000121390026121852/ea0312644-8k_ondas.htm",
+      "en": "At September 30, 2026, cash and equivalents of $262.811M, restricted cash of $31.463M and short-term investments of $526.062M totaled $820.336M. Subtracting H1 operating cash flow of −$137.379M from nine-month operating cash flow of −$278.027M gives −$140.648M for Q3. Deducting only the completed $50M PDW investment and the planned Stemme cash consideration of about $25.1M from the period-end total gives about $745.2M (about $713.8M excluding restricted cash). Both illustrative balances exceed $500M and start from quarter-end disclosures, so subsequent cash movements remain outside the calculation. The $77.286M acquisition-date accounting fair value on 10,689,655 Gate/Bron consideration shares implies about $7.23 per share. The September agreement filing specifies the share count and gives no financing price per share. The November 18 filing registers shares acquired earlier for resale. The low-price issuance leg remains unresolved. Check the next cash-flow and acquisition closing disclosures, plus contractual pricing, purpose and actual issuance for any new equity. https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm · https://www.sec.gov/Archives/edgar/data/1646188/000119312526349288/onds-20260630.htm · https://www.sec.gov/Archives/edgar/data/1646188/000121390026099531/ea0304980-8k_ondas.htm · https://www.sec.gov/Archives/edgar/data/1646188/000121390026121852/ea0312644-8k_ondas.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "ONDS"
+    ],
+    "reportIds": [
+      "onds-2026"
+    ],
+    "monitoringRefs": [
+      "onds-2026:cash-burn-refinancing"
     ]
   }
 ]
