@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "microsoft-2026",
+      "signalId": "microsoft-fy2027-q1-capex-guidance-20261028",
+      "type": "facts",
+      "evidenceDate": "2026-10-28",
+      "title": {
+        "en": "Microsoft FY2027 Q1 capex was $45.2B and calendar-2026 guidance fell to about $170B",
+        "zh": "Microsoft FY2027 Q1 资本开支 452 亿美元，日历 2026 年预期下调至约 1,700 亿美元"
+      },
+      "change": {
+        "en": "Company-defined FY2027 Q1 capex was $45.2B and calendar-2026 guidance fell from about $175B to $170B.",
+        "zh": "FY2027 Q1 公司口径资本开支为 452 亿美元，日历 2026 年预期由约 1,750 亿美元下调至约 1,700 亿美元。"
+      },
+      "meaning": {
+        "en": "Q1 actual spending was below the monitoring threshold and the calendar-year outlook fell, so neither spending trigger was met.",
+        "zh": "Q1 实际支出低于监测阈值，全年预期下调，两项支出触发条件均未命中。"
+      },
+      "next": {
+        "en": "Compare Q2 actual capex with Azure and RPO conversion for the same period.",
+        "zh": "将 Q2 实际资本开支与同期 Azure 和 RPO 转化对照。"
+      },
+      "id": "research-ae7f66b58896e2d46f47a2b804339a776ae240266a3bc4628cd1f493d3443d4f",
+      "publishedDate": "2026-12-04",
+      "company": "Microsoft",
+      "ticker": "MSFT"
+    },
+    {
       "reportId": "bloom-energy-2026",
       "signalId": "bloom-energy-q3-2026-revenue-margin-cash-20261022",
       "type": "facts",
