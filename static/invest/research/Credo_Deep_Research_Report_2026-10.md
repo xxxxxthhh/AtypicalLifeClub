@@ -1,13 +1,15 @@
 # Credo (CRDO) Deep Research Report
 
 Coverage date: 2026-10-19
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 Ticker: NASDAQ: CRDO
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive summary <!-- report-module:overview -->
+
+> **2026-12-02 · Credo Q2 FCF less SBC turns positive, and the largest end customer accounts for 51%.** The December 2 FY2027 Q2 Form 10-Q reports that the largest anonymous end customer contributed 51% of quarterly revenue. Two others each contributed 12%, and the fourth was below 10%, leaving the top three alone at 75% on the disclosed rounded figures. Subtracting the Q1 cash flow statement from the six-month totals gives Q2 operating cash flow of $152.729M, cash capex of $30.902M and SBC of $101.973M. FCF was $121.827M and FCF less SBC was positive $19.854M, following negative $5.030M in Q1. The largest end customer exceeded the original 40% threshold. The rounded line items do not establish an exact top-four total. FCF less SBC has yet to turn positive for two consecutive quarters. The report retains its historical valuation basis. [Original filing 1](https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm) · [Original filing 2](https://www.sec.gov/Archives/edgar/data/1807794/000162828026060111/crdo-20260801.htm)
 
 > **FY2027 Q2 · 2026-12-01** FY2027 Q2 revenue was $540.189M, up 12.8% QoQ and 101.5% YoY, above both the $525M threshold and the $535M guidance ceiling. FY2027 combined optical revenue awaits full-year actuals. FY2027 Q1 and Q2 non-GAAP gross margins were 68.0% and 67.6%, both above 65%. Q1 FCF less SBC was -$5.030M, so Q1–Q2 did not meet the two-positive-quarter test. Q2 standalone operating cash flow and cash capex await the 10-Q. The valuation remains on its historical October 16, 2026 basis. The other financial anchors in the table retain their original dates and definitions. [Q2 earnings exhibit](https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm) · [Q1 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1807794/000162828026060111/crdo-20260801.htm)
 
