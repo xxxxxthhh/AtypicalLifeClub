@@ -277,7 +277,7 @@
       "company": "Tempus AI",
       "expectedDate": "2026-11-02",
       "precision": "day",
-      "status": "issuer-confirmed",
+      "status": "stale",
       "session": "before-open",
       "sourceUrl": "https://investors.tempus.com/news-releases/news-release-details/tempus-report-third-quarter-2026-financial-results-november-2",
       "sourceType": "issuer-ir",
