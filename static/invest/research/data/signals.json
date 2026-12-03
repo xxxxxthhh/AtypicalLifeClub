@@ -7121,5 +7121,28 @@
     "monitoringRefs": [
       "tsmc-2026:customer-concentration"
     ]
+  },
+  {
+    "id": "tsmc-overseas-fab-margin-context-20261113",
+    "date": "2026-11-13",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "台积电第三季合并毛利率为 66.4%，海外晶圆厂成本转嫁待核实",
+      "en": "TSMC Q3 consolidated gross margin was 66.4%; overseas fab cost pass-through remains open"
+    },
+    "detail": {
+      "zh": "台积电第三季合并财报列示新台币 9,923.79 亿元毛利和 14,942.43 亿元净营收，推算毛利率 66.4%。附注 28 说明海外厂补助用途。单季合并值高于 60%，但不能量化三地爬坡成本转嫁或结构性毛利率，原触发条件仍待核实。来源：https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm",
+      "en": "TSMC's Q3 financial statements show NT$992.38 billion gross profit and NT$1,494.24 billion net revenue, implying 66.4% gross margin. Note 28 describes overseas fab subsidies. The quarter was above 60% on a consolidated basis. Site-level ramp cost pass-through and structural margin remain unverified. Source: https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "TSM"
+    ],
+    "reportIds": [
+      "tsmc-2026"
+    ],
+    "monitoringRefs": [
+      "tsmc-2026:overseas-fab-margin-drag"
+    ]
   }
 ]
