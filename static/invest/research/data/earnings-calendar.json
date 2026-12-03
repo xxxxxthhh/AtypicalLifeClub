@@ -833,7 +833,7 @@
       "company": "AppLovin",
       "expectedDate": "2026-11-04",
       "precision": "day",
-      "status": "issuer-confirmed",
+      "status": "stale",
       "session": "after-close",
       "sourceUrl": "https://investors.applovin.com/news/news-details/2026/AppLovin-to-Announce-Third-Quarter-2026-Results/default.aspx",
       "sourceType": "issuer-ir",
