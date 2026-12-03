@@ -696,7 +696,7 @@
       "company": "MP Materials",
       "expectedDate": "2026-11-05",
       "precision": "day",
-      "status": "issuer-confirmed",
+      "status": "stale",
       "session": "after-close",
       "sourceUrl": "https://investors.mpmaterials.com/investor-news/news-details/2026/MP-Materials-Announces-Date-for-Third-Quarter-2026-Financial-Results-and-Webcast/default.aspx",
       "sourceType": "issuer-ir",
