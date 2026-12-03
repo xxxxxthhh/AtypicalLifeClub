@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "nvidia-2026",
+      "signalId": "nvidia-remote-access-export-controls-20261130",
+      "type": "facts",
+      "evidenceDate": "2026-11-30",
+      "title": {
+        "en": "NVIDIA begins implementing U.S. remote-access export controls",
+        "zh": "NVIDIA 开始落实美国远程访问出口管制"
+      },
+      "change": {
+        "en": "The BIS rule took effect November 19. On November 30 NVIDIA said it was implementing the rule and would require non-U.S. neocloud providers to verify device identity and location.",
+        "zh": "美国 BIS 新规于 11 月 19 日生效。NVIDIA 于 11 月 30 日称正落实规则，并将要求非美国 neocloud 服务商核验设备身份和位置。"
+      },
+      "meaning": {
+        "en": "Covered arrangements through third-country data centers supplying advanced compute to customers in restricted jurisdictions face new controls. Direct-export licensing to China still requires verification.",
+        "zh": "对于受新规约束的第三国数据中心，部分向受限地区客户提供先进算力的安排面临新增管制。直接对华出货许可仍待核实。"
+      },
+      "next": {
+        "en": "Track changes to direct shipment licensing and subsequent China Data Center revenue disclosures.",
+        "zh": "跟踪直接向中国出货的许可变化及后续季度披露的中国数据中心收入。"
+      },
+      "id": "research-a40b52c0f84478f1a13b10ac17a95d964079c94fa6fcd84e86bf7d73f60abd98",
+      "publishedDate": "2026-12-04",
+      "company": "NVIDIA",
+      "ticker": "NVDA"
+    },
+    {
       "reportId": "tsmc-2026",
       "signalId": "tsmc-customer-concentration-20261113",
       "type": "facts",
