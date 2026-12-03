@@ -7190,5 +7190,28 @@
     "monitoringRefs": [
       "onds-2026:cash-burn-refinancing"
     ]
+  },
+  {
+    "id": "ondas-q3-2026-dzyne-ppa-20261112",
+    "date": "2026-11-12",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Ondas 披露 DZYNE 并表后业绩并修订初步购买价分摊",
+      "en": "Ondas discloses post-close DZYNE results and revises preliminary allocation"
+    },
+    "detail": {
+      "zh": "Q3 10-Q 披露 DZYNE 自 7 月 2 日交割后贡献收入 $30.1M、净亏损 $22.2M。初步总对价从 Q2 披露的 $878.994M 修订至 $850.493M（减少 $28.501M），商誉从 $493.460M 增至 $536.148M（增加 $42.688M），无形资产从 $313.1M 降至 $283.4M，净资产从 $385.534M 降至 $314.345M。 DZYNE 并表后的亏损可单独识别。备考表合并 DZYNE 和其他九宗收购，无法据此确认 DZYNE 的独立备考收入、盈利或经营质量。分摊仍属初步，最终重大不利变动分项仍待核实。 核对可归属 DZYNE 的独立可比经营数据和最终计量期分摊。 https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm · https://www.sec.gov/Archives/edgar/data/1646188/000119312526349288/onds-20260630.htm",
+      "en": "The Q3 10-Q reports $30.1M of DZYNE revenue and a $22.2M net loss since the July 2 close. Preliminary total consideration fell $28.501M from the Q2 disclosure of $878.994M to $850.493M. Goodwill rose $42.688M from $493.460M to $536.148M, intangible assets fell from $313.1M to $283.4M and net assets fell from $385.534M to $314.345M. The filing identifies DZYNE’s post-close loss separately. Its pro forma table combines DZYNE with nine other acquisitions, leaving DZYNE’s standalone pro forma revenue, earnings and operating quality unresolved. The allocation remains preliminary, so the final adverse-change leg is still open. Check for comparable standalone results attributable to DZYNE and the final measurement-period allocation. https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm · https://www.sec.gov/Archives/edgar/data/1646188/000119312526349288/onds-20260630.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "ONDS"
+    ],
+    "reportIds": [
+      "onds-2026"
+    ],
+    "monitoringRefs": [
+      "onds-2026:dzyne-integration"
+    ]
   }
 ]
