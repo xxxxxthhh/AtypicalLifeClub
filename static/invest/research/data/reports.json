@@ -12229,7 +12229,7 @@
     ],
     "category": "tech",
     "date": "2026-09-21",
-    "lastUpdate": "2026-12-02",
+    "lastUpdate": "2026-12-04",
     "coverageTier": "full",
     "file": "/invest/research/reports/view.html?id=onds-2026",
     "markdownFiles": {
@@ -12399,11 +12399,13 @@
           "en": "Pro forma cash falling below $500M, or equity issued at a price below $7.39"
         },
         "latest": {
-          "zh": "2026-06-30 现金及等价物 $657.906M ＋ 受限现金 $8.472M ＋ 短期投资 $726.587M ＝ $1,392.965M；扣除 10-Q 披露的 DZYNE 与 Cyberhawk 现金对价 $322.3M 及 2026-09-14 8-K 的 Gate/Bron 现金 $105.0M 与营运资金调整 $25.0M 后，备考约 $940.665M。有息负债仅 $6.408M（应付票据 $1.562M ＋ $0.194M、可转债 $0.718M ＋ $3.934M），无在外优先股。H1 经营现金流 -$137.379M（Q1 -$51.298M、Q2 -$86.081M）。证据边界：备考现金未扣除 Q3 经营现金消耗与利息收入，是刻意偏乐观的口径。融资史：October 2025 发行净额 $407.208M（$11.50/单位）、January 2026 发行净额 $959.1M（$16.45/单位），10-Q 与 10-K 全文未见任何 ATM 销售协议。",
-          "en": "At 2026-06-30 cash and equivalents of $657.906M plus restricted cash of $8.472M and short-term investments of $726.587M totalled $1,392.965M; deducting the $322.3M of DZYNE and Cyberhawk cash consideration disclosed in the 10-Q and the $105.0M of Gate/Bron cash plus a $25.0M working-capital adjustment from the 2026-09-14 8-K leaves roughly $940.665M pro forma. Interest-bearing debt is only $6.408M (notes payable of $1.562M and $0.194M; convertible notes of $0.718M and $3.934M), with no preferred stock outstanding. First-half operating cash flow was -$137.379M (-$51.298M in Q1 and -$86.081M in Q2). Evidence limits: the pro forma cash figure deliberately excludes third-quarter operating burn and interest income, so it is an optimistic basis. Financing history: the October 2025 offering raised $407.208M net at $11.50 per unit and the January 2026 offering $959.1M net at $16.45 per unit; neither the 10-Q nor the 10-K discloses any at-the-market sales agreement."
+          "zh": "2026-09-30 现金及等价物 $262.811M、受限现金 $31.463M、短期投资 $526.062M，合计 $820.336M。用前九月经营现金流 −$278.027M 减上半年 −$137.379M，得 Q3 −$140.648M。仅从期末合计扣除已完成的 PDW 投资 $50M 及计划中的 Stemme 现金对价约 $25.1M，得约 $745.2M（另扣受限现金约 $713.8M）。 两种备考口径均高于 $500M，均为基于季末的计算，未覆盖其后全部现金变动。Gate/Bron 的 10,689,655 股对价按收购会计公允价值 $77.286M 折算约 $7.23/股，9 月协议 8-K 披露固定股数，未列每股融资价格。11 月 18 日 8-K 涉及先前取得股份的转售登记。低价增发分项仍待核实。",
+          "en": "At September 30, 2026, cash and equivalents of $262.811M, restricted cash of $31.463M and short-term investments of $526.062M totaled $820.336M. Subtracting H1 operating cash flow of −$137.379M from nine-month operating cash flow of −$278.027M gives −$140.648M for Q3. Deducting only the completed $50M PDW investment and the planned Stemme cash consideration of about $25.1M from the period-end total gives about $745.2M (about $713.8M excluding restricted cash). Both illustrative balances exceed $500M and start from quarter-end disclosures, so subsequent cash movements remain outside the calculation. The $77.286M acquisition-date accounting fair value on 10,689,655 Gate/Bron consideration shares implies about $7.23 per share. The September agreement filing specifies the share count and gives no financing price per share. The November 18 filing registers shares acquired earlier for resale. The low-price issuance leg remains unresolved."
         },
         "nextCheck": "Q3 2026 10-Q 的现金流量表与资产负债表 / the cash-flow statement and balance sheet in the Q3 2026 10-Q",
-        "nextCheckDate": "2026-11"
+        "nextCheckDate": "2026-11",
+        "reading": "unclear",
+        "readingAsOf": "2026-11-18"
       },
       {
         "id": "dzyne-integration",
@@ -12418,11 +12420,13 @@
           "en": "The DZYNE pro forma revenue and earnings first disclosed in the Q3 10-Q failing to confirm standalone operating quality commensurate with the $878.994M consideration, or a materially adverse change from the preliminary allocation"
         },
         "latest": {
-          "zh": "2026Q2 10-Q Note 18：2026-07-02 以 $878.994M 取得 High Point UAS 100% 权益（现金 $204.094M 含 $12.0M 托管、股权 $674.900M，即交割时 39,999,998 股加 2027-01-04 交付的 44,999,998 股），确认商誉 $493,460 千美元、无形资产 $313.1M（开发技术 $168.3M、客户关系 $144.8M），净资产 $385,534 千美元。10-Q 明示：截至财报签发日，High Point 按公司会计政策编制的三个月与六个月历史经营成果无法取得，故备考收入与盈利信息推迟至 Q3 10-Q 披露；无形资产使用年限尚未确定；税基与可抵扣商誉金额的认定仍在进行中。预计并购相关费用合计约 $6.9M，其中 $1.6M 已于 Q2 确认。",
-          "en": "Q2 2026 10-Q Note 18: on 2026-07-02 the company acquired 100% of High Point UAS for $878.994M ($204.094M of cash including $12.0M in escrow, plus $674.900M of equity - 39,999,998 shares at closing and 44,999,998 shares due 2027-01-04), recognizing goodwill of $493,460 thousand, intangibles of $313.1M ($168.3M of developed technology and $144.8M of customer relationships) and net assets of $385,534 thousand. The 10-Q states that as of the filing date High Point's three- and six-month historical results prepared on a conforming basis are not available, so pro forma revenue and earnings are deferred to the Q3 10-Q; intangible useful lives are not yet determined; and the determination of tax basis and deductible goodwill is in process and incomplete. Total acquisition-related costs are expected to be roughly $6.9M, of which $1.6M was recognized in Q2."
+          "zh": "Q3 10-Q 披露 DZYNE 自 7 月 2 日交割后贡献收入 $30.1M、净亏损 $22.2M。初步总对价从 Q2 披露的 $878.994M 修订至 $850.493M（减少 $28.501M），商誉从 $493.460M 增至 $536.148M（增加 $42.688M），无形资产从 $313.1M 降至 $283.4M，净资产从 $385.534M 降至 $314.345M。 DZYNE 并表后的亏损可单独识别。备考表合并 DZYNE 和其他九宗收购，无法据此确认 DZYNE 的独立备考收入、盈利或经营质量。分摊仍属初步，最终重大不利变动分项仍待核实。",
+          "en": "The Q3 10-Q reports $30.1M of DZYNE revenue and a $22.2M net loss since the July 2 close. Preliminary total consideration fell $28.501M from the Q2 disclosure of $878.994M to $850.493M. Goodwill rose $42.688M from $493.460M to $536.148M, intangible assets fell from $313.1M to $283.4M and net assets fell from $385.534M to $314.345M. The filing identifies DZYNE’s post-close loss separately. Its pro forma table combines DZYNE with nine other acquisitions, leaving DZYNE’s standalone pro forma revenue, earnings and operating quality unresolved. The allocation remains preliminary, so the final adverse-change leg is still open."
         },
         "nextCheck": "Q3 2026 10-Q 的 DZYNE 备考数据与 PPA 进度 / DZYNE pro forma data and PPA progress in the Q3 2026 10-Q",
-        "nextCheckDate": "2026-11"
+        "nextCheckDate": "2026-11",
+        "reading": "unclear",
+        "readingAsOf": "2026-11-12"
       }
     ],
     "stanceRationale": {
