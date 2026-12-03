@@ -233,7 +233,7 @@
       "company": "Applied Optoelectronics",
       "expectedDate": "2026-11-05",
       "precision": "day",
-      "status": "issuer-confirmed",
+      "status": "stale",
       "session": "after-close",
       "sourceUrl": "https://investors.ao-inc.com/news-releases/news-release-details/applied-optoelectronics-announces-date-third-quarter-2026",
       "sourceType": "issuer-ir",
