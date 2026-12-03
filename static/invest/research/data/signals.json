@@ -1,5 +1,39 @@
 [
   {
+    "id": "tsmc-customer-concentration-20261113",
+    "date": "2026-11-13",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "台积电前十大客户占 2025 财年净营收 78%，占 2026 年 9 月末应收账款 87%",
+      "en": "TSMC's ten largest customers accounted for 78% of FY2025 revenue and 87% of September 2026 receivables"
+    },
+    "detail": {
+      "zh": "2025 财年 Form 20-F 披露前十大客户占全年净营收 78%，上年为 76%；前两大分别占 19% 和 17%，上年为 22% 和 12%。2026 年 9 月末前十大占应收账款 87%，上年同期为 85%，2025 年末为 84%。营收和应收账款口径不同。客户身份、排产和先进节点利用率之间的因果联系仍待核实。来源：https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm · https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm",
+      "en": "The FY2025 Form 20-F puts the ten largest customers at 78% of net revenue versus 76% in FY2024. The largest two accounted for 19% and 17% versus 22% and 12%. At September 2026, the top ten accounted for 87% of receivables, versus 85% a year earlier and 84% at December 2025. Revenue and receivables measure different things. The filings leave customer identities, schedule changes and resulting advanced-node utilization unverified. Sources: https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm · https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
+    },
+    "crossChecks": [],
+    "tickers": ["TSM"],
+    "reportIds": ["tsmc-2026"],
+    "monitoringRefs": ["tsmc-2026:customer-concentration"]
+  },
+  {
+    "id": "tsmc-overseas-fab-margin-context-20261113",
+    "date": "2026-11-13",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "台积电第三季合并毛利率为 66.4%，海外晶圆厂成本转嫁待核实",
+      "en": "TSMC Q3 consolidated gross margin was 66.4%; overseas fab cost pass-through remains open"
+    },
+    "detail": {
+      "zh": "台积电第三季合并财报列示新台币 9,923.79 亿元毛利和 14,942.43 亿元净营收，推算毛利率 66.4%。附注 28 说明海外厂补助用途。单季合并值高于 60%，但不能量化三地爬坡成本转嫁或结构性毛利率，原触发条件仍待核实。来源：https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm",
+      "en": "TSMC's Q3 financial statements show NT$992.38 billion gross profit and NT$1,494.24 billion net revenue, implying 66.4% gross margin. Note 28 describes overseas fab subsidies. The quarter was above 60% on a consolidated basis. Site-level ramp cost pass-through and structural margin remain unverified. Source: https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
+    },
+    "crossChecks": [],
+    "tickers": ["TSM"],
+    "reportIds": ["tsmc-2026"],
+    "monitoringRefs": ["tsmc-2026:overseas-fab-margin-drag"]
+  },
+  {
     "id": "nrg-buyback-execution-and-authorization-20261109",
     "date": "2026-11-09",
     "scope": "report-monitoring",
@@ -6050,15 +6084,9 @@
       "en": "At US$160/lb spot, the Q3 MD&A lowers the 2029 and 2030 realization estimates from US$101 and US$106/lb in Q2 to US$98 and US$104/lb, meeting the original monitoring condition. Cameco attributes this primarily to a pricing-method correction for one contract and says it does not indicate a significant portfolio change. The derived gaps between the quarterly realized price and the quarter-end long-term indicator were US$25.29, US$27.71 and US$30.72/lb across Q1–Q3. Convergence across delivery years remains open. Sources: https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf"
     },
     "crossChecks": [],
-    "tickers": [
-      "CCJ"
-    ],
-    "reportIds": [
-      "cameco-2026"
-    ],
-    "monitoringRefs": [
-      "cameco-2026:realized-vs-market-price-gap"
-    ]
+    "tickers": ["CCJ"],
+    "reportIds": ["cameco-2026"],
+    "monitoringRefs": ["cameco-2026:realized-vs-market-price-gap"]
   },
   {
     "id": "cameco-key-lake-outage-schedule-20261030",
@@ -6211,15 +6239,9 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": [
-      "EQIX"
-    ],
-    "reportIds": [
-      "eqix-2026"
-    ],
-    "monitoringRefs": [
-      "eqix-2026:mrr-cabinet-yield"
-    ]
+    "tickers": ["EQIX"],
+    "reportIds": ["eqix-2026"],
+    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6234,15 +6256,9 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": [
-      "EQIX"
-    ],
-    "reportIds": [
-      "eqix-2026"
-    ],
-    "monitoringRefs": [
-      "eqix-2026:xscale-jv-economics"
-    ]
+    "tickers": ["EQIX"],
+    "reportIds": ["eqix-2026"],
+    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6257,15 +6273,9 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": [
-      "GEV"
-    ],
-    "reportIds": [
-      "gevernova-2026"
-    ],
-    "monitoringRefs": [
-      "gevernova-2026:valuation-wind-drag"
-    ]
+    "tickers": ["GEV"],
+    "reportIds": ["gevernova-2026"],
+    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6859,15 +6869,9 @@
       "en": "Exhibit 99.2 to the November 12 Form 6-K reports that anonymous Customers E, D and C accounted for 33%, 22% and 15% of Q3 revenue. The reported whole percentages sum to 55% for the largest two and 70% for all three. The filing omits customer names, leaving Microsoft and Meta's combined share and trend unresolved. The original trigger remains unclear. https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm"
     },
     "crossChecks": [],
-    "tickers": [
-      "NBIS"
-    ],
-    "reportIds": [
-      "nebius-2026"
-    ],
-    "monitoringRefs": [
-      "nebius-2026:concentration-convergence"
-    ]
+    "tickers": ["NBIS"],
+    "reportIds": ["nebius-2026"],
+    "monitoringRefs": ["nebius-2026:concentration-convergence"]
   },
   {
     "id": "nebius-q3-arr-rpo-timing-20261112",
@@ -6882,15 +6886,9 @@
       "en": "The November 12 shareholder letter reports $6.4B of September-end ARR versus $3.0B in June, and $38.7B of RPO versus $37.5B. Management previously guided to $7B–$9B of December ARR and now expects to exceed $7B in February. ARR annualizes one month's revenue and ending RPO measures unsatisfied obligations. Comparable utilization and conversion rates are still needed for both companies, so the trigger remains unclear. https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm"
     },
     "crossChecks": [],
-    "tickers": [
-      "NBIS"
-    ],
-    "reportIds": [
-      "nebius-2026"
-    ],
-    "monitoringRefs": [
-      "nebius-2026:model-vs-balance-sheet"
-    ]
+    "tickers": ["NBIS"],
+    "reportIds": ["nebius-2026"],
+    "monitoringRefs": ["nebius-2026:model-vs-balance-sheet"]
   },
   {
     "id": "oklo-nrc-licensing-q3-filing-20261106",
@@ -7097,52 +7095,6 @@
     ],
     "monitoringRefs": [
       "lumentum-2026:architecture-ramp"
-    ]
-  },
-  {
-    "id": "tsmc-customer-concentration-20261113",
-    "date": "2026-11-13",
-    "scope": "report-monitoring",
-    "title": {
-      "zh": "台积电前十大客户占 2025 财年净营收 78%，占 2026 年 9 月末应收账款 87%",
-      "en": "TSMC's ten largest customers accounted for 78% of FY2025 revenue and 87% of September 2026 receivables"
-    },
-    "detail": {
-      "zh": "2025 财年 Form 20-F 披露前十大客户占全年净营收 78%，上年为 76%；前两大分别占 19% 和 17%，上年为 22% 和 12%。2026 年 9 月末前十大占应收账款 87%，上年同期为 85%，2025 年末为 84%。营收和应收账款口径不同。客户身份、排产和先进节点利用率之间的因果联系仍待核实。来源：https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm · https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm",
-      "en": "The FY2025 Form 20-F puts the ten largest customers at 78% of net revenue versus 76% in FY2024. The largest two accounted for 19% and 17% versus 22% and 12%. At September 2026, the top ten accounted for 87% of receivables, versus 85% a year earlier and 84% at December 2025. Revenue and receivables measure different things. The filings leave customer identities, schedule changes and resulting advanced-node utilization unverified. Sources: https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm · https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
-    },
-    "crossChecks": [],
-    "tickers": [
-      "TSM"
-    ],
-    "reportIds": [
-      "tsmc-2026"
-    ],
-    "monitoringRefs": [
-      "tsmc-2026:customer-concentration"
-    ]
-  },
-  {
-    "id": "tsmc-overseas-fab-margin-context-20261113",
-    "date": "2026-11-13",
-    "scope": "report-monitoring",
-    "title": {
-      "zh": "台积电第三季合并毛利率为 66.4%，海外晶圆厂成本转嫁待核实",
-      "en": "TSMC Q3 consolidated gross margin was 66.4%; overseas fab cost pass-through remains open"
-    },
-    "detail": {
-      "zh": "台积电第三季合并财报列示新台币 9,923.79 亿元毛利和 14,942.43 亿元净营收，推算毛利率 66.4%。附注 28 说明海外厂补助用途。单季合并值高于 60%，但不能量化三地爬坡成本转嫁或结构性毛利率，原触发条件仍待核实。来源：https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm",
-      "en": "TSMC's Q3 financial statements show NT$992.38 billion gross profit and NT$1,494.24 billion net revenue, implying 66.4% gross margin. Note 28 describes overseas fab subsidies. The quarter was above 60% on a consolidated basis. Site-level ramp cost pass-through and structural margin remain unverified. Source: https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
-    },
-    "crossChecks": [],
-    "tickers": [
-      "TSM"
-    ],
-    "reportIds": [
-      "tsmc-2026"
-    ],
-    "monitoringRefs": [
-      "tsmc-2026:overseas-fab-margin-drag"
     ]
   }
 ]
