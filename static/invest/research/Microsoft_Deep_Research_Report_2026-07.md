@@ -1,13 +1,15 @@
 # Microsoft (MSFT) Deep Research Report
 
 Coverage date: 2026-07-31
-Last updated: 2026-12-01
+Last updated: 2026-12-04
 Ticker: NASDAQ: MSFT
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive Summary
+
+> **2026-10-28 · FY2027 Q1 capex and calendar-year guidance.** Microsoft reported company-defined capex of $45.2B, below its July guide of over $50B, and attributed the shortfall to delays in some third-party capacity deliveries. Management lowered the calendar-2026 expectation from about $175B to about $170B and guided FY2027 Q2 capex above $50B. The 10-Q separately records $39.367B of cash PP&E additions. Azure grew 48% in constant currency and commercial RPO was $677B, versus $678B in June. Neither leg of the Q1 capex trigger was met. Q2 actuals and the corresponding Azure and RPO conversion are the next evidence. The report retains its historical valuation basis. [October call](https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1) · [July call](https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4) · [10-Q](https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm)
 
 > **2026-11-04 financing update** · Microsoft’s November 4 Form 8-K records ten tranches of senior unsecured notes under an October 29 underwriting agreement. The disclosed principal adds to $25 billion: $23 billion fixed-rate and $2 billion floating-rate. Fixed coupons range from 4.850% to 6.350%, and maturities run from 2028 to 2066. The issuance adds corporate debt financing. The Form 8-K quantifies no AI-infrastructure allocation and gives no updated operating cash flow, cash capex or trailing free cash flow. Use the next cash-flow statement to check actual financing flows, interest and the operating-cash-flow-minus-cash-capex reading. The report retains its historical July 30, 2026 valuation basis. The published stance and conviction are unchanged. [SEC filing 1](https://www.sec.gov/Archives/edgar/data/789019/000119312526447173/d178557d8k.htm)
 
