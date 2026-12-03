@@ -7854,7 +7854,7 @@
     ],
     "category": "tech",
     "date": "2026-07-04",
-    "lastUpdate": "2026-11-28",
+    "lastUpdate": "2026-12-04",
     "file": "/invest/research/reports/view.html?id=tsmc-2026",
     "markdownFiles": {
       "zh": "/invest/research/TSMC_深度研究报告_2026-07.md",
@@ -7997,10 +7997,12 @@
           "en": "largest-customer or a few AI-customer schedule changes cause advanced-node utilization swings"
         },
         "latest": {
-          "zh": "公开报道显示 NVIDIA/Apple 是最核心客户之一；AI ASIC 客户也在争抢先进节点",
-          "en": "public reports identify NVIDIA / Apple among the most important customers, while AI ASIC customers compete for advanced nodes"
+          "zh": "2025 财年 Form 20-F 显示，前十大客户占全年净营收 78%，上年为 76%；前两大分别占 19% 和 17%，上年为 22% 和 12%。第三季合并财报另列 2026 年 9 月末前十大客户占应收账款 87%，2025 年 12 月末和 9 月末分别为 84% 和 85%。年度营收与期末应收账款是不同口径；客户身份、排产及由排产引发的先进制程利用率变化仍待核实。",
+          "en": "The FY2025 Form 20-F puts the ten largest customers at 78% of annual net revenue versus 76% in FY2024. The largest two accounted for 19% and 17% versus 22% and 12%. The Q3 financial statements put the top ten at 87% of September 2026 accounts receivable, versus 84% at December 2025 and 85% at September 2025. Annual revenue and period-end receivables are different measures; customer identities, schedules and any resulting advanced-node utilization swings remain unverified."
         },
-        "nextCheck": "年报/20-F 客户集中披露 / annual report and 20-F concentration disclosures"
+        "nextCheck": "年报/20-F 客户集中披露 / annual report and 20-F concentration disclosures",
+        "reading": "unclear",
+        "readingAsOf": "2026-11-13"
       },
       {
         "id": "overseas-fab-margin-drag",
@@ -8015,13 +8017,13 @@
           "en": "Arizona / Japan / Germany ramp cost cannot be passed through, pushing structural gross margin below 60%"
         },
         "latest": {
-          "zh": "2026Q2 毛利率 67.7%，高于 65.5-67.5% 指引；Q3 指引 65-67%（按 32 NT$/US$）；官方管理报告称成本改善与更高利用率带来的增益被海外 fab 稀释部分抵消",
-          "en": "Q2 2026 gross margin was 67.7%, above the 65.5-67.5% guide; Q3 guidance is 65-67% at NT$32/US$; the official management report says overseas-fab dilution partly offset cost improvements and higher utilization"
+          "zh": "2026 年第三季合并毛利率为 66.4%，由新台币 9,923.79 亿元毛利除以 14,942.43 亿元净营收得出。同份财报附注 28 披露各地补助用途；第三季合并毛利率高于 60%，但单季结果无法核实 Arizona、日本和德国的爬坡成本是否通过定价转嫁，或三地对结构性毛利率的影响。",
+          "en": "Q3 2026 consolidated gross margin was 66.4%, calculated from NT$992.38 billion in gross profit and NT$1,494.24 billion in net revenue. Note 28 of the same financial statements describes local government subsidies. The consolidated quarter was above 60%. The quarter does not establish cost pass-through in Arizona, Japan and Germany or their impact on structural gross margin."
         },
         "nextCheck": "季度毛利率与海外 fab ramp / quarterly gross margin and overseas fab ramp",
         "nextCheckDate": "2026-10",
-        "reading": "within",
-        "readingAsOf": "2026-07-16"
+        "reading": "unclear",
+        "readingAsOf": "2026-11-13"
       }
     ]
   },
