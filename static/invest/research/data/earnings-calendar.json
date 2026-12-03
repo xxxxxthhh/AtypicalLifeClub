@@ -413,7 +413,7 @@
       "company": "NeoVolta",
       "expectedDate": "2026-11-12",
       "precision": "day",
-      "status": "issuer-confirmed",
+      "status": "stale",
       "session": "after-close",
       "sourceUrl": "https://neovolta.com/blog/neovolta-announces-timing-of-first-quarter-fiscal-year-2027-earnings-release-and",
       "sourceType": "issuer-ir",
