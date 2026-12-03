@@ -424,7 +424,7 @@
       "company": "AMD",
       "expectedDate": "2026-11-03",
       "precision": "day",
-      "status": "issuer-confirmed",
+      "status": "stale",
       "session": "after-close",
       "sourceUrl": "https://ir.amd.com/news-events/press-releases/detail/1300/amd-to-report-fiscal-third-quarter-2026-financial-results",
       "sourceType": "issuer-ir",
