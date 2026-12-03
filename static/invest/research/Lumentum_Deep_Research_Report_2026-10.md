@@ -8,6 +8,8 @@ Reporting period: FY2026, ended 2026-06-27, incorporating issuer updates availab
 
 ## Executive Summary <!-- report-module:overview -->
 
+> **December 2, 2026 — OCS customer update:** At the UBS Global Technology and AI Conference, CEO Michael Hurlston said one large OCS customer has an internal source and that Lumentum believes it could capture most of that customer's OCS share. This is management's expectation. The transcript provides no realized share, deliveries, incremental revenue or revised first CPO shipment date. The original OCS objective and CPO timing tests remain open. The historical valuation and the published stance and conviction are unchanged. [Lumentum's December 3 Rule 425 filing](https://www.sec.gov/Archives/edgar/data/1633978/000119312526485724/d186103d425.htm)
+
 > **2026-12-01 · Marvell and Lumentum file a preliminary merger S-4.** The preliminary December 1 Form S-4 retains the fixed ratio of 4.500 Marvell common shares for each Lumentum common share. Marvell said the same day that it was targeting closing by calendar year-end 2027. The preliminary filing is the completed step. Calendar year-end is a management objective, subject to both stockholder votes, regulatory approvals, effectiveness of the registration statement and other conditions. The report retains its historical valuation basis. [Original filing 1](https://www.sec.gov/Archives/edgar/data/1835632/000110465926133358/tm2630233-1_s4.htm) · [Original filing 2](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm)
 
 > **2026-11-27 · Lumentum Q1 FY2027 customer concentration and quarterly diluted shares** (2026-11-03)

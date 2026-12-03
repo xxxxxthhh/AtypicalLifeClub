@@ -13658,14 +13658,14 @@
           "en": "Withdrawal/material delay of OCS objectives, or initial late-2027 CPO shipments delayed beyond 2028"
         },
         "latest": {
-          "zh": "11-02 业绩稿称第二个重大 NPO/CPO 项目由超过 $5B 采购承诺支撑。11-03 10-Q 的 MD&A 披露，OCS 本季度贡献超过 $108M 收入。采购承诺、未来收入与 CPO 首批出货仍需分别验证。",
-          "en": "The November 2 release describes a second major NPO/CPO win backed by over $5B in purchase commitments. The November 3 Form 10-Q MD&A reports that OCS contributed over $108M of quarterly revenue. Purchase commitments, future revenue, and first CPO shipments require separate evidence."
+          "zh": "11-02 业绩稿称第二个重大 NPO/CPO 项目由超过 $5B 采购承诺支撑。11-03 10-Q 披露，OCS 在截至 9 月 26 日季度贡献超过 $108M 收入。12 月 2 日，Lumentum CEO 在 UBS 会议上称，一家大型 OCS 客户拥有内部供应来源，管理层认为 Lumentum 有望取得该客户的大部分 OCS 份额。该说法未量化已取得的份额、交付或新增收入，会议转写也未重述 CPO 首批出货日期。",
+          "en": "The November 2 release describes a second major NPO/CPO win backed by over $5B in purchase commitments. The November 3 Form 10-Q reports over $108M in OCS revenue for the quarter ended September 26. At the December 2 UBS conference, Lumentum's CEO said one large OCS customer has an internal source and that management believes Lumentum could capture most of that customer's OCS share. The account gives no realized share, deliveries or incremental revenue, and the transcript does not restate the initial CPO shipment date."
         },
         "nextCheck": "Q1/Q2 FY2027 业绩及产品公告 / Q1/Q2 FY2027 results and product announcements",
         "nextCheckDate": "2026-11",
         "reading": "unclear",
-        "readingAsOf": "2026-11-03",
-        "readingNote": "已核 OCS 季度实绩；单季收入不足以判定目标延迟或 CPO 首批出货。 / Quarterly OCS revenue is documented. One quarter does not establish target delays or first CPO shipments."
+        "readingAsOf": "2026-12-02",
+        "readingNote": "OCS 季度实绩与管理层对单一客户份额的预期分列。仍需核实原 OCS 目标及时间表是否有变、CPO 首批出货是否推迟至 2028 年之后。 / Quarterly OCS revenue is documented separately from management's share expectations for one customer. Changes to the original OCS objectives or schedule and any delay of initial CPO shipments beyond 2028 remain unverified."
       },
       {
         "id": "margin-cash",

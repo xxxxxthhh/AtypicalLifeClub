@@ -8,6 +8,8 @@
 
 ## 执行摘要 <!-- report-module:overview -->
 
+> **2026 年 12 月 2 日 OCS 客户更新**　Lumentum CEO Michael Hurlston 在 UBS 全球科技与人工智能会议上称，一家大型 OCS 客户有内部供应来源，管理层认为 Lumentum 有望取得该客户的大部分 OCS 份额。会议转写未给出已取得的份额、交付量、新增收入或修订的 CPO 首批出货日期。原 OCS 目标与 CPO 时间表仍待核实。历史估值及已发布的立场与确信度沿用原口径。[Lumentum 12 月 3 日提交的 Rule 425 文件](https://www.sec.gov/Archives/edgar/data/1633978/000119312526485724/d186103d425.htm)
+
 > **2026-12-01 · Marvell 与 Lumentum 提交合并初步 S-4。** 12 月 1 日提交的初步 S-4 保留每股 Lumentum 普通股换 4.500 股 Marvell 普通股的固定比例。Marvell 同日称目标为 2027 日历年年底前完成交割。 已发生的是初步申报。年底交割是管理层目标，仍取决于双方股东批准、监管批准及注册生效等条件。 估值沿用报告注明的历史口径。 [原始申报 1](https://www.sec.gov/Archives/edgar/data/1835632/000110465926133358/tm2630233-1_s4.htm) · [原始申报 2](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm)
 
 > **2026-11-27 · Lumentum Q1 FY2027 客户集中度与季度摊薄股数** (2026-11-03)
