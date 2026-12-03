@@ -1,5 +1,28 @@
 [
   {
+    "id": "nrg-buyback-execution-and-authorization-20261109",
+    "date": "2026-11-09",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "NRG 10-Q 拆分已执行回购与追加授权",
+      "en": "NRG Form 10-Q separates executed buybacks from additional authorization"
+    },
+    "detail": {
+      "zh": "NRG 11 月 9 日提交的 10-Q 披露，截至 9 月末回购 9.63 亿美元，10 月再回购 1,400 万美元，累计 9.77 亿美元。9 月末原授权余额为 23.44 亿美元。11 月 6 日董事会追加授权 10 亿美元。业绩稿预计增量回购在 2026 年底前启动，早于目标为 2027 年二季度的资产出售交割，并称股东回报取决于信用指标等条件。后续核对增量回购实付、公司口径杠杆率及信用指标变化。来源：https://www.sec.gov/Archives/edgar/data/1013871/000101387126000025/nrg-20260930.htm · https://www.sec.gov/Archives/edgar/data/1013871/000101387126000022/nrgq32026ex991.htm",
+      "en": "NRG’s November 9 Form 10-Q reports $963 million in repurchases through September 30 and another $14 million in October, for $977 million in total. At September 30, $2.344 billion remained under the existing authorization. The board authorized another $1 billion on November 6. The earnings release expects the incremental program to start by year-end 2026, ahead of the targeted Q2 2027 asset-sale closing, and says capital returns depend in part on satisfactory credit metrics. Check subsequent incremental cash outlays, company-basis leverage and credit metrics. Sources: https://www.sec.gov/Archives/edgar/data/1013871/000101387126000025/nrg-20260930.htm · https://www.sec.gov/Archives/edgar/data/1013871/000101387126000022/nrgq32026ex991.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "NRG"
+    ],
+    "reportIds": [
+      "nrg-2026"
+    ],
+    "monitoringRefs": [
+      "nrg-2026:leverage-buyback-discipline"
+    ]
+  },
+  {
     "id": "amazon-q3-2026-anthropic-aws-commitments-20261030",
     "date": "2026-10-30",
     "scope": "report-monitoring",
@@ -6027,15 +6050,9 @@
       "en": "At US$160/lb spot, the Q3 MD&A lowers the 2029 and 2030 realization estimates from US$101 and US$106/lb in Q2 to US$98 and US$104/lb, meeting the original monitoring condition. Cameco attributes this primarily to a pricing-method correction for one contract and says it does not indicate a significant portfolio change. The derived gaps between the quarterly realized price and the quarter-end long-term indicator were US$25.29, US$27.71 and US$30.72/lb across Q1–Q3. Convergence across delivery years remains open. Sources: https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf"
     },
     "crossChecks": [],
-    "tickers": [
-      "CCJ"
-    ],
-    "reportIds": [
-      "cameco-2026"
-    ],
-    "monitoringRefs": [
-      "cameco-2026:realized-vs-market-price-gap"
-    ]
+    "tickers": ["CCJ"],
+    "reportIds": ["cameco-2026"],
+    "monitoringRefs": ["cameco-2026:realized-vs-market-price-gap"]
   },
   {
     "id": "cameco-key-lake-outage-schedule-20261030",
@@ -6188,15 +6205,9 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": [
-      "EQIX"
-    ],
-    "reportIds": [
-      "eqix-2026"
-    ],
-    "monitoringRefs": [
-      "eqix-2026:mrr-cabinet-yield"
-    ]
+    "tickers": ["EQIX"],
+    "reportIds": ["eqix-2026"],
+    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6211,15 +6222,9 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": [
-      "EQIX"
-    ],
-    "reportIds": [
-      "eqix-2026"
-    ],
-    "monitoringRefs": [
-      "eqix-2026:xscale-jv-economics"
-    ]
+    "tickers": ["EQIX"],
+    "reportIds": ["eqix-2026"],
+    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6234,15 +6239,9 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": [
-      "GEV"
-    ],
-    "reportIds": [
-      "gevernova-2026"
-    ],
-    "monitoringRefs": [
-      "gevernova-2026:valuation-wind-drag"
-    ]
+    "tickers": ["GEV"],
+    "reportIds": ["gevernova-2026"],
+    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6836,15 +6835,9 @@
       "en": "Exhibit 99.2 to the November 12 Form 6-K reports that anonymous Customers E, D and C accounted for 33%, 22% and 15% of Q3 revenue. The reported whole percentages sum to 55% for the largest two and 70% for all three. The filing omits customer names, leaving Microsoft and Meta's combined share and trend unresolved. The original trigger remains unclear. https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm"
     },
     "crossChecks": [],
-    "tickers": [
-      "NBIS"
-    ],
-    "reportIds": [
-      "nebius-2026"
-    ],
-    "monitoringRefs": [
-      "nebius-2026:concentration-convergence"
-    ]
+    "tickers": ["NBIS"],
+    "reportIds": ["nebius-2026"],
+    "monitoringRefs": ["nebius-2026:concentration-convergence"]
   },
   {
     "id": "nebius-q3-arr-rpo-timing-20261112",
@@ -6859,15 +6852,9 @@
       "en": "The November 12 shareholder letter reports $6.4B of September-end ARR versus $3.0B in June, and $38.7B of RPO versus $37.5B. Management previously guided to $7B–$9B of December ARR and now expects to exceed $7B in February. ARR annualizes one month's revenue and ending RPO measures unsatisfied obligations. Comparable utilization and conversion rates are still needed for both companies, so the trigger remains unclear. https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm"
     },
     "crossChecks": [],
-    "tickers": [
-      "NBIS"
-    ],
-    "reportIds": [
-      "nebius-2026"
-    ],
-    "monitoringRefs": [
-      "nebius-2026:model-vs-balance-sheet"
-    ]
+    "tickers": ["NBIS"],
+    "reportIds": ["nebius-2026"],
+    "monitoringRefs": ["nebius-2026:model-vs-balance-sheet"]
   },
   {
     "id": "oklo-nrc-licensing-q3-filing-20261106",
@@ -7051,29 +7038,6 @@
     ],
     "monitoringRefs": [
       "microsoft-2026:fy2027-capex-slope"
-    ]
-  },
-  {
-    "id": "nrg-buyback-execution-and-authorization-20261109",
-    "date": "2026-11-09",
-    "scope": "report-monitoring",
-    "title": {
-      "zh": "NRG 10-Q 拆分已执行回购与追加授权",
-      "en": "NRG Form 10-Q separates executed buybacks from additional authorization"
-    },
-    "detail": {
-      "zh": "NRG 11 月 9 日提交的 10-Q 披露，截至 9 月末回购 9.63 亿美元，10 月再回购 1,400 万美元，累计 9.77 亿美元。9 月末原授权余额为 23.44 亿美元。11 月 6 日董事会追加授权 10 亿美元。业绩稿预计增量回购在 2026 年底前启动，早于目标为 2027 年二季度的资产出售交割，并称股东回报取决于信用指标等条件。后续核对增量回购实付、公司口径杠杆率及信用指标变化。来源：https://www.sec.gov/Archives/edgar/data/1013871/000101387126000025/nrg-20260930.htm · https://www.sec.gov/Archives/edgar/data/1013871/000101387126000022/nrgq32026ex991.htm",
-      "en": "NRG’s November 9 Form 10-Q reports $963 million in repurchases through September 30 and another $14 million in October, for $977 million in total. At September 30, $2.344 billion remained under the existing authorization. The board authorized another $1 billion on November 6. The earnings release expects the incremental program to start by year-end 2026, ahead of the targeted Q2 2027 asset-sale closing, and says capital returns depend in part on satisfactory credit metrics. Check subsequent incremental cash outlays, company-basis leverage and credit metrics. Sources: https://www.sec.gov/Archives/edgar/data/1013871/000101387126000025/nrg-20260930.htm · https://www.sec.gov/Archives/edgar/data/1013871/000101387126000022/nrgq32026ex991.htm"
-    },
-    "crossChecks": [],
-    "tickers": [
-      "NRG"
-    ],
-    "reportIds": [
-      "nrg-2026"
-    ],
-    "monitoringRefs": [
-      "nrg-2026:leverage-buyback-discipline"
     ]
   }
 ]
