@@ -1,13 +1,17 @@
 # Marvell Technology（MRVL）深度研究报告
 
 标的收录日期：2026-07-04
-最近更新日期：2026-12-01
+最近更新日期：2026-12-03
 代码：NASDAQ: MRVL
 免责声明：本报告仅用于信息与研究交流，不构成任何投资建议，请自行完成尽职调查。
 
 ---
 
 ## 执行摘要
+
+> **2026-12-01 · Marvell Q3 10-Q 披露单一直接客户和分销商占比。** FY2027 Q3 最大披露的匿名直接客户占净收入 22%（上年同期 11%），单一匿名分销商占 46%（上年同期 38%）。 申报把直接客户与分销商分开。披露不足以识别 AWS 或 Microsoft，也不足以判断 Trainium 或 Maia 的份额及放量时点。 估值沿用报告注明的历史口径。 [原始申报 1](https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm)
+
+> **2026-12-01 · Marvell 与 Lumentum 提交合并初步 S-4。** 12 月 1 日提交的初步 S-4 保留每股 Lumentum 普通股换 4.500 股 Marvell 普通股的固定比例。Marvell 同日称目标为 2027 日历年年底前完成交割。 已发生的是初步申报。年底交割是管理层目标，仍取决于双方股东批准、监管批准及注册生效等条件。 估值沿用报告注明的历史口径。 [原始申报 1](https://www.sec.gov/Archives/edgar/data/1835632/000110465926133358/tm2630233-1_s4.htm) · [原始申报 2](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm)
 
 > **FY2027 Q3 · 2026-12-01** 截至 2026-10-31 的 FY2027 Q3，数据中心收入 $2,650.4M，同比 +75%、环比 +22%，占总收入 84%。FY2027 Q1–Q3 数据中心同比增速依次为 27%、46%、75%。本季业绩稿只按终端市场列示收入，AWS、Microsoft 及其他云厂商的定制项目放量仍待独立证据。 估值沿用 2026-07-30 的历史基准。 [Q3 业绩附件](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm) · [Q2 业绩稿](https://investor.marvell.com/news-events/press-releases/detail/1031/marvell-technology-inc-reports-second-quarter-of-fiscal-year-2027-financial-results) · [Q1 业绩附件](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000014/q127_8kx522026ex-991.htm)
 

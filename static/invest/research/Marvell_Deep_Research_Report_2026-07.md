@@ -1,13 +1,17 @@
 # Marvell Technology (MRVL) Deep Research Report
 
 Coverage date: 2026-07-04
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 Ticker: NASDAQ: MRVL
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive Summary
+
+> **2026-12-01 · Marvell Q3 Form 10-Q discloses concentration at a direct customer and distributor.** In FY2027 Q3, the largest disclosed anonymous direct customer represented 22% of net revenue (11% a year earlier) and a single anonymous distributor represented 46% (38% a year earlier). The filing distinguishes the direct customer from the distributor. It does not identify AWS or Microsoft or establish Trainium or Maia share or ramp timing. The report retains its historical valuation basis. [Original filing 1](https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm)
+
+> **2026-12-01 · Marvell and Lumentum file a preliminary merger S-4.** The preliminary December 1 Form S-4 retains the fixed ratio of 4.500 Marvell common shares for each Lumentum common share. Marvell said the same day that it was targeting closing by calendar year-end 2027. The preliminary filing is the completed step. Calendar year-end is a management objective, subject to both stockholder votes, regulatory approvals, effectiveness of the registration statement and other conditions. The report retains its historical valuation basis. [Original filing 1](https://www.sec.gov/Archives/edgar/data/1835632/000110465926133358/tm2630233-1_s4.htm) · [Original filing 2](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm)
 
 > **FY2027 Q3 · 2026-12-01** FY2027 Q3 data-center revenue was $2,650.4M for the quarter ended October 31, up 75% YoY and 22% QoQ, at 84% of total revenue. Data-center YoY growth was 27%, 46%, and 75% across FY2027 Q1–Q3. The Q3 release reports revenue by end market. Evidence of AWS, Microsoft, and other hyperscaler custom-program ramps remains outstanding. The valuation remains anchored to July 30, 2026. [Q3 earnings exhibit](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm) · [Q2 results](https://investor.marvell.com/news-events/press-releases/detail/1031/marvell-technology-inc-reports-second-quarter-of-fiscal-year-2027-financial-results) · [Q1 earnings exhibit](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000014/q127_8kx522026ex-991.htm)
 
