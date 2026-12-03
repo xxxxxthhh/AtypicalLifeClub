@@ -6027,15 +6027,9 @@
       "en": "At US$160/lb spot, the Q3 MD&A lowers the 2029 and 2030 realization estimates from US$101 and US$106/lb in Q2 to US$98 and US$104/lb, meeting the original monitoring condition. Cameco attributes this primarily to a pricing-method correction for one contract and says it does not indicate a significant portfolio change. The derived gaps between the quarterly realized price and the quarter-end long-term indicator were US$25.29, US$27.71 and US$30.72/lb across Q1–Q3. Convergence across delivery years remains open. Sources: https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf"
     },
     "crossChecks": [],
-    "tickers": [
-      "CCJ"
-    ],
-    "reportIds": [
-      "cameco-2026"
-    ],
-    "monitoringRefs": [
-      "cameco-2026:realized-vs-market-price-gap"
-    ]
+    "tickers": ["CCJ"],
+    "reportIds": ["cameco-2026"],
+    "monitoringRefs": ["cameco-2026:realized-vs-market-price-gap"]
   },
   {
     "id": "cameco-key-lake-outage-schedule-20261030",
@@ -6188,15 +6182,9 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": [
-      "EQIX"
-    ],
-    "reportIds": [
-      "eqix-2026"
-    ],
-    "monitoringRefs": [
-      "eqix-2026:mrr-cabinet-yield"
-    ]
+    "tickers": ["EQIX"],
+    "reportIds": ["eqix-2026"],
+    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6211,15 +6199,9 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": [
-      "EQIX"
-    ],
-    "reportIds": [
-      "eqix-2026"
-    ],
-    "monitoringRefs": [
-      "eqix-2026:xscale-jv-economics"
-    ]
+    "tickers": ["EQIX"],
+    "reportIds": ["eqix-2026"],
+    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6234,15 +6216,9 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": [
-      "GEV"
-    ],
-    "reportIds": [
-      "gevernova-2026"
-    ],
-    "monitoringRefs": [
-      "gevernova-2026:valuation-wind-drag"
-    ]
+    "tickers": ["GEV"],
+    "reportIds": ["gevernova-2026"],
+    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6836,15 +6812,9 @@
       "en": "Exhibit 99.2 to the November 12 Form 6-K reports that anonymous Customers E, D and C accounted for 33%, 22% and 15% of Q3 revenue. The reported whole percentages sum to 55% for the largest two and 70% for all three. The filing omits customer names, leaving Microsoft and Meta's combined share and trend unresolved. The original trigger remains unclear. https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm"
     },
     "crossChecks": [],
-    "tickers": [
-      "NBIS"
-    ],
-    "reportIds": [
-      "nebius-2026"
-    ],
-    "monitoringRefs": [
-      "nebius-2026:concentration-convergence"
-    ]
+    "tickers": ["NBIS"],
+    "reportIds": ["nebius-2026"],
+    "monitoringRefs": ["nebius-2026:concentration-convergence"]
   },
   {
     "id": "nebius-q3-arr-rpo-timing-20261112",
@@ -6859,15 +6829,9 @@
       "en": "The November 12 shareholder letter reports $6.4B of September-end ARR versus $3.0B in June, and $38.7B of RPO versus $37.5B. Management previously guided to $7B–$9B of December ARR and now expects to exceed $7B in February. ARR annualizes one month's revenue and ending RPO measures unsatisfied obligations. Comparable utilization and conversion rates are still needed for both companies, so the trigger remains unclear. https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm"
     },
     "crossChecks": [],
-    "tickers": [
-      "NBIS"
-    ],
-    "reportIds": [
-      "nebius-2026"
-    ],
-    "monitoringRefs": [
-      "nebius-2026:model-vs-balance-sheet"
-    ]
+    "tickers": ["NBIS"],
+    "reportIds": ["nebius-2026"],
+    "monitoringRefs": ["nebius-2026:model-vs-balance-sheet"]
   },
   {
     "id": "oklo-nrc-licensing-q3-filing-20261106",
