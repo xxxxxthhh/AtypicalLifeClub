@@ -3,6 +3,58 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "onds-2026",
+      "signalId": "ondas-q3-2026-dzyne-ppa-20261112",
+      "type": "facts",
+      "evidenceDate": "2026-11-12",
+      "title": {
+        "en": "Ondas discloses post-close DZYNE results and revises preliminary allocation",
+        "zh": "Ondas 披露 DZYNE 并表后业绩并修订初步购买价分摊"
+      },
+      "change": {
+        "en": "The Q3 10-Q reports $30.1M of DZYNE revenue and a $22.2M net loss since the July 2 close. Preliminary total consideration fell $28.501M from the Q2 disclosure of $878.994M to $850.493M. Goodwill rose $42.688M from $493.460M to $536.148M, intangible assets fell from $313.1M to $283.4M and net assets fell from $385.534M to $314.345M.",
+        "zh": "Q3 10-Q 披露 DZYNE 自 7 月 2 日交割后贡献收入 $30.1M、净亏损 $22.2M。初步总对价从 Q2 披露的 $878.994M 修订至 $850.493M（减少 $28.501M），商誉从 $493.460M 增至 $536.148M（增加 $42.688M），无形资产从 $313.1M 降至 $283.4M，净资产从 $385.534M 降至 $314.345M。"
+      },
+      "meaning": {
+        "en": "The filing identifies DZYNE’s post-close loss separately. Its pro forma table combines DZYNE with nine other acquisitions, leaving DZYNE’s standalone pro forma revenue, earnings and operating quality unresolved. The allocation remains preliminary, so the final adverse-change leg is still open.",
+        "zh": "DZYNE 并表后的亏损可单独识别。备考表合并 DZYNE 和其他九宗收购，无法据此确认 DZYNE 的独立备考收入、盈利或经营质量。分摊仍属初步，最终重大不利变动分项仍待核实。"
+      },
+      "next": {
+        "en": "Check for comparable standalone results attributable to DZYNE and the final measurement-period allocation.",
+        "zh": "核对可归属 DZYNE 的独立可比经营数据和最终计量期分摊。"
+      },
+      "id": "research-6c24a3db98a3973ea0d9a3e65c9f0ee076cc99c32bd33cae49f28a702cdbf456",
+      "publishedDate": "2026-12-04",
+      "company": "Ondas Inc.",
+      "ticker": "ONDS"
+    },
+    {
+      "reportId": "onds-2026",
+      "signalId": "ondas-q3-2026-liquidity-bridge-20261118",
+      "type": "facts",
+      "evidenceDate": "2026-11-18",
+      "title": {
+        "en": "Ondas Q3 liquidity bridge incorporates actual operating cash use",
+        "zh": "Ondas 三季度现金桥纳入实际经营消耗"
+      },
+      "change": {
+        "en": "At September 30, 2026, cash and equivalents of $262.811M, restricted cash of $31.463M and short-term investments of $526.062M totaled $820.336M. Subtracting H1 operating cash flow of −$137.379M from nine-month operating cash flow of −$278.027M gives −$140.648M for Q3. Deducting only the completed $50M PDW investment and the planned Stemme cash consideration of about $25.1M from the period-end total gives about $745.2M (about $713.8M excluding restricted cash).",
+        "zh": "2026-09-30 现金及等价物 $262.811M、受限现金 $31.463M、短期投资 $526.062M，合计 $820.336M。用前九月经营现金流 −$278.027M 减上半年 −$137.379M，得 Q3 −$140.648M。仅从期末合计扣除已完成的 PDW 投资 $50M 及计划中的 Stemme 现金对价约 $25.1M，得约 $745.2M（另扣受限现金约 $713.8M）。"
+      },
+      "meaning": {
+        "en": "Both illustrative balances exceed $500M and start from quarter-end disclosures, so subsequent cash movements remain outside the calculation. The $77.286M acquisition-date accounting fair value on 10,689,655 Gate/Bron consideration shares implies about $7.23 per share. The September agreement filing specifies the share count and gives no financing price per share. The November 18 filing registers shares acquired earlier for resale. The low-price issuance leg remains unresolved.",
+        "zh": "两种备考口径均高于 $500M，均为基于季末的计算，未覆盖其后全部现金变动。Gate/Bron 的 10,689,655 股对价按收购会计公允价值 $77.286M 折算约 $7.23/股，9 月协议 8-K 披露固定股数，未列每股融资价格。11 月 18 日 8-K 涉及先前取得股份的转售登记。低价增发分项仍待核实。"
+      },
+      "next": {
+        "en": "Check the next cash-flow and acquisition closing disclosures, plus contractual pricing, purpose and actual issuance for any new equity.",
+        "zh": "核对下一份现金流与并购交割披露，以及新发行的协议定价、用途和实际发行情况。"
+      },
+      "id": "research-de7ef57af5be83fba5a955e9ce882c771337e83bfe0a68ca559c351d8a8c6f3c",
+      "publishedDate": "2026-12-04",
+      "company": "Ondas Inc.",
+      "ticker": "ONDS"
+    },
+    {
       "reportId": "nvidia-2026",
       "signalId": "nvidia-remote-access-export-controls-20261130",
       "type": "facts",
