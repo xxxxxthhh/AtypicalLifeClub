@@ -9680,7 +9680,7 @@
     ],
     "category": "tech",
     "date": "2026-07-04",
-    "lastUpdate": "2026-12-01",
+    "lastUpdate": "2026-12-03",
     "file": "/invest/research/reports/view.html?id=marvell-2026",
     "markdownFiles": {
       "zh": "/invest/research/Marvell_深度研究报告_2026-07.md",
@@ -9743,10 +9743,13 @@
           "en": "Trainium / Maia share loss or generational transition delays the revenue ramp"
         },
         "latest": {
-          "zh": "公开报道对 Amazon Trainium 3、Microsoft Maia ramp 和客户可见度存在分歧",
-          "en": "public reports show debate around Amazon Trainium 3, Microsoft Maia ramp, and customer visibility"
+          "zh": "FY2027 Q3 10-Q 披露匿名直接客户占 22%、匿名分销商占 46%。无法映射到 AWS/Microsoft 或据此判定 Trainium/Maia 放量。",
+          "en": "The FY2027 Q3 Form 10-Q reports 22% for an anonymous direct customer and 46% for an anonymous distributor. The filing does not establish AWS/Microsoft identities or Trainium/Maia ramp timing."
         },
-        "nextCheck": "客户项目披露 / customer program disclosures"
+        "nextCheck": "客户项目披露 / customer program disclosures",
+        "reading": "unclear",
+        "readingAsOf": "2026-12-01",
+        "readingNote": "FY2027 Q3 10-Q 披露匿名直接客户占 22%、匿名分销商占 46%。无法映射到 AWS/Microsoft 或据此判定 Trainium/Maia 放量。 / The FY2027 Q3 Form 10-Q reports 22% for an anonymous direct customer and 46% for an anonymous distributor. The filing does not establish AWS/Microsoft identities or Trainium/Maia ramp timing."
       },
       {
         "id": "nvlink-fusion-economics",
