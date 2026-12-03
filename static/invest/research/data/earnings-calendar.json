@@ -110,7 +110,7 @@
       "company": "NRG Energy",
       "expectedDate": "2026-11-09",
       "precision": "day",
-      "status": "issuer-confirmed",
+      "status": "stale",
       "session": "before-open",
       "sourceUrl": "https://www.businesswire.com/news/home/20261026403687/en/NRG-Energy-to-Report-Third-Quarter-2026-Financial-Results-on-November-9-2026/",
       "sourceType": "issuer-ir",
