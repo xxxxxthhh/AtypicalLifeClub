@@ -27,6 +27,13 @@
       <description>11 月 25 日 Form 6-K 披露，台积电及子公司 10 月取得房屋及设施共新台币 388 亿元。当月无董事会批准的资本拨款。 AI 基础设施书 foundry 层补位：TSMC 是整条链最硬的制造瓶颈，而不是又一个芯片设计公司。2026Q2 收入 US$40.20B（同比 +33.7%）落在指引区间上沿，毛利率 67.7% 高于 65.5-67.5% 指引；2nm 首次贡献 3% wafer revenue、7nm 及以下占 77%，HPC 占收入 66%。管理层把全年收入增速展望上调至略高于 40%，并把 2026 capex 从原 $52-56B 区间上调至 $60-64B；Q3 指引 US$44.6-45.8B。2026-07-31 重新锚定：ADR $403.31（2026-07-30 收盘）、约 $2.09T 市值、约 12.8x 2026E EV/Sales，隐含收入 CAGR 要求降至约 17%，低于未变的 20-22% 基准情景，预期差转为温和正向，立场由中性观察上调为偏多 / 中确信。</description>
     </item>
     <item>
+      <title>NVIDIA 深度研究报告 - AI 计算中枢的高质量与高预期 / NVIDIA Deep Research Report - The AI Compute Hub, High Quality Meets High Expectations</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=nvidia-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=nvidia-2026#nvidia-2026@2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>NVIDIA 于 2026-11-30 称正落实美国新增的远程访问出口管制。直接对华出货许可和中国数据中心收入能否持续恢复仍待核实。11 月 23 日提交的 8-K 载明，NVIDIA 董事会于 11 月 22 日恢复黄仁勋的总裁、CEO 及董事职务，即时生效。Colette M. Kress 继续任 EVP 兼 CFO，Harvey C. Jones 继续任董事会主席。 2026-11-19 Q3 FY2027 事实同步（不重算估值）：NVIDIA 于 2026-11-17 公布截至 2026-10-25 的 Q3 FY2027，营收 $115.8B（同比 +103%、环比 +20%），高于 $108.0B±2% 指引上限 $110.16B；Data Center $107.6B（同比 +110%、环比 +21%）；公司整体 GAAP／non-GAAP 毛利率 74.8%／74.9%；含额外一周的 Q4 FY2027 指引营收 $130.0B±3%、毛利率 71.0%–72.0%，仍不假设任何中国 Data Center compute 收入。Q3 FY2027 Form 10-Q 尚未提交。 2026-11-17 治理事实更正（不更新经营监测或估值）：2026-11-12 提交的 8-K Item 5.02 明确：董事会于 2026-11-11 接受黄仁勋辞去总裁、CEO 及董事职务，即时生效；CFO Colette Kress 出任临时 CEO 并继续兼任 CFO，董事会寻找永久继任者；Harvey C. Jones 同日获任董事会主席。附件新闻稿日期为 11-12，不把它与 8-K 当作两个独立发布族，也不将附件日期覆盖 8-K 的 11-11 生效日。公司称客户承诺和产品路线将不受中断，是管理层预期，不是本轮已观察到的经营结果。原文没有给出辞任原因，不推测原因或价格因果。 下列财务与估值叙述保留其原证据日期：v5 回填：NVIDIA 仍是 AI compute profit pool 的中枢。当时最新的 Q2 FY2027（截至 2026-07-26）营收 $96.2B（同比 +106%）、Data Center $89.0B（同比 +117%、环比 +18%），毛利率 75.0%；Q3 FY2027 指引营收 $108.0B±2%，且不假设任何来自中国的 Data Center compute 收入。同一份 10-Q 显示供应与产能采购承诺由上季 $119B 升至 $279B，公司称主要用于采购内存。以 **2026-07-30 收盘 $195.04** 计的约 $4.74T 市值与 mid-20s forward P/E 是明确标注日期的历史估值快照，其分母仍为 Q1 FY2027 口径、未按 Q2 FY2027 重算：市场定价的不是泛泛 AI CAGR，而是 GPU+networking+systems+software 继续保护盈利分母。30% 牛市 / 50% 基准 / 20% 熊市情景给出温和正偏斜，因此改为偏多 / 中确信；风险仍是 hyperscaler capex、自定义 ASIC、中国和循环融资减值。</description>
+    </item>
+    <item>
       <title>Lumentum 深度研究报告 - 光源利润、架构迁移与增长定价 / Lumentum Deep Research Report - Laser Economics, Architecture Migration and Growth Pricing</title>
       <link>https://atypicallife.club/invest/research/reports/view.html?id=lumentum-2026</link>
       <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=lumentum-2026#lumentum-2026@2026-12-03</guid>
@@ -298,13 +305,6 @@
       <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=vertiv-2026#vertiv-2026@2026-11-27</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
       <description>2026-10-29 — Q3 2026（截至2026-09-30，10-28发布）净销售额$4.313B（同比+61%、有机+55%），调整后营业利润率25.2%（+290bps）、摊薄EPS $1.95、调整后EPS $2.21、经营现金流$794M、调整后FCF $652M。公司称有机订单同比增长逾100%，未给订单金额；本轮所读业绩稿与演示稿未给本季backlog金额或book-to-bill，不能据增长率判复合监测全部未触发。FY2026净销售额指引$14.45–14.85B、调整后EPS $7.10–7.20、调整后FCF $2.6–2.8B，仅作为指引事实，不替换旧估值分母。10-27 8-K Item 2.01确认当日完成UIG收购：约$1.45B交割现金及最高$1.15B或有现金，后者按EBITDA目标计，不能当全额已付或直接并入EV。 订单/backlog与hyperscaler capex复合读数仍unclear；Q3 10-Q本轮未能独立读取、电话会未读，不认证该10-Q的缺失项或XBRL日期冲突。 估值仍按2026-08-17历史基础；新实绩、指引或交易资本影响待Mode B，价格、估值数字、立场和确信度未更新。</description>
-    </item>
-    <item>
-      <title>NVIDIA 深度研究报告 - AI 计算中枢的高质量与高预期 / NVIDIA Deep Research Report - The AI Compute Hub, High Quality Meets High Expectations</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=nvidia-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=nvidia-2026#nvidia-2026@2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <description>11 月 23 日提交的 8-K 载明，NVIDIA 董事会于 11 月 22 日恢复黄仁勋的总裁、CEO 及董事职务，即时生效。Colette M. Kress 继续任 EVP 兼 CFO，Harvey C. Jones 继续任董事会主席。 2026-11-19 Q3 FY2027 事实同步（不重算估值）：NVIDIA 于 2026-11-17 公布截至 2026-10-25 的 Q3 FY2027，营收 $115.8B（同比 +103%、环比 +20%），高于 $108.0B±2% 指引上限 $110.16B；Data Center $107.6B（同比 +110%、环比 +21%）；公司整体 GAAP／non-GAAP 毛利率 74.8%／74.9%；含额外一周的 Q4 FY2027 指引营收 $130.0B±3%、毛利率 71.0%–72.0%，仍不假设任何中国 Data Center compute 收入。Q3 FY2027 Form 10-Q 尚未提交。 2026-11-17 治理事实更正（不更新经营监测或估值）：2026-11-12 提交的 8-K Item 5.02 明确：董事会于 2026-11-11 接受黄仁勋辞去总裁、CEO 及董事职务，即时生效；CFO Colette Kress 出任临时 CEO 并继续兼任 CFO，董事会寻找永久继任者；Harvey C. Jones 同日获任董事会主席。附件新闻稿日期为 11-12，不把它与 8-K 当作两个独立发布族，也不将附件日期覆盖 8-K 的 11-11 生效日。公司称客户承诺和产品路线将不受中断，是管理层预期，不是本轮已观察到的经营结果。原文没有给出辞任原因，不推测原因或价格因果。 下列财务与估值叙述保留其原证据日期：v5 回填：NVIDIA 仍是 AI compute profit pool 的中枢。当时最新的 Q2 FY2027（截至 2026-07-26）营收 $96.2B（同比 +106%）、Data Center $89.0B（同比 +117%、环比 +18%），毛利率 75.0%；Q3 FY2027 指引营收 $108.0B±2%，且不假设任何来自中国的 Data Center compute 收入。同一份 10-Q 显示供应与产能采购承诺由上季 $119B 升至 $279B，公司称主要用于采购内存。以 **2026-07-30 收盘 $195.04** 计的约 $4.74T 市值与 mid-20s forward P/E 是明确标注日期的历史估值快照，其分母仍为 Q1 FY2027 口径、未按 Q2 FY2027 重算：市场定价的不是泛泛 AI CAGR，而是 GPU+networking+systems+software 继续保护盈利分母。30% 牛市 / 50% 基准 / 20% 熊市情景给出温和正偏斜，因此改为偏多 / 中确信；风险仍是 hyperscaler capex、自定义 ASIC、中国和循环融资减值。</description>
     </item>
     <item>
       <title>Spotify 深度研究报告 - 全球音频科技平台的盈利转型与估值再评估 / Spotify Deep Research Report - The Global Audio Tech Platform's Profitability Transformation and Valuation Reassessment</title>
