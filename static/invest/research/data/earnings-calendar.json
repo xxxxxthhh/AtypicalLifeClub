@@ -651,7 +651,7 @@
       "company": "Coherent",
       "expectedDate": "2026-11-04",
       "precision": "day",
-      "status": "issuer-confirmed",
+      "status": "stale",
       "session": "after-close",
       "sourceUrl": "https://ir.coherent.com/news-releases/news-release-details/coherent-corp-announces-timing-fy2027-first-quarter-earnings",
       "sourceType": "issuer-ir",
