@@ -357,7 +357,7 @@
       "company": "Coinbase",
       "expectedDate": "2026-10-29",
       "precision": "day",
-      "status": "issuer-confirmed",
+      "status": "stale",
       "session": "after-close",
       "sourceUrl": "https://investor.coinbase.com/news/news-details/2026/Coinbase-Announces-Date-of-Third-Quarter-2026-Financial-Results/default.aspx",
       "sourceType": "issuer-ir",
