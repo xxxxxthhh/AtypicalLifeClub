@@ -3,9 +3,11 @@
 > **2026-10-31 监测复核**: Q3 2026 0-1MW + interconnection bookings 增至创纪录的 $152M（interconnection-0-1mw 为 within）；开发容量的电力与许可两腿仍无披露（development-power-capacity 为 unclear）；backlog-commencement-lag 与 ai-lease-bookings 读数未更新，待复核人裁定。
 
 标的收录日期：2026-07-04
-最近更新日期：2026-11-28
+最近更新日期：2026-12-03
 代码：NYSE: DLR
 免责声明：本报告仅用于信息与研究交流，不构成任何投资建议，请自行完成尽职调查。
+
+> **2026-10-29 · Digital Realty 更新 Q3 签约与开租监测。** Q3 发行人披露，按 Digital Realty 权益计，新签租约对应年化 GAAP 基础租金 6.27 亿美元，高于 Q2 的 2.08 亿美元。现金续租价差从 +25.4% 降至 +11.8%，仍为正。新签至合同开租的加权滞后由 9 个月增至 17 个月，按权益计约 2.07 亿美元租约在 Q3 开租。 将已在正文披露的 Q3 事实补入原先停在 Q2 的两项结构化监测。量增长与现金续租增幅收窄同时发生。发行人未逐项披露收购带入租约的开租归因。 估值沿用报告注明的历史口径。 [原始申报 1](https://www.sec.gov/Archives/edgar/data/1297996/000110465926120212/dlr-ex99d1.htm) · [原始申报 2](https://www.sec.gov/Archives/edgar/data/1297996/000110465926120212/dlr-ex99d2.htm) · [原始申报 3](https://www.sec.gov/Archives/edgar/data/1297996/000110465926086270/0001104659-26-086270.txt)
 
 > **2026-11-28 监测事实更新** 发行人含合资企业分摊的净债务由 Q2 的 185.39 亿美元增至 Q3 的 204.65 亿美元，净债务／年化季度调整后 EBITDA 由 4.7 倍升至 5.2 倍。季度 GAAP 利息费用由 1.139 亿降至 0.933 亿美元，资本化利息由 0.371 亿升至 0.710 亿美元。Q3 通过 ATM 出售约 240 万股普通股，净额约 4.50 亿美元。虽有杠杆及股本融资读数，收购调整后 backlog 兑现是否低于预期仍待核对，复合条件维持不明。 本报告沿用原历史估值基础、已发布立场与确信度。 [dlr-q3-full](https://www.sec.gov/Archives/edgar/data/1297996/000110465926120212/0001104659-26-120212.txt) · [dlr-q2-full](https://www.sec.gov/Archives/edgar/data/1297996/000110465926086270/0001104659-26-086270.txt) · [dlr-ex99d2](https://www.sec.gov/Archives/edgar/data/1297996/000110465926120212/dlr-ex99d2.htm)
 

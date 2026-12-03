@@ -10108,7 +10108,7 @@
     ],
     "category": "tech",
     "date": "2026-07-04",
-    "lastUpdate": "2026-11-28",
+    "lastUpdate": "2026-12-03",
     "file": "/invest/research/reports/view.html?id=digital-realty-2026",
     "markdownFiles": {
       "zh": "/invest/research/Digital_Realty_深度研究报告_2026-07.md",
@@ -10195,13 +10195,14 @@
           "en": "new lease signings remain elevated without pricing or renewal-spread deterioration"
         },
         "latest": {
-          "zh": "2026Q2 财报（2026-07-23）：bookings $307M（100% share）/$208M（DLR share），环比低于 Q1 的 $707M/$423M（Q1 为异常大季度）；其中 0-1MW + interconnection 为 record $108M、占 DLR-share bookings 的 52%。同期 backlog 为 $1.9B/$1.4B，但 DLR-share 口径含约 $380M 收购相关增量。",
-          "en": "Q2 2026 results (2026-07-23): bookings were $307M at 100% share / $208M at DLR share, down QoQ from Q1's $707M/$423M (Q1 was unusually large); 0-1MW plus interconnection was a record $108M, or 52% of DLR-share bookings. Backlog was $1.9B/$1.4B, but the DLR-share measure included about $380M of acquisition-related incremental backlog."
+          "zh": "Q3 新签按权益计 6.27 亿美元，Q2 为 2.08 亿美元。现金续租价差 +11.8%，Q2 为 +25.4%。签约增长与续租增幅收窄同时发生，原无定价或续租价差恶化的条件尚无一致证据。",
+          "en": "Q3 signed bookings at DLR share rose to $627M from $208M. Cash renewal spreads remained positive but narrowed to +11.8% from +25.4%. The exhibit shows higher bookings and slower renewal uplifts, leaving the compound condition unresolved."
         },
         "nextCheck": "2026-Q3 leasing update",
         "nextCheckDate": "2026-10",
         "reading": "unclear",
-        "readingAsOf": "2026-07-23"
+        "readingAsOf": "2026-10-29",
+        "readingNote": "Q3 新签按权益计 6.27 亿美元，Q2 为 2.08 亿美元。现金续租价差 +11.8%，Q2 为 +25.4%。签约增长与续租增幅收窄同时发生，原无定价或续租价差恶化的条件尚无一致证据。 / Q3 signed bookings at DLR share rose to $627M from $208M. Cash renewal spreads remained positive but narrowed to +11.8% from +25.4%. The exhibit shows higher bookings and slower renewal uplifts, leaving the compound condition unresolved."
       },
       {
         "id": "backlog-commencement-lag",
@@ -10216,8 +10217,8 @@
           "en": "$1.9B signed-but-not-commenced backlog continues to commence along the 2026/2027/2028+ ladder after accounting for acquisition additions, or lag expands"
         },
         "latest": {
-          "zh": "2026Q2 新签租约加权平均开租滞后收窄至 9 个月（Q1 为 19 个月）；季度末 backlog $1.9B（100% share）/$1.4B（DLR share），其中 DLR-share 口径含约 $380M 收购相关增量。",
-          "en": "Q2 2026 new leases had a nine-month weighted-average commencement lag (Q1 was 19 months); quarter-end backlog was $1.9B at 100% share / $1.4B at DLR share, with the DLR-share measure including about $380M of acquisition-related incremental backlog."
+          "zh": "新签至合同开租的加权滞后由 Q2 的 9 个月延至 Q3 的 17 个月。约 2.07 亿美元按权益计于 Q3 开租，期末积压约 18.46 亿美元。发行人未逐项拆分收购带入积压的转化。",
+          "en": "Weighted-average contractual commencement lag rose from nine months in Q2 to 17 in Q3. About $207M at DLR share commenced and about $1.846B remained in backlog. The issuer does not separately identify conversion of acquired backlog."
         },
         "nextCheck": "2026-Q3 backlog schedule",
         "nextCheckDate": "2026-10",
