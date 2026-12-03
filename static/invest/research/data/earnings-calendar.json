@@ -742,7 +742,7 @@
       "company": "Palantir Technologies",
       "expectedDate": "2026-11-02",
       "precision": "day",
-      "status": "issuer-confirmed",
+      "status": "stale",
       "session": "after-close",
       "sourceUrl": "https://investors.palantir.com/feed/PressRelease.svc/GetPressReleaseList?LanguageId=1&bodyType=1&pressReleaseDateFilter=3&categoryId=1cb807d2-208f-4bc3-9133-6a9ad45ac3b0&pageSize=-1&pageNumber=0&tagList=&includeTags=true&year=2026&excludeSelection=1",
       "sourceType": "issuer-ir",
