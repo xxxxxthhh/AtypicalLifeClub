@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "nrg-2026",
+      "signalId": "nrg-buyback-execution-and-authorization-20261109",
+      "type": "facts",
+      "evidenceDate": "2026-11-09",
+      "title": {
+        "en": "NRG Form 10-Q separates executed buybacks from additional authorization",
+        "zh": "NRG 10-Q 拆分已执行回购与追加授权"
+      },
+      "change": {
+        "en": "NRG disclosed $963 million of repurchases through September and another $14 million in October. The existing authorization had $2.344 billion remaining at September 30. The board authorized another $1 billion on November 6.",
+        "zh": "NRG 披露前九个月已回购 9.63 亿美元，10 月再回购 1,400 万美元。9 月末原授权余额为 23.44 亿美元，11 月 6 日董事会追加授权 10 亿美元。"
+      },
+      "meaning": {
+        "en": "The filing separates cash already spent, remaining authority and the new authorization. The effect of incremental buybacks on credit quality and progress toward company-basis leverage below 3.0x remain unresolved.",
+        "zh": "实际支出、授权余额和新增授权已可区分。现有证据仍无法判定追加回购对信用质量的影响，或公司口径杠杆是否向 3.0 倍以下下降。"
+      },
+      "next": {
+        "en": "Check cash spent under the expanded program, comparable company-basis leverage and credit metrics in subsequent disclosures.",
+        "zh": "下次核对追加回购的实付支出、可比公司口径杠杆及信用指标。"
+      },
+      "id": "research-3bf69cd3e9a84095baf546408bc8c9820aeaa71e204d5150cea4480d02afee37",
+      "publishedDate": "2026-12-04",
+      "company": "NRG Energy",
+      "ticker": "NRG"
+    },
+    {
       "reportId": "microsoft-2026",
       "signalId": "microsoft-fy2027-q1-capex-guidance-20261028",
       "type": "facts",
