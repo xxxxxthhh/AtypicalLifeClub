@@ -323,7 +323,7 @@
       "company": "Hims & Hers Health",
       "expectedDate": "2026-11-09",
       "precision": "day",
-      "status": "issuer-confirmed",
+      "status": "stale",
       "session": "after-close",
       "sourceUrl": "https://investors.hims.com/news/news-details/2026/Hims--Hers-to-Announce-Third-Quarter-2026-Financial-Results-on-November-9-2026/default.aspx",
       "sourceType": "issuer-ir",
