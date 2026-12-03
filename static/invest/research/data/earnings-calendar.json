@@ -707,7 +707,7 @@
       "company": "Astera Labs",
       "expectedDate": "2026-11-03",
       "precision": "day",
-      "status": "issuer-confirmed",
+      "status": "stale",
       "session": "after-close",
       "sourceUrl": "https://asteralabs.gcs-web.com/news-releases/news-release-details/astera-labs-announces-conference-call-review-third-quarter-2026",
       "sourceType": "issuer-ir",
