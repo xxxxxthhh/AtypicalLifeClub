@@ -5344,7 +5344,7 @@
     ],
     "category": "tech",
     "date": "2026-02-11",
-    "lastUpdate": "2026-12-02",
+    "lastUpdate": "2026-12-03",
     "coverageTier": "full",
     "period": "FY2027 Q2",
     "versionType": "incremental",
@@ -5367,7 +5367,7 @@
     "summary": "2026-10-21更新（事实增量，无估值重锚）：2026-10-20宣布以约$56.6亿企业价值现金收购Braze（每股$47.50，预计FY2028交割，须股东与监管批准），公司称FY27指引不变、近期盈利摊薄；交易未交割，企业价值不等于股权现金对价；估值仍锚定2026-08-27基础，交割影响与当前估值待Mode B。全球CRM霸主。2026-08-28更新（纯重锚，无新增业务事件）：兑现上一轮承诺的定期步骤，按财报后首个完整交易日2026-08-27收盘$252.05（单日+22.58%）与Q2 FY27 10-Q封面股数约8.23亿股（截至2026-08-20）二次重锚。业务面仍为FY2027 Q2：营收$113.45亿(+11% YoY)、订阅与支持$108.20亿(+12%)、cRPO $335亿(报告口径同比+14%，与Q1持平；固定汇率同比由+13%升至+14%)，FY2027营收指引$461-464亿(+11-12%)、Non-GAAP EPS指引$16.67-16.71；GAAP经营利润$23.31亿同比持平(上年$23.32亿)、经营利润率22.8%→20.5%，GAAP EPS $4.29(+119%)主要来自$26.13亿战略投资未实现收益与14.7%股数下降；净债务$278.85亿(债务$392.88亿)、季度利息支出$4.73亿。重锚后：市值约$2,074.37亿、EV约$2,353.22亿、P/S(TTM) 4.72x、EV/EBITDA(TTM) 18.59x、FCF yield约7.30%、公司口径Forward P/E 15.10x；剔除发行人披露的H1战略投资每股影响$2.98后核心EPS约$13.71、核心Forward P/E约18.38x。折价已经消失：2026-08-27 锚点价高于核心Forward P/E法($192-247)与EV/Sales法($180-233)两条中高置信度区间的上沿，仅落在中置信度的FCF yield区间($230-283)内。立场维持看多、信心维持中——2026-08-28裁定时无新业务事实、四个降级触发器一条未触发，单纯价格上涨不构成立场变更依据；但支撑看多的「估值折价」这根支柱已很薄，多头论点几乎全压在「需求加速终将带回利润扩张」这一尚未被Q3证实的假设上。",
     "priceSymbol": "CRM",
     "priceAsOf": "2026-08-27",
-    "reportedPeriod": "FY2027 Q2",
+    "reportedPeriod": "FY2027 Q3",
     "stance": "constructive",
     "conviction": "medium",
     "stanceHistory": [
@@ -5423,13 +5423,14 @@
           "en": "GAAP operating margin still declines year over year while revenue grows"
         },
         "latest": {
-          "zh": "FY27 Q2为20.5%，同比-2.3pt；营收+11%而GAAP经营利润$23.31亿同比持平（上年$23.32亿）",
-          "en": "FY27 Q2 was 20.5%, down 2.3pts YoY; revenue rose 11% while GAAP operating income of $2.331B was flat versus $2.332B a year ago"
+          "zh": "FY2027 Q3 收入同比约 +13.4%。2657/11630 得 GAAP 经营利润率 22.8%，上年为 2188/10259，即 21.3%。原同比收缩条件本季未出现。",
+          "en": "FY2027 Q3 revenue rose about 13.4% YoY. GAAP operating margin was 22.8% (2657/11630), versus 21.3% (2188/10259); the year-over-year compression condition did not occur this quarter."
         },
         "nextCheck": "FY2027 Q3 results (timing not yet issuer-confirmed)",
         "nextCheckDate": "2026-11",
-        "reading": "breached",
-        "readingAsOf": "2026-08-27"
+        "reading": "within",
+        "readingAsOf": "2026-12-02",
+        "readingNote": "FY2027 Q3 收入同比约 +13.4%。2657/11630 得 GAAP 经营利润率 22.8%，上年为 2188/10259，即 21.3%。原同比收缩条件本季未出现。 / FY2027 Q3 revenue rose about 13.4% YoY. GAAP operating margin was 22.8% (2657/11630), versus 21.3% (2188/10259); the year-over-year compression condition did not occur this quarter."
       },
       {
         "id": "crpo-growth-durability",
@@ -5444,13 +5445,14 @@
           "en": "cRPO year-over-year growth falls back below 12%"
         },
         "latest": {
-          "zh": "FY27 Q2 cRPO 为 335 亿美元。FY2026 Q4、FY2027 Q1 和 Q2 的 cRPO 报告口径同比依次为 +16%、+14%、+14%，固定汇率同比依次为 +13%、+13%、+14%。发行人对 Q3 的指引为同比约 +14%，实际读数待业绩发布。",
-          "en": "FY27 Q2 cRPO was $33.5B. FY2026 Q4 and FY2027 Q1–Q2 cRPO growth was +16%, +14% and +14% year over year as reported, and +13%, +13% and +14% in constant currency. Q3 guidance was approximately +14% year over year, with actuals pending."
+          "zh": "FY2027 Q3 cRPO 336 亿美元，报告口径同比 +14%、固定汇率 +15%。实绩高于 12% 门槛。Q4 约 +9% 是报告口径指引。",
+          "en": "FY2027 Q3 cRPO was $33.6B, up 14% reported and 15% in constant currency; the actual reported rate cleared 12%. The approximately 9% reported Q4 figure is guidance."
         },
         "nextCheck": "FY2027 Q3 results (timing not yet issuer-confirmed)",
         "nextCheckDate": "2026-11",
         "reading": "within",
-        "readingAsOf": "2026-08-27"
+        "readingAsOf": "2026-12-02",
+        "readingNote": "FY2027 Q3 cRPO 336 亿美元，报告口径同比 +14%、固定汇率 +15%。实绩高于 12% 门槛。Q4 约 +9% 是报告口径指引。 / FY2027 Q3 cRPO was $33.6B, up 14% reported and 15% in constant currency; the actual reported rate cleared 12%. The approximately 9% reported Q4 figure is guidance."
       },
       {
         "id": "leverage-and-fcf-durability",
@@ -5465,13 +5467,14 @@
           "en": "The FY2027 free-cash-flow growth guide of about 4-5% is cut"
         },
         "latest": {
-          "zh": "2026-07-31净债务$278.85亿（债务$392.88亿、现金及有价证券$114.03亿）；Q2利息支出$4.73亿（上年$0.67亿）；FY27 OCF/FCF增速指引维持约4-5%；按FY27约4-5%的FCF增速指引推算全年约$150.50亿，减去H1实际$76.54亿后隐含H2约$73.96亿，低于H2 FY26实际的$75.00亿，即指引隐含下半年FCF同比约-1.4%（自算）；2026-10-20宣布以约$56.6亿企业价值现金收购Braze（预计FY2028交割），公司称FY27指引预计不变（8-K，2026-10-20）",
-          "en": "Net debt was $27.885B as of 2026-07-31 (debt $39.288B, cash and marketable securities $11.403B); Q2 interest expense was $473M versus $67M a year ago; FY27 OCF/FCF growth guidance maintained at about 4-5%; the FY27 guide of about 4-5% FCF growth implies roughly $15.050B for the year, and netting H1 actual of $7.654B leaves about $7.396B implied for H2 versus H2 FY26 actual of $7.500B — the guide therefore embeds a roughly 1.4% year-over-year decline in second-half free cash flow (our own calculation); on 2026-10-20 the company announced a cash acquisition of Braze at about $5.66B of enterprise value (expected to close in FY2028) and said it anticipates no change to FY27 guidance (8-K, 2026-10-20)"
+          "zh": "FY2027 自由现金流同比增速指引维持约 4%–5%。Q3 经营现金流 16.34 亿美元，现金资本开支 1.68 亿美元，自由现金流 14.66 亿美元，同比约 −32.7%。",
+          "en": "FY2027 FCF growth guidance held at about 4%–5%. Q3 operating cash flow was $1.634B and cash capex $168M, implying $1.466B of FCF, down about 32.7% YoY."
         },
         "nextCheck": "FY2027 Q3 results (timing not yet issuer-confirmed)",
         "nextCheckDate": "2026-11",
         "reading": "within",
-        "readingAsOf": "2026-10-20"
+        "readingAsOf": "2026-12-02",
+        "readingNote": "FY2027 自由现金流同比增速指引维持约 4%–5%。Q3 经营现金流 16.34 亿美元，现金资本开支 1.68 亿美元，自由现金流 14.66 亿美元，同比约 −32.7%。 / FY2027 FCF growth guidance held at about 4%–5%. Q3 operating cash flow was $1.634B and cash capex $168M, implying $1.466B of FCF, down about 32.7% YoY."
       },
       {
         "id": "valuation-expectation-gap",
