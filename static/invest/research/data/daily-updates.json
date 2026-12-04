@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "digital-realty-2026",
+      "signalId": "digital-realty-fechenheim-grid-connection-20261117",
+      "type": "facts",
+      "evidenceDate": "2026-11-17",
+      "title": {
+        "en": "Digital Realty’s dedicated Fechenheim grid connection goes live",
+        "zh": "Digital Realty 法兰克福 Fechenheim 园区专用电网连接投运"
+      },
+      "change": {
+        "en": "On 2026-11-17, Digital Realty said the dedicated 110 kV grid connection at its Fechenheim campus in Frankfurt was operational. It is designed for up to 300 MVA of grid connection capacity. The campus is planned for up to 200 MW of IT capacity at full build-out.",
+        "zh": "Digital Realty 于 2026-11-17 披露，法兰克福 Fechenheim 园区的专用 110 kV 电网连接已投运，设计并网容量最高 300 MVA。园区全面建成后的规划 IT 容量最高为 200 MW。"
+      },
+      "meaning": {
+        "en": "The issuer confirmed a power milestone at one campus. The wider development pipeline’s permits, construction funding and pace remain unverified.",
+        "zh": "发行人证实了单一园区的供电进展。整体开发项目的许可、建设资金和推进速度仍待核实。"
+      },
+      "next": {
+        "en": "Check disclosures on grid connections, permits, construction funding and schedules across the remaining development projects.",
+        "zh": "跟踪其余开发项目的并网、许可、建设资金和工期披露。"
+      },
+      "id": "research-5ccc68526a65e13a8f9e5b439eead756c36f3a2d8458d885d4e82115ffe088f0",
+      "publishedDate": "2026-12-04",
+      "company": "Digital Realty",
+      "ticker": "DLR"
+    },
+    {
       "reportId": "microsoft-2026",
       "signalId": "microsoft-fy2027-q1-azure-recast-guide-20261028",
       "type": "facts",
