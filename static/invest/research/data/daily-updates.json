@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "lam-research-2026",
+      "signalId": "lrcx-regional-revenue-and-china-outlook-20261201",
+      "type": "facts",
+      "evidenceDate": "2026-12-01",
+      "title": {
+        "en": "Lam Research September-quarter China revenue rose 67.6% sequentially; Korea and Taiwan combined dipped",
+        "zh": "Lam Research 9 月季度中国收入环比增 67.6%，韩国和台湾合计微降"
+      },
+      "change": {
+        "en": "Using reported September data and unrounded June bases, China revenue was $2.886B (+67.6% Q/Q) and Korea and Taiwan combined were $3.116B (−0.3%). At the December 1 UBS conference, the CFO did not confirm the analyst’s estimated China revenue decline.",
+        "zh": "按 10-Q 实报与未取整的六月基数，9 月季度中国收入 $2.886B（环比 +67.6%），韩国和台湾合计 $3.116B（−0.3%）。12 月 1 日 UBS 会议上，CFO 未确认分析师估算的中国收入降幅。"
+      },
+      "meaning": {
+        "en": "China revenue rose in September and December actuals are pending. Regional totals cannot quantify the offset from HBM or advanced-logic demand in Korea and Taiwan, and the filing does not quantify any incremental licensing impact.",
+        "zh": "9 月季度中国收入实绩上升，12 月季度仍待核实。地区合计不能量化韩台 HBM／先进逻辑需求的补位，申报也未量化新增出口许可影响。"
+      },
+      "next": {
+        "en": "Check December-quarter regional actuals, further disclosures on the effects of licensing on shipments, and any market-level equipment demand disclosures for Korea and Taiwan.",
+        "zh": "核对 12 月季度地区实际收入、许可对出货的新增影响，以及韩台设备需求的分市场披露。"
+      },
+      "id": "research-d222a5d8cd097a7fd2d37edd339e70e5f047d15c0364f8ebfc5ad8159a2ab09f",
+      "publishedDate": "2026-12-05",
+      "company": "Lam Research",
+      "ticker": "LRCX"
+    },
+    {
       "reportId": "amzn-2026",
       "signalId": "amazon-trainium-bedrock-usage-20261201",
       "type": "facts",
