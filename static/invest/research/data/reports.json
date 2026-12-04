@@ -874,7 +874,7 @@
     ],
     "category": "tech",
     "date": "2026-07-05",
-    "lastUpdate": "2026-12-04",
+    "lastUpdate": "2026-12-05",
     "file": "/invest/research/reports/view.html?id=lam-research-2026",
     "markdownFiles": {
       "zh": "/invest/research/Lam_Research_深度研究报告_2026-07.md",
@@ -992,13 +992,13 @@
           "en": "China revenue or export limits weaken, or Korea/Taiwan HBM / logic demand fails to offset"
         },
         "latest": {
-          "zh": "2026年9月季度收入地区分布：China 35%、Korea 20%、Taiwan 18%、Japan 9%、US 8%、东南亚 6%、欧洲 4%（6月季度：Taiwan 27%、China 26%、Korea 20%）；按四舍五入后的占比推算，中国收入由约 $1.75B 升至约 $2.88B，Taiwan 由约 $1.82B 降至约 $1.48B（自算）；新闻稿无出口管制更新",
-          "en": "September 2026 quarter revenue mix: China 35%, Korea 20%, Taiwan 18%, Japan 9%, US 8%, Southeast Asia 6%, Europe 4% (June quarter: Taiwan 27%, China 26%, Korea 20%); on the rounded shares China revenue rose to about $2.88B from about $1.75B and Taiwan fell to about $1.48B from about $1.82B (our arithmetic); the release gives no export-control update"
+          "zh": "2026 年 9 月季度 10-Q：按客户设施所在地，中国 $2.886B（营收占比 35%，环比 +67.6%），韩国 $1.634B（20%，+24.2%），台湾 $1.482B（18%，−18.1%）；韩国和台湾合计 $3.116B（−0.3%）。6 月季度基数以 FY2026 全年减前九个月计算。10 月 21 日电话会预计 12 月季度中国营收占比显著下降，主要因中国本土客户。12 月 1 日 UBS 会议上，CFO 未确认分析师估算的中国收入降幅。10-Q 重申既有美国出口许可要求的不利影响，未量化本季新增影响。地区收入未拆分韩国和台湾的 HBM／先进逻辑需求，补位情况仍待核实。",
+          "en": "September 2026 quarter Form 10-Q, by customer facility location: China $2.886B (35% of revenue, +67.6% Q/Q), Korea $1.634B (20%, +24.2%), and Taiwan $1.482B (18%, −18.1%); Korea and Taiwan combined were $3.116B (−0.3%). June-quarter bases use FY2026 less the first nine months. On October 21, management expected a significantly lower China revenue share in the December quarter, driven by domestic customers. At the December 1 UBS conference, the CFO did not confirm the analyst’s estimated China revenue decline. The 10-Q reiterates the adverse effects of existing U.S. export licensing requirements without quantifying an incremental quarterly impact. Regional revenue does not isolate HBM or advanced-logic demand in Korea and Taiwan, leaving the offset unverified."
         },
         "nextCheck": "December-quarter results (quarter ends 2026-12-27; release date not yet issuer-announced)",
         "nextCheckDate": "2026-10",
         "reading": "unclear",
-        "readingAsOf": "2026-10-21"
+        "readingAsOf": "2026-12-01"
       },
       {
         "id": "japan-deferred-revenue",
