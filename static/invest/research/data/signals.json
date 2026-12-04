@@ -12,9 +12,15 @@
       "en": "The FY2025 Form 20-F puts the ten largest customers at 78% of net revenue versus 76% in FY2024. The largest two accounted for 19% and 17% versus 22% and 12%. At September 2026, the top ten accounted for 87% of receivables, versus 85% a year earlier and 84% at December 2025. Revenue and receivables measure different things. The filings leave customer identities, schedule changes and resulting advanced-node utilization unverified. Sources: https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm · https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
     },
     "crossChecks": [],
-    "tickers": ["TSM"],
-    "reportIds": ["tsmc-2026"],
-    "monitoringRefs": ["tsmc-2026:customer-concentration"]
+    "tickers": [
+      "TSM"
+    ],
+    "reportIds": [
+      "tsmc-2026"
+    ],
+    "monitoringRefs": [
+      "tsmc-2026:customer-concentration"
+    ]
   },
   {
     "id": "tsmc-overseas-fab-margin-context-20261113",
@@ -29,9 +35,15 @@
       "en": "TSMC's Q3 financial statements show NT$992.38 billion gross profit and NT$1,494.24 billion net revenue, implying 66.4% gross margin. Note 28 describes overseas fab subsidies. The quarter was above 60% on a consolidated basis. Site-level ramp cost pass-through and structural margin remain unverified. Source: https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
     },
     "crossChecks": [],
-    "tickers": ["TSM"],
-    "reportIds": ["tsmc-2026"],
-    "monitoringRefs": ["tsmc-2026:overseas-fab-margin-drag"]
+    "tickers": [
+      "TSM"
+    ],
+    "reportIds": [
+      "tsmc-2026"
+    ],
+    "monitoringRefs": [
+      "tsmc-2026:overseas-fab-margin-drag"
+    ]
   },
   {
     "id": "nrg-buyback-execution-and-authorization-20261109",
@@ -6177,9 +6189,15 @@
       "en": "At US$160/lb spot, the Q3 MD&A lowers the 2029 and 2030 realization estimates from US$101 and US$106/lb in Q2 to US$98 and US$104/lb, meeting the original monitoring condition. Cameco attributes this primarily to a pricing-method correction for one contract and says it does not indicate a significant portfolio change. The derived gaps between the quarterly realized price and the quarter-end long-term indicator were US$25.29, US$27.71 and US$30.72/lb across Q1–Q3. Convergence across delivery years remains open. Sources: https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf"
     },
     "crossChecks": [],
-    "tickers": ["CCJ"],
-    "reportIds": ["cameco-2026"],
-    "monitoringRefs": ["cameco-2026:realized-vs-market-price-gap"]
+    "tickers": [
+      "CCJ"
+    ],
+    "reportIds": [
+      "cameco-2026"
+    ],
+    "monitoringRefs": [
+      "cameco-2026:realized-vs-market-price-gap"
+    ]
   },
   {
     "id": "cameco-key-lake-outage-schedule-20261030",
@@ -6332,9 +6350,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:mrr-cabinet-yield"
+    ]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6349,9 +6373,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:xscale-jv-economics"
+    ]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6366,9 +6396,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["GEV"],
-    "reportIds": ["gevernova-2026"],
-    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
+    "tickers": [
+      "GEV"
+    ],
+    "reportIds": [
+      "gevernova-2026"
+    ],
+    "monitoringRefs": [
+      "gevernova-2026:valuation-wind-drag"
+    ]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -6986,9 +7022,15 @@
       "en": "Exhibit 99.2 to the November 12 Form 6-K reports that anonymous Customers E, D and C accounted for 33%, 22% and 15% of Q3 revenue. The reported whole percentages sum to 55% for the largest two and 70% for all three. The filing omits customer names, leaving Microsoft and Meta's combined share and trend unresolved. The original trigger remains unclear. https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm"
     },
     "crossChecks": [],
-    "tickers": ["NBIS"],
-    "reportIds": ["nebius-2026"],
-    "monitoringRefs": ["nebius-2026:concentration-convergence"]
+    "tickers": [
+      "NBIS"
+    ],
+    "reportIds": [
+      "nebius-2026"
+    ],
+    "monitoringRefs": [
+      "nebius-2026:concentration-convergence"
+    ]
   },
   {
     "id": "nebius-q3-arr-rpo-timing-20261112",
@@ -7003,9 +7045,15 @@
       "en": "The November 12 shareholder letter reports $6.4B of September-end ARR versus $3.0B in June, and $38.7B of RPO versus $37.5B. Management previously guided to $7B–$9B of December ARR and now expects to exceed $7B in February. ARR annualizes one month's revenue and ending RPO measures unsatisfied obligations. Comparable utilization and conversion rates are still needed for both companies, so the trigger remains unclear. https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm"
     },
     "crossChecks": [],
-    "tickers": ["NBIS"],
-    "reportIds": ["nebius-2026"],
-    "monitoringRefs": ["nebius-2026:model-vs-balance-sheet"]
+    "tickers": [
+      "NBIS"
+    ],
+    "reportIds": [
+      "nebius-2026"
+    ],
+    "monitoringRefs": [
+      "nebius-2026:model-vs-balance-sheet"
+    ]
   },
   {
     "id": "oklo-nrc-licensing-q3-filing-20261106",
@@ -7465,6 +7513,29 @@
     ],
     "monitoringRefs": [
       "digital-realty-2026:development-power-capacity"
+    ]
+  },
+  {
+    "id": "lumentum-fy2027-q1-three-quarter-cash-retention-20261103",
+    "date": "2026-11-03",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Lumentum FY2027 Q1 扣除固定资产支出和股票代扣税后的现金流转负",
+      "en": "Lumentum's cash flow after PP&E purchases and RSU tax withholding turns negative in FY2027 Q1"
+    },
+    "detail": {
+      "zh": "按 10-K 与 10-Q 的累计现金流复算，FY2026 Q3、Q4、FY2027 Q1 经营现金流减购建固定资产支出分别为 $79.1M、$196.2M、$37.9M，再扣除融资现金流中的 RSU 净额结算代扣税后为 $22.3M、$79.4M、−$269.0M。最近两季非 GAAP 毛利率为 50.4% 和 53.2%，均高于 47% 门槛。现金留存分项维持 unclear，后续核对跨季扩产专项支出、客户报销与可用内部资金。来源：https://www.sec.gov/Archives/edgar/data/1633978/000162828026005129/lite-20251227.htm · https://www.sec.gov/Archives/edgar/data/1633978/000162828026030777/lite-20260328.htm · https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm · https://www.sec.gov/Archives/edgar/data/1633978/000162828026069615/lite-20260926.htm · https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/",
+      "en": "Using the cash flow statements in the 10-K and 10-Qs, operating cash flow less purchases of property, plant and equipment was $79.1M, $196.2M and $37.9M in FY2026 Q3, FY2026 Q4 and FY2027 Q1. After also deducting RSU net-settlement withholding taxes classified in financing cash flow, the balances were $22.3M, $79.4M and −$269.0M. Non-GAAP gross margins of 50.4% and 53.2% in the two most recent quarters exceeded the 47% threshold. The cash-retention leg remains unclear. Check expansion-specific spending, customer reimbursements and available internal funding across reporting periods. Sources: https://www.sec.gov/Archives/edgar/data/1633978/000162828026005129/lite-20251227.htm · https://www.sec.gov/Archives/edgar/data/1633978/000162828026030777/lite-20260328.htm · https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm · https://www.sec.gov/Archives/edgar/data/1633978/000162828026069615/lite-20260926.htm · https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "LITE"
+    ],
+    "reportIds": [
+      "lumentum-2026"
+    ],
+    "monitoringRefs": [
+      "lumentum-2026:margin-cash"
     ]
   }
 ]
