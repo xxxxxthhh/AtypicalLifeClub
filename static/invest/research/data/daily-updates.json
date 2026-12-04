@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "alab-2026",
+      "signalId": "alab-q3-2026-10q-customer-concentration-20261104",
+      "type": "facts",
+      "evidenceDate": "2026-11-04",
+      "title": {
+        "en": "Astera Labs’ largest direct customer reaches 53% of Q3 revenue",
+        "zh": "Astera Labs 最大直接客户占第三季度收入 53%"
+      },
+      "change": {
+        "en": "The largest reported direct-customer share rose from 29% in Q2 to 53% in Q3, above the existing ~35% threshold. The count of direct customers at or above 10% fell from four to three.",
+        "zh": "最大直接客户占比由 Q2 的 29% 升至 Q3 的 53%，超过既有约 35% 门槛。达到 10% 披露门槛的直接客户由四家减至三家。"
+      },
+      "meaning": {
+        "en": "More than half of quarterly revenue was billed to one direct customer. The anonymous tables and manufacturing-partner disclosure leave individual end-customer retention unresolved.",
+        "zh": "单一直接客户贡献超过一半的季度收入。匿名表及制造伙伴披露不足以判断单个终端客户留存。"
+      },
+      "next": {
+        "en": "Compare the next filed quarterly concentration table and independently reassess the existing trigger.",
+        "zh": "比较下一份季度申报的集中度表，并对既有触发条件做独立复核。"
+      },
+      "id": "research-a01b68b92cca3f45d061effb1efc4a273853d189c6c5727571eebac7e7263df9",
+      "publishedDate": "2026-12-05",
+      "company": "Astera Labs",
+      "ticker": "ALAB"
+    },
+    {
       "reportId": "lam-research-2026",
       "signalId": "lrcx-regional-revenue-and-china-outlook-20261201",
       "type": "facts",
