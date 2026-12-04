@@ -3,9 +3,11 @@
 > **2026-10-31 review of monitoring**: Q3 2026 0-1MW plus interconnection bookings grew to a record $152M (interconnection-0-1mw within), and the power and permitting legs of development capacity remain undisclosed (development-power-capacity unclear); the backlog-commencement-lag and ai-lease-bookings readings were not updated, pending reviewer adjudication.
 
 Coverage date: 2026-07-04
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 Ticker: NYSE: DLR
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
+
+> **2026-11-17 project power update.** Digital Realty said its dedicated 110 kV grid connection at Digital Park Fechenheim in Frankfurt was operational. The connection is designed for up to 300 MVA of grid connection capacity. The campus is planned for up to 200 MW of IT capacity at full build-out. The announcement confirms a power milestone at one campus. Permits, construction funding and the pace of the wider development pipeline remain unverified. [Issuer announcement](https://www.digitalrealty.com/about/newsroom/press-releases/3404295/digital-realty-supports-growth-at-digital-park-fechenheim-with-dedicated-110-kv-power-connection-now-online)
 
 > **2026-10-29 · Digital Realty refreshes Q3 bookings and commencement monitoring.** Issuer-reported new leases represented $627M of annualized GAAP base rent at Digital Realty’s share in Q3, up from $208M in Q2. The cash renewal spread fell to +11.8% from +25.4% and remained positive. The weighted-average lag to contractual commencement rose from nine to 17 months, and about $207M of leases at Digital Realty’s share commenced in Q3. The two structured monitors previously stopped at Q2, while the report body already contained Q3 facts. Bookings rose as cash renewal gains narrowed. The issuer does not separately identify commencements from acquired leases. The report retains its historical valuation basis. [Original filing 1](https://www.sec.gov/Archives/edgar/data/1297996/000110465926120212/dlr-ex99d1.htm) · [Original filing 2](https://www.sec.gov/Archives/edgar/data/1297996/000110465926120212/dlr-ex99d2.htm) · [Original filing 3](https://www.sec.gov/Archives/edgar/data/1297996/000110465926086270/0001104659-26-086270.txt)
 
