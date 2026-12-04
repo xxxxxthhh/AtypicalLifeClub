@@ -1,13 +1,15 @@
 # Constellation Energy Deep Research Report - Nuclear and Calpine Integrated Power Anchor for AI
 
 Coverage date: 2026-07-04
-Last updated: 2026-11-10
+Last updated: 2026-12-05
 Ticker: NASDAQ: CEG
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive Summary
+
+> **2026-12-05 factual update (issuer release dated 2026-11-25):** Constellation confirmed it had sold roughly 4.4 GW of predominantly gas-fired PJM generation assets to LS Power. The five facilities are Bethlehem, York 1, York 2, Hay Road and Edge Moor in Delaware and Pennsylvania. The company said the sale completed the required Calpine acquisition divestitures. The release did not disclose consideration, net proceeds or the effect on net debt and free cash flow. The `debt-capex-discipline` reading remains unclear pending a post-close financial bridge. The report retains its historical 2026-07-30 valuation basis. The published stance and conviction are unchanged. [Constellation closing release](https://www.constellationenergy.com/news/2026/11/constellation-completes-divestiture-of-legacy-calpine-pjm-generation-assets-to-ls-power.html)
 
 > **2026-11-10 factual update**: Q3 2026 (quarter ended 2026-09-30; 8-K Ex 99.1 before the open on 2026-11-09; 10-Q the same day) GAAP net income was $5.19 per share ($2.97 a year earlier) and adjusted operating earnings $5.06 per share ($3.04); full-year adjusted operating EPS guidance was narrowed to $12.50-12.80. Constellation agreed to buy the 609MW gas combined-cycle RISEC for $715M (subject to regulatory approval); signed its first Peak+ agreement, 20 years and 270MW (counterparty not named, from 2028); and signed a conditional DOE loan commitment (a guarantee of up to $5.0B is issued only after a loan agreement is executed). The Amazon 690MW PPA and the Google ~890MW uprate PPA plus 2,700MW load-following agreement were recorded in signals on 2026-09-30 and 2026-10-06 and are not counted again here. Gross debt was $23,387M at 9-30 and $22,784M net of cash (derived; Q2 basis $24,700M / $24,003M), with $5,661M of assets held for sale; nine-month operating cash flow was $4,979M and capital expenditures $3,461M ($1,963M a year earlier). Brazos Valley was sold in October for $860M before adjustments. PJM's one-time backstop capacity procurement is suspended into 2027, with PJM's 10-29 proposal putting results on 2027-05-10.
 >
