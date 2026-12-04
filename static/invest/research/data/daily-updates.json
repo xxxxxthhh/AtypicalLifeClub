@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "amzn-2026",
+      "signalId": "amazon-trainium-bedrock-usage-20261201",
+      "type": "facts",
+      "evidenceDate": "2026-12-01",
+      "title": {
+        "en": "Amazon says Trainium powers most Bedrock traffic, with merchant GPU share across AWS still unclear",
+        "zh": "Amazon 称 Trainium 承载 Bedrock 多数流量，AWS 商用 GPU 份额仍待核实"
+      },
+      "change": {
+        "en": "Amazon said Trainium powers most Bedrock traffic and Claude models run on more than one million Trainium2 chips.",
+        "zh": "Amazon 称 Trainium 承载 Bedrock 多数流量，Claude 模型已在逾 100 万颗 Trainium2 芯片上运行。"
+      },
+      "meaning": {
+        "en": "This quantifies use at Bedrock and one customer. Comparable AWS-wide merchant GPU shares and deployment versus schedule remain unreported.",
+        "zh": "这给出 Bedrock 及一家客户的使用证据，AWS 整体商用 GPU 份额和对承诺节奏的比较仍缺数据。"
+      },
+      "next": {
+        "en": "Track actual deployment under OpenAI’s 2 GW commitment starting in 2027 and disclosures of AWS accelerator mix.",
+        "zh": "跟踪 OpenAI 自 2027 年起承诺的 2 GW 容量实际部署，以及 AWS 披露的加速器构成。"
+      },
+      "id": "research-0f7a1e91293947f323356a778143b3001de69a8ce2d8a44ee4bcea98fdb0e187",
+      "publishedDate": "2026-12-04",
+      "company": "Amazon",
+      "ticker": "AMZN"
+    },
+    {
       "reportId": "mp-2026",
       "signalId": "mp-q3-2026-10q-finished-magnet-independence-20261106",
       "type": "facts",
