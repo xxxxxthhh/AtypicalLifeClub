@@ -7468,5 +7468,28 @@
     "monitoringRefs": [
       "microsoft-2026:azure-growth-vs-capex"
     ]
+  },
+  {
+    "id": "microsoft-fy2027-q1-depreciation-margin-bridge-20261028",
+    "date": "2026-10-28",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "微软预计使用寿命变更的营业利润增益很小，实际贡献待拆分",
+      "en": "Microsoft expected a minimal operating-income benefit from the useful-life change"
+    },
+    "detail": {
+      "zh": "7 月 29 日，Microsoft 宣布 FY2027 起将数据中心和办公楼的预计使用寿命从 15 年延长到 25 年，预计对 FY2027 营业利润的增益很小。一季度 10-Q 披露折旧费用由 71 亿升至 111 亿美元，营业利润率由约 48.9% 升至 49.8%（自算）。管理层提到收入增长、平台效率和聚焦投资，以及 Azure 收入结构变动的部分抵消。披露未拆出该使用寿命变更的实际贡献，原触发条件仍评 unclear。来源：https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4 · https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1 · https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm",
+      "en": "On July 29, Microsoft announced a FY2027 increase in the estimated useful lives of datacenters and office buildings from 15 to 25 years and expected a minimal FY2027 operating-income benefit. The Q1 10-Q shows depreciation rising from $7.1B to $11.1B and operating margin increasing from about 48.9% to 49.8% (our calculation). Management cited revenue growth, platform efficiency and focused investments, partly offset by a mix shift to Azure. The realized contribution of the useful-life change remains unquantified, so the trigger reading stays unclear. Sources: https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4 · https://www.microsoft.com/en-us/investor/events/fy-2027/earnings-fy-2027-q1 · https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "MSFT"
+    ],
+    "reportIds": [
+      "microsoft-2026"
+    ],
+    "monitoringRefs": [
+      "microsoft-2026:depreciation-policy-tailwind"
+    ]
   }
 ]
