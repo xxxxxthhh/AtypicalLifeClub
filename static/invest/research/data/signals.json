@@ -12,9 +12,15 @@
       "en": "The September quarter Form 10-Q reports revenue by customer facility location: China $2.886B (+67.6% sequentially), Korea $1.634B (+24.2%), Taiwan $1.482B (−18.1%), and Korea and Taiwan combined $3.116B (−0.3%). June-quarter bases use FY2026 less the first nine months. On October 21, management expected a significantly lower China revenue share for December. At the December 1 UBS conference, the CFO did not confirm the analyst’s estimated China revenue decline. The September filing reiterates the adverse effects of existing export licensing requirements without quantifying a new quarterly impact. Korea and Taiwan’s regional totals do not isolate HBM or advanced-logic demand or quantify its offset. Sources: https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm · https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm · https://www.sec.gov/Archives/edgar/data/707549/000070754926000022/lrcx-20260329.htm · https://investor.lamresearch.com/content/dam/investor/image/LRCX-USQ_Transcript_2026-10-21.pdf · https://investor.lamresearch.com/content/dam/investor/image/LRCX-USQ_Transcript_2026-12-01.pdf"
     },
     "crossChecks": [],
-    "tickers": ["LRCX"],
-    "reportIds": ["lam-research-2026"],
-    "monitoringRefs": ["lam-research-2026:china-korea-taiwan-mix"]
+    "tickers": [
+      "LRCX"
+    ],
+    "reportIds": [
+      "lam-research-2026"
+    ],
+    "monitoringRefs": [
+      "lam-research-2026:china-korea-taiwan-mix"
+    ]
   },
   {
     "id": "tsmc-customer-concentration-20261113",
@@ -29,9 +35,15 @@
       "en": "The FY2025 Form 20-F puts the ten largest customers at 78% of net revenue versus 76% in FY2024. The largest two accounted for 19% and 17% versus 22% and 12%. At September 2026, the top ten accounted for 87% of receivables, versus 85% a year earlier and 84% at December 2025. Revenue and receivables measure different things. The filings leave customer identities, schedule changes and resulting advanced-node utilization unverified. Sources: https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm · https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
     },
     "crossChecks": [],
-    "tickers": ["TSM"],
-    "reportIds": ["tsmc-2026"],
-    "monitoringRefs": ["tsmc-2026:customer-concentration"]
+    "tickers": [
+      "TSM"
+    ],
+    "reportIds": [
+      "tsmc-2026"
+    ],
+    "monitoringRefs": [
+      "tsmc-2026:customer-concentration"
+    ]
   },
   {
     "id": "tsmc-overseas-fab-margin-context-20261113",
@@ -46,9 +58,15 @@
       "en": "TSMC's Q3 financial statements show NT$992.38 billion gross profit and NT$1,494.24 billion net revenue, implying 66.4% gross margin. Note 28 describes overseas fab subsidies. The quarter was above 60% on a consolidated basis. Site-level ramp cost pass-through and structural margin remain unverified. Source: https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
     },
     "crossChecks": [],
-    "tickers": ["TSM"],
-    "reportIds": ["tsmc-2026"],
-    "monitoringRefs": ["tsmc-2026:overseas-fab-margin-drag"]
+    "tickers": [
+      "TSM"
+    ],
+    "reportIds": [
+      "tsmc-2026"
+    ],
+    "monitoringRefs": [
+      "tsmc-2026:overseas-fab-margin-drag"
+    ]
   },
   {
     "id": "nrg-buyback-execution-and-authorization-20261109",
@@ -6217,9 +6235,15 @@
       "en": "At US$160/lb spot, the Q3 MD&A lowers the 2029 and 2030 realization estimates from US$101 and US$106/lb in Q2 to US$98 and US$104/lb, meeting the original monitoring condition. Cameco attributes this primarily to a pricing-method correction for one contract and says it does not indicate a significant portfolio change. The derived gaps between the quarterly realized price and the quarter-end long-term indicator were US$25.29, US$27.71 and US$30.72/lb across Q1–Q3. Convergence across delivery years remains open. Sources: https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf"
     },
     "crossChecks": [],
-    "tickers": ["CCJ"],
-    "reportIds": ["cameco-2026"],
-    "monitoringRefs": ["cameco-2026:realized-vs-market-price-gap"]
+    "tickers": [
+      "CCJ"
+    ],
+    "reportIds": [
+      "cameco-2026"
+    ],
+    "monitoringRefs": [
+      "cameco-2026:realized-vs-market-price-gap"
+    ]
   },
   {
     "id": "cameco-key-lake-outage-schedule-20261030",
@@ -6372,9 +6396,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:mrr-cabinet-yield"
+    ]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6389,9 +6419,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:xscale-jv-economics"
+    ]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6406,9 +6442,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["GEV"],
-    "reportIds": ["gevernova-2026"],
-    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
+    "tickers": [
+      "GEV"
+    ],
+    "reportIds": [
+      "gevernova-2026"
+    ],
+    "monitoringRefs": [
+      "gevernova-2026:valuation-wind-drag"
+    ]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -7026,9 +7068,15 @@
       "en": "Exhibit 99.2 to the November 12 Form 6-K reports that anonymous Customers E, D and C accounted for 33%, 22% and 15% of Q3 revenue. The reported whole percentages sum to 55% for the largest two and 70% for all three. The filing omits customer names, leaving Microsoft and Meta's combined share and trend unresolved. The original trigger remains unclear. https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm"
     },
     "crossChecks": [],
-    "tickers": ["NBIS"],
-    "reportIds": ["nebius-2026"],
-    "monitoringRefs": ["nebius-2026:concentration-convergence"]
+    "tickers": [
+      "NBIS"
+    ],
+    "reportIds": [
+      "nebius-2026"
+    ],
+    "monitoringRefs": [
+      "nebius-2026:concentration-convergence"
+    ]
   },
   {
     "id": "nebius-q3-arr-rpo-timing-20261112",
@@ -7043,9 +7091,15 @@
       "en": "The November 12 shareholder letter reports $6.4B of September-end ARR versus $3.0B in June, and $38.7B of RPO versus $37.5B. Management previously guided to $7B–$9B of December ARR and now expects to exceed $7B in February. ARR annualizes one month's revenue and ending RPO measures unsatisfied obligations. Comparable utilization and conversion rates are still needed for both companies, so the trigger remains unclear. https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm"
     },
     "crossChecks": [],
-    "tickers": ["NBIS"],
-    "reportIds": ["nebius-2026"],
-    "monitoringRefs": ["nebius-2026:model-vs-balance-sheet"]
+    "tickers": [
+      "NBIS"
+    ],
+    "reportIds": [
+      "nebius-2026"
+    ],
+    "monitoringRefs": [
+      "nebius-2026:model-vs-balance-sheet"
+    ]
   },
   {
     "id": "oklo-nrc-licensing-q3-filing-20261106",
@@ -7566,8 +7620,37 @@
       "en": "On December 1, Amazon said Trainium powers most Amazon Bedrock traffic and Anthropic's Claude models run on more than one million Trainium2 chips. OpenAI committed to 2 GW of Trainium capacity starting in 2027. Bedrock usage is insufficient to assess merchant GPU share across AWS, and the 2 GW remains a future commitment. The original trigger still requires comparable deployment milestones, AWS accelerator mix, and fulfillment disclosures. Source: https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
     },
     "crossChecks": [],
-    "tickers": ["AMZN"],
-    "reportIds": ["amzn-2026"],
-    "monitoringRefs": ["amzn-2026:trainium-merchant-silicon-substitution"]
+    "tickers": [
+      "AMZN"
+    ],
+    "reportIds": [
+      "amzn-2026"
+    ],
+    "monitoringRefs": [
+      "amzn-2026:trainium-merchant-silicon-substitution"
+    ]
+  },
+  {
+    "id": "alab-q3-2026-10q-customer-concentration-20261104",
+    "date": "2026-11-04",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Astera Labs Q3 最大直接客户占收入 53%，超过约 35% 门槛",
+      "en": "Astera Labs Q3 largest direct customer reaches 53% of revenue, above the ~35% threshold"
+    },
+    "detail": {
+      "zh": "Q3 10-Q：直接客户占比为 53%／14%／10%，合计 77%。Q2 10-Q 披露四家达到 10% 的直接客户，占比 29%／25%／15%／13%，合计 82%。最大占比由 29% 升至 53%，触发门槛。匿名表与制造伙伴披露不足以识别单个客户退出或确认终端客户流失。来源：https://www.sec.gov/Archives/edgar/data/1736297/000173629726000045/alab-20260930.htm；https://www.sec.gov/Archives/edgar/data/1736297/000173629726000035/alab-20260630.htm",
+      "en": "The Q3 10-Q lists direct customer shares of 53%/14%/10%, totaling 77%. The Q2 10-Q lists four at or above 10%, with shares of 29%/25%/15%/13%, totaling 82%. The top share rose from 29% to 53%, meeting the trigger. The anonymous tables and the manufacturing-partner disclosure leave individual customer exits and end-customer retention unresolved. Sources: https://www.sec.gov/Archives/edgar/data/1736297/000173629726000045/alab-20260930.htm and https://www.sec.gov/Archives/edgar/data/1736297/000173629726000035/alab-20260630.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "ALAB"
+    ],
+    "reportIds": [
+      "alab-2026"
+    ],
+    "monitoringRefs": [
+      "alab-2026:customer-concentration"
+    ]
   }
 ]
