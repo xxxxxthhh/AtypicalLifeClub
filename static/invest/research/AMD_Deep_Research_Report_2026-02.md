@@ -1,13 +1,15 @@
 # Advanced Micro Devices (AMD) Deep Research Report
 
 Coverage date: 2026-02-04
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 Ticker: NASDAQ: AMD
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## June 22, 2026 Full Rerun Summary <!-- report-module:overview -->
+
+> **2026-12-04 · AMD and Meta identify a ROCm optimization workload (evidence dated 2026-10-27).** AMD reported that it worked with Meta to advance ROCm through PyTorch, optimized recommendation models on Instinct MI350X and contributed improvements to PyTorch, Triton and ROCm. The release identifies the customer, workload and hardware. It does not identify a prior platform, migration steps, auditable before-and-after results or a rack-level comparison with NVIDIA Rubin or custom ASICs. The monitoring reading remains unclear. The historical valuation basis still applies, and the published stance and conviction are unchanged. [AMD announcement](https://ir.amd.com/news-events/press-releases/detail/1302/amd-and-meta-advance-strategic-partnership-to-power-metas-superintelligence-infrastructure)
 
 > **2026-12-03 · AMD reports initial Helios racks in testing at Meta (evidence dated 2026-10-27).** AMD's February 24 announcement schedules the start of shipments supporting the first 1 GW deployment for H2 2026. Its October 27 announcement specifies that initial Helios racks were installed and being tested at Meta, with broader deployment still ahead. The announcement confirms on-site testing at the named customer. It supplies no quantified shipments, link to a contracted batch supporting the first 1 GW, or progress toward the full deployment. The original monitoring reading remains unclear. The report retains its historical valuation basis. The published stance and conviction are unchanged. [Source 1](https://ir.amd.com/news-events/press-releases/detail/1279/amd-and-meta-announce-expanded-strategic-partnership-to-deploy-6-gigawatts-of-amd-gpus) · [Source 2](https://ir.amd.com/news-events/press-releases/detail/1302/amd-and-meta-advance-strategic-partnership-to-power-metas-superintelligence-infrastructure)
 
