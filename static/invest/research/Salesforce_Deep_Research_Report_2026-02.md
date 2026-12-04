@@ -1,11 +1,13 @@
 # Salesforce (CRM) Deep Research Report
 
 Coverage date: 2026-02-11
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 Ticker: NYSE: CRM
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
+
+> **2026-12-03 · Salesforce quantifies Informatica’s contribution to Q3 revenue.** The FY2027 Q3 Form 10-Q filed December 3 shows that Informatica contributed about $470 million of quarterly revenue, or roughly 4.6 percentage points of consolidated year-over-year revenue growth. Subtracting only that contribution gives about $11.160 billion of revenue, up approximately 8.8% from $10.259 billion a year earlier. GAAP operating margin was 22.8% versus 21.3% a year earlier. The subtraction isolates the disclosed Informatica contribution. Other acquisitions, currency and changes in comparability are outside the calculation. Consolidated operating margin remained above the year-earlier level. The report retains its historical valuation basis. The published stance and conviction are unchanged. [Original filing](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm)
 
 > **2026-12-02 · Salesforce Q3 operating margin recovers while quarterly free cash flow falls.** In FY2027 Q3 ended October 31, 2026, revenue was $11.630B (up about 13.4% year over year) and the GAAP operating margin was 22.8% versus 21.3% a year earlier. cRPO was $33.6B, up 14% as reported and 15% in constant currency. Operating cash flow was $1.634B. Subtracting $168M of capital expenditure gives $1.466B of free cash flow, down about 32.7%. Salesforce maintained full-year FCF growth guidance of about 4%–5% and guided to about 9% reported cRPO growth for Q4. Reported Q3 margin and cRPO cleared their monitoring thresholds. Quarterly cash flow fell while the annual guide held. Q4 cRPO guidance still awaits actual results. The report retains its historical valuation basis. [Original filing 1](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm)
 
