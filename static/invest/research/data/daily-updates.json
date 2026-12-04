@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "bloom-energy-2026",
+      "signalId": "bloom-energy-q3-2026-product-gross-margin-20261022",
+      "type": "facts",
+      "evidenceDate": "2026-10-22",
+      "title": {
+        "en": "Bloom Energy’s Q3 product gross margin rose to 38.4% on a non-GAAP basis",
+        "zh": "Bloom Energy 三季度产品毛利率升至非 GAAP 38.4%"
+      },
+      "change": {
+        "en": "Q3 product gross margin was 37.9% GAAP and 38.4% non-GAAP, up from 36.5% and 37.2% in Q2.",
+        "zh": "三季度产品毛利率为 GAAP 37.9%、非 GAAP 38.4%，二季度分别为 36.5% 和 37.2%。"
+      },
+      "meaning": {
+        "en": "Product margins improved while quarterly operating cash flow swung to an outflow.",
+        "zh": "产品毛利率改善，同时季度经营现金流由净流入转为净流出。"
+      },
+      "next": {
+        "en": "Check new orders, actual factory output and deliveries against the 2 GW plan, and cash collections against documented expectations.",
+        "zh": "核对新增订单、相对 2 GW 扩产计划的实际产量与交付，以及现金回收和可比预期。"
+      },
+      "id": "research-7f8023576e1238fc7f4a8eec087a2f05b278406f5c00a12284e58868bcd46e8a",
+      "publishedDate": "2026-12-05",
+      "company": "Bloom Energy",
+      "ticker": "BE"
+    },
+    {
       "reportId": "constellation-energy-2026",
       "signalId": "constellation-calpine-pjm-divestiture-close-20261125",
       "type": "facts",
