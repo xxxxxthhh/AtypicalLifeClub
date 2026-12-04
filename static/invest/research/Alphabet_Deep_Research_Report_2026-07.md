@@ -1,11 +1,13 @@
 # Alphabet (GOOG) Deep Research Report
 
 Coverage date: 2026-07-31
-Last updated: 2026-11-28
+Last updated: 2026-12-05
 Ticker: NASDAQ: GOOG
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
+
+> **2026-12-05 · Alphabet cites lower AI Mode monetization as a factor in Q3 Search deceleration (evidence dated 2026-10-28).** Search & other revenue rose 11.99% year over year to US$63.350 billion from US$56.567 billion, above the roughly 10% monitoring threshold. On the Q3 call, Google's Chief Business Officer said lower monetization as AI Mode queries grew contributed to the slowdown from Q2 and called foreign exchange the largest driver. The call and the Q3 filing provide no like-for-like revenue per query for AI Mode or AI Overviews versus classic Search, so the combined trigger remains unresolved. The report retains its historical valuation basis. The published stance and conviction are unchanged. [Earnings call transcript](https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf) · [Form 10-Q](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm)
 
 > **2026-11-28 · Alphabet closes €6 billion senior notes offering (evidence dated 2026-11-05).** Alphabet closed €6 billion of senior notes on November 5 and a separate C$6 billion offering on November 24. Both were debt financings. In Q3, Alphabet sold 12 million Class A and 24 million Class C shares under its ATM program for net proceeds of $4.3 billion and $8.1 billion, respectively. Approximately $27.6 billion remained available at September 30. Quarterly free cash flow was negative $9.065 billion and trailing twelve-month free cash flow was positive $19.747 billion. The executed Q3 ATM equity sales met the financing clause. Trailing free cash flow remained positive. The two senior-note offerings are separate debt events. The report retains its historical valuation basis. The published stance and conviction are unchanged. [Source 1](https://www.sec.gov/Archives/edgar/data/1652044/000119312526449835/d174184d8k.htm) · [Source 2](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm) · [Source 3](https://s206.q4cdn.com/479360582/files/doc_financials/2026/q3/2026q3-alphabet-earnings-release.pdf) · [Source 4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/d91615d8k.htm)
 
