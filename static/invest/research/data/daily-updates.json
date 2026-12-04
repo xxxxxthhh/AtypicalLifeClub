@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "constellation-energy-2026",
+      "signalId": "constellation-calpine-pjm-divestiture-close-20261125",
+      "type": "facts",
+      "evidenceDate": "2026-11-25",
+      "title": {
+        "en": "Constellation completes the roughly 4.4 GW Calpine PJM divestiture",
+        "zh": "Constellation 完成约 4.4 GW 的 Calpine PJM 资产剥离"
+      },
+      "change": {
+        "en": "On November 25, the issuer confirmed it had sold five generating facilities in Delaware and Pennsylvania to LS Power.",
+        "zh": "11 月 25 日发行人确认已向 LS Power 出售特拉华州和宾夕法尼亚州五处发电设施。"
+      },
+      "meaning": {
+        "en": "The sale completed the required Calpine acquisition divestitures. The undisclosed consideration and net proceeds leave the effect on net debt and free cash flow unclear.",
+        "zh": "交易完成了 Calpine 收购所需的剥离。公告未披露成交对价或净所得款，净债务与自由现金流读数仍不明。"
+      },
+      "next": {
+        "en": "Check the next filing for sale proceeds and the bridge to net debt and free cash flow.",
+        "zh": "核对后续财报的出售所得款、净债务和自由现金流变动明细。"
+      },
+      "id": "research-be1ffb3a6e76e883f7fbc13fa416d58491a4ac833d0181f7e89fe375af854305",
+      "publishedDate": "2026-12-05",
+      "company": "Constellation Energy",
+      "ticker": "CEG"
+    },
+    {
       "reportId": "alphabet-2026",
       "signalId": "alphabet-q3-2026-ai-mode-monetization-20261028",
       "type": "facts",
