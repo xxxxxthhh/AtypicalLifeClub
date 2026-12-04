@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "alphabet-2026",
+      "signalId": "alphabet-q3-2026-ai-mode-monetization-20261028",
+      "type": "facts",
+      "evidenceDate": "2026-10-28",
+      "title": {
+        "en": "Alphabet says lower AI Mode monetization contributed to Q3 Search deceleration",
+        "zh": "Alphabet 称 AI Mode 变现较低拖慢三季度搜索收入增速"
+      },
+      "change": {
+        "en": "On its Q3 call, Alphabet said lower monetization as AI Mode queries grew contributed to Search revenue deceleration from Q2. Foreign exchange was the largest driver.",
+        "zh": "Alphabet 在三季度电话会上称，AI Mode 查询增长时较低的变现水平是搜索收入增速较二季度放缓的因素之一，汇率是最大因素。"
+      },
+      "meaning": {
+        "en": "Search & other still grew 11.99% year over year, above the roughly 10% threshold. The qualitative call disclosure leaves the effect on revenue per query unresolved.",
+        "zh": "搜索及其他收入仍同比增长 11.99%，高于约 10% 阈值。电话会提供了定性证据，单次查询收入受到的影响仍待核实。"
+      },
+      "next": {
+        "en": "Check like-for-like revenue per query for AI Mode, AI Overviews and classic Search, and track the next Search & other growth print.",
+        "zh": "核对 AI Mode、AI Overviews 和传统搜索的同口径单次查询收入，并跟踪下期搜索及其他收入同比增速。"
+      },
+      "id": "research-8f812c3fb4a07ef163cf738d955c61c3e498187be06c5932e782a94828daaa77",
+      "publishedDate": "2026-12-05",
+      "company": "Alphabet",
+      "ticker": "GOOG"
+    },
+    {
       "reportId": "alab-2026",
       "signalId": "alab-q3-2026-10q-customer-concentration-20261104",
       "type": "facts",
