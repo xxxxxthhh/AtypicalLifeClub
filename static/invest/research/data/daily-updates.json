@@ -3,6 +3,58 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "microsoft-2026",
+      "signalId": "microsoft-fy2027-q1-azure-recast-guide-20261028",
+      "type": "facts",
+      "evidenceDate": "2026-10-28",
+      "title": {
+        "en": "Azure grew 48% in constant currency and exceeded the recast guide",
+        "zh": "Azure 固定汇率增速 48%，超过重述指引"
+      },
+      "change": {
+        "en": "September’s recast guide was 44%–45% in constant currency, versus October’s reported 48%. Cash capex grew about 103% year over year.",
+        "zh": "9 月重述的固定汇率指引为 44%–45%，10 月实绩为 48%。现金资本开支同比增长约 103%。"
+      },
+      "meaning": {
+        "en": "Like-for-like growth exceeded guidance and stayed above the mid-30s. Neither original condition was met.",
+        "zh": "可比口径实绩超过指引，且高于 30% 中段，两项原条件均未命中。"
+      },
+      "next": {
+        "en": "Compare the next period’s Azure growth and cash capex on the same definitions.",
+        "zh": "用相同定义对照下一期 Azure 实际增速和现金资本开支。"
+      },
+      "id": "research-05c933ec78b8622776656fb47096b85deb0860e70df2942a2d7fa4981ac6ade7",
+      "publishedDate": "2026-12-04",
+      "company": "Microsoft",
+      "ticker": "MSFT"
+    },
+    {
+      "reportId": "microsoft-2026",
+      "signalId": "microsoft-fy2027-q1-depreciation-margin-bridge-20261028",
+      "type": "facts",
+      "evidenceDate": "2026-10-28",
+      "title": {
+        "en": "Microsoft expected a minimal operating-income benefit from the useful-life change",
+        "zh": "微软预计寿命变更的营业利润增益很小"
+      },
+      "change": {
+        "en": "Microsoft extended the estimated lives of datacenters and office buildings from 15 to 25 years. FY2027 Q1 depreciation rose from $7.1B to $11.1B and operating margin from about 48.9% to 49.8%.",
+        "zh": "微软将数据中心和办公楼的预计使用寿命由 15 年延长到 25 年。FY2027 Q1 折旧由 71 亿升至 111 亿美元，营业利润率由约 48.9% 升至 49.8%。"
+      },
+      "meaning": {
+        "en": "Management expected a minimal benefit. The reported margin still does not isolate the actual contribution from the change.",
+        "zh": "管理层预期增益很小。已披露的季度利润率仍无法拆出该变更的实际贡献。"
+      },
+      "next": {
+        "en": "Check subsequent FY2027 disclosures for a depreciation or margin bridge and any further changes in estimates.",
+        "zh": "在 FY2027 后续披露中核对折旧或利润率拆分，以及是否有新增会计估计变更。"
+      },
+      "id": "research-4357b94420a2f04ac3173ada89c65c2cc1fba93c5c7d469944caa3be7c79365b",
+      "publishedDate": "2026-12-04",
+      "company": "Microsoft",
+      "ticker": "MSFT"
+    },
+    {
       "reportId": "cadence-2026",
       "signalId": "cadence-q3-2026-operating-margin-vs-guide-20261026",
       "type": "facts",
