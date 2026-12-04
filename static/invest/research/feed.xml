@@ -41,11 +41,25 @@
       <description>11 月 25 日 Form 6-K 披露，台积电及子公司 10 月取得房屋及设施共新台币 388 亿元。当月无董事会批准的资本拨款。 AI 基础设施书 foundry 层补位：TSMC 是整条链最硬的制造瓶颈，而不是又一个芯片设计公司。2026Q2 收入 US$40.20B（同比 +33.7%）落在指引区间上沿，毛利率 67.7% 高于 65.5-67.5% 指引；2nm 首次贡献 3% wafer revenue、7nm 及以下占 77%，HPC 占收入 66%。管理层把全年收入增速展望上调至略高于 40%，并把 2026 capex 从原 $52-56B 区间上调至 $60-64B；Q3 指引 US$44.6-45.8B。2026-07-31 重新锚定：ADR $403.31（2026-07-30 收盘）、约 $2.09T 市值、约 12.8x 2026E EV/Sales，隐含收入 CAGR 要求降至约 17%，低于未变的 20-22% 基准情景，预期差转为温和正向，立场由中性观察上调为偏多 / 中确信。</description>
     </item>
     <item>
+      <title>Marvell Technology 深度研究报告 - Broadcom 之外的 custom ASIC 与光互连架构校验 / Marvell Technology Deep Research Report - Custom ASIC and Optical Interconnect Check Beyond Broadcom</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=marvell-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=marvell-2026#marvell-2026@2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-01 FY2027 Q3：数据中心收入 $2,650.4M，同比 +75%、环比 +22%，占总收入 84%。业绩稿未拆分具体云厂商的定制芯片项目收入。 2026-11-29 监测更新：Marvell 2026-02-02 交割公告预计 Celestial AI 自 FY2028 下半年开始贡献收入，FY2028 第四季年化运行率达 5 亿美元、FY2029 第四季达 10 亿美元（管理层预期）；2026-08-28 提交的 FY2027 第二季 10-Q 附注 4 披露，交割至 2026-08-01 季末的收入和盈利均未达到重大水平，未证实收入里程碑或具名大客户设计导入提前或延后。 2026-11-03 — 并购（8-K Item 1.01，2026-11-02；协议日 2026-11-01）：Marvell 与 Lumentum 签署最终协议，以全股票方式收购 Lumentum，固定换股比例为每股 Lumentum 换 4.500 股 Marvell，Matt Murphy 续任董事长兼 CEO，含 Lumentum CEO Michael Hurlston 在内的三名 Lumentum 董事将进入 Marvell 董事会。公司预计 2028 年上半年交割，尚需双方股东批准（含增加授权股本的章程修订）、HSR 及其他监管批准、S-4 生效等条件；协议外部日为 2027-11-01，在监管批准未取得等情形下可延至 2028-08-01。交易尚未完成。 同一联合新闻稿（8-K Ex 99.1，0001193125-26-442714）称 FY2027 Q3 初步收入与此前指引一致，维持中值（2026-08-27 指引 $3.150B），区间由 ±5% 收窄至 ±2%；未给分部或客户拆分。 估值、网格与立场仍按 2026-07-30 历史基础，均以独立公司为前提；并购条款待 Mode B 重算，价格、估值数字、立场和确信度本包未更新。</description>
+    </item>
+    <item>
       <title>NVIDIA 深度研究报告 - AI 计算中枢的高质量与高预期 / NVIDIA Deep Research Report - The AI Compute Hub, High Quality Meets High Expectations</title>
       <link>https://atypicallife.club/invest/research/reports/view.html?id=nvidia-2026</link>
       <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=nvidia-2026#nvidia-2026@2026-12-04</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
       <description>NVIDIA 于 2026-11-30 称正落实美国新增的远程访问出口管制。直接对华出货许可和中国数据中心收入能否持续恢复仍待核实。11 月 23 日提交的 8-K 载明，NVIDIA 董事会于 11 月 22 日恢复黄仁勋的总裁、CEO 及董事职务，即时生效。Colette M. Kress 继续任 EVP 兼 CFO，Harvey C. Jones 继续任董事会主席。 2026-11-19 Q3 FY2027 事实同步（不重算估值）：NVIDIA 于 2026-11-17 公布截至 2026-10-25 的 Q3 FY2027，营收 $115.8B（同比 +103%、环比 +20%），高于 $108.0B±2% 指引上限 $110.16B；Data Center $107.6B（同比 +110%、环比 +21%）；公司整体 GAAP／non-GAAP 毛利率 74.8%／74.9%；含额外一周的 Q4 FY2027 指引营收 $130.0B±3%、毛利率 71.0%–72.0%，仍不假设任何中国 Data Center compute 收入。Q3 FY2027 Form 10-Q 尚未提交。 2026-11-17 治理事实更正（不更新经营监测或估值）：2026-11-12 提交的 8-K Item 5.02 明确：董事会于 2026-11-11 接受黄仁勋辞去总裁、CEO 及董事职务，即时生效；CFO Colette Kress 出任临时 CEO 并继续兼任 CFO，董事会寻找永久继任者；Harvey C. Jones 同日获任董事会主席。附件新闻稿日期为 11-12，不把它与 8-K 当作两个独立发布族，也不将附件日期覆盖 8-K 的 11-11 生效日。公司称客户承诺和产品路线将不受中断，是管理层预期，不是本轮已观察到的经营结果。原文没有给出辞任原因，不推测原因或价格因果。 下列财务与估值叙述保留其原证据日期：v5 回填：NVIDIA 仍是 AI compute profit pool 的中枢。当时最新的 Q2 FY2027（截至 2026-07-26）营收 $96.2B（同比 +106%）、Data Center $89.0B（同比 +117%、环比 +18%），毛利率 75.0%；Q3 FY2027 指引营收 $108.0B±2%，且不假设任何来自中国的 Data Center compute 收入。同一份 10-Q 显示供应与产能采购承诺由上季 $119B 升至 $279B，公司称主要用于采购内存。以 **2026-07-30 收盘 $195.04** 计的约 $4.74T 市值与 mid-20s forward P/E 是明确标注日期的历史估值快照，其分母仍为 Q1 FY2027 口径、未按 Q2 FY2027 重算：市场定价的不是泛泛 AI CAGR，而是 GPU+networking+systems+software 继续保护盈利分母。30% 牛市 / 50% 基准 / 20% 熊市情景给出温和正偏斜，因此改为偏多 / 中确信；风险仍是 hyperscaler capex、自定义 ASIC、中国和循环融资减值。</description>
+    </item>
+    <item>
+      <title>Salesforce 深度研究报告 - CRM霸主的AI转型与估值重估 / Salesforce Deep Research Report - CRM Leader's AI Transformation and Valuation Reset</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=salesforce-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=salesforce-2026#salesforce-2026@2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-10-21更新（事实增量，无估值重锚）：2026-10-20宣布以约$56.6亿企业价值现金收购Braze（每股$47.50，预计FY2028交割，须股东与监管批准），公司称FY27指引不变、近期盈利摊薄；交易未交割，企业价值不等于股权现金对价；估值仍锚定2026-08-27基础，交割影响与当前估值待Mode B。全球CRM霸主。2026-08-28更新（纯重锚，无新增业务事件）：兑现上一轮承诺的定期步骤，按财报后首个完整交易日2026-08-27收盘$252.05（单日+22.58%）与Q2 FY27 10-Q封面股数约8.23亿股（截至2026-08-20）二次重锚。业务面仍为FY2027 Q2：营收$113.45亿(+11% YoY)、订阅与支持$108.20亿(+12%)、cRPO $335亿(报告口径同比+14%，与Q1持平；固定汇率同比由+13%升至+14%)，FY2027营收指引$461-464亿(+11-12%)、Non-GAAP EPS指引$16.67-16.71；GAAP经营利润$23.31亿同比持平(上年$23.32亿)、经营利润率22.8%→20.5%，GAAP EPS $4.29(+119%)主要来自$26.13亿战略投资未实现收益与14.7%股数下降；净债务$278.85亿(债务$392.88亿)、季度利息支出$4.73亿。重锚后：市值约$2,074.37亿、EV约$2,353.22亿、P/S(TTM) 4.72x、EV/EBITDA(TTM) 18.59x、FCF yield约7.30%、公司口径Forward P/E 15.10x；剔除发行人披露的H1战略投资每股影响$2.98后核心EPS约$13.71、核心Forward P/E约18.38x。折价已经消失：2026-08-27 锚点价高于核心Forward P/E法($192-247)与EV/Sales法($180-233)两条中高置信度区间的上沿，仅落在中置信度的FCF yield区间($230-283)内。立场维持看多、信心维持中——2026-08-28裁定时无新业务事实、四个降级触发器一条未触发，单纯价格上涨不构成立场变更依据；但支撑看多的「估值折价」这根支柱已很薄，多头论点几乎全压在「需求加速终将带回利润扩张」这一尚未被Q3证实的假设上。</description>
     </item>
     <item>
       <title>Lumentum 深度研究报告 - 光源利润、架构迁移与增长定价 / Lumentum Deep Research Report - Laser Economics, Architecture Migration and Growth Pricing</title>
@@ -76,13 +90,6 @@
       <description>亚利桑那在建成本由 6 月末至 9 月末增加 2.197 亿美元。一期投产和点名多年期合约量仍待证。 2026-10-29 — 2026-10-27提交的Q3 2026 10-Q披露：9月30日合同负债$547.6M（6月30日$393.0M），其中短期$127.5M，其余预计1–5年确认$406.3M、5–10年确认$13.9M；相关已收预付款的在外备用信用证$200M。公司预计未来12个月收到约$1.9B客户预付款（其中$200M到账时需信用证）；10月与未点名客户新签协议，预计2027年收到约$1.3B。两数字不能相加，也不能与Q2披露的7月协议约$1.5B作无证据对账。CHIPS最高$407M直接资助仍未到账，35%税收抵免资格不等于已收现金。亚利桑那在建成本$553.3M、含资本化利息$8.5M，不证明投产。Q3毛利率同比提升主要由低材料含量产品占比提高解释；未给稼动率百分比。 预付款与补贴复合腿仍unclear；电话会与演示稿未读。 估值仍按2026-07-30历史基础；新实绩、指引或交易资本影响待Mode B，价格、估值数字、立场和确信度未更新。</description>
     </item>
     <item>
-      <title>Marvell Technology 深度研究报告 - Broadcom 之外的 custom ASIC 与光互连架构校验 / Marvell Technology Deep Research Report - Custom ASIC and Optical Interconnect Check Beyond Broadcom</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=marvell-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=marvell-2026#marvell-2026@2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-12-01 FY2027 Q3：数据中心收入 $2,650.4M，同比 +75%、环比 +22%，占总收入 84%。业绩稿未拆分具体云厂商的定制芯片项目收入。 2026-11-29 监测更新：Marvell 2026-02-02 交割公告预计 Celestial AI 自 FY2028 下半年开始贡献收入，FY2028 第四季年化运行率达 5 亿美元、FY2029 第四季达 10 亿美元（管理层预期）；2026-08-28 提交的 FY2027 第二季 10-Q 附注 4 披露，交割至 2026-08-01 季末的收入和盈利均未达到重大水平，未证实收入里程碑或具名大客户设计导入提前或延后。 2026-11-03 — 并购（8-K Item 1.01，2026-11-02；协议日 2026-11-01）：Marvell 与 Lumentum 签署最终协议，以全股票方式收购 Lumentum，固定换股比例为每股 Lumentum 换 4.500 股 Marvell，Matt Murphy 续任董事长兼 CEO，含 Lumentum CEO Michael Hurlston 在内的三名 Lumentum 董事将进入 Marvell 董事会。公司预计 2028 年上半年交割，尚需双方股东批准（含增加授权股本的章程修订）、HSR 及其他监管批准、S-4 生效等条件；协议外部日为 2027-11-01，在监管批准未取得等情形下可延至 2028-08-01。交易尚未完成。 同一联合新闻稿（8-K Ex 99.1，0001193125-26-442714）称 FY2027 Q3 初步收入与此前指引一致，维持中值（2026-08-27 指引 $3.150B），区间由 ±5% 收窄至 ±2%；未给分部或客户拆分。 估值、网格与立场仍按 2026-07-30 历史基础，均以独立公司为前提；并购条款待 Mode B 重算，价格、估值数字、立场和确信度本包未更新。</description>
-    </item>
-    <item>
       <title>Digital Realty 深度研究报告 - AI 数据中心租赁与互联需求仪表盘 / Digital Realty Deep Research Report - Leasing and Interconnection Dashboard for AI Data Centers</title>
       <link>https://atypicallife.club/invest/research/reports/view.html?id=digital-realty-2026</link>
       <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=digital-realty-2026#digital-realty-2026@2026-12-03</guid>
@@ -109,13 +116,6 @@
       <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=airbnb-2026#airbnb-2026@2026-12-03</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
       <description>2026-11-06 — Q3 2026（季度截至 2026-09-30；股东信 8-K Ex 99.1 与 10-Q，2026-11-05 盘后）收入 $4,869M（同比 +19%、剔除汇率 +16%），对照 $4.69–4.77B 指引；间夜及座位预订 1.550 亿（+16%）；GBV $27.7B（+21%，剔除汇率 +21%）；隐含 take rate（收入÷GBV）17.6%，公司称低于上年同期，主要因「先订后付」扩大。净利润 $1.9B（利润率 39%）、调整后 EBITDA $2.5B（利润率 52%，上年同期 50%）、自由现金流 $1.4B。Q3 回购 $0.7B，截至 9-30 剩余授权 $2.7B，另宣布新增 $12B 回购授权。Q4 2026 指引：收入 $3.22–3.28B（同比 +16% 至 +18%，含约 2 个百分点汇率顺风），take rate 同比略升，GBV 增速十几个百分点；全年收入增速上调至「high teens」，全年调整后 EBITDA 利润率上调至约 36%。10-Q 称风险因素较 10-K 及前两份 10-Q 无重大变化。附注 9 披露 7,000 万欧元保函，以暂缓执行西班牙短租拟议罚款并覆盖相关利息。 估值仍按 2026-10-01 历史基础；新实绩与指引待 Mode B 重算，上调触发第（2）条字面成立并已提交复核人裁决，价格、估值数字、立场和确信度本包未更新。</description>
-    </item>
-    <item>
-      <title>Salesforce 深度研究报告 - CRM霸主的AI转型与估值重估 / Salesforce Deep Research Report - CRM Leader's AI Transformation and Valuation Reset</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=salesforce-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=salesforce-2026#salesforce-2026@2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-10-21更新（事实增量，无估值重锚）：2026-10-20宣布以约$56.6亿企业价值现金收购Braze（每股$47.50，预计FY2028交割，须股东与监管批准），公司称FY27指引不变、近期盈利摊薄；交易未交割，企业价值不等于股权现金对价；估值仍锚定2026-08-27基础，交割影响与当前估值待Mode B。全球CRM霸主。2026-08-28更新（纯重锚，无新增业务事件）：兑现上一轮承诺的定期步骤，按财报后首个完整交易日2026-08-27收盘$252.05（单日+22.58%）与Q2 FY27 10-Q封面股数约8.23亿股（截至2026-08-20）二次重锚。业务面仍为FY2027 Q2：营收$113.45亿(+11% YoY)、订阅与支持$108.20亿(+12%)、cRPO $335亿(报告口径同比+14%，与Q1持平；固定汇率同比由+13%升至+14%)，FY2027营收指引$461-464亿(+11-12%)、Non-GAAP EPS指引$16.67-16.71；GAAP经营利润$23.31亿同比持平(上年$23.32亿)、经营利润率22.8%→20.5%，GAAP EPS $4.29(+119%)主要来自$26.13亿战略投资未实现收益与14.7%股数下降；净债务$278.85亿(债务$392.88亿)、季度利息支出$4.73亿。重锚后：市值约$2,074.37亿、EV约$2,353.22亿、P/S(TTM) 4.72x、EV/EBITDA(TTM) 18.59x、FCF yield约7.30%、公司口径Forward P/E 15.10x；剔除发行人披露的H1战略投资每股影响$2.98后核心EPS约$13.71、核心Forward P/E约18.38x。折价已经消失：2026-08-27 锚点价高于核心Forward P/E法($192-247)与EV/Sales法($180-233)两条中高置信度区间的上沿，仅落在中置信度的FCF yield区间($230-283)内。立场维持看多、信心维持中——2026-08-28裁定时无新业务事实、四个降级触发器一条未触发，单纯价格上涨不构成立场变更依据；但支撑看多的「估值折价」这根支柱已很薄，多头论点几乎全压在「需求加速终将带回利润扩张」这一尚未被Q3证实的假设上。</description>
     </item>
     <item>
       <title>Bloom Energy 深度研究报告 - AI电力基础设施高弹性与估值重定价 / Bloom Energy Deep Research Report - AI Power Infrastructure Upside After a Sharp Valuation Reset</title>

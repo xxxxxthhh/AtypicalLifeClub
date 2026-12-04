@@ -3,6 +3,58 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "marvell-2026",
+      "signalId": "marvell-fy2028-outlook-over-22b-20261201",
+      "type": "facts",
+      "evidenceDate": "2026-12-01",
+      "title": {
+        "en": "Marvell raises its FY2028 revenue outlook above $22 billion",
+        "zh": "Marvell 将 FY2028 收入展望上调至超过 220 亿美元"
+      },
+      "change": {
+        "en": "On the December 1 earnings call, Marvell’s CEO raised the FY2028 revenue outlook from the $20 billion Investor Day target to more than $22 billion, implying growth of more than 80% year over year. Management also expects the custom business to more than double in FY2028.",
+        "zh": "Marvell 首席执行官在 12 月 1 日业绩电话会上将 FY2028 收入展望从投资者日的 200 亿美元上调至超过 220 亿美元，同比增幅预期超过 80%。管理层同时预计 FY2028 定制芯片业务收入将增长一倍以上。"
+      },
+      "meaning": {
+        "en": "The FY2028 outlook moved higher. The forecast does not establish recognized revenue or confirm program-level ramps at AWS or Microsoft.",
+        "zh": "FY2028 展望方向为上调。该预测不构成已经确认的收入，也不提供 AWS 或 Microsoft 定制项目的独立放量证据。"
+      },
+      "next": {
+        "en": "Compare subsequent quantified issuer disclosures on the FY2027 and FY2028 outlooks and actual deliveries on named programs.",
+        "zh": "以此后发行人量化披露核对 FY2027 和 FY2028 展望及具名项目实际交付。"
+      },
+      "id": "research-f7125da21cc3a9d9659850b8e93f917a57c91e83a55e460067314f7cb8546612",
+      "publishedDate": "2026-12-04",
+      "company": "Marvell Technology",
+      "ticker": "MRVL"
+    },
+    {
+      "reportId": "salesforce-2026",
+      "signalId": "salesforce-q3-fy2027-informatica-revenue-bridge-20261203",
+      "type": "facts",
+      "evidenceDate": "2026-12-03",
+      "title": {
+        "en": "Salesforce quantifies Informatica’s contribution to Q3 revenue",
+        "zh": "Salesforce 季报量化 Informatica 对第三季度营收的贡献"
+      },
+      "change": {
+        "en": "The FY2027 Q3 Form 10-Q filed December 3 shows that Informatica contributed about $470 million of quarterly revenue, or roughly 4.6 percentage points of consolidated year-over-year revenue growth. Subtracting only that contribution gives about $11.160 billion of revenue, up approximately 8.8% from $10.259 billion a year earlier. GAAP operating margin was 22.8% versus 21.3% a year earlier.",
+        "zh": "12 月 3 日提交的 FY2027 Q3 Form 10-Q 显示，Informatica 贡献当季营收约 4.70 亿美元，占当季合并营收同比增幅约 4.6 个百分点。仅扣除此项贡献后，营收为约 111.60 亿美元，较上年同期 102.59 亿美元增长约 8.8%。当季 GAAP 经营利润率为 22.8%，上年同期为 21.3%。"
+      },
+      "meaning": {
+        "en": "The subtraction isolates the disclosed Informatica contribution. Other acquisitions, currency and changes in comparability are outside the calculation. Consolidated operating margin remained above the year-earlier level.",
+        "zh": "扣减结果仅拆分 Informatica 的已披露贡献，未调整其他收购、汇率或期间构成变化。合并经营利润率仍高于上年同期。"
+      },
+      "next": {
+        "en": "Check the next quarter’s year-over-year consolidated margin and identified acquisition contributions.",
+        "zh": "下季继续核对合并利润率同比与披露的收购贡献。"
+      },
+      "id": "research-7f1cb186ebd4837b625ade42b422251f64b9f2dfc9a7421980ab6e1585501827",
+      "publishedDate": "2026-12-04",
+      "company": "Salesforce",
+      "ticker": "CRM"
+    },
+    {
       "reportId": "lam-research-2026",
       "signalId": "lam-research-september-2026-systems-demand-20261022",
       "type": "facts",
