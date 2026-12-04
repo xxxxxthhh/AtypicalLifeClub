@@ -1,12 +1,14 @@
 # Lumentum（LITE）深度研究报告 — 光源利润、架构迁移与增长定价
 
 标的收录日期：2026-10-19
-最近更新日期：2026-12-03
+最近更新日期：2026-12-04
 代码：NASDAQ: LITE
 免责声明：本报告仅用于信息与研究交流，不构成任何投资建议，请自行完成尽职调查。
 报告期：FY2026（截至 2026-06-27），纳入截至 2026-10-19 的发行人更新；统一价格锚点：2026-10-16 美国常规交易时段收盘。美元金额除特别说明外为百万美元（M），B 为十亿美元。事实、公司目标与研究假设分别标明。
 
 ## 执行摘要 <!-- report-module:overview -->
+
+> **2026 年 12 月 4 日：复核截至 FY2027 Q1 的现金留存。** FY2026 Q3、Q4 与 FY2027 Q1 的经营现金流减购建固定资产支出，分别为 $79.1M、$196.2M、$37.9M；再扣除计入融资现金流的限制性股票单位净额结算代扣税（分别为 $56.8M、$116.8M、$306.9M），余额依次为 $22.3M、$79.4M、−$269.0M。Q3 为前九个月减前六个月，Q4 为全年减前九个月。按这一合并口径，前两季余额为正，最新季度转负。扩产专项支出、客户报销和可用内部资金仍待对账，现金留存分项维持 unclear。最近两季非 GAAP 毛利率为 50.4% 和 53.2%，均高于 47% 门槛。估值沿用 2026-10-16 历史快照，已发布的立场与确信度保持原样。[FY2026 前六个月 10-Q](https://www.sec.gov/Archives/edgar/data/1633978/000162828026005129/lite-20251227.htm) · [FY2026 前九个月 10-Q](https://www.sec.gov/Archives/edgar/data/1633978/000162828026030777/lite-20260328.htm) · [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm) · [FY2027 Q1 10-Q](https://www.sec.gov/Archives/edgar/data/1633978/000162828026069615/lite-20260926.htm) · [含 Q4 比较数据的 FY2027 Q1 业绩稿](https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/)
 
 > **2026 年 12 月 2 日 OCS 客户更新**　Lumentum CEO Michael Hurlston 在 UBS 全球科技与人工智能会议上称，一家大型 OCS 客户有内部供应来源，管理层认为 Lumentum 有望取得该客户的大部分 OCS 份额。会议转写未给出已取得的份额、交付量、新增收入或修订的 CPO 首批出货日期。原 OCS 目标与 CPO 时间表仍待核实。历史估值及已发布的立场与确信度沿用原口径。[Lumentum 12 月 3 日提交的 Rule 425 文件](https://www.sec.gov/Archives/edgar/data/1633978/000119312526485724/d186103d425.htm)
 
