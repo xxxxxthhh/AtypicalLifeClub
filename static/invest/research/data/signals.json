@@ -7283,5 +7283,28 @@
     "monitoringRefs": [
       "salesforce-2026:gaap-operating-margin-recovery"
     ]
+  },
+  {
+    "id": "marvell-fy2028-outlook-over-22b-20261201",
+    "date": "2026-12-01",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Marvell 将 FY2028 收入展望上调至超过 220 亿美元",
+      "en": "Marvell raises its FY2028 revenue outlook above $22 billion"
+    },
+    "detail": {
+      "zh": "Marvell 首席执行官在 12 月 1 日业绩电话会上将 FY2028 收入展望从投资者日的 200 亿美元上调至超过 220 亿美元，同比增幅预期超过 80%。管理层同时预计 FY2028 定制芯片业务收入将增长一倍以上。 FY2028 展望方向为上调。该预测不构成已经确认的收入，也不提供 AWS 或 Microsoft 定制项目的独立放量证据。 以此后发行人量化披露核对 FY2027 和 FY2028 展望及具名项目实际交付。 https://www.sec.gov/Archives/edgar/data/1835632/000110465926133817/tm2630233d7_425.htm",
+      "en": "On the December 1 earnings call, Marvell’s CEO raised the FY2028 revenue outlook from the $20 billion Investor Day target to more than $22 billion, implying growth of more than 80% year over year. Management also expects the custom business to more than double in FY2028. The FY2028 outlook moved higher. The forecast does not establish recognized revenue or confirm program-level ramps at AWS or Microsoft. Compare subsequent quantified issuer disclosures on the FY2027 and FY2028 outlooks and actual deliveries on named programs. https://www.sec.gov/Archives/edgar/data/1835632/000110465926133817/tm2630233d7_425.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "MRVL"
+    ],
+    "reportIds": [
+      "marvell-2026"
+    ],
+    "monitoringRefs": [
+      "marvell-2026:valuation-revenue-ramp"
+    ]
   }
 ]
