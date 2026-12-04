@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "lumentum-2026",
+      "signalId": "lumentum-fy2027-q1-three-quarter-cash-retention-20261103",
+      "type": "facts",
+      "evidenceDate": "2026-11-03",
+      "title": {
+        "en": "Lumentum's cash flow after PP&E purchases and RSU tax withholding turns negative in FY2027 Q1",
+        "zh": "Lumentum FY2027 Q1 扣除固定资产支出和股票代扣税后的现金流转负"
+      },
+      "change": {
+        "en": "Company filings put operating cash flow after property and equipment purchases and RSU net-settlement tax withholding at $22.3M, $79.4M and −$269.0M across FY2026 Q3, FY2026 Q4 and FY2027 Q1.",
+        "zh": "按发行人申报复算，FY2026 Q3、Q4 和 FY2027 Q1 的经营现金流扣除购建固定资产支出及 RSU 净额结算代扣税后，依次为 2,230 万、7,940 万和负 2.69 亿美元。"
+      },
+      "meaning": {
+        "en": "The latest quarter turned negative after two positive quarters. This consolidated measure leaves persistent expansion-funding shortfalls unresolved.",
+        "zh": "最新一季转负，前两季仍为正。该合并现金流口径尚不足以裁定扩产资金是否持续短缺。"
+      },
+      "next": {
+        "en": "Reconcile quarterly expansion spending, customer reimbursements and available internal funding.",
+        "zh": "继续对账各季度扩产专项支出、客户报销和可用内部资金。"
+      },
+      "id": "research-814b0a5cc1b4c791f8fbfb88ce121b14efaf7f728a7559d36142b3ab8b503eb3",
+      "publishedDate": "2026-12-04",
+      "company": "Lumentum",
+      "ticker": "LITE"
+    },
+    {
       "reportId": "digital-realty-2026",
       "signalId": "digital-realty-fechenheim-grid-connection-20261117",
       "type": "facts",
