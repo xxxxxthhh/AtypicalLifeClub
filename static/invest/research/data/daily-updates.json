@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "marvell-2026",
+      "signalId": "marvell-fy2027-revenue-outlook-bridge-20261201",
+      "type": "facts",
+      "evidenceDate": "2026-12-01",
+      "title": {
+        "en": "Marvell raises its FY2027 revenue outlook",
+        "zh": "Marvell 上修 FY2027 收入展望"
+      },
+      "change": {
+        "en": "On December 1, management said the FY2027 revenue outlook had strengthened from approximately $12 billion. Nine-month actual net revenue plus the Q4 guidance midpoint implies about $12.2 billion.",
+        "zh": "12 月 1 日，管理层表示 FY2027 收入展望较此前约 120 亿美元增强，前三季实际净收入加上第四季指引中值隐含全年约 122 亿美元。"
+      },
+      "meaning": {
+        "en": "The FY2028 outlook also moved higher, leaving the monitored revenue-cut trigger unmet for both fiscal years.",
+        "zh": "FY2028 展望也已上调，两年均未触发收入展望下修条件。"
+      },
+      "next": {
+        "en": "Check full-year actual revenue and the next annual outlook at the Q4 release.",
+        "zh": "用第四季度业绩核对全年实际收入，并对照新的年度指引。"
+      },
+      "id": "research-67c5ab3028db3e47cfc02a75f709f0a95df5482e18aff099996378c0bc390845",
+      "publishedDate": "2026-12-04",
+      "company": "Marvell Technology",
+      "ticker": "MRVL"
+    },
+    {
       "reportId": "applied-materials-2026",
       "signalId": "amat-fy2026-geography-systems-mix-20261112",
       "type": "facts",
