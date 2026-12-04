@@ -157,6 +157,8 @@
 
 **Hexagon D&E 整合（10 月 28 日提交）。** Cadence 表示收购扩大了 System Design & Analysis 产品组合。Q3 产品与维护成本中的并购无形资产摊销由 $15.8M 增至 $46.1M，同比增加 $30.3M。公司将该增量主要归因于 D&E 的有限寿命无形资产，将合并 GAAP 营业利润率下降归因于近期收购的增量费用超过增量收入、非营利捐赠增加及产品服务组合。申报未量化 D&E 对 GAAP 或 non-GAAP 营业利润率的净贡献，完整整合条件仍待核实。历史估值口径以及已发布的立场与确信度沿用原值。[Q3 Form 10-Q 管理层讨论](https://www.sec.gov/Archives/edgar/data/813672/000081367226000121/cdns-20260930.htm)
 
+**Q3 执行容错监测（10 月 26 日业绩）。** GAAP 营业利润率为 26.2%，较 7 月 27 日给出的 27.5%–28.5% 指引下限低 1.3 个百分点。Non-GAAP 营业利润率为 44.1%，处于 43.5%–44.5% 的原指引区间。GAAP 利润率低于指引，触及执行触发条件中的利润率一项。Backlog 转化及各产品的 AI 采用仍待核实。历史估值口径以及已发布的立场与确信度沿用原值。[Q2 CFO commentary](https://www.sec.gov/Archives/edgar/data/813672/000081367226000089/cfocommentary07272026ex9902.htm) · [Q3 CFO commentary](https://www.sec.gov/Archives/edgar/data/813672/000081367226000116/cfocommentary10262026ex9902.htm)
+
 未来 rerun 应由这些项目触发。只有当 monitoring update 改变链条 read-through 或估值容错率时，报告才需要实质更新。
 
 ## 10. 同行比较与结论
