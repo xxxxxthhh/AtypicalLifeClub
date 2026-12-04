@@ -1,13 +1,15 @@
 # Amazon.com (AMZN) Deep Research Report
 
 Coverage date: 2026-02-11
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 Ticker: NASDAQ: AMZN
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive Summary
+
+> **2026-12-01 monitoring update · Trainium use on Bedrock.** Amazon says Trainium powers most Amazon Bedrock traffic and Anthropic’s Claude models run on more than one million Trainium2 chips. It also restated OpenAI’s commitment to 2 GW of Trainium capacity starting in 2027. Bedrock traffic covers one service, and Anthropic’s chip count is customer-specific. The disclosure gives neither comparable AWS-wide accelerator shares nor actual deployments against the commitment schedule, so the substitution trigger remains unclear. The report retains its historical valuation basis and the published stance and conviction are unchanged. [Amazon disclosure](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
 
 > **2026-10-30 Form 10-Q update · Anthropic investment and AWS commitments.** At September 30, Amazon recorded $92.5B of Anthropic nonvoting preferred stock and estimated its convertible notes at $146.2B. The combined amount rose from $190.4B in June to $238.7B in September, with the increase in the notes. The $703M consolidated net other expense in Q3 does not isolate an Anthropic loss. Amazon disclosed a commercial expansion of more than $100B over ten years but gave no counterparty share of quarter-end AWS backlog. [Q3 2026 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm) · [Q2 2026 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm)
 >
