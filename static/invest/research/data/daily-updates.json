@@ -3,6 +3,58 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "amkr-2026",
+      "signalId": "amkor-gwangju-packaging-expansion-20261029",
+      "type": "facts",
+      "evidenceDate": "2026-10-29",
+      "title": {
+        "en": "Amkor breaks ground on its Gwangju expansion",
+        "zh": "Amkor 韩国光州扩建开工"
+      },
+      "change": {
+        "en": "Amkor broke ground on its Gwangju expansion and identified HDFO and 2.5D TSV capabilities at Songdo.",
+        "zh": "Amkor 在韩国光州启动扩建，并披露松岛园区支持 HDFO 和 2.5D TSV。"
+      },
+      "meaning": {
+        "en": "Groundbreaking at Gwangju and the process capabilities at Songdo document expansion progress. The supply trigger still needs evidence of allocation, lead times, program delays or dual sourcing.",
+        "zh": "光州动工和松岛工艺能力提供了扩产进度证据。封装供给受限仍待配给、交期、延期或客户双源证据。"
+      },
+      "next": {
+        "en": "Track issuer and customer disclosures on lead times, allocation, causes of any named delays, and actual dual sourcing.",
+        "zh": "跟踪发行人及客户披露的交期、配给、具名大项目延期原因和双源量产。"
+      },
+      "id": "research-bc531acf18c5303dbae57b91764101f2d6cc68da39b5c203ad4dd27b85f4af88",
+      "publishedDate": "2026-12-04",
+      "company": "Amkor Technology",
+      "ticker": "AMKR"
+    },
+    {
+      "reportId": "amkr-2026",
+      "signalId": "amkor-q3-computing-communications-10q-20261027",
+      "type": "facts",
+      "evidenceDate": "2026-10-27",
+      "title": {
+        "en": "Amkor Q3 computing revenue rose 37% year over year and communications fell 28%",
+        "zh": "Amkor 三季度计算收入同比增 37%，通信收入同比降 28%"
+      },
+      "change": {
+        "en": "The Form 10-Q puts Q3 computing growth at 37% and the communications decline at 28% year over year, primarily due to the timing of SiP transfers and related preproduction.",
+        "zh": "发行人 10-Q 确认三季度计算收入同比增长 37%、通信收入下降 28%，并将通信下滑主要归因于 SiP 产线迁移时点和试产。"
+      },
+      "meaning": {
+        "en": "Q3 followed a Q2 increase on both comparisons, so the count of consecutive declining quarters for communications is one. Computing accounted for 26% of sales and gross margin was 18.3%, below the combined thresholds.",
+        "zh": "通信二季度环比和同比均为上升，三季度连续下滑季数为一个季度。计算收入占比为 26%，整体毛利率为 18.3%，均低于组合门槛。"
+      },
+      "next": {
+        "en": "Check the next actual communications revenue, computing share and gross margin, then assess the computing deadline when end-2027 actuals are available.",
+        "zh": "核对下季实际通信收入、计算占比及毛利率，等 2027 年底实绩核对计算占比期限。"
+      },
+      "id": "research-8b817bb58f4ac1fcf9ba21bf8221f9a2b20e5f9fbcf6c334c705a96fe88b125a",
+      "publishedDate": "2026-12-04",
+      "company": "Amkor Technology",
+      "ticker": "AMKR"
+    },
+    {
       "reportId": "amd-2026",
       "signalId": "amd-meta-rocm-mi350x-workload-20261027",
       "type": "facts",
