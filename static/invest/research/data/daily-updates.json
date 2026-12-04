@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "seagate-2026",
+      "signalId": "seagate-fy2027-q1-nearline-filing-comparison-20261029",
+      "type": "facts",
+      "evidenceDate": "2026-10-29",
+      "title": {
+        "en": "Seagate disclosures use different prior-year nearline shipment figures",
+        "zh": "希捷近线出货的同比基数因披露而异"
+      },
+      "change": {
+        "en": "The FY2027 Q1 Form 10-Q shows 198 EB, versus 195 EB in the prior quarter and 160 EB a year earlier, implying +23.8% year over year. The supplemental table uses 159 EB, implying +24.5%.",
+        "zh": "FY2027 Q1 的 10-Q 列示 198 EB，上季 195 EB、上年同期 160 EB，计算得同比 +23.8%。补充资料列示上年同期 159 EB，计算得 +24.5%。"
+      },
+      "meaning": {
+        "en": "Both disclosures show about 1.5% sequential growth. The two-quarter decline trigger had not fired as of Q1.",
+        "zh": "两份当期披露均显示出货环比增长约 1.5%，截至 Q1 未触发连续两季下降。"
+      },
+      "next": {
+        "en": "Use the next quarterly supplement to check the sequential trend and full-year shipments to test the FY2027 15% threshold.",
+        "zh": "下一季补充资料用于复核环比走势，全年出货用于检验 FY2027 的 15% 门槛。"
+      },
+      "id": "research-7820b30444f87187c398ce889ae5cf216dc010a3e45d4f090816afb76706ebd2",
+      "publishedDate": "2026-12-04",
+      "company": "Seagate Technology",
+      "ticker": "STX"
+    },
+    {
       "reportId": "lumentum-2026",
       "signalId": "lumentum-fy2027-q1-three-quarter-cash-retention-20261103",
       "type": "facts",
