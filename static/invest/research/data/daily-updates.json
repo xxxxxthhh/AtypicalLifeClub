@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "applied-materials-2026",
+      "signalId": "amat-fy2026-geography-systems-mix-20261112",
+      "type": "facts",
+      "evidenceDate": "2026-11-12",
+      "title": {
+        "en": "Applied Materials FY2026: China and Taiwan revenue rose, and DRAM gained share in Semiconductor Systems",
+        "zh": "应用材料 FY2026：中国与台湾收入增长，DRAM 占系统业务比重上升"
+      },
+      "change": {
+        "en": "FY2026 China and Taiwan revenue rose 9.4% and 28.6% YoY, while estimated foundry/logic and DRAM revenue rose about 13.0% and 40.7% based on rounded segment shares.",
+        "zh": "FY2026 中国与台湾收入同比分别增加 9.4% 和 28.6%。按分部收入和取整占比估算，foundry/logic 与 DRAM 收入分别约增 13.0% 和 40.7%。"
+      },
+      "meaning": {
+        "en": "The annual figures put the prior Q4 readings in context. China’s annual revenue share fell from 30% to 27%, and the mix table leaves advanced logic and HBM unquantified.",
+        "zh": "全年数字为既有第四季读数提供对照。中国收入全年占比由 30% 降至 27%，系统业务表仍未拆分先进逻辑和 HBM。"
+      },
+      "next": {
+        "en": "Check issuer disclosures for export-control or customer-timing attribution and comparable evidence for advanced logic and HBM demand.",
+        "zh": "后续查验发行人对出口管制或客户节奏的归因，以及先进逻辑与 HBM 需求的可比披露。"
+      },
+      "id": "research-eeb7e7d0fb7f64fb9e3479e289e3d1c7100af0f361eb3e5f0ebca47d2191d9a8",
+      "publishedDate": "2026-12-04",
+      "company": "Applied Materials",
+      "ticker": "AMAT"
+    },
+    {
       "reportId": "amkr-2026",
       "signalId": "amkor-gwangju-packaging-expansion-20261029",
       "type": "facts",
