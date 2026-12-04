@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "amd-2026",
+      "signalId": "amd-meta-rocm-mi350x-workload-20261027",
+      "type": "facts",
+      "evidenceDate": "2026-10-27",
+      "title": {
+        "en": "AMD details joint work with Meta on MI350X recommendation models",
+        "zh": "AMD 披露与 Meta 合作在 MI350X 上优化推荐模型"
+      },
+      "change": {
+        "en": "AMD described joint ROCm work through PyTorch, optimization of Meta’s recommendation models on Instinct MI350X, and contributions to PyTorch, Triton and ROCm.",
+        "zh": "AMD 披露双方通过 PyTorch 改进 ROCm，在 Instinct MI350X 上优化推荐模型，并向 PyTorch、Triton 和 ROCm 贡献改进。"
+      },
+      "meaning": {
+        "en": "The disclosure identifies a specific customer, workload and hardware. Verification of the prior platform, migration steps and rack-level comparisons remains open.",
+        "zh": "本次披露可对应具名客户、负载和硬件。原平台、迁移步骤及机架级对照仍待验证。"
+      },
+      "next": {
+        "en": "Check auditable before-and-after customer migration data and comparable rack-level Helios, Rubin and custom ASIC results.",
+        "zh": "核对具名客户可复核的迁移前后数据，以及 Helios 与 Rubin 和定制 ASIC 的同口径机架级对照。"
+      },
+      "id": "research-5140737ec8b07e10b6420e453b4e443de235428f924cbbab6c3d718d0b88d76b",
+      "publishedDate": "2026-12-04",
+      "company": "AMD",
+      "ticker": "AMD"
+    },
+    {
       "reportId": "marvell-2026",
       "signalId": "marvell-fy2028-outlook-over-22b-20261201",
       "type": "facts",
