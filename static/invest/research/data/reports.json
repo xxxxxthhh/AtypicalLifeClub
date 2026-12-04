@@ -9125,14 +9125,14 @@
           "en": "Azure constant-currency growth falls below the mid-30s while quarterly capex still grows, or FY2027 Q1 misses the ~45% cc guide"
         },
         "latest": {
-          "zh": "FY2027 Q1（2026-10-28 发布，季度截至 2026-09-30）：Azure 收入 $33.165B，同比 +48%（固定汇率 +48%；上年同期按新口径为 $22.384B），Microsoft Cloud 收入 $63.9B（+30%，固定汇率 +31%）；公司本季随分部调整更新了 Azure 增速指标口径（部分组成项移动；10-Q 将 Azure 界定为跨非 GPU 负载与 GPU 负载的消费型服务，GPU 负载含 GPU IaaS 与 Foundry）。同季 PP&E 增置（现金 capex）$39.367B，同比 +103%（上年同期 $19.394B），季度 capex 仍在增长。Azure 固定汇率增速远高于 30% 中段（第一腿未触发）；但 Azure 指标口径本季更新，7 月约 45% cc 指引为旧口径、其是否按新口径重述不在所读 8-K／10-Q 中，第二腿无法同口径判定。",
-          "en": "FY2027 Q1 (released 2026-10-28, quarter ended 2026-09-30): Azure revenue was $33.165B, +48% YoY (+48% constant currency; the prior-year quarter is $22.384B on the new basis), and Microsoft Cloud revenue was $63.9B (+30%, +31% cc); with the segment change the company updated the Azure growth metric this quarter (movement of certain components; the 10-Q describes Azure as consumption-based services across non-GPU workloads and GPU workloads, the latter including GPU infrastructure-as-a-service and Foundry). Additions to property and equipment (cash capex) were $39.367B, +103% YoY (prior-year quarter $19.394B), so quarterly capex is still growing. Azure constant-currency growth is far above the mid-30s (first leg not met); but the Azure metric was redefined this quarter, the July ~45% cc guide is on the prior basis, and whether it was restated on the new basis is not in the 8-K or 10-Q read, so the second leg cannot be graded like-for-like."
+          "zh": "Microsoft 在 2026-09-02 的分部与指标材料中，将 7 月给出的 FY2027 Q1 Azure 及其他云服务约 45% 固定汇率增速指引，按新 Azure 定义调整为 44%–45%。2026-10-28 发布的一季度指标表披露，新口径 Azure 固定汇率增速为 48%，高于调整后指引上沿 3 个百分点。同期 10-Q 披露现金 PP&E 增置 393.67 亿美元，上年同期 193.94 亿美元，同比约增长 103%。",
+          "en": "In its 2026-09-02 segment and metric materials, Microsoft adjusted its July FY2027 Q1 guide of approximately 45% constant-currency growth for Azure and other cloud services to 44%–45% under the new Azure definition. The Q1 metrics released 2026-10-28 show 48% constant-currency Azure growth on the new basis, 3 percentage points above the adjusted range. The 10-Q records cash additions to property and equipment of $39.367B versus $19.394B a year earlier, up about 103%."
         },
         "nextCheck": "FY2027 Q1 财报（2026 年 10 月下旬）/ FY2027 Q1 earnings (late Oct 2026)",
         "nextCheckDate": "2026-10",
-        "reading": "unclear",
+        "reading": "within",
         "readingAsOf": "2026-10-28",
-        "readingNote": "Azure +48% cc 与现金 capex 增长已核（8-K Ex 99.1、10-Q），低于 30% 中段的腿未触发；Azure 指标本季改口径，7 月约 45% 指引为旧口径且未出现在所读文件中，指引腿无法同口径判定，按未知腿处理。 / Azure +48% cc and cash-capex growth verified (8-K Ex 99.1, 10-Q) and the below-mid-30s leg is not met; the Azure metric was redefined this quarter and the July ~45% guide is on the prior basis and absent from the documents read, so the guide leg cannot be graded like-for-like and is treated as unknown."
+        "readingNote": "现金资本开支同比增长，但 Azure 固定汇率增速高于 30% 中段，且超过同口径指引，两项触发条件均未命中。 / Cash capex grew YoY, while constant-currency Azure growth was above the mid-30s and exceeded like-for-like guidance. Neither trigger condition was met."
       },
       {
         "id": "openai-rpo-concentration",
@@ -9211,13 +9211,13 @@
           "en": "FY2027 margin expansion proves mainly attributable to the useful-life change rather than real absorption, or further optics-flattering accounting changes appear"
         },
         "latest": {
-          "zh": "FY2027 Q1 10-Q（2026-10-28）未提及数据中心／办公楼可用寿命变更，也未量化其对折旧或利润率的影响；当季折旧费用 $11.1B（上年同期 $7.1B），营业利润率约 49.8%（上年同期约 48.9%，自算），MD&A 将营业利润率小幅上升归因于收入增长、平台效率与聚焦投资，部分被向 Azure 的收入结构转移抵消。本季的分部重述与 Azure 等指标口径更新属列报／指标变更，所读 10-Q 未见新的会计政策或估计变更披露。",
-          "en": "The FY2027 Q1 10-Q (2026-10-28) does not mention the datacenter/office-building useful-life change or quantify its effect on depreciation or margin; depreciation expense was $11.1B (prior-year quarter $7.1B) and operating margin about 49.8% (about 48.9% a year earlier, our arithmetic), with MD&A attributing the slight margin increase to revenue growth, platform efficiency gains and focused investments, partly offset by sales mix shift to Azure. This quarter's segment recast and Azure metric updates are presentation and metric changes; the 10-Q read discloses no new accounting-policy or estimate change."
+          "zh": "Microsoft 在 2026-07-29 官方电话会上宣布，FY2027 起将数据中心和办公楼的预计使用寿命由 15 年延长至 25 年，预计对 FY2027 营业利润的增益很小。2026-10-28 提交的一季度 10-Q 披露折旧费用 111 亿美元，上年同期 71 亿美元，营业利润率由约 48.9% 升至 49.8%（按营业利润除以收入计算）。一季度电话会将利润率上升归因于收入增长、平台效率和聚焦投资，部分被向 Azure 的收入结构转移抵消。所读一季度披露未单列寿命变更的实际贡献，也未披露进一步的会计估计变更。",
+          "en": "On its 2026-07-29 official call, Microsoft said that it would extend the estimated useful lives of datacenters and office buildings from 15 to 25 years at the start of FY2027 and expected a minimal benefit to FY2027 operating income. The Q1 10-Q filed 2026-10-28 shows depreciation expense of $11.1B versus $7.1B a year earlier and an operating margin of about 49.8% versus 48.9% (operating income divided by revenue). On the Q1 call, management attributed the margin increase to revenue growth, platform efficiency and focused investments, partly offset by a sales mix shift to Azure. The Q1 disclosures reviewed neither quantify the realized contribution of the useful-life change nor identify a further change in accounting estimates."
         },
         "nextCheck": "FY2027 10-K/10-Q 折旧披露 / FY2027 10-K and 10-Q depreciation disclosures",
         "reading": "unclear",
         "readingAsOf": "2026-10-28",
-        "readingNote": "折旧费用与利润率已核；寿命变更对利润率的贡献未在 10-Q 中量化，未知腿不判未触发。 / Depreciation expense and margin verified; the useful-life change's contribution to margin is not quantified in the 10-Q, so the leg is not graded within."
+        "readingNote": "7 月电话会的预期不能量化 Q1 或全年实际利润率贡献。保留原条件，待 FY2027 披露提供可比的折旧或利润率拆分。 / The July call's forecast does not quantify the realized contribution to Q1 or FY2027 margins. Keep the original trigger pending a comparable depreciation or margin bridge in FY2027 disclosures."
       }
     ],
     "stanceRationale": {
