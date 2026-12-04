@@ -1,13 +1,17 @@
 # Astera Labs (ALAB) Deep Research Report
 
 Coverage date: 2026-07-31
-Last updated: 2026-11-05
+Last updated: 2026-12-05
 Ticker: NASDAQ: ALAB
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive Summary
+
+> **2026-12-05 monitoring review (Q3 10-Q filed 2026-11-04):** The largest direct customer accounted for 53% of quarterly revenue, up from 29% in Q2 and above the existing ~35% threshold. The filing lists three direct customers at 10% or more (53%/14%/10%, 77% combined), versus four in Q2 (29%/25%/15%/13%, 82% combined). The count fell by one. The anonymized tables and the issuer's manufacturing-partner disclosure leave the identity and retention of individual end customers unresolved. [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000045/alab-20260930.htm) · [Q2 10-Q](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000035/alab-20260630.htm)
+>
+> The published stance and conviction are unchanged. The report retains its historical valuation basis of 2026-10-09.
 
 > **2026-11-05 factual update**: Q3 2026 10-Q (0001736297-26-000045, filed 2026-11-04): MD&A attributes the 390 bp YoY decline in GAAP gross margin to 72.3% to higher inventory-related charges, higher manufacturing overhead and the warrants. Inventory was $200.9M (work-in-progress $160.7M; $59.0M at 2025-12-31), and the cash-flow discussion says the $139.1M nine-month cash-flow inventory adjustment was primarily a build to support anticipated demand. Purchase commitments were $163.6M and also include software licenses and cloud services; no category breakdown is disclosed. [10-Q](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000045/alab-20260930.htm) [Filing text read for this update](https://ir.asteralabs.com/node/9376/html).
 > The Q3 10-Q lists direct customers A/B/C at 53%/14%/10%, 77% combined. Some direct customers are manufacturing partners; letters cannot be matched across filings or treated as end-customer demand. Note 9 reports about $18.1M of quarterly warrant contra-revenue; the equity statement gives $18.084M / revenue of $584.899M = 3.09% (ratio recomputed). The numerical legs of the two published thresholds are met; another warrant to the same Holder does not meet the second-customer leg. These are facts, not a new stance or current-valuation adjudication.
