@@ -345,7 +345,7 @@
       "company": "Salesforce",
       "expectedDate": "2026-12-02",
       "precision": "day",
-      "status": "issuer-confirmed",
+      "status": "stale",
       "session": "after-close",
       "sourceUrl": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx",
       "sourceType": "issuer-ir",
