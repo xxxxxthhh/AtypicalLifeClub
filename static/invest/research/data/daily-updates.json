@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "mp-2026",
+      "signalId": "mp-q3-2026-10q-finished-magnet-independence-20261106",
+      "type": "facts",
+      "evidenceDate": "2026-11-06",
+      "title": {
+        "en": "MP Materials Q3 10-Q gives finished-magnet revenue outlook and reiterates Independence expansion commitment",
+        "zh": "MP Materials Q3 10-Q 披露成品磁体收入预期并重申 Independence 扩产承诺"
+      },
+      "change": {
+        "en": "The Q3 Form 10-Q expects first finished-magnet deliveries to GM and first finished-magnet revenue in Q4 2026 and reiterates the Independence expansion commitment to 3,000 metric tons per year.",
+        "zh": "Q3 10-Q 预计 2026 Q4 开始向 GM 交付成品磁体并产生首笔成品磁体收入，重申 Independence 年产 3,000 吨的扩产承诺。"
+      },
+      "meaning": {
+        "en": "The finished-magnet revenue outlook is now documented in a filing. Actual revenue recognition and the date for reaching the capacity target remain open.",
+        "zh": "成品磁体收入预期有了正式申报依据。达产日期与实际收入确认仍待核实。"
+      },
+      "next": {
+        "en": "Check actual Q4 revenue recognition and look for issuer disclosure of the capacity milestone date or a timetable change.",
+        "zh": "核对 Q4 实际确认收入，并等待发行人披露达产日期或时间表变化。"
+      },
+      "id": "research-fbe996223b3683f68d3add7e1ab4119eac307bc148318d79dfaf437d04c0b351",
+      "publishedDate": "2026-12-04",
+      "company": "MP Materials",
+      "ticker": "MP"
+    },
+    {
       "reportId": "seagate-2026",
       "signalId": "seagate-fy2027-q1-nearline-filing-comparison-20261029",
       "type": "facts",
