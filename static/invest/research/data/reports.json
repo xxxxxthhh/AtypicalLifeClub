@@ -10793,14 +10793,14 @@
           "en": "no finished-magnet revenue is recognized during 2026, or the company moves out the Independence 3,000 MT commitment timeline"
         },
         "latest": {
-          "zh": "Q3 2026 业绩稿（2026-11-05）：Magnetics 分部收入 $18.6M 全部来自磁材前驱体，尚无成品磁体收入；公司称已完成 GM 磁体认证，可销售磁体交付与收入从第四季度开始。评级为不明：「2026 年内确认成品磁体收入」要到 Q4 才能观测，业绩稿未提及 Independence 3,000 吨承诺的时间表。",
-          "en": "Q3 2026 results release (2026-11-05): Magnetics segment revenue of $18.6M came entirely from magnetic precursor products, with no finished-magnet revenue yet; the company says it completed GM magnet qualification, with saleable magnet deliveries and revenue beginning in the fourth quarter. Graded unclear: finished-magnet revenue within 2026 can only be observed in Q4, and the release does not address the timeline of the Independence 3,000 MT commitment."
+          "zh": "Q3 2026 业绩稿披露 GM 磁体认证已完成，Magnetics 分部收入 $18.623M 全部来自磁材前驱体。2026-11-06 提交的 Q3 10-Q 明确预计在 2026 Q4 开始向 GM 交付可销售的成品磁体并产生首笔成品磁体收入，同时重申 Independence 扩至年产 3,000 吨的承诺。该申报未给出达产日期，2026 年内实际确认收入仍待披露。",
+          "en": "The Q3 2026 release reported completed GM magnet qualification and $18.623M of Magnetics segment revenue, all from magnetic precursor products. The Q3 Form 10-Q filed on 2026-11-06 explicitly expects first saleable finished-magnet deliveries to GM and first finished-magnet revenue in Q4 2026 and reiterates the Independence expansion commitment of 3,000 metric tons annually. The filing gives no date for reaching that capacity. Actual revenue recognition in 2026 remains to be confirmed."
         },
         "nextCheck": "2026 Q3 与 Q4 业绩中的磁材分部收入构成 / magnetics segment revenue composition in the Q3 and Q4 2026 results",
         "nextCheckDate": "2026-11",
         "reading": "unclear",
-        "readingAsOf": "2026-11-05",
-        "readingNote": "两条腿都尚未可观测。 / Neither leg is observable yet."
+        "readingAsOf": "2026-11-06",
+        "readingNote": "待核实 2026 年内实际确认的成品磁体收入，以及 Independence 达产时间是否后移。 / Check actual finished-magnet revenue recognized in 2026 and any postponement of the Independence capacity milestone."
       },
       {
         "id": "dow-package-durability",
