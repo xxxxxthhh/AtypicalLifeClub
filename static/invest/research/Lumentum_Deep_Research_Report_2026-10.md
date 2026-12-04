@@ -1,12 +1,14 @@
 # Lumentum (LITE) Deep Research Report — Laser Economics, Architecture Migration and Growth Pricing
 
 Coverage date: 2026-10-19
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 Ticker: NASDAQ: LITE
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 Reporting period: FY2026, ended 2026-06-27, incorporating issuer updates available through 2026-10-19. Common price anchor: the completed U.S. regular-session close on 2026-10-16. Dollar amounts are USD millions (M) unless specified; B denotes billions. Actual results, company objectives and research assumptions are identified separately.
 
 ## Executive Summary <!-- report-module:overview -->
+
+> **December 4, 2026 — Cash-retention check through FY2027 Q1.** Operating cash flow less purchases of property, plant and equipment was $79.1M in FY2026 Q3, $196.2M in FY2026 Q4 and $37.9M in FY2027 Q1. Deducting the financing cash outflows for taxes withheld on net share settlement of restricted stock units ($56.8M, $116.8M and $306.9M) leaves $22.3M, $79.4M and −$269.0M, respectively. Q3 is nine months minus the first six months, and Q4 is the full year minus nine months. The Q1 shortfall follows two positive quarters on this consolidated measure. The cash-retention trigger remains unclear pending a bridge for expansion-specific spending, customer reimbursements and available internal funding. Non-GAAP gross margins of 50.4% and 53.2% in the two most recent quarters exceeded the 47% threshold. The October 16, 2026 valuation remains a historical snapshot. The published stance and conviction are unchanged. [FY2026 six-month 10-Q](https://www.sec.gov/Archives/edgar/data/1633978/000162828026005129/lite-20251227.htm) · [FY2026 nine-month 10-Q](https://www.sec.gov/Archives/edgar/data/1633978/000162828026030777/lite-20260328.htm) · [FY2026 10-K](https://www.sec.gov/Archives/edgar/data/1633978/000162828026057358/lite-20260627.htm) · [FY2027 Q1 10-Q](https://www.sec.gov/Archives/edgar/data/1633978/000162828026069615/lite-20260926.htm) · [FY2027 Q1 release with Q4 comparison](https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/)
 
 > **December 2, 2026 — OCS customer update:** At the UBS Global Technology and AI Conference, CEO Michael Hurlston said one large OCS customer has an internal source and that Lumentum believes it could capture most of that customer's OCS share. This is management's expectation. The transcript provides no realized share, deliveries, incremental revenue or revised first CPO shipment date. The original OCS objective and CPO timing tests remain open. The historical valuation and the published stance and conviction are unchanged. [Lumentum's December 3 Rule 425 filing](https://www.sec.gov/Archives/edgar/data/1633978/000119312526485724/d186103d425.htm)
 
