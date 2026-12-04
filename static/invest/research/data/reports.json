@@ -5168,7 +5168,7 @@
     "priceSymbol": "BE",
     "title": "Bloom Energy 深度研究报告 - AI电力基础设施高弹性与估值重定价",
     "titleEn": "Bloom Energy Deep Research Report - AI Power Infrastructure Upside After a Sharp Valuation Reset",
-    "summary": "2026-11-05，Bloom Energy 与 NTT DATA 公布 900 MW 数据中心现场供电协议，首批出货计划于 2027 年开始。2026-07-31 立场重新裁定（并入 Q2 2026）：Q2 收入 $1.0654B（同比 +165.5%，首个十亿美元季度）、非 GAAP 毛利率 34.3%（越过报告自设的 32%+ 门槛）、非 GAAP 摊薄 EPS $0.78，FY2026 指引上调至收入 $3.9-4.2B、非 GAAP EPS $2.55-2.85。价格锚点重设为 2026-07-30 收盘 $207.12、市值约 $610 亿，约为上调后指引中值的 15.1x——设定谨慎立场时的约 26x 前提已不成立。按所有者 Q1 裁定，立场由谨慎调整为观望中性（中确信）：15.1x 前瞻销售额仍偏高，2 GW 扩产待 H2 2026 交付量验证，故不转为看多；网格权重（20/40/40）保留。",
+    "summary": "三季度产品非 GAAP 毛利率从二季度的 37.2% 升至 38.4%，公司整体口径则从 34.3% 升至 34.5%。经营现金流同期由净流入 2.264 亿美元转为净流出 2,714.7 万美元。新增订单、扩产交付和现金流兑现仍待核实。2026-11-05，Bloom Energy 与 NTT DATA 公布 900 MW 数据中心现场供电协议，首批出货计划于 2027 年开始。2026-07-31 立场重新裁定（并入 Q2 2026）：Q2 收入 $1.0654B（同比 +165.5%，首个十亿美元季度）、非 GAAP 毛利率 34.3%（越过报告自设的 32%+ 门槛）、非 GAAP 摊薄 EPS $0.78，FY2026 指引上调至收入 $3.9-4.2B、非 GAAP EPS $2.55-2.85。价格锚点重设为 2026-07-30 收盘 $207.12、市值约 $610 亿，约为上调后指引中值的 15.1x——设定谨慎立场时的约 26x 前提已不成立。按所有者 Q1 裁定，立场由谨慎调整为观望中性（中确信）：15.1x 前瞻销售额仍偏高，2 GW 扩产待 H2 2026 交付量验证，故不转为看多；网格权重（20/40/40）保留。",
     "tags": [
       "燃料电池",
       "AI数据中心",
@@ -5177,7 +5177,7 @@
     ],
     "category": "energy",
     "date": "2026-02-11",
-    "lastUpdate": "2026-12-03",
+    "lastUpdate": "2026-12-05",
     "file": "/invest/research/reports/view.html?id=bloom-energy-2026",
     "markdownFiles": {
       "zh": "/invest/research/Bloom_Energy_深度研究报告_2026-02.md",
@@ -5190,7 +5190,7 @@
       "牛市情景的 32%+ 产品毛利率门槛已达成；2 GW 扩产仍待 H2 2026 交付量验证，触发条件仅部分满足",
       "所有者 Q1 裁定已适用：立场调整为观望中性/中确信；2 GW 扩产、服务成本与客户集中度仍待 H2 2026 验证"
     ],
-    "summaryEn": "On November 5, 2026, Bloom Energy and NTT DATA announced a 900 MW data center on-site power agreement, with initial shipments scheduled to start in 2027. July 31, 2026 stance re-adjudication (with Q2 2026 integrated): Q2 revenue $1.0654B (+165.5% YoY, first billion-dollar quarter), non-GAAP gross margin 34.3% (clearing the report's own 32%+ bar), non-GAAP diluted EPS $0.78, and FY2026 guidance raised to $3.9-4.2B revenue and $2.55-2.85 non-GAAP EPS. The price anchor is re-set to the 2026-07-30 close of $207.12 and roughly $61.0B market cap, about 15.1x the raised guidance midpoint — the ~26x premise on which cautious was set no longer holds. Under the owner's Q1 ruling the stance moves from cautious to neutral-watch (medium conviction): 15.1x forward sales is still rich and the 2 GW ramp awaits H2 2026 delivery volumes, which keeps it from constructive; grid weights (20/40/40) retained.",
+    "summaryEn": "Q3 non-GAAP product gross margin rose to 38.4% from 37.2% in Q2, while the company-wide measure rose to 34.5% from 34.3%. Operating cash flow moved from a $226.4M inflow to a $27.147M outflow. New orders, capacity-ramp deliveries and cash-flow delivery still need evidence. On November 5, 2026, Bloom Energy and NTT DATA announced a 900 MW data center on-site power agreement, with initial shipments scheduled to start in 2027. July 31, 2026 stance re-adjudication (with Q2 2026 integrated): Q2 revenue $1.0654B (+165.5% YoY, first billion-dollar quarter), non-GAAP gross margin 34.3% (clearing the report's own 32%+ bar), non-GAAP diluted EPS $0.78, and FY2026 guidance raised to $3.9-4.2B revenue and $2.55-2.85 non-GAAP EPS. The price anchor is re-set to the 2026-07-30 close of $207.12 and roughly $61.0B market cap, about 15.1x the raised guidance midpoint — the ~26x premise on which cautious was set no longer holds. Under the owner's Q1 ruling the stance moves from cautious to neutral-watch (medium conviction): 15.1x forward sales is still rich and the 2 GW ramp awaits H2 2026 delivery volumes, which keeps it from constructive; grid weights (20/40/40) retained.",
     "period": "2026H1",
     "versionType": "full-cycle",
     "versionLabel": "2026H1 Full Rerun",
@@ -5250,11 +5250,14 @@
           "en": "any miss across orders, capacity, margins, or cash flow hits the very low valuation tolerance"
         },
         "latest": {
-          "zh": "股价 $163.75、市值约 $48B（2026-07-29 收盘）；对应上调后 FY2026 指引中值 $4.05B 约 11.9x（此前为约 26x / 约 31x）",
-          "en": "stock $163.75, ~$48B cap (2026-07-29 close); ~11.9x the raised FY2026 guide midpoint of $4.05B (prior frames ~26x / ~31x)"
+          "zh": "三季度产品毛利率 GAAP 37.9%、非 GAAP 38.4%，二季度分别为 36.5% 和 37.2%。经营现金流由二季度净流入 2.26432 亿美元转为三季度净流出 2,714.7 万美元。2026-07-29 收盘股价 $163.75、市值约 $48B；对应当时上调后 FY2026 指引中值 $4.05B 约 11.9x（此前为约 26x / 约 31x），为历史中间口径。",
+          "en": "Q3 product gross margin was 37.9% GAAP and 38.4% non-GAAP, versus 36.5% and 37.2% in Q2. Operating cash flow moved from a $226.432M inflow in Q2 to a $27.147M outflow in Q3. The 2026-07-29 close of $163.75 and roughly $48B market cap implied about 11.9x the then-raised FY2026 guidance midpoint of $4.05B (prior frames about 26x and 31x). This is a historical interim frame."
         },
         "nextCheck": "Q3 2026 财报 / Q3 2026 results",
-        "nextCheckDate": "2026-11"
+        "nextCheckDate": "2026-11",
+        "reading": "unclear",
+        "readingAsOf": "2026-10-22",
+        "readingNote": "产品毛利率改善，季度经营现金流转负。三季度业绩未量化数据中心新增订单、相对 2 GW 计划的工厂实际产量或季度现金流目标，四项原触发条件仍待核实。 / Product margin improved and quarterly operating cash flow turned negative. Q3 results do not quantify new data-center orders, actual factory output against the 2 GW plan or a quarterly cash-flow target. The original four-part trigger remains unresolved."
       },
       {
         "id": "margin-cash-delivery",
