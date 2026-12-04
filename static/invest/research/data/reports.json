@@ -11147,8 +11147,8 @@
     "priceSymbol": "AMKR",
     "title": "Amkor Technology 深度研究报告 - 先进封装的瓶颈究竟在 OSAT 还是在代工厂的架构校验",
     "titleEn": "Amkor Technology Deep Research Report - Architecture Check on Whether the Advanced-Packaging Bottleneck Sits at the OSAT or Inside the Foundry",
-    "summary": "亚利桑那在建成本由 6 月末至 9 月末增加 2.197 亿美元。一期投产和点名多年期合约量仍待证。 2026-10-29 — 2026-10-27提交的Q3 2026 10-Q披露：9月30日合同负债$547.6M（6月30日$393.0M），其中短期$127.5M，其余预计1–5年确认$406.3M、5–10年确认$13.9M；相关已收预付款的在外备用信用证$200M。公司预计未来12个月收到约$1.9B客户预付款（其中$200M到账时需信用证）；10月与未点名客户新签协议，预计2027年收到约$1.3B。两数字不能相加，也不能与Q2披露的7月协议约$1.5B作无证据对账。CHIPS最高$407M直接资助仍未到账，35%税收抵免资格不等于已收现金。亚利桑那在建成本$553.3M、含资本化利息$8.5M，不证明投产。Q3毛利率同比提升主要由低材料含量产品占比提高解释；未给稼动率百分比。 预付款与补贴复合腿仍unclear；电话会与演示稿未读。 估值仍按2026-07-30历史基础；新实绩、指引或交易资本影响待Mode B，价格、估值数字、立场和确信度未更新。",
-    "summaryEn": "Arizona construction costs rose $219.7 million from June to September. Phase 1 production and named multiyear contracted volumes remain unverified. 2026-10-29 — The Q3 2026 10-Q filed 2026-10-27 reports September 30 contract liabilities of $547.6M (June 30: $393.0M), including $127.5M short-term, with $406.3M expected to become revenue over 1–5 years and $13.9M over 5–10 years; outstanding standby letters of credit related to advances received were $200M. Amkor expects about $1.9B of customer advances in the next 12 months ($200M requiring a letter of credit upon receipt); an October agreement with an unnamed customer is expected to bring about $1.3B in 2027. These figures cannot be added or reconciled without evidence to the Q2 disclosure of about $1.5B under a July agreement. The up-to-$407M CHIPS direct award remains undisbursed; eligibility for the 35% investment tax credit is not cash received. Arizona construction costs of $553.3M, including $8.5M capitalized interest, do not establish production. The Q3 gross-margin increase is primarily attributed to a greater mix of lower-material-content products; no utilization percentage is given. The composite advance-payment/subsidy reading remains unclear; call and deck were not read. Valuation remains anchored to the historical 2026-07-30 basis; new actuals, guidance or transaction capital effects await Mode B. Price, valuation numbers, stance and conviction are unchanged.",
+    "summary": "三季度计算收入同比增 37%，通信收入同比降 28%。Amkor 已在韩国光州启动扩建，原封装供给受限条件仍待证。 亚利桑那在建成本由 6 月末至 9 月末增加 2.197 亿美元。一期投产和点名多年期合约量仍待证。 2026-10-29 — 2026-10-27提交的Q3 2026 10-Q披露：9月30日合同负债$547.6M（6月30日$393.0M），其中短期$127.5M，其余预计1–5年确认$406.3M、5–10年确认$13.9M；相关已收预付款的在外备用信用证$200M。公司预计未来12个月收到约$1.9B客户预付款（其中$200M到账时需信用证）；10月与未点名客户新签协议，预计2027年收到约$1.3B。两数字不能相加，也不能与Q2披露的7月协议约$1.5B作无证据对账。CHIPS最高$407M直接资助仍未到账，35%税收抵免资格不等于已收现金。亚利桑那在建成本$553.3M、含资本化利息$8.5M，不证明投产。Q3毛利率同比提升主要由低材料含量产品占比提高解释；未给稼动率百分比。 预付款与补贴复合腿仍unclear；电话会与演示稿未读。 估值仍按2026-07-30历史基础；新实绩、指引或交易资本影响待Mode B，价格、估值数字、立场和确信度未更新。",
+    "summaryEn": "Q3 computing revenue rose 37% year over year and communications fell 28%. Amkor broke ground on its Gwangju expansion in South Korea. The packaging supply trigger still needs evidence. Arizona construction costs rose $219.7 million from June to September. Phase 1 production and named multiyear contracted volumes remain unverified. 2026-10-29 — The Q3 2026 10-Q filed 2026-10-27 reports September 30 contract liabilities of $547.6M (June 30: $393.0M), including $127.5M short-term, with $406.3M expected to become revenue over 1–5 years and $13.9M over 5–10 years; outstanding standby letters of credit related to advances received were $200M. Amkor expects about $1.9B of customer advances in the next 12 months ($200M requiring a letter of credit upon receipt); an October agreement with an unnamed customer is expected to bring about $1.3B in 2027. These figures cannot be added or reconciled without evidence to the Q2 disclosure of about $1.5B under a July agreement. The up-to-$407M CHIPS direct award remains undisbursed; eligibility for the 35% investment tax credit is not cash received. Arizona construction costs of $553.3M, including $8.5M capitalized interest, do not establish production. The Q3 gross-margin increase is primarily attributed to a greater mix of lower-material-content products; no utilization percentage is given. The composite advance-payment/subsidy reading remains unclear; call and deck were not read. Valuation remains anchored to the historical 2026-07-30 basis; new actuals, guidance or transaction capital effects await Mode B. Price, valuation numbers, stance and conviction are unchanged.",
     "tags": [
       "AI基础设施",
       "先进封装",
@@ -11157,7 +11157,7 @@
     ],
     "category": "tech",
     "date": "2026-07-31",
-    "lastUpdate": "2026-12-03",
+    "lastUpdate": "2026-12-04",
     "file": "/invest/research/reports/view.html?id=amkr-2026",
     "markdownFiles": {
       "zh": "/invest/research/Amkor_Technology_深度研究报告_2026-07.md",
@@ -11285,13 +11285,13 @@
           "en": "Computing fails to reach ~30% of net sales by end-2027 (downgrade evidence), or communications revenue declines for more than two consecutive quarters (downgrade evidence); computing reaches 30% while gross margin holds above 19% (upgrade evidence)"
         },
         "latest": {
-          "zh": "2026 Q3 终端市场为通信 37%、计算 26%、汽车工业 22%、消费 15%（Q2 为 42/22/22/14，2025 Q3 为 51/19/16/14）；公司称计算与汽车工业收入创纪录。按四舍五入占比推算（自算）：计算收入约 $517.6M，环比约 +24%（指引为“近 30%”）；通信收入约 $736.5M，环比约 -7.6%、同比约 -27%，而 Q2 对 Q1、对 2025 Q2 均为上升——无论按环比还是同比口径都只是第一个下滑季度，尚未“连续超过两个季度”；计算占比距 30% 门槛仍有差距且 2027 年底期限未到——一条腿在阈值内、一条腿尚不可判",
-          "en": "Q3 2026 end markets were communications 37%, computing 26%, automotive-industrial 22% and consumer 15% (Q2: 42/22/22/14; Q3 2025: 51/19/16/14), with the company citing record computing and automotive-industrial revenue. On the rounded shares (our arithmetic) computing revenue was about $517.6M, up about 24% sequentially (the guide was \"nearly 30%\"), and communications about $736.5M, down about 7.6% sequentially and about 27% YoY, while Q2 had risen against both Q1 and Q2 2025 - so on either a sequential or a YoY reading this is the first down quarter, not \"more than two consecutive\". Computing remains below the 30% threshold with the end-2027 deadline not yet reached - one leg is inside its threshold and the other cannot yet be graded"
+          "zh": "Amkor 2026 Q3 10-Q 披露，计算终端市场收入同比增长 37%，通信收入同比下降 28%，后者主要受韩国向越南转移 SiP 项目的时点及相关试产活动影响。Q2 10-Q 披露通信收入同比增长 32%。Q3 业绩稿列示计算占净销售额 26%（Q2 为 22%）、通信占 37%（Q2 为 42%），整体毛利率 18.3%。按两季业绩稿的四舍五入占比推算，Q3 通信收入环比约降 7.6%，Q2 较 Q1 约增 7.5%。Q2 环比和同比均为上升，因此截至 Q3 通信连续下滑的季数为一个季度。计算占比与毛利率均未达到组合门槛，2027 年底期限尚未届满。",
+          "en": "Amkor's Q3 2026 Form 10-Q reports computing end-market revenue up 37% year over year and communications revenue down 28%, primarily due to the timing of SiP program transfers from Korea to Vietnam and related preproduction activities. The Q2 Form 10-Q reports communications revenue up 32% year over year. In the Q3 release, computing was 26% of net sales (Q2: 22%), communications was 37% (Q2: 42%), and company-wide gross margin was 18.3%. Using the rounded shares in the two releases, communications revenue fell about 7.6% sequentially in Q3 after rising about 7.5% in Q2. Q2 had risen on both comparisons, so the count of consecutive declining quarters through Q3 is one. Computing share and gross margin were below the combined thresholds, and the end-2027 deadline is still ahead."
         },
         "nextCheck": "每季终端市场分布表与计算收入轨迹 / the quarterly end-market distribution table and the computing revenue trajectory",
         "nextCheckDate": "2026-10",
         "reading": "unclear",
-        "readingAsOf": "2026-10-26"
+        "readingAsOf": "2026-10-27"
       },
       {
         "id": "arizona-execution-and-margin-drag",
@@ -11348,10 +11348,12 @@
           "en": "Amkor or a peer states that advanced packaging is on allocation or that lead times have extended materially, or a named AI accelerator program slips for want of packaging capacity, or a customer dual-sources 2.5D / HDFO packaging outside TSMC - any of which would upgrade this layer from an architecture read to a constraint read"
         },
         "latest": {
-          "zh": "2026 Q2 全网稼动率由 50% 区间升至 70% 区间，管理层称若干技术平台满产但未点名是哪些；财报写明业务通常不带有任何实质在手订单、客户不提供具约束力预测且存在重复下单；Q3 收入指引对 2025 Q3 实绩为同比 -1.9% 至 +3.2%；且 Q3 通信下滑被归因于安卓因内存供应约束减产约 20%——当前可见的卡口约束在内存层而非封装层；台积电自身 2026 Q2 的财报、演示与管理层报告并未量化 CoWoS 排产",
-          "en": "In Q2 2026 network utilization improved from the 50% range into the 70% range, with management saying several technology platforms were at full capacity but not naming them. The filings state the business typically carries no material backlog, that customers give no binding forecasts and that double booking occurs. Q3 revenue is guided to -1.9% to +3.2% against Q3 2025 actual, and the guided Q3 decline in communications is attributed to Android volumes falling about 20% on memory supply constraints - so the visible binding constraint sits in the memory layer, not the packaging layer. TSMC's own Q2 2026 release, presentation and management report do not quantify CoWoS scheduling"
+          "zh": "Amkor 2026-10-29 公告已在韩国光州启动扩建，拟增建厂房以服务下一代计算平台，并列明松岛园区支持 HDFO 和 2.5D TSV。公告提供了具体的扩产地点和现有工艺能力。它未披露先进封装配给、交期显著拉长、点名 AI 加速器因封装产能而延期，或客户在台积电之外实际采用 2.5D / HDFO 双源。Q2 电话会曾提及部分未点名平台满产，仍无法据此确认具体封装工艺受限。",
+          "en": "On October 29, 2026, Amkor said it had broken ground on an expansion in Gwangju, South Korea. The new building is intended to add capacity for next-generation computing platforms. Amkor also identified HDFO and 2.5D TSV among the technologies supported at Songdo. The announcement identifies an expansion site and existing process capabilities. It gives no evidence of allocation, materially longer lead times, a named AI accelerator delayed by packaging capacity, or a customer actually dual-sourcing 2.5D or HDFO outside TSMC. The Q2 call's reference to unnamed platforms running at capacity still does not establish which packaging processes were constrained."
         },
-        "nextCheck": "Amkor 与同层竞争者每季的产能、配给与交期口径，以及台积电的 CoWoS / 3DFabric 产能评论（事件驱动）/ quarterly capacity, allocation and lead-time commentary from Amkor and its peers, plus TSMC's CoWoS / 3DFabric capacity commentary (event-driven)"
+        "nextCheck": "Amkor 与同层竞争者每季的产能、配给与交期口径，以及台积电的 CoWoS / 3DFabric 产能评论（事件驱动）/ quarterly capacity, allocation and lead-time commentary from Amkor and its peers, plus TSMC's CoWoS / 3DFabric capacity commentary (event-driven)",
+        "reading": "unclear",
+        "readingAsOf": "2026-10-29"
       },
       {
         "id": "valuation-multiple-vs-capital-cycle",
