@@ -9805,14 +9805,14 @@
           "en": "FY2027 / FY2028 revenue outlook is cut, removing denominator support from roughly 19x FY2027E EV/Sales"
         },
         "latest": {
-          "zh": "Marvell 首席执行官在 12 月 1 日业绩电话会上将 FY2028 收入展望从投资者日的 200 亿美元上调至超过 220 亿美元，同比增幅预期超过 80%。管理层同时预计 FY2028 定制芯片业务收入将增长一倍以上。 FY2028 展望方向为上调。该预测不构成已经确认的收入，也不提供 AWS 或 Microsoft 定制项目的独立放量证据。",
-          "en": "On the December 1 earnings call, Marvell’s CEO raised the FY2028 revenue outlook from the $20 billion Investor Day target to more than $22 billion, implying growth of more than 80% year over year. Management also expects the custom business to more than double in FY2028. The FY2028 outlook moved higher. The forecast does not establish recognized revenue or confirm program-level ramps at AWS or Microsoft."
+          "zh": "12 月 1 日，Marvell 表示 FY2027 收入展望较上次电话会的约 120 亿美元增强。前三季实际净收入 83.123 亿美元，加上第四季指引中值 39 亿美元（±5%），隐含全年净收入约 122.123 亿美元。管理层将 FY2028 收入展望从投资者日的 200 亿美元上调至超过 220 亿美元，预期同比增长逾 80%，并预计定制芯片业务收入增长一倍以上。",
+          "en": "On December 1, Marvell said its FY2027 revenue outlook had strengthened from approximately $12 billion at the previous call. Nine-month actual net revenue of $8.3123 billion plus the $3.900 billion fourth-quarter guidance midpoint (±5%) implies approximately $12.2123 billion for FY2027. Management raised the FY2028 revenue outlook from the $20 billion Investor Day target to more than $22 billion, implying over 80% year-over-year growth, and expects the custom business to more than double."
         },
         "nextCheck": "投资者日（2026-10-06）与 FY2027 Q3 指引 / Investor Day (2026-10-06) and FY2027 Q3 guidance",
         "nextCheckDate": "2026-10",
-        "reading": "unclear",
+        "reading": "within",
         "readingAsOf": "2026-12-01",
-        "readingNote": "FY2028 展望方向为上调。该预测不构成已经确认的收入，也不提供 AWS 或 Microsoft 定制项目的独立放量证据。 / The FY2028 outlook moved higher. The forecast does not establish recognized revenue or confirm program-level ramps at AWS or Microsoft."
+        "readingNote": "两年展望均未下修，12 月 1 日披露未触发监控条件。隐含全年金额含指引，具名项目放量仍待证据。 / Neither fiscal-year outlook was cut in the December 1 disclosure. The implied full-year total includes guidance, and named-program ramps still require evidence."
       }
     ],
     "conviction": "medium",
