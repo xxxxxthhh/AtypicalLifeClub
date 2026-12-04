@@ -9682,7 +9682,7 @@
     ],
     "category": "tech",
     "date": "2026-07-04",
-    "lastUpdate": "2026-12-03",
+    "lastUpdate": "2026-12-04",
     "file": "/invest/research/reports/view.html?id=marvell-2026",
     "markdownFiles": {
       "zh": "/invest/research/Marvell_深度研究报告_2026-07.md",
@@ -9805,14 +9805,14 @@
           "en": "FY2027 / FY2028 revenue outlook is cut, removing denominator support from roughly 19x FY2027E EV/Sales"
         },
         "latest": {
-          "zh": "联合新闻稿（8-K Ex 99.1，0001193125-26-442714，2026-11-02）称 FY2027 Q3 初步收入与此前指引一致，维持中值（2026-08-27 指引 $3.150B），区间由 ±5% 收窄至 ±2%。本轮所读并购文件未重述 FY2027／FY2028 收入展望数字，2026-10-06 Investor Day 材料本轮未读。约 14.1x／约 9.8x 仍锚定 2026-07-30 收盘与公开报道的 $11.5B／$16.5B 分母，只作历史口径。",
-          "en": "The joint release (8-K Ex 99.1, 0001193125-26-442714, 2026-11-02) reports FY2027 Q3 preliminary revenue consistent with prior guidance, keeping the midpoint (the $3.150B guide of 2026-08-27) and narrowing the range from +/-5% to +/-2%. The merger documents read this run do not restate a FY2027 or FY2028 revenue outlook figure, and the 2026-10-06 Investor Day materials were not read this run. The ~14.1x and ~9.8x remain anchored to the 2026-07-30 close and the publicly reported $11.5B / $16.5B denominators, as a historical caliber only."
+          "zh": "Marvell 首席执行官在 12 月 1 日业绩电话会上将 FY2028 收入展望从投资者日的 200 亿美元上调至超过 220 亿美元，同比增幅预期超过 80%。管理层同时预计 FY2028 定制芯片业务收入将增长一倍以上。 FY2028 展望方向为上调。该预测不构成已经确认的收入，也不提供 AWS 或 Microsoft 定制项目的独立放量证据。",
+          "en": "On the December 1 earnings call, Marvell’s CEO raised the FY2028 revenue outlook from the $20 billion Investor Day target to more than $22 billion, implying growth of more than 80% year over year. Management also expects the custom business to more than double in FY2028. The FY2028 outlook moved higher. The forecast does not establish recognized revenue or confirm program-level ramps at AWS or Microsoft."
         },
         "nextCheck": "投资者日（2026-10-06）与 FY2027 Q3 指引 / Investor Day (2026-10-06) and FY2027 Q3 guidance",
         "nextCheckDate": "2026-10",
         "reading": "unclear",
-        "readingAsOf": "2026-11-02",
-        "readingNote": "本季初步收入未低于指引，但两年展望数字未在所读文件中出现，「展望下修」腿无法观察，未知腿不判 within。 / Preliminary quarterly revenue is not below guidance, but no two-year outlook figure appears in the documents read, so the outlook-cut leg cannot be observed and is not graded within."
+        "readingAsOf": "2026-12-01",
+        "readingNote": "FY2028 展望方向为上调。该预测不构成已经确认的收入，也不提供 AWS 或 Microsoft 定制项目的独立放量证据。 / The FY2028 outlook moved higher. The forecast does not establish recognized revenue or confirm program-level ramps at AWS or Microsoft."
       }
     ],
     "conviction": "medium",
