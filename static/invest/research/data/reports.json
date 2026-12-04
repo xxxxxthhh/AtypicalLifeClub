@@ -5344,7 +5344,7 @@
     ],
     "category": "tech",
     "date": "2026-02-11",
-    "lastUpdate": "2026-12-03",
+    "lastUpdate": "2026-12-04",
     "coverageTier": "full",
     "period": "FY2027 Q2",
     "versionType": "incremental",
@@ -5423,14 +5423,14 @@
           "en": "GAAP operating margin still declines year over year while revenue grows"
         },
         "latest": {
-          "zh": "FY2027 Q3 收入同比约 +13.4%。2657/11630 得 GAAP 经营利润率 22.8%，上年为 2188/10259，即 21.3%。原同比收缩条件本季未出现。",
-          "en": "FY2027 Q3 revenue rose about 13.4% YoY. GAAP operating margin was 22.8% (2657/11630), versus 21.3% (2188/10259); the year-over-year compression condition did not occur this quarter."
+          "zh": "12 月 3 日提交的 FY2027 Q3 Form 10-Q 显示，Informatica 贡献当季营收约 4.70 亿美元，占当季合并营收同比增幅约 4.6 个百分点。仅扣除此项贡献后，营收为约 111.60 亿美元，较上年同期 102.59 亿美元增长约 8.8%。当季 GAAP 经营利润率为 22.8%，上年同期为 21.3%。 扣减结果仅拆分 Informatica 的已披露贡献，未调整其他收购、汇率或期间构成变化。合并经营利润率仍高于上年同期。",
+          "en": "The FY2027 Q3 Form 10-Q filed December 3 shows that Informatica contributed about $470 million of quarterly revenue, or roughly 4.6 percentage points of consolidated year-over-year revenue growth. Subtracting only that contribution gives about $11.160 billion of revenue, up approximately 8.8% from $10.259 billion a year earlier. GAAP operating margin was 22.8% versus 21.3% a year earlier. The subtraction isolates the disclosed Informatica contribution. Other acquisitions, currency and changes in comparability are outside the calculation. Consolidated operating margin remained above the year-earlier level."
         },
         "nextCheck": "FY2027 Q3 results (timing not yet issuer-confirmed)",
         "nextCheckDate": "2026-11",
         "reading": "within",
-        "readingAsOf": "2026-12-02",
-        "readingNote": "FY2027 Q3 收入同比约 +13.4%。2657/11630 得 GAAP 经营利润率 22.8%，上年为 2188/10259，即 21.3%。原同比收缩条件本季未出现。 / FY2027 Q3 revenue rose about 13.4% YoY. GAAP operating margin was 22.8% (2657/11630), versus 21.3% (2188/10259); the year-over-year compression condition did not occur this quarter."
+        "readingAsOf": "2026-12-03",
+        "readingNote": "扣减结果仅拆分 Informatica 的已披露贡献，未调整其他收购、汇率或期间构成变化。合并经营利润率仍高于上年同期。 / The subtraction isolates the disclosed Informatica contribution. Other acquisitions, currency and changes in comparability are outside the calculation. Consolidated operating margin remained above the year-earlier level."
       },
       {
         "id": "crpo-growth-durability",
