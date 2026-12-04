@@ -5766,7 +5766,7 @@
     ],
     "category": "tech",
     "date": "2026-02-11",
-    "lastUpdate": "2026-12-03",
+    "lastUpdate": "2026-12-04",
     "file": "/invest/research/reports/view.html?id=amzn-2026",
     "markdownFiles": {
       "zh": "/invest/research/AMZN_深度研究报告_2026-07.md",
@@ -5934,10 +5934,13 @@
           "en": "Trainium deployment materially outruns the current commitment cadence and displaces merchant-GPU share inside AWS, or conversely Trainium commitments are delayed, cut, or cancelled"
         },
         "latest": {
-          "zh": "官方财报稿：芯片业务年化收入运行率超过 $25B、三位数增长；Anthropic 与 OpenAI 各自做出多年期多吉瓦级 Trainium 承诺；Graviton5 全面上市、覆盖前 1,000 大 EC2 客户的 98%、收入承诺环比增长近 3 倍。据电话会报道，Trainium 收入承诺超过 $225B，OpenAI 承诺约 2 GW 并自 2027 年起爬坡。尚无可用于分级的部署量或份额披露",
-          "en": "official release: the chips business exceeded a $25B annual revenue run rate at triple-digit growth; Anthropic and OpenAI each made multi-year, multi-gigawatt Trainium commitments; Graviton5 reached general availability at 98% of the top 1,000 EC2 customers with revenue commitments up nearly 3x sequentially. Per call coverage, Trainium revenue commitments exceed $225B and OpenAI committed to roughly 2 GW ramping from 2027. No deployment-volume or share disclosure exists yet to grade against"
+          "zh": "Amazon 2026-12-01 披露称，Trainium 承载 Amazon Bedrock 的多数流量，Anthropic 的 Claude 模型已在逾 100 万颗 Trainium2 芯片上运行。公司重申 OpenAI 承诺自 2027 年起使用 2 GW Trainium 容量。",
+          "en": "Amazon disclosed on 2026-12-01 that Trainium powers most Amazon Bedrock traffic and Anthropic’s Claude models run on more than one million Trainium2 chips. Amazon restated that OpenAI has committed to 2 GW of Trainium capacity starting in 2027."
         },
-        "nextCheck": "Trainium 部署披露与 OpenAI 自 2027 年起的爬坡 / Trainium deployment disclosures and the OpenAI ramp from 2027"
+        "nextCheck": "Trainium 部署披露与 OpenAI 自 2027 年起的爬坡 / Trainium deployment disclosures and the OpenAI ramp from 2027",
+        "reading": "unclear",
+        "readingAsOf": "2026-12-01",
+        "readingNote": "Bedrock 使用量和单一客户的芯片数不足以判断 AWS 整体商用 GPU 份额或部署是否超出承诺节奏。OpenAI 的 2 GW 是未来承诺，尚待履约披露。 / Bedrock usage and one customer’s chip count do not show merchant GPU share across AWS or deployments relative to the commitment schedule. OpenAI’s 2 GW is a future commitment pending fulfillment disclosures."
       }
     ],
     "stanceRationale": {
