@@ -10110,7 +10110,7 @@
     ],
     "category": "tech",
     "date": "2026-07-04",
-    "lastUpdate": "2026-12-03",
+    "lastUpdate": "2026-12-04",
     "file": "/invest/research/reports/view.html?id=digital-realty-2026",
     "markdownFiles": {
       "zh": "/invest/research/Digital_Realty_深度研究报告_2026-07.md",
@@ -10262,14 +10262,14 @@
           "en": "about 9GW of future development secures power, permits and capital, or slows due to grid/equipment/capital constraints"
         },
         "latest": {
-          "zh": "Q3 2026 演示材料与补充材料（2026-10-29；截至 2026-09-30，100% share）：in-place 约 3GW + future development 约 10GW，合计约 13GW（Q2 为约 3GW + 约 9GW）；演示材料称开发容量环比增长 17%（含土地与 shell），在建约 1.5GW。Q3 土地收购 $742M（含印第安纳波利斯附近可支持逾 1GW 的地块、夏洛特最多 600MW）。FY2026 开发 capex 指引（扣除合作方出资）维持 $4,250–4,750M。本轮独立核对发行人新闻稿与演示材料；10-Q 不可读，项目级电力获取和许可仍未核实。",
-          "en": "Q3 2026 presentation and supplement (2026-10-29; as of 2026-09-30, 100% share): about 3GW in-place plus about 10GW future development, about 13GW total (Q2: about 3GW + about 9GW); the presentation states 17% QoQ development-capacity growth (including land and shell) and about 1.5GW under construction. Q3 land acquisitions were $742M (including a site near Indianapolis to support over 1GW and Charlotte land for up to 600MW). the FY2026 development capex guide (net of partner contributions) is unchanged at $4,250–4,750M. The issuer release and presentation were independently checked; the 10-Q was inaccessible and project-level power availability and permitting remain unverified."
+          "zh": "Q3 2026 演示材料与补充材料（2026-10-29；截至 2026-09-30，100% share）：in-place 约 3GW + future development 约 10GW，合计约 13GW（Q2 为约 3GW + 约 9GW）；演示材料称开发容量环比增长 17%（含土地与 shell），在建约 1.5GW。Q3 土地收购 $742M（含印第安纳波利斯附近可支持逾 1GW 的地块、夏洛特最多 600MW）。FY2026 开发 capex 指引（扣除合作方出资）维持 $4,250–4,750M。本轮独立核对发行人新闻稿与演示材料；10-Q 不可读，项目级电力获取和许可仍未核实。 Digital Realty 于 2026-11-17 披露，法兰克福 Fechenheim 园区的专用 110 kV 电网连接已投运，设计并网容量最高 300 MVA。园区全面建成后的规划 IT 容量最高为 200 MW。 发行人证实了单一园区的供电进展。整体开发项目的许可、建设资金和推进速度仍待核实。 https://www.digitalrealty.com/about/newsroom/press-releases/3404295/digital-realty-supports-growth-at-digital-park-fechenheim-with-dedicated-110-kv-power-connection-now-online",
+          "en": "Q3 2026 presentation and supplement (2026-10-29; as of 2026-09-30, 100% share): about 3GW in-place plus about 10GW future development, about 13GW total (Q2: about 3GW + about 9GW); the presentation states 17% QoQ development-capacity growth (including land and shell) and about 1.5GW under construction. Q3 land acquisitions were $742M (including a site near Indianapolis to support over 1GW and Charlotte land for up to 600MW). the FY2026 development capex guide (net of partner contributions) is unchanged at $4,250–4,750M. The issuer release and presentation were independently checked; the 10-Q was inaccessible and project-level power availability and permitting remain unverified. On 2026-11-17, Digital Realty said the dedicated 110 kV grid connection at its Fechenheim campus in Frankfurt was operational. It is designed for up to 300 MVA of grid connection capacity. The campus is planned for up to 200 MW of IT capacity at full build-out. The issuer confirmed a power milestone at one campus. The wider development pipeline’s permits, construction funding and pace remain unverified. https://www.digitalrealty.com/about/newsroom/press-releases/3404295/digital-realty-supports-growth-at-digital-park-fechenheim-with-dedicated-110-kv-power-connection-now-online"
         },
         "nextCheck": "Q3 2026 development pipeline update",
         "nextCheckDate": "2026-10",
         "reading": "unclear",
-        "readingAsOf": "2026-10-29",
-        "readingNote": "容量、在建与开发 capex 事实已核；电力获取与许可两腿在所读文件中无项目级披露，资本腿属资本输入、本包不判，未知腿不判 within。 / Capacity, under-construction and development-capex facts are verified; the power and permitting legs have no project-level disclosure in the documents read and the capital leg is a capital input not graded here, so the unknown legs are not graded within."
+        "readingAsOf": "2026-11-17",
+        "readingNote": "发行人证实了单一园区的供电进展。整体开发项目的许可、建设资金和推进速度仍待核实。 / The issuer confirmed a power milestone at one campus. The wider development pipeline’s permits, construction funding and pace remain unverified."
       },
       {
         "id": "leverage-valuation-risk",
