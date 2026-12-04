@@ -1,18 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T23:17:45Z",
+  "generatedAt": "2026-12-04T23:10:00Z",
   "reference": {
     "mode": "instant",
-    "value": "2026-12-03T23:17:45Z"
+    "value": "2026-12-04T23:10:00Z"
   },
-  "tasks": [
-    {
-      "id": "earnings:salesforce-2026:2026-12-02:T+1",
-      "reportId": "salesforce-2026",
-      "type": "research-update",
-      "window": "T+1",
-      "expectedDate": "2026-12-02",
-      "reason": "Issuer-confirmed earnings window; verify release and update the research package."
-    }
-  ]
+  "tasks": []
 }
