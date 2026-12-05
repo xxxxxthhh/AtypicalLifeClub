@@ -1,11 +1,13 @@
 # Almonty Industries 深度研究报告
 
 标的收录日期：2026-02-19
-最近更新日期：2026-12-03
+最近更新日期：2026-12-05
 代码：NASDAQ: ALM / TSX: AII
 免责声明：本报告仅用于信息与研究交流，不构成任何投资建议，请自行完成尽职调查。
 
 ---
+
+> **2026-12-05 · 水处理制约 Sangdong 连续运行（证据日 2026-11-08、2026-11-22）。** Almonty 首席执行官 Lewis Black 在 11 月 8 日公司通讯中称，Sangdong 于 11 月 1 日开始全天试运行，运行十小时后因设备故障停机，两小时后重启。11 月 22 日，他称水处理是瓶颈，替换压滤机已到场，预计 11 月 29 日前完成安装、月底实现全天运行。通讯给出连续运行后的额定月处理量 5 万吨。已核披露尚未确认安装完成、持续全天运行或实际处理量。仍需将一期实际运行及里程碑与同口径计划对照，原放量触发条件维持 `unclear`。历史估值沿用报告注明的口径。已发布的立场及确信度维持原值。 [11 月 8 日通讯](https://almonty.com/chinas-permit-trick-apples-reckoning-and-tungstenmaxxing/) · [11 月 22 日通讯](https://almonty.com/stockpiling-sector-wobbles-and-why-we-bought-a-gas-station/)
 
 > **2026-12-03 · Almonty 三季度承购监测补入应收、存货与递延收入 (证据日 2026-11-12).** Almonty 三季度报表显示，9 月末合并贸易应收为 1,392.8 万加元、流动存货为 897.6 万加元，高于 6 月末的 1,312.8 万和 866.4 万加元。9 月末流动存货仍低于 2025 年底的 941.8 万加元。3 季度递延收入期末余额为 594.8 万加元，管理层将其与季末发运和客户收货的跨季时点相联系。三季度 Sangdong 分部收入为 12.2 万加元。 合并应收与存货分别环比增加 80.0 万及 31.2 万加元。业绩稿还披露季后首箱 Sangdong 精矿已装载，拟运给未具名海外客户。上述披露未将装载、应收或逾期余额归到 Plansee/GTP，也未给出实际交付与约定节奏的对照，承购回款读数仍不明确。 历史估值沿用报告注明的口径。已发布的立场及确信度维持原值。 [原文 1](https://almonty.com/third-quarter-2026-financial-results/) · [原文 2](https://almonty.com/wp-content/uploads/2026/11/Almonty_FS_Q3_Sep_30_2026__FINAL_SEDAR_EDGAR__2_of_2.pdf) · [原文 3](https://almonty.com/wp-content/uploads/2026/08/Almonty_FS_Q2_Jun_30_2026_FINAL__SEDAR.pdf) · [原文 4](https://almonty.com/wp-content/uploads/2026/11/Almonty_MDA__Q3-26__September_30_2026__FINAL__SEDAR_EDGAR_2_of_2.pdf)
 
