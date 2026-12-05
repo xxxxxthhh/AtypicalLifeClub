@@ -12243,7 +12243,7 @@
     "priceSymbol": "ONDS",
     "title": "Ondas Inc. 深度研究报告 - 用股权买来的收入增长与一台仍在运转的稀释机器",
     "titleEn": "Ondas Inc. Deep Research Report - Revenue Growth Bought with Equity and a Dilution Machine Still Running",
-    "summary": "两份 10-Q 封面分别披露 2025 年和 2026 年 11 月 10 日在外普通股 368,459,664 股和 591,442,459 股。同比增加 60.52%，超过在外股数监控项的 25% 阈值。 Ondas 11 月 23 日股东信重申 FY2026 营收至少 5.50 亿美元和 FY2027 初步目标至少 11 亿美元，均不含新增收购。管理层称拟大幅放缓新增收购，提高资本投放门槛，优先投入交付、整合和营运资本。 2026-11-16 事实补充（证据日 2026-11-12）：2026-11-12 业绩稿：Q3 2026 收入约 $167.5M，超过原 $140M 下沿；FY2026 目标从 $525–550M 调为至少 $550M，非下调，原两条负面腿均未满足，reading=within。公司口径 backlog $835M、新订单 $214M；Q4 收入目标逾 $250M，FY2027 目标至少 $1.1B，均为前瞻而非已确认收入；backlog 不等于 GAAP RPO 或可随时回收的现金。 Q3 2026 公司称假设当前组合在两期均持有，备考同口径有机同比增长 64%，高于原 30% 下限，按该公司口径 reading=within；不是报告收入的同比 16 倍。该 64% 是管理层定义/计算的指标，本单元未取得逐收购组合的可独立重建分子与分母，因此不把它当独立核数后的有机增速，亦不用于判定 DZYNE 独立质量。 Q3 2026 调整后现金经营费用 $118.7M÷收入 $167.5M≈70.9%（按披露四舍五入数自算），调整后 EBITDA 亏损 $59.7M；GAAP 经营亏损 $189.5M。本季比率低于 80%，但原触发条件点名 Q4 2026，不能用 Q3 代替 Q4 成熟判定，故 unclear。管理层仍预计 Q4 经营平台层面 EBITDA 盈亏平衡，全公司目标提前至 Q3 2027；均不是已实现利润，且平台与全公司口径不能混用。 以上仅为指定监测项的事实更新。下文旧期事实按其原日期保留，不代表已核实所有监测项为当前期；估值沿用已发布的 2026-09-18 历史锚，当前资本及财务分母待 Mode B，已发布立场及确信度不变。 历史摘要：2026-09-21 首次覆盖，锚定 2026-09-18 收盘 $7.39。以 581,241,996 股（10-Q 封面 2026-08-11 的 570,552,341 股 + 2026-09-14 Gate/Bron 对价股 10,689,655 股）计市值 $4,295.4M，备考现金 $940.665M、有息负债仅 $6.408M，企业价值 $3,495.2M，对应 TTM（$174.103M）EV/Sales 20.08x、FY2026 指引中值（$537.5M）EV/Sales 6.50x。核心发现：报告口径上半年收入增长 +1,172.5%，但备考同口径只有 +112.4%——增长的绝大部分是买来的；全年 $525-550M 目标在上半年 $133.894M、Q3 指引 $140-155M 之下，隐含第四季度必须做到 $251.1-261.1M。Ondas Networks 已于 2026-01-16 去合并（保留约 47.5% 权益），公司现在只有一个报告分部。上半年 GAAP 净利 +$273.073M 由认股权证公允价值收益 $404.8M 等非经营项主导，同期经营亏损 -$205.617M、经营现金流 -$137.379M、股权激励 $88.753M（占收入 66.3%）。情景权重 30/40/30 加权年化回报 -6.8%，低于 8%-10% 要求回报 14.8-16.8 个百分点，立场谨慎/中确信。",
+    "summary": "12 月 4 日收盘 $4.34，按 11 月 17 日披露的 591,522,397 股计市值 $2,567.207M、企业价值 $2,127.706M，相当于 TTM 收入 $331.494M 的 6.42 倍。Q3 收入 $167.489M，经营现金流 −$140.648M，管理层 11 月 23 日重申 FY2026 至少 $550M、FY2027 初步至少 $1.1B。两份 11 月 10 日 10-Q 封面确认在外股数同比增加 60.52%，高于原下调阈值 25%。按原权重及假设重新定价为 $5.863／股、年化 +10.28%。更新净现金和基础股本、沿用原经营情景后为 $5.493／股、年化 +7.96%，熊市期末为 $1.062／股。两套情景未同时指向下调，维持谨慎／中确信度。观察 Q4 交付及现金回流、后续再融资及 DZYNE 递延股份实际交付。",
     "tags": [
       "国防科技",
       "无人机",
@@ -12252,7 +12252,7 @@
     ],
     "category": "tech",
     "date": "2026-09-21",
-    "lastUpdate": "2026-12-04",
+    "lastUpdate": "2026-12-06",
     "coverageTier": "full",
     "file": "/invest/research/reports/view.html?id=onds-2026",
     "markdownFiles": {
@@ -12260,30 +12260,23 @@
       "en": "/invest/research/Ondas_Holdings_Deep_Research_Report_2026-09.md"
     },
     "highlights": [
-      "Ondas Q3：收入 $167.5M；同口径增长为公司估计，Q4 经营杠杆仍待验证",
-      "市场数据（2026-09-18 收盘）：股价 $7.39、市值 $4,295.4M、企业价值 $3,495.2M；52 周盘中区间 $4.95-$15.28，距 2026-01-08 的 $14.01 收盘高点回撤 47.3%",
-      "增长来源拆解：H1 2026 报告收入 $133.894M（+1,172.5%），但备考同口径 $156.583M vs $73.737M 仅 +112.4%；Q2 收入 $83.772M（环比 +67.1%）",
-      "指引算术：FY2026 目标 $525-550M，在 H1 $133.894M 与 Q3 指引 $140-155M 之下，隐含 Q4 须做到 $251.1-261.1M（较 Q3 再增 68.5%-79.4%）",
-      "分部变更：Ondas Networks 于 2026-01-16 去合并、确认收益 $51.5M，保留约 47.5% 权益（2026-06-30 账面 $26.802M）；公司现仅有一个报告分部",
-      "GAAP 净利是会计产物：H1 归属股东净利 +$273.073M 由认股权证公允价值净收益 $404.8M、去合并收益 $51.5M、Indo 取得损失 -$46.2M 主导；同期经营亏损 -$205.617M",
-      "现金与烧钱：2026-06-30 现金＋受限现金＋短期投资 $1,392.965M，扣 Q3 并购现金 $322.3M 与 Gate/Bron $130.0M 后备考 $940.665M；H1 经营现金流 -$137.379M，Q2 单季 -$86.081M",
-      "稀释：在外股数 15 个月 +181.2%（206,732,666 → 581,241,996）；全口径摊薄 955,350,116 股（1.64x），授权上限 1,200,000,000 股仅剩 244,649,884 股空间；2027-01-04 另须交付 44,999,998 股 DZYNE 递延对价",
-      "权证：October 2025 的 73,920,000 份（行权价 $20.00）与 January 2026 的 121,580,548 份（行权价 $28.00）在三个情景退出价下均不行权；认股权证负债 $1,043,740 千美元不计入 EV",
-      "治理：CEO 于 2026-02-11 获授 13,500,000 份 RSU（按当日收盘 $9.23 计约 $124.6M，占当时股本 2.88%），而 FY2025 薪酬总额仅 $426,066；2025-06 以来 35 份 Form 4 中代码-P 公开市场买入为 0 笔，代码-S 卖出 3,826,090 股约 $44.31M，其中 Brock 的 $36.55M 经脚注核实为归属/换股代扣税，但原董事 Stern 850,000 股（约 $6.73M）无代扣税脚注、属清仓式自主减持，卖出后 16 天辞任；审计师自 FY2026 由 RRBB 更替为 BDO USA, P.C.（FY2023/FY2024 审计意见含持续经营疑虑段，FY2025 干净）",
-      "质量红旗：商誉 $661,362 千美元＋无形 $583,268 千美元＝总资产 41.6%（DZYNE 再带来 $493,460 千美元）；客户 A 占 Q2 收入 40%、应收 43%；H1 股权激励 $88.753M＝收入 66.3%；未确认股权激励费用合计约 $403.9M（期权 $101.7M／2.55 年 ＋ RSU $302.2M／2.32 年），零新增授予也须入账",
-      "在手订单为公司自定义口径：2026-06-30 报告 $613M、含 DZYNE/Cyberhawk 备考 $757M（2025 年底 $68M），业绩稿未定义 backlog，10-Q 全文无 GAAP 剩余履约义务披露",
-      "估值：情景 30/40/30 加权每股价值 $5.86（-20.7%），3.28 年年化 -6.8%，低于 8%-10% 门槛 14.8-16.8 个百分点；放宽退出倍数得 -0.9%、放宽收入路径得 +1.0%，仍不达标 ⇒ 谨慎 / 中确信"
+      "12 月 4 日收盘 $4.34，市值 $2,567.207M、企业价值 $2,127.706M，EV/TTM 收入 6.42x",
+      "Q3 收入 $167.489M，经营现金流 −$140.648M；公司重申 FY2026 至少 $550M、FY2027 初步至少 $1.1B",
+      "11 月 10 日同日股本同比增 60.52%，超过 25% 原下调阈值；DZYNE 递延 44,999,998 股待交付",
+      "未受限流动性 $788.873M，扣已完成 PDW 投资与 Stemme 拟付现金后的情景值为 $713.773M",
+      "原情景重定价年化 +10.28%，更新资本后 +7.96%，熊市期末 $1.062／股，维持谨慎／中确信度",
+      "历史（2026-09-21，已被取代）：Q2 收入 $83.772M（环比 +67.1%）"
     ],
-    "summaryEn": "The two Form 10-Q covers show 368,459,664 and 591,442,459 common shares outstanding on November 10, 2025 and November 10, 2026 respectively. The calculated 60.52% increase exceeds the monitor’s 25% threshold. Ondas’s November 23 shareholder letter reaffirmed revenue targets of at least $550 million for FY2026 and an initial $1.1 billion for FY2027, excluding additional acquisitions. Management intends to substantially slow new acquisitions, raise approval thresholds and prioritize delivery, integration and working capital. November 16, 2026 factual addendum (evidence dated November 12): The November 12, 2026 release reports approximately $167.5M of Q3 revenue, above the original $140M floor, and raises the FY2026 target from $525-550M to at least $550M. Neither original adverse leg is met, so within. Company-defined backlog is $835M with $214M of new orders. Targets of more than $250M Q4 revenue and at least $1.1B FY2027 revenue are forward-looking, not recognized revenue; backlog is not GAAP RPO or immediately collectible cash. For Q3 2026 management reports 64% pro forma organic YoY growth assuming the current portfolio was owned in both periods, above the original 30% floor: within on that issuer-defined basis. It is not the roughly sixteen-fold reported-revenue comparison. The 64% is management-defined and calculated; this unit does not have independently reconstructible numerator and denominator for each acquisition cohort, and does not present it as an independently recomputed organic rate or proof of DZYNE standalone quality. Q3 2026 adjusted cash operating expense of $118.7M divided by revenue of $167.5M is approximately 70.9% (derived from rounded disclosures); adjusted EBITDA was a $59.7M loss and GAAP operating loss $189.5M. The ratio is below 80% this quarter, but the original condition explicitly names Q4 2026: Q3 does not mature that future-period test, so unclear. Management still targets Q4 platform-level EBITDA break-even and moves company-wide break-even forward to Q3 2027. Neither is achieved profit, and platform and consolidated scopes are not interchangeable. This is a factual update of the named monitoring items only. Older facts below retain their original dates and do not certify all monitoring as current. Valuation retains the published 2026-09-18 historical anchor; current capital and financial denominators await Mode B. The published stance and conviction are unchanged. Historical summary: Initial coverage dated 2026-09-21, anchored on the 2026-09-18 close of $7.39. On 581,241,996 shares (570,552,341 from the 10-Q cover dated 2026-08-11 plus 10,689,655 Gate/Bron consideration shares issued 2026-09-14) the market capitalization is $4,295.4M; with pro forma cash of $940.665M and only $6.408M of interest-bearing debt, enterprise value is $3,495.2M, or 20.08x TTM revenue of $174.103M and 6.50x the FY2026 guidance midpoint of $537.5M. Core finding: reported first-half revenue grew 1,172.5% but pro forma same-portfolio growth was only 112.4% - almost all of the growth was purchased; and the $525-550M full-year target, against first-half revenue of $133.894M and Q3 guidance of $140-155M, implies a fourth quarter of $251.1-261.1M. Ondas Networks was deconsolidated on 2026-01-16 (a roughly 47.5% stake is retained) and the company now reports a single segment. First-half GAAP net income of +$273.073M is dominated by non-operating items including a $404.8M warrant fair-value gain, against an operating loss of $205.617M, operating cash flow of -$137.379M and stock-based compensation of $88.753M (66.3% of revenue). The 30/40/30 scenario grid weights to -6.8% annualized, 14.8 to 16.8 points below the 8%-10% required return: cautious, medium conviction.",
+    "summaryEn": "The December 4 close of $4.34 values 591,522,397 November 17 shares at $2,567.207M. Enterprise value of $2,127.706M is 6.42x TTM revenue of $331.494M. Q3 revenue was $167.489M and operating cash flow −$140.648M. On November 23 management reaffirmed at least $550M for FY2026 and an initial $1.1B for FY2027. Two November 10 Form 10-Q cover counts confirm 60.52% share growth, above the standing 25% downgrade threshold. Repricing the original weights and assumptions gives $5.863 per share and +10.28% annualized. Updating net cash and share counts with the original operating cases gives $5.493 per share, +7.96% annualized and a $1.062 bear-case terminal value. The two grids do not jointly support a downgrade. Maintain cautious, medium conviction pending Q4 delivery and cash conversion, refinancing and actual delivery of the DZYNE shares.",
     "period": "2026H2",
-    "versionType": "initial",
-    "versionLabel": "2026H2 Initial Coverage",
+    "versionType": "incremental",
+    "versionLabel": "2026H2 Incremental Update",
     "moduleContract": "heading-comment-v1",
     "isCurrent": true,
     "stance": "cautious",
     "conviction": "medium",
-    "priceAsOf": "2026-09-18",
-    "reportedPeriod": "Q3 2026 selected operating monitoring / 2026-09-18 valuation frame",
+    "priceAsOf": "2026-12-04",
+    "reportedPeriod": "Q3 2026 financials / 2026-11-17 share count / 2026-12-04 close",
     "monitoring": [
       {
         "id": "backlog-conversion",
@@ -12298,13 +12291,13 @@
           "en": "Q3 2026 revenue below the $140M low end of guidance, or management cutting the FY2026 $525-550M target"
         },
         "latest": {
-          "zh": "2026-11-12 业绩稿：Q3 2026 收入约 $167.5M，超过原 $140M 下沿；FY2026 目标从 $525–550M 调为至少 $550M，非下调，原两条负面腿均未满足，reading=within。公司口径 backlog $835M、新订单 $214M；Q4 收入目标逾 $250M，FY2027 目标至少 $1.1B，均为前瞻而非已确认收入；backlog 不等于 GAAP RPO 或可随时回收的现金。 来源：https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm",
-          "en": "The November 12, 2026 release reports approximately $167.5M of Q3 revenue, above the original $140M floor, and raises the FY2026 target from $525-550M to at least $550M. Neither original adverse leg is met, so within. Company-defined backlog is $835M with $214M of new orders. Targets of more than $250M Q4 revenue and at least $1.1B FY2027 revenue are forward-looking, not recognized revenue; backlog is not GAAP RPO or immediately collectible cash. Source: https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm"
+          "zh": "Q3 10-Q 收入 $167.489M，高于 $140M。11 月 23 日股东信重申全年至少 $550M。Q3 业绩稿披露 $835M backlog 与 $214M 新订单，公司口径仍无 GAAP RPO 对账。 来源：https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm · https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm · https://www.sec.gov/Archives/edgar/data/1646188/000121390026122950/ea031321601ex99-1.htm",
+          "en": "Q3 Form 10-Q reports $167.489M revenue against the $140M floor. The November 23 letter reaffirmed at least $550M for FY2026. The Q3 release shows issuer-defined $835M backlog and $214M new orders, with no GAAP RPO reconciliation shown. Sources: https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm · https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm · https://www.sec.gov/Archives/edgar/data/1646188/000121390026122950/ea031321601ex99-1.htm"
         },
         "nextCheck": "Q3 2026 财报与 10-Q，对照 $140-155M 指引 / Q3 2026 results and 10-Q against the $140-155M guidance",
         "nextCheckDate": "2026-11",
         "reading": "within",
-        "readingAsOf": "2026-11-12"
+        "readingAsOf": "2026-12-06"
       },
       {
         "id": "organic-vs-acquired-growth",
@@ -12319,13 +12312,13 @@
           "en": "Pro forma same-portfolio year-over-year growth falling below 30%, the basis management set for the FY2026 midpoint"
         },
         "latest": {
-          "zh": "Q3 2026 公司称假设当前组合在两期均持有，备考同口径有机同比增长 64%，高于原 30% 下限，按该公司口径 reading=within；不是报告收入的同比 16 倍。该 64% 是管理层定义/计算的指标，本单元未取得逐收购组合的可独立重建分子与分母，因此不把它当独立核数后的有机增速，亦不用于判定 DZYNE 独立质量。 来源：https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm",
-          "en": "For Q3 2026 management reports 64% pro forma organic YoY growth assuming the current portfolio was owned in both periods, above the original 30% floor: within on that issuer-defined basis. It is not the roughly sixteen-fold reported-revenue comparison. The 64% is management-defined and calculated; this unit does not have independently reconstructible numerator and denominator for each acquisition cohort, and does not present it as an independently recomputed organic rate or proof of DZYNE standalone quality. Source: https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm"
+          "zh": "发行人 11 月 12 日估计 Q3 当期组合备考有机同比 +64%，在 30% 阈内。缺少同组合可复算分子分母与 DZYNE 独立备考结果。 来源：https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm · https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm",
+          "en": "On November 12 the issuer estimated 64% Q3 pro forma organic growth on a same-portfolio basis, above the 30% threshold. Reconstructible like-for-like inputs and DZYNE standalone pro forma results remain unavailable in these disclosures. Sources: https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm · https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm"
         },
         "nextCheck": "Q3 2026 10-Q 首次将 DZYNE 纳入备考表 / the Q3 2026 10-Q, which first includes DZYNE in the pro forma table",
         "nextCheckDate": "2026-11",
         "reading": "within",
-        "readingAsOf": "2026-11-12"
+        "readingAsOf": "2026-12-06"
       },
       {
         "id": "operating-leverage",
@@ -12340,13 +12333,13 @@
           "en": "Adjusted cash operating expense failing to fall below 80% of revenue by Q4 2026"
         },
         "latest": {
-          "zh": "Q3 2026 调整后现金经营费用 $118.7M÷收入 $167.5M≈70.9%（按披露四舍五入数自算），调整后 EBITDA 亏损 $59.7M；GAAP 经营亏损 $189.5M。本季比率低于 80%，但原触发条件点名 Q4 2026，不能用 Q3 代替 Q4 成熟判定，故 unclear。管理层仍预计 Q4 经营平台层面 EBITDA 盈亏平衡，全公司目标提前至 Q3 2027；均不是已实现利润，且平台与全公司口径不能混用。 来源：https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm",
-          "en": "Q3 2026 adjusted cash operating expense of $118.7M divided by revenue of $167.5M is approximately 70.9% (derived from rounded disclosures); adjusted EBITDA was a $59.7M loss and GAAP operating loss $189.5M. The ratio is below 80% this quarter, but the original condition explicitly names Q4 2026: Q3 does not mature that future-period test, so unclear. Management still targets Q4 platform-level EBITDA break-even and moves company-wide break-even forward to Q3 2027. Neither is achieved profit, and platform and consolidated scopes are not interchangeable. Source: https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm"
+          "zh": "11 月 12 日业绩稿按同一修订口径，Q3 现金经营费用 $118.671M／收入 $167.489M = 70.85%，调整后 EBITDA 亏损由 Q2 的 $46.220M 扩至 $59.662M。Q4 80% 条件待实际结果。 来源：https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm · https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm",
+          "en": "On the November 12 release’s revised comparable basis, Q3 cash operating expense of $118.671M divided by sales of $167.489M is 70.85%. The adjusted EBITDA loss grew from $46.220M at Q2 to $59.662M. The Q4 80% condition awaits actual results. Sources: https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm · https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm"
         },
         "nextCheck": "Q3 2026 财报的调整后 EBITDA 与调整后现金经营费用 / adjusted EBITDA and adjusted cash operating expense in the Q3 2026 results",
         "nextCheckDate": "2026-11",
         "reading": "unclear",
-        "readingAsOf": "2026-11-12"
+        "readingAsOf": "2026-12-06"
       },
       {
         "id": "share-dilution",
@@ -12361,13 +12354,13 @@
           "en": "Twelve-month growth in shares outstanding above 25%, excluding the known DZYNE deferred consideration shares"
         },
         "latest": {
-          "zh": "两份 10-Q 封面分别披露 2025 年和 2026 年 11 月 10 日在外普通股 368,459,664 股和 591,442,459 股。同比增加 60.52%，超过在外股数监控项的 25% 阈值。 2026 年 10-Q 将 44,999,998 股 DZYNE 递延对价列为 2027 年 1 月 4 日待交付，该笔未计入上述在外股数。股数为封面实报口径。",
-          "en": "The two Form 10-Q covers show 368,459,664 and 591,442,459 common shares outstanding on November 10, 2025 and November 10, 2026 respectively. The calculated 60.52% increase exceeds the monitor’s 25% threshold. The 2026 Form 10-Q lists 44,999,998 deferred DZYNE consideration shares for delivery on January 4, 2027. They are excluded from the comparison, which uses the actual cover-page share counts."
+          "zh": "两份 10-Q 的 11 月 10 日在外股数由 368,459,664 增至 591,442,459，增幅 60.52%。44,999,998 股 DZYNE 递延对价仍待 2027-01-04 交付，未计入比较。11 月 17 日的最新披露为 591,522,397 股，仅用作估值股本。 来源：https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm · https://www.sec.gov/Archives/edgar/data/1646188/000121390025109604/ea0264505-10q_ondas.htm · https://www.sec.gov/Archives/edgar/data/1646188/000121390026121845/ea0312644-424b7_ondas.htm",
+          "en": "November 10 cover counts rise from 368,459,664 to 591,442,459, or 60.52%. The 44,999,998 deferred DZYNE shares due January 4, 2027 are outside the comparison. The later November 17 issuer count of 591,522,397 is the valuation denominator only. Sources: https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm · https://www.sec.gov/Archives/edgar/data/1646188/000121390025109604/ea0264505-10q_ondas.htm · https://www.sec.gov/Archives/edgar/data/1646188/000121390026121845/ea0312644-424b7_ondas.htm"
         },
         "nextCheck": "Q3 2026 10-Q 封面页股数 / the share count on the Q3 2026 10-Q cover page",
         "nextCheckDate": "2026-11",
         "reading": "breached",
-        "readingAsOf": "2026-11-12"
+        "readingAsOf": "2026-12-06"
       },
       {
         "id": "customer-concentration",
@@ -12382,13 +12375,13 @@
           "en": "Customer A falling below 10% of quarterly revenue with no replacement, or receivables concentration climbing back above 60%"
         },
         "latest": {
-          "zh": "2026-11-12 提交的 Q3 10-Q 附注 2 显示，客户 A 占单季收入 15%，高于 10% 阈值，客户 D 与 E 分别占 21% 和 13%。2026-09-30 应收账款占比达到 10% 的只有客户 A（22%）与 B（12%），无单一客户达到原 60% 阈值。按本期表内匿名标签，原两项下行条件均未触发，读数为阈内。跨期客户身份和收入替代关系未得到确认。 https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm",
-          "en": "Note 2 of the Q3 Form 10-Q filed November 12 reports Customer A at 15% of quarterly revenue, above the 10% threshold. Customers D and E were at 21% and 13%. The only customers at or above 10% of September 30 receivables were A (22%) and B (12%), leaving every individual disclosed share below the 60% threshold. The reading is within on the filing’s anonymous labels. Cross-period customer identity and replacement relationships remain unverified. https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm"
+          "zh": "11 月 12 日 Q3 10-Q 附注 2 报告客户 A 收入占 15%，应收集中度达到 10% 的只有 A（22%）及 B（12%）。匿名标签的跨期身份和替代关系未确认。 来源：https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm",
+          "en": "Note 2 of the November 12 Q3 filing shows Customer A at 15% of Q3 revenue, and A and B at 22% and 12% of receivables. Cross-period identity and replacements remain unverified. Sources: https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm"
         },
         "nextCheck": "Q3 2026 10-Q 的集中度表 / the concentration table in the Q3 2026 10-Q",
         "nextCheckDate": "2026-11",
         "reading": "within",
-        "readingAsOf": "2026-11-12"
+        "readingAsOf": "2026-12-06"
       },
       {
         "id": "goodwill-impairment",
@@ -12403,11 +12396,13 @@
           "en": "Recognition of a goodwill impairment in any period, or market capitalization persistently below carrying equity"
         },
         "latest": {
-          "zh": "2026-06-30 商誉 $661,362 千美元（2026-01-01 为 $251,809 千美元，期内取得 $432,342 千美元、计量期调整 -$21,870 千美元、汇兑 -$919 千美元）＋无形资产净额 $583,268 千美元 ＝ 总资产 $2,993,497 千美元的 41.6%；商誉占股东权益 $1,569,992 千美元的 42.1%。2026-07-02 交割的 High Point UAS（DZYNE）另带来 $493,460 千美元商誉，将于 Q3 入表。10-Q 明示 2025 与 2026 全部收购的购买价格分摊均为初步，最终分摊可能与初步分摊存在重大差异；公司仅有一个报告单元，减值测试颗粒度极粗。当前市值 $4,295.4M 为股东权益的 2.74 倍。",
-          "en": "At 2026-06-30 goodwill was $661,362 thousand (from $251,809 thousand at 2026-01-01, with $432,342 thousand acquired, -$21,870 thousand of measurement-period adjustments and -$919 thousand of currency translation) and net intangibles $583,268 thousand, together 41.6% of total assets of $2,993,497 thousand; goodwill is 42.1% of stockholders' equity of $1,569,992 thousand. High Point UAS (DZYNE), which closed 2026-07-02, adds a further $493,460 thousand of goodwill in the third quarter. The 10-Q states that every 2025 and 2026 purchase-price allocation remains preliminary and that the final allocation could differ materially; with only one reporting unit, impairment testing is very coarse. The current market capitalization of $4,295.4M is 2.74x carrying equity."
+          "zh": "Q3 附注 5 未见中期减值测试触发，商誉及无形资产合计 $2,526.415M，占资产 62.72%。12 月 4 日市值为 9 月末母公司股东权益 1.08x。11 月 17 日后曾有三日低于折算账面值，随后收复。 来源：https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm · https://www.sec.gov/Archives/edgar/data/1646188/000121390026121845/ea0312644-424b7_ondas.htm · https://api.nasdaq.com/api/quote/ONDS/historical?assetclass=stocks&fromdate=2025-12-05&todate=2026-12-04&limit=300 历史（2026-06-30，已被取代）：商誉 $661,362 千美元（2026-01-01 为 $251,809 千美元，期内取得 $432,342 千美元、计量期调整 −$21,870 千美元、汇兑 −$919 千美元）＋无形资产净额 $583,268 千美元＝总资产 $2,993,497 千美元的 41.6%。",
+          "en": "Q3 Note 5 reports no interim impairment trigger. Goodwill and intangibles total $2,526.415M, 62.72% of assets. December 4 market cap is 1.08x September parent equity. Three closes since November 17 dipped below the proxy before recovering. Sources: https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm · https://www.sec.gov/Archives/edgar/data/1646188/000121390026121845/ea0312644-424b7_ondas.htm · https://api.nasdaq.com/api/quote/ONDS/historical?assetclass=stocks&fromdate=2025-12-05&todate=2026-12-04&limit=300 Historical (2026-06-30, superseded): goodwill $661,362 thousand (from $251,809 thousand at 2026-01-01, with $432,342 thousand acquired, -$21,870 thousand of measurement-period adjustments and -$919 thousand of currency translation) plus net intangibles $583,268 thousand, together 41.6% of total assets of $2,993,497 thousand."
         },
         "nextCheck": "FY2026 年报的首次完整年度商誉测试 / the first full-year goodwill test in the FY2026 annual report",
-        "nextCheckDate": "2027-03"
+        "nextCheckDate": "2027-03",
+        "reading": "within",
+        "readingAsOf": "2026-12-06"
       },
       {
         "id": "cash-burn-refinancing",
@@ -12422,13 +12417,13 @@
           "en": "Pro forma cash falling below $500M, or equity issued at a price below $7.39"
         },
         "latest": {
-          "zh": "2026-09-30 现金及等价物 $262.811M、受限现金 $31.463M、短期投资 $526.062M，合计 $820.336M。用前九月经营现金流 −$278.027M 减上半年 −$137.379M，得 Q3 −$140.648M。仅从期末合计扣除已完成的 PDW 投资 $50M 及计划中的 Stemme 现金对价约 $25.1M，得约 $745.2M（另扣受限现金约 $713.8M）。 两种备考口径均高于 $500M，均为基于季末的计算，未覆盖其后全部现金变动。Gate/Bron 的 10,689,655 股对价按收购会计公允价值 $77.286M 折算约 $7.23/股，9 月协议 8-K 披露固定股数，未列每股融资价格。11 月 18 日 8-K 涉及先前取得股份的转售登记。低价增发分项仍待核实。",
-          "en": "At September 30, 2026, cash and equivalents of $262.811M, restricted cash of $31.463M and short-term investments of $526.062M totaled $820.336M. Subtracting H1 operating cash flow of −$137.379M from nine-month operating cash flow of −$278.027M gives −$140.648M for Q3. Deducting only the completed $50M PDW investment and the planned Stemme cash consideration of about $25.1M from the period-end total gives about $745.2M (about $713.8M excluding restricted cash). Both illustrative balances exceed $500M and start from quarter-end disclosures, so subsequent cash movements remain outside the calculation. The $77.286M acquisition-date accounting fair value on 10,689,655 Gate/Bron consideration shares implies about $7.23 per share. The September agreement filing specifies the share count and gives no financing price per share. The November 18 filing registers shares acquired earlier for resale. The low-price issuance leg remains unresolved."
+          "zh": "Q3 −$140.648M 经营现金流由前九月减 H1 得出。季末未受限现金及投资 $788.873M 扣 PDW $50M 和 Stemme 条件交割 $25.1M，情景值 $713.773M。Gate/Bron 入账股权折合约 $7.23，协议未列融资发行价，World View 文件为先前取得股份的转售登记。后续现金和低价发行仍待核实。 来源：https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm · https://www.sec.gov/Archives/edgar/data/1646188/000119312526349288/onds-20260630.htm · https://www.sec.gov/Archives/edgar/data/1646188/000121390026099531/ea0304980-8k_ondas.htm · https://www.sec.gov/Archives/edgar/data/1646188/000121390026121852/ea0312644-8k_ondas.htm",
+          "en": "Q3 operating cash use of $140.648M comes from subtracting H1 from nine-month use. The $788.873M unrestricted quarterly liquidity pool less $50M PDW and conditional $25.1M Stemme gives $713.773M. Gate/Bron accounting equity value implies about $7.23; the agreement omits a financing issue price. World View is a resale registration of previously acquired shares. Later cash flows and low-price issuance remain open. Sources: https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm · https://www.sec.gov/Archives/edgar/data/1646188/000119312526349288/onds-20260630.htm · https://www.sec.gov/Archives/edgar/data/1646188/000121390026099531/ea0304980-8k_ondas.htm · https://www.sec.gov/Archives/edgar/data/1646188/000121390026121852/ea0312644-8k_ondas.htm"
         },
         "nextCheck": "Q3 2026 10-Q 的现金流量表与资产负债表 / the cash-flow statement and balance sheet in the Q3 2026 10-Q",
         "nextCheckDate": "2026-11",
         "reading": "unclear",
-        "readingAsOf": "2026-11-18"
+        "readingAsOf": "2026-12-06"
       },
       {
         "id": "dzyne-integration",
@@ -12443,18 +12438,18 @@
           "en": "The DZYNE pro forma revenue and earnings first disclosed in the Q3 10-Q failing to confirm standalone operating quality commensurate with the $878.994M consideration, or a materially adverse change from the preliminary allocation"
         },
         "latest": {
-          "zh": "Q3 10-Q 披露 DZYNE 自 7 月 2 日交割后贡献收入 $30.1M、净亏损 $22.2M。初步总对价从 Q2 披露的 $878.994M 修订至 $850.493M（减少 $28.501M），商誉从 $493.460M 增至 $536.148M（增加 $42.688M），无形资产从 $313.1M 降至 $283.4M，净资产从 $385.534M 降至 $314.345M。 DZYNE 并表后的亏损可单独识别。备考表合并 DZYNE 和其他九宗收购，无法据此确认 DZYNE 的独立备考收入、盈利或经营质量。分摊仍属初步，最终重大不利变动分项仍待核实。",
-          "en": "The Q3 10-Q reports $30.1M of DZYNE revenue and a $22.2M net loss since the July 2 close. Preliminary total consideration fell $28.501M from the Q2 disclosure of $878.994M to $850.493M. Goodwill rose $42.688M from $493.460M to $536.148M, intangible assets fell from $313.1M to $283.4M and net assets fell from $385.534M to $314.345M. The filing identifies DZYNE’s post-close loss separately. Its pro forma table combines DZYNE with nine other acquisitions, leaving DZYNE’s standalone pro forma revenue, earnings and operating quality unresolved. The allocation remains preliminary, so the final adverse-change leg is still open."
+          "zh": "Q3 10-Q 将 DZYNE 与另外九宗收购合列，无法单独核实 DZYNE 的备考收入、盈利及经营质量。交割后实际收入 $30.1M、净亏损 $22.2M，仅作背景。相对 Q2 初步分摊，对价由 $878.994M 降至 $850.493M（−$28.501M），商誉由 $493.460M 增至 $536.148M（+$42.688M），无形资产由 $313.1M 降至 $283.4M，净资产由 $385.534M 降至 $314.345M。变动方向不一，分摊仍属初步，两个分项均待核。 来源：https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm · https://www.sec.gov/Archives/edgar/data/1646188/000119312526349288/onds-20260630.htm",
+          "en": "The Q3 Form 10-Q combines DZYNE with nine other acquisitions, leaving standalone pro forma revenue, earnings and operating quality unresolved. Actual post-close revenue of $30.1M and net loss of $22.2M provide context. From the Q2 preliminary allocation, consideration fell $28.501M from $878.994M to $850.493M, goodwill rose $42.688M from $493.460M to $536.148M, intangibles fell from $313.1M to $283.4M and net assets from $385.534M to $314.345M. These changes are mixed, the allocation is preliminary and both tests remain open. Sources: https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm · https://www.sec.gov/Archives/edgar/data/1646188/000119312526349288/onds-20260630.htm"
         },
         "nextCheck": "Q3 2026 10-Q 的 DZYNE 备考数据与 PPA 进度 / DZYNE pro forma data and PPA progress in the Q3 2026 10-Q",
         "nextCheckDate": "2026-11",
         "reading": "unclear",
-        "readingAsOf": "2026-11-12"
+        "readingAsOf": "2026-12-06"
       }
     ],
     "stanceRationale": {
-      "zh": "以 2026-09-18 收盘 $7.39、581,241,996 股计市值 $4,295.4M、企业价值 $3,495.2M，对应 TTM EV/Sales 20.08x、FY2026 指引中值 EV/Sales 6.50x（同业 AVAV 4.73x、KTOS 4.89x）。决定立场的是加权预期回报：30% 牛市 / 40% 基准 / 30% 熊市（FY2029 收入 $1,450M / $1,181M / $600M，退出 EV/Sales 5.0x / 3.5x / 1.5x，退出股数 793M / 742M / 765M）加权每股价值 $5.86，较 $7.39 为 -20.7%，3.28 年（2026-09-21 至 2029-12-31，1,197 天）年化 -6.8%，低于 8%-10% 要求回报 14.8-16.8 个百分点。负偏斜对假设不敏感：退出倍数整体上调至 6.0x/4.5x/2.0x 仍为 -0.9%，FY2029 收入路径整体上调至 $2,000M/$1,500M/$800M 仍为 +1.0%，两者距 8% 门槛尚差 7-9 个百分点。反推可知现价隐含 2026-2029 年 35.3%-55.6% 的收入复合增速（取决于 3.5x-5.0x 退出倍数），本报告基准情景为 30.0%。更关键的是牛市情景本身也只交付 +9.8% 年化，即勉强触及门槛下沿，而基准 -5.6%、熊市 -40.2%。这是估值与资本结构判断，不是生意质量判断——订单与客户可在一手申报中核到，备考净现金约 $934M、有息负债仅 $6.408M，观察窗口内不存在被迫结局；我们反对的是在 $7.39 上为一个尚未经完整周期检验的整合叙事支付 35%-56% 复合增速预期，同时承担 1.64 倍的全口径摊薄与占总资产 41.6% 的商誉与无形资产。",
-      "en": "At the 2026-09-18 close of $7.39 on 581,241,996 shares, market capitalization is $4,295.4M and enterprise value $3,495.2M, or 20.08x TTM revenue and 6.50x the FY2026 guidance midpoint (against AVAV at 4.73x and KTOS at 4.89x). What settles the stance is the probability-weighted expected return: weighting 30% bull / 40% base / 30% bear (FY2029 revenue of $1,450M / $1,181M / $600M, exit EV/Sales of 5.0x / 3.5x / 1.5x, exit share counts of 793M / 742M / 765M) gives a weighted value of $5.86 per share, 20.7% below $7.39, or -6.8% annualized over 3.28 years (2026-09-21 to 2029-12-31, 1,197 days) - 14.8 to 16.8 points below the 8%-10% required return. The negative skew is insensitive to the assumptions: lifting every exit multiple to 6.0x/4.5x/2.0x still gives -0.9%, and raising the whole FY2029 revenue path to $2,000M/$1,500M/$800M still gives +1.0%, both 7 to 9 points short of the 8% hurdle. Working backwards, today's price implies a 2026-2029 revenue CAGR of 35.3%-55.6% depending on a 3.5x-5.0x exit multiple, against this report's base case of 30.0%. More tellingly, the bull case itself delivers only +9.8% annualized - merely reaching the bottom of the hurdle - while the base case is -5.6% and the bear case -40.2%. This is a valuation and capital-structure judgment, not a business-quality judgment: the orders and customers verify against primary filings, and with roughly $934M of pro forma net cash against $6.408M of interest-bearing debt no outcome is forced within the window. What we object to is paying, at $7.39, for a 35%-56% compound growth expectation on an integration story no complete cycle has tested, while carrying 1.64x fully diluted shares and goodwill and intangibles equal to 41.6% of total assets."
+      "zh": "$4.34 收盘对应市值 $2,567.207M、企业价值 $2,127.706M，基于 11 月 17 日发行人披露的 591,522,397 股、Q3 账面票据与收购对价及 $713.773M 流动性桥。两份 11 月 10 日 10-Q 封面确认在外股数同比增加 60.52%，高于原下调阈值 25%。按原权重及假设重新定价为 $5.863／股、年化 +10.28%。更新净现金和基础股本、沿用原经营情景后为 $5.493／股、年化 +7.96%，熊市期末为 $1.062／股。两套情景未同时指向下调，维持谨慎／中确信度。观察 Q4 交付及现金回流、后续再融资及 DZYNE 递延股份实际交付。",
+      "en": "At the $4.34 close, market cap is $2,567.207M and enterprise value $2,127.706M using 591,522,397 shares disclosed November 17, Q3 notes and acquisition obligations, and the $713.773M liquidity bridge. Two November 10 Form 10-Q cover counts confirm 60.52% share growth, above the standing 25% downgrade threshold. Repricing the original weights and assumptions gives $5.863 per share and +10.28% annualized. Updating net cash and share counts with the original operating cases gives $5.493 per share, +7.96% annualized and a $1.062 bear-case terminal value. The two grids do not jointly support a downgrade. Maintain cautious, medium conviction pending Q4 delivery and cash conversion, refinancing and actual delivery of the DZYNE shares."
     },
     "stanceTriggers": {
       "upgrade": {
@@ -12491,6 +12486,14 @@
           "en": "Initiation ruling. The 30/40/30 scenario grid weights to $5.86 per share, or -6.8% annualized over 3.28 years, 14.8 to 16.8 points below the 8%-10% required return; widening both the exit multiples and the revenue paths still gives -0.9% to +1.0%, establishing a negative skew."
         }
       }
+    ],
+    "highlightsEn": [
+      "December 4 close $4.34, market cap $2,567.207M and enterprise value $2,127.706M, or 6.42x TTM revenue",
+      "Q3 revenue $167.489M and operating cash flow −$140.648M. Management reaffirmed at least $550M for FY2026 and an initial $1.1B for FY2027",
+      "Matched November 10 share counts rose 60.52%, above the 25% downgrade threshold. 44,999,998 deferred DZYNE shares await delivery",
+      "Unrestricted liquidity of $788.873M gives $713.773M after the completed PDW investment and conditional Stemme cash consideration",
+      "Original scenarios annualize to +10.28% at the current close and the updated capital case to +7.96%. Bear-case terminal value is $1.062 per share. Cautious, medium conviction",
+      "Historical (2026-09-21, superseded): Q2 revenue $83.772M (+67.1% sequentially)"
     ]
   },
   {

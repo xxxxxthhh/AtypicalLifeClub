@@ -720,12 +720,12 @@
       "reportId": "onds-2026",
       "symbol": "ONDS",
       "status": "carried-forward",
-      "attemptedAt": "2026-11-29",
-      "baseDate": "2026-09-18",
-      "basePrice": 7.39,
-      "lastDate": "2026-11-27",
-      "lastClose": 4.1,
-      "changePct": -44.5,
+      "attemptedAt": "2026-12-05",
+      "baseDate": "2026-12-04",
+      "basePrice": 4.34,
+      "lastDate": "2026-12-04",
+      "lastClose": 4.34,
+      "changePct": 0.0,
       "currency": "USD"
     },
     {
