@@ -1,7 +1,7 @@
 # Arista Networks (NYSE: ANET) Deep Research Report
 
 Coverage date: 2026-06-30
-Last updated: 2026-11-05
+Last updated: 2026-12-05
 Ticker: NYSE: ANET
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence. All prices and market caps are point-in-time snapshots; financial figures are per company disclosure unless noted otherwise.
 
@@ -10,6 +10,8 @@ Disclaimer: This report is for informational and research purposes only. It does
 ---
 
 ## Executive Summary
+
+> **2026-08-04 · Arista’s Q2 revenue and non-GAAP operating margin both exceeded guidance**  In May, Arista guided to about $2.8 billion in Q2 revenue and a 46%–47% non-GAAP operating margin. On August 4 it reported $3.036 billion in revenue, up 37.7% year over year and about 8.4% above guidance, and a 49.9% non-GAAP operating margin, 2.9 percentage points above the guided range. Neither metric missed the company guidance used as the report’s Q2 benchmark. This reading covers the results against guidance. It does not measure trading multiples. Compare subsequent quarterly results with the corresponding prior guidance on the same basis. The report retains its historical valuation basis. The published stance and conviction are unchanged. [1](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000074/ex991q126-earningsrelease.htm) · [2](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000174/ex991q226-earningsrelease.htm)
 
 > **2026-11-05 factual update**: Q3 2026 10-Q (0001596532-26-000254, filed 2026-11-04): the risk factor restates only annual customer shares (two end customers at 26% and 16% in 2025), and the sections read carry no quarterly customer share; Americas revenue was 81.4% of the total (79.8% a year earlier); non-cancellable purchase commitments were $11.4B, of which $9.3B is expected within 12 months. [10-Q](https://www.sec.gov/Archives/edgar/data/1596532/000159653226000254/anet-20260930.htm) [Filing text read for this update](https://cdn.yahoofinance.com/prod/sec-filings/0001596532/000159653226000254/anet-20260930.htm).
 >
