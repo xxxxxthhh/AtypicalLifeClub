@@ -616,13 +616,13 @@
     {
       "reportId": "oracle-2026",
       "company": "Oracle",
-      "expectedDate": "2026-12",
-      "precision": "month",
+      "expectedDate": "2026-12-14",
+      "precision": "day",
       "status": "estimated",
-      "session": "not-applicable",
-      "sourceUrl": null,
+      "session": "unspecified",
+      "sourceUrl": "https://semiboard.com/ticker/ORCL/2026-09-10.html",
       "sourceType": "monitoring",
-      "verifiedAt": "2026-09-24"
+      "verifiedAt": "2026-12-06"
     },
     {
       "reportId": "marvell-2026",
