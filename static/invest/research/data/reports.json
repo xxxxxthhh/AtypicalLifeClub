@@ -1488,8 +1488,8 @@
     "priceSymbol": "CDNS",
     "title": "Cadence Design Systems 深度研究报告 - AI 设计复杂度的 EDA/IP backlog 仪表盘",
     "titleEn": "Cadence Design Systems Deep Research Report - EDA/IP Backlog Dashboard For AI Design Complexity",
-    "summary": "2026-10-27更新（Mode A事实增量，无估值重锚）：2026-10-26发布的2026Q3营收$1.633B（同比+22%，高于$1.595-1.625B的Q3指引上沿）、non-GAAP营业利润率44.1%、non-GAAP EPS $2.11；季度末backlog $8.2B（公司口径record，Q2为$8.1B），未来12个月预计从RPO确认收入$4.2B（与Q2持平）；Core EDA／Semiconductor IP／System Design & Analysis收入同比+20%／+24%／+30%；FY2026指引再上修至营收$6.387-6.417B（约+21%）、non-GAAP EPS $8.37-8.43。估值仍锚定2026-07-30历史基础，当前价格、股本、现金债务与财务分母待Mode B重算；本次未重新裁定立场。",
-    "summaryEn": "Updated 2026-10-27 (Mode A factual increment, no valuation re-anchor): Q3 2026 results released 2026-10-26 showed revenue of $1.633B (+22% YoY, above the top of the $1.595-1.625B Q3 guide), non-GAAP operating margin of 44.1% and non-GAAP EPS of $2.11; quarter-end backlog was a company-stated record $8.2B (Q2: $8.1B) and revenue expected within 12 months from remaining performance obligations was $4.2B (flat vs Q2); Core EDA / Semiconductor IP / System Design & Analysis revenue grew 20% / 24% / 30% YoY; FY2026 guidance was raised again to $6.387-6.417B revenue (about +21%) and $8.37-8.43 non-GAAP EPS. Valuation remains on the historical 2026-07-30 basis; current price, shares, cash/debt and financial denominators await Mode B. Stance is not re-adjudicated.",
+    "summary": "2026-12-05 估值复核。Cadence Q3 营收 $1.633B（同比 +22%），GAAP 营业利润率 26.2%，non-GAAP 44.1%，backlog $8.2B，预计未来 12 个月从 RPO 确认 $4.2B。按 12 月 4 日收盘 $292.62 和 9 月 30 日申报股本及资本结构，企业价值约 $81.470B，对照 FY2026 指引中值为 12.73x EV/收入、34.84x non-GAAP P/E。加权年化回报 +4.8%，立场由中性观察调整为谨慎，低确信度。",
+    "summaryEn": "December 5, 2026 valuation review. Cadence reported Q3 revenue of $1.633B (+22% YoY), a 26.2% GAAP and 44.1% non-GAAP operating margin, $8.2B of backlog and $4.2B of expected next-12-month RPO revenue. The December 4 close of $292.62 and September 30 reported capital structure imply $81.470B of enterprise value, 12.73x FY2026 guided revenue and 34.84x FY2026 guided non-GAAP EPS. The scenario-weighted annualized return is 4.8%. Stance moves from neutral-watch to cautious, with low conviction.",
     "tags": [
       "EDA",
       "半导体IP",
@@ -1498,7 +1498,7 @@
     ],
     "category": "tech",
     "date": "2026-07-05",
-    "lastUpdate": "2026-10-27",
+    "lastUpdate": "2026-12-05",
     "file": "/invest/research/reports/view.html?id=cadence-2026",
     "markdownFiles": {
       "zh": "/invest/research/Cadence_Design_Systems_深度研究报告_2026-07.md",
@@ -1508,21 +1508,21 @@
     "versionType": "initial",
     "versionLabel": "2026H1 Initial Coverage",
     "highlights": [
-      "2026-10-26发布2026Q3：营收$1.633B（同比+22%）、non-GAAP EPS $2.11；backlog $8.2B（record）、next-12-month RPO $4.2B；Core EDA／IP／SDA同比+20%／+24%／+30%；FY2026指引上修至$6.387-6.417B；估值仍按2026-07-30口径，待Mode B重算"
+      "$292.62（2026-12-04）｜12.73x FY2026 EV/收入｜34.84x FY2026 non-GAAP P/E｜2028 年末情景加权年化 +4.8%｜谨慎／低确信度"
     ],
     "chainLayer": "eda-ip",
     "coverageTier": "full",
     "chainRole": "dashboard",
-    "stance": "neutral-watch",
-    "conviction": "medium",
+    "stance": "cautious",
+    "conviction": "low",
     "stanceRationale": {
-      "zh": "以 2026-07-30 收盘 $332.82、市值约 $91.8B、EV 约 $93.4B 计，对照 2026-07-27 上修后的 FY2026 指引约为 14.8x EV/sales、41.1x non-GAAP P/E，而旧的冻结 2026-07-02 框架为约 16.9x / 47.2x。谨慎判断此前几乎完全建立在“价格已前置资本化大部分好消息”这一估值主张上，而该主张已被价格下行与指引/backlog/RPO 上行两个方向同时消化；熊市情景要求的 backlog 转化延迟、IP 增速不足、Hexagon 稀释 margin 在 Q2 均出现相反证据，因此没有独立执行腿支撑谨慎。立场调整为 neutral-watch；不直接到 constructive，因为 Q3 转化确认尚未到位。",
-      "en": "At the $332.82 close on 2026-07-30, about $91.8B market cap and about $93.4B EV, CDNS is roughly 14.8x EV/sales and 41.1x non-GAAP P/E against the FY2026 guide raised on 2026-07-27, versus about 16.9x / 47.2x in the old frozen July 2, 2026 frame. The cautious call rested almost entirely on the valuation claim that the price had capitalized most of the good news, and that claim has been absorbed from both directions at once — a lower price alongside higher guidance, backlog and RPO. The bear case's conditions (backlog slippage, IP undershoot, Hexagon margin dilution) all ran the other way in Q2, so no independent execution leg sustains the cautious stance. The stance moves to neutral-watch, and not to constructive, because Q3 conversion confirmation is still outstanding."
+      "zh": "2026-12-04 常规收盘 $292.62，对照 FY2026 指引中值为 12.73x EV/收入、34.84x non-GAAP P/E。至 2028 年底情景加权价 $322.74，折合年化 +4.8%，中性经营路径年化 +7.5%，均低于本稿 8% 研究门槛。Q3 GAAP 营业利润率比原指引下限低 1.3 个百分点，IP 增速由 Q2 超过 40% 放缓至 24%；营收超出指引、全年指引上修且 non-GAAP 利润率仍在区间内。价格下行缓解了估值压力，执行风险和预期回报仍支持谨慎。低确信度反映情景对退出倍数敏感、backlog 的转化率与 Hexagon D&E 对营业利润率的净贡献均未披露。",
+      "en": "At the 2026-12-04 regular close of $292.62, Cadence trades at 12.73x EV/revenue and 34.84x non-GAAP P/E on FY2026 guidance midpoints. The scenario-weighted end-2028 value of $322.74 implies a 4.8% annualized return, and the central operating path implies 7.5%, both below this draft’s 8% research hurdle. Q3 GAAP operating margin missed the original guide floor by 1.3 percentage points and IP revenue growth slowed from above 40% in Q2 to 24%. Revenue beat guidance, full-year guidance rose, and non-GAAP margin remained within range. The lower quote eased valuation pressure, while execution risk and expected return support cautious. Low conviction reflects sensitivity to the exit multiple and the undisclosed backlog conversion rate and net Hexagon D&E margin contribution."
     },
     "stanceTriggers": {
       "upgrade": {
-        "zh": "若 Q3 2026 继续证明 $8.1B backlog 与 $4.2B next-12-month RPO 干净转收入，Star IP 与 AI Super Agents 采用保持可量化，且 EV/sales 从当前约 14.8x 继续被消化而不是重新扩张，则上调至 constructive。",
-        "en": "Move to constructive if Q3 2026 continues to show the $8.1B backlog and $4.2B next-12-month RPO converting cleanly, Star IP and AI Super Agent adoption remain measurable, and EV/sales keeps being absorbed from the current roughly 14.8x frame rather than expanding.",
+        "zh": "上调至中性观察须见 Q4 实际收入和 GAAP 营业利润率达到公司指引下限，且按届时完成的常规收盘和最新可核实分母，重算后的加权年化回报达到 8%。继续核对 backlog 转化与代理式设计的付费采用。",
+        "en": "Review an upgrade to neutral-watch if Q4 actual revenue and GAAP operating margin reach the low end of issuer guidance and the weighted annualized return reaches 8% on the then-current completed regular close and verified inputs. Continue checking backlog conversion and paid adoption of agentic design.",
         "monitoringIds": [
           "backlog-rpo-conversion",
           "agentic-design-workflow",
@@ -1531,8 +1531,8 @@
         ]
       },
       "downgrade": {
-        "zh": "若 backlog/RPO 转化低于指引、IP 增速放缓、Hexagon/Physical AI 稀释 margin，或在当前约 41x non-GAAP P/E 估值框架下出现执行失误，则下调至 cautious。",
-        "en": "Move to cautious if backlog/RPO conversion misses guidance, IP growth slows, Hexagon / Physical AI dilutes margin, or an execution miss appears against the current roughly 41x non-GAAP P/E valuation frame.",
+        "zh": "若 Q4 收入与 GAAP 营业利润率同时低于各自公司指引下限，且更新的加权年化回报降至零或以下，复核是否下调至回避。单独披露摊销增量时，仍须核对 Hexagon D&E 对营业利润率的净贡献。",
+        "en": "Review a downgrade to bearish-avoid if Q4 revenue and GAAP operating margin both fall below their respective issuer guide floors and the revised weighted annualized return is zero or lower. Continue to check the net Hexagon D&E margin contribution when the available disclosure covers only incremental amortization.",
         "monitoringIds": [
           "backlog-rpo-conversion",
           "ip-hbm-serdes-growth",
@@ -1558,9 +1558,15 @@
         "stance": "neutral-watch",
         "conviction": "medium",
         "price": 332.82
+      },
+      {
+        "date": "2026-12-05",
+        "stance": "cautious",
+        "conviction": "low",
+        "price": 292.62
       }
     ],
-    "priceAsOf": "2026-07-30",
+    "priceAsOf": "2026-12-04",
     "reportedPeriod": "2026Q3",
     "related": [
       "synopsys-2026",
@@ -1589,8 +1595,9 @@
         },
         "nextCheck": "Q4 2026 results (release date not yet issuer-announced)",
         "nextCheckDate": "2026-10",
-        "reading": "within",
-        "readingAsOf": "2026-10-28"
+        "reading": "unclear",
+        "readingAsOf": "2026-10-28",
+        "readingNote": "营收已超过原指引，附注 3 仅给出部分递延收入确认和对未来的预期，Q2 backlog 的实际转化率无法确定。 / Revenue exceeded the original guide. Note 3 gives partial deferred-revenue recognition and a forward estimate, leaving actual Q2 backlog conversion unverified."
       },
       {
         "id": "agentic-design-workflow",
@@ -1665,18 +1672,18 @@
           "en": "Valuation and execution tolerance"
         },
         "trigger": {
-          "zh": "在 2026-07-02 的约 47x non-GAAP P/E 估值框架下，backlog、margin 或 AI adoption 任一失误都会放大",
-          "en": "against the roughly 47x non-GAAP P/E July 2, 2026 frame, any backlog, margin, or AI-adoption miss is amplified"
+          "zh": "实际 GAAP 营业利润率跌破对应季度的公司原指引下限，或按最近完成的常规收盘和可核实分母重算的情景加权年化回报低于 8%。",
+          "en": "Reported GAAP operating margin falls below the issuer’s original quarterly guide floor, or the scenario-weighted annualized return at the latest completed regular close and verified inputs falls below 8%."
         },
         "latest": {
-          "zh": "基于当时 Q1 指引的 2026-07-02 快照：约 16.9x EV/sales、约 47.2x non-GAAP P/E；本次未用旧价格对 Q2 新指引重算。2026Q3（2026-10-26）：GAAP 营业利润率为 26.2%，较 7 月 27 日给出的 27.5%–28.5% 指引下限低 1.3 个百分点。同季 non-GAAP 营业利润率为 44.1%，处于 43.5%–44.5% 的原指引区间。",
-          "en": "July 2, 2026 snapshot based on the then-current Q1 guide: about 16.9x EV/sales and 47.2x non-GAAP P/E; this pass did not recompute new Q2 guidance using the old price. In Q3 2026 (reported October 26), GAAP operating margin was 26.2%, 1.3 percentage points below the bottom of the 27.5%–28.5% range issued July 27. Non-GAAP operating margin was 44.1%, inside the original 43.5%–44.5% range."
+          "zh": "Q3 GAAP 营业利润率 26.2%，低于原指引下限 27.5% 约 1.3 个百分点，non-GAAP 44.1% 位于原 43.5%–44.5% 区间。12 月 4 日收盘 $292.62 下，加权年化 +4.8%，低于 8% 研究门槛。Q4 公司指引为收入 $1.695–1.725B、GAAP 营业利润率 30%–31%。",
+          "en": "Q3 GAAP operating margin of 26.2% missed the original 27.5% floor by 1.3 percentage points. Non-GAAP margin of 44.1% was within the original 43.5%–44.5% range. At the December 4 close of $292.62, the weighted annualized return is 4.8%, below the 8% research hurdle. Q4 issuer guidance is $1.695–1.725B of revenue and a 30%–31% GAAP operating margin."
         },
         "nextCheck": "valuation reset and guidance update",
         "nextCheckDate": "2026-10",
-        "reading": "unclear",
-        "readingAsOf": "2026-10-26",
-        "readingNote": "合并 GAAP 利润率低于指引，触及执行条件中的利润率一项。Backlog 转化及各产品的 AI 采用仍待核实，原条件所述估值放大效应待独立复核。 / The consolidated GAAP margin miss meets the margin leg of the execution trigger. Backlog conversion, product-level AI adoption and the valuation effect in the original condition remain unverified."
+        "reading": "breached",
+        "readingAsOf": "2026-12-04",
+        "readingNote": "GAAP 低于原指引与本稿回报低于研究门槛分别成立，Hexagon D&E 的归因仍见独立监测项。 / The GAAP guide miss and sub-hurdle modeled return are individually evidenced. Hexagon D&E attribution remains in its separate monitor."
       }
     ]
   },

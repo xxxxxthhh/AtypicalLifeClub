@@ -88,13 +88,13 @@
     {
       "reportId": "cadence-2026",
       "symbol": "CDNS",
-      "status": "carried-forward",
-      "attemptedAt": "2026-11-29",
-      "baseDate": "2026-07-30",
-      "basePrice": 332.82,
-      "lastDate": "2026-11-27",
-      "lastClose": 303.91,
-      "changePct": -8.7,
+      "status": "ok",
+      "attemptedAt": "2026-12-04",
+      "baseDate": "2026-12-04",
+      "basePrice": 292.62,
+      "lastDate": "2026-12-04",
+      "lastClose": 292.62,
+      "changePct": 0.0,
       "currency": "USD"
     },
     {
