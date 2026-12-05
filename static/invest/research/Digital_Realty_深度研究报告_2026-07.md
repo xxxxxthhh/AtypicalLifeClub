@@ -3,9 +3,11 @@
 > **2026-10-31 监测复核**: Q3 2026 0-1MW + interconnection bookings 增至创纪录的 $152M（interconnection-0-1mw 为 within）；开发容量的电力与许可两腿仍无披露（development-power-capacity 为 unclear）；backlog-commencement-lag 与 ai-lease-bookings 读数未更新，待复核人裁定。
 
 标的收录日期：2026-07-04
-最近更新日期：2026-12-04
+最近更新日期：2026-12-05
 代码：NYSE: DLR
 免责声明：本报告仅用于信息与研究交流，不构成任何投资建议，请自行完成尽职调查。
+
+> **2026-12-05 · 复核 Q3 租约开租。** 7 月 23 日与 10 月 29 日的申报显示，从新签租约至合同约定开租日的加权平均滞后由 Q2 的 9 个月增至 Q3 的 17 个月，增加 8 个月，证实新签租约的披露滞后有所扩大。Q3 演示材料披露，按 Digital Realty 权益计，当季开租对应 2.07 亿美元，季末积压为 18.46 亿美元。材料未单列收购带入的租约，剔除收购后是否按原计划开租仍待核实。报告沿用历史估值口径及已发布的立场和确信度。[Q2 申报](https://www.sec.gov/Archives/edgar/data/1297996/000110465926086270/0001104659-26-086270.txt) · [Q3 申报及演示](https://www.sec.gov/Archives/edgar/data/1297996/000110465926120212/0001104659-26-120212.txt)
 
 > **2026-11-17 项目供电进展。** Digital Realty 披露，法兰克福 Digital Park Fechenheim 园区的专用 110 kV 电网连接已投入运行，设计并网容量最高 300 MVA。园区全面建成后的规划 IT 容量最高为 200 MW。公告证实单一园区的供电进展，整体开发项目的许可、建设资金和推进速度仍待核实。[发行人公告](https://www.digitalrealty.com/about/newsroom/press-releases/3404295/digital-realty-supports-growth-at-digital-park-fechenheim-with-dedicated-110-kv-power-connection-now-online)
 

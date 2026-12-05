@@ -3,9 +3,11 @@
 > **2026-10-31 review of monitoring**: Q3 2026 0-1MW plus interconnection bookings grew to a record $152M (interconnection-0-1mw within), and the power and permitting legs of development capacity remain undisclosed (development-power-capacity unclear); the backlog-commencement-lag and ai-lease-bookings readings were not updated, pending reviewer adjudication.
 
 Coverage date: 2026-07-04
-Last updated: 2026-12-04
+Last updated: 2026-12-05
 Ticker: NYSE: DLR
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
+
+> **2026-12-05 · Review of Q3 lease commencement.** The July 23 and October 29 filings show that the weighted-average lag from signing to contractual commencement increased by eight months, from nine in Q2 to 17 in Q3. The increase confirms longer reported lag for newly signed leases. The Q3 presentation reports $207 million of commencements and $1.846 billion of quarter-end backlog at Digital Realty’s share. It does not separately identify acquired leases, so conversion against the acquisition-adjusted schedule remains unverified. The report retains its historical valuation basis and the published stance and conviction. [Q2 filing](https://www.sec.gov/Archives/edgar/data/1297996/000110465926086270/0001104659-26-086270.txt) · [Q3 filing and presentation](https://www.sec.gov/Archives/edgar/data/1297996/000110465926120212/0001104659-26-120212.txt)
 
 > **2026-11-17 project power update.** Digital Realty said its dedicated 110 kV grid connection at Digital Park Fechenheim in Frankfurt was operational. The connection is designed for up to 300 MVA of grid connection capacity. The campus is planned for up to 200 MW of IT capacity at full build-out. The announcement confirms a power milestone at one campus. Permits, construction funding and the pace of the wider development pipeline remain unverified. [Issuer announcement](https://www.digitalrealty.com/about/newsroom/press-releases/3404295/digital-realty-supports-growth-at-digital-park-fechenheim-with-dedicated-110-kv-power-connection-now-online)
 
