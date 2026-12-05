@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "synopsys-2026",
+      "signalId": "synopsys-ansys-revenue-bridge-and-multiphysics-fusion-2026-08",
+      "type": "facts",
+      "evidenceDate": "2026-08-26",
+      "title": {
+        "en": "Synopsys Ansys integration evidence updated",
+        "zh": "Synopsys 补充 Ansys 整合证据"
+      },
+      "change": {
+        "en": "The Form 10-Q identifies $622.2M for the quarter and about $2.2B for nine months as year-over-year Ansys revenue increases. The June release confirms customer availability of the first joint Multiphysics Fusion workflows.",
+        "zh": "10-Q 把季度 6.222 亿美元和前九个月约 22 亿美元列为 Ansys 收入同比增量。6 月公告确认首批联合 Multiphysics Fusion 流程已开放客户部署。"
+      },
+      "meaning": {
+        "en": "The filing compares full current periods with partial prior-year periods. The release documents product integration, with sales and adoption at scale still to be disclosed.",
+        "zh": "原数比较本期完整期间与上年同期部分期间。联合流程已具备产品形态，收入及采用规模仍待披露。"
+      },
+      "next": {
+        "en": "Check full-year FY2026 results and issuer disclosures of joint-product adoption or sales.",
+        "zh": "核对 FY2026 全年业绩，以及发行人披露的联合产品采用或收入。"
+      },
+      "id": "research-1196e07c520e94ec5e79b05c6a742036823dcc96a033a921bcf12f60aded3756",
+      "publishedDate": "2026-12-05",
+      "company": "Synopsys",
+      "ticker": "SNPS"
+    },
+    {
       "reportId": "amzn-2026",
       "signalId": "amzn-q3-2026-ttm-fcf-comparable-debt",
       "type": "facts",
