@@ -3,6 +3,58 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "amzn-2026",
+      "signalId": "amazon-convertible-notes-closing-20261204",
+      "type": "facts",
+      "evidenceDate": "2026-12-04",
+      "title": {
+        "en": "Amazon closes $13 billion convertible senior notes offering",
+        "zh": "Amazon 完成 130 亿美元可转换优先票据发行"
+      },
+      "change": {
+        "en": "Amazon disclosed that it closed a private offering on December 4 of $13.0 billion in aggregate principal of 0.75% convertible senior notes due 2030. Estimated proceeds after initial purchasers’ discounts and before offering expenses were $12.960 billion.",
+        "zh": "Amazon 在 12 月 4 日的 8-K 披露，当日完成本金总额 130 亿美元、票息 0.75%、2030 年到期的可转换优先票据私募发行。扣除初始购买人折扣、未扣发行费用的估计所得款为 129.60 亿美元。"
+      },
+      "meaning": {
+        "en": "The transaction adds evidence about financing cash flow. The trailing free-cash-flow trough and the change in comparable long-term debt still depend on subsequent financial statements, leaving the combined trigger unclear.",
+        "zh": "该笔交易提供融资现金流证据。后续财报仍需验证滚动十二个月自由现金流是否见底及可比长期债务变化，原合取读数维持不明。"
+      },
+      "next": {
+        "en": "Check financing cash flow, long-term debt and recomputed trailing free cash flow in the next filing.",
+        "zh": "核对下一份报表的融资现金流、长期债务以及重新计算的滚动自由现金流。"
+      },
+      "id": "research-3e82385b1ad0d91bfaffc6db84d181e221cfc57099df85ef81f5fa17a460649a",
+      "publishedDate": "2026-12-05",
+      "company": "Amazon",
+      "ticker": "AMZN"
+    },
+    {
+      "reportId": "nrg-2026",
+      "signalId": "nrg-gas-asset-sale-hsr-early-termination-20261203",
+      "type": "facts",
+      "evidenceDate": "2026-12-03",
+      "title": {
+        "en": "HSR waiting period ends early for NRG gas asset sale",
+        "zh": "NRG 燃气资产出售的 HSR 等待期提前结束"
+      },
+      "change": {
+        "en": "NRG disclosed in its December 4 Form 8-K that it received notice on December 3 of early termination of the HSR waiting period. The sale to an LS Power affiliate covers six gas-fired generation assets totaling about 4.9 GW. Other closing conditions and regulatory approvals remain outstanding, and NRG expects to close in Q2 2027. The same Form 8-K disclosed a customer-data incident still under investigation. NRG stated that its generating facilities and ability to serve customers were unaffected. As of the filing date it did not expect a material impact on operations, financial condition or results.",
+        "zh": "NRG 在 12 月 4 日的 8-K 披露，12 月 3 日收到 HSR 等待期提前结束的通知。交易涉及向 LS Power 关联方出售六项燃气发电资产，合计约 4.9 GW。其他交割条件及监管批准仍待满足，公司预计 2027 年第二季度交割。 同一份 8-K 披露一项仍在调查的客户数据事件。公司表示，发电设施及服务客户的能力未受影响。截至申报日，公司预计该事件不会对经营、财务状况或业绩产生重大影响。"
+      },
+      "meaning": {
+        "en": "One closing condition has been satisfied. Actual proceeds, debt reduction and comparable net leverage still need confirmation, leaving the monitoring reading unclear.",
+        "zh": "交割所需的一项条件已经满足。实际所得款、减债执行和可比净杠杆仍待证实，原监测读数维持不明。"
+      },
+      "next": {
+        "en": "Check subsequent regulatory approvals, the closing filing and actual debt reduction.",
+        "zh": "核对后续监管批复、交割申报及实际减债。"
+      },
+      "id": "research-9035088df777a781bf04b39526a4a35641cd867910c69896b0c76c3981e55fd1",
+      "publishedDate": "2026-12-05",
+      "company": "NRG Energy",
+      "ticker": "NRG"
+    },
+    {
       "reportId": "bloom-energy-2026",
       "signalId": "bloom-energy-q3-2026-product-gross-margin-20261022",
       "type": "facts",
