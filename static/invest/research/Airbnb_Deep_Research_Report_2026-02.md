@@ -1,7 +1,7 @@
 # Airbnb (NASDAQ: ABNB) Deep Research Report
 
 Coverage date: 2026-02-13
-Last updated: 2026-12-03
+Last updated: 2026-12-06
 Ticker: NASDAQ: ABNB
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
@@ -16,6 +16,22 @@ Disclaimer: This report is for informational and research purposes only. It does
 > **[June 25, 2026 Update — historical, superseded by the August 7, 2026 version above]** Valuation refresh and Q1 2026 earnings incorporation. Key changes: Stock price rose from ~$119 to ~~$142.90~~ (+20%), market cap from ~$71.4B to ~~$85.7B~~. Q1 2026 revenue grew +17.9% YoY (beating 14-16% guidance), but earnings grew only +3.9% (margin compression). TTM P/E expanded from ~29x to ~~35.4x~~, P/S from ~5.9x to 6.8x, P/FCF from ~15.5x to ~~26.9x~~ (TTM levered FCF ~~$3.19B~~ vs FY2025 $4.6B). Valuation has materially expanded, shifting the core tension from "can growth re-accelerate?" to "has the price already priced in the optimism?" Q1 delivered on the growth re-acceleration promise, but margin and FCF quality warrant monitoring.
 
 ## Executive Summary
+
+> **2026-12-06 re-anchor and Q3 valuation review.** Airbnb grew Q3 revenue 19% (+16% ex-FX), and Q4 guidance implies +16%–18% reported growth. At the December 4 regular close of **$180.46**, the Q3-refreshed grid weights to **$183.43** (+1.65% total, +0.79% annualized through 2028). The pre-existing grid reproduces $180.86 (+0.11% annualized at the new close). The five-session average of **$181.922** meets the published price leg for downgrade review on the original grid, while the Q3 operating results meet the published upgrade leg. The grids at the anchor support keeping **cautious, low conviction**. The full calculation and trigger adjudication are in §8 and §10.
+
+**Current quick stats (2026-12-06)**
+
+| Metric | Current basis |
+|---|---|
+| Price, market cap and EV | December 4 close $180.46, A+B market cap $106.028B, EV $95.809B |
+| TTM through September 30 | Revenue $13.933B, GAAP net income $3.207B, operating income $3.134B, adjusted EBITDA $5.075B, operating cash flow $5.012B and FCF $4.904B |
+| Multiples | 33.06x P/E on market cap/GAAP earnings, 21.62x P/FCF, 7.61x P/S, 18.88x EV/adjusted EBITDA, 30.57x EV/EBIT, 4.63% FCF yield |
+| Capital | 587,542,197 A+B shares at October 15, $10.219B unrestricted corporate net cash at September 30, 4.4M A shares repurchased for $712M in Q3 |
+| 52-week range through December 4 | Closing $115.96 (Feb 12)–$190.50 (Aug 25), intraday $115.5301 (Feb 12)–$197.87 (Nov 9) |
+
+### Historical executive summary and quick stats (through 2026-12-03)
+
+The updates below are dated records of the prior operating and valuation basis. The 2026-12-06 calculations above and in §8 supersede the 2026-11-06 valuation boundary.
 
 > **2026-12-03 monitoring update:** Airbnb reported implied take rates of 13.2% in Q2 and 17.6% in Q3, both above 12.7%. In the November 5 earnings call, management described little referral traffic and even fewer bookings from Muse and Instinct, with referral traffic broadly flat over the prior four weeks. The reviewed disclosures did not attribute an overall Airbnb traffic or bookings slowdown to third-party AI agents. The `take-rate-ai-agents` reading remains `within`; the historical valuation basis, published stance and conviction are unchanged. [Q2 shareholder letter](https://s26.q4cdn.com/656283129/files/doc_financials/2026/q2/Airbnb-Q2-2026-Shareholder-Letter-FINAL-1.pdf) [Q3 shareholder letter](https://s26.q4cdn.com/656283129/files/doc_financials/2026/q3/Airbnb-Q3-2026-Shareholder-Letter-FINAL.pdf) [Q3 call transcript](https://s26.q4cdn.com/656283129/files/content_files/Airbnb-Q3-2026-Earnings-Call-Transcript.pdf)
 
@@ -168,6 +184,12 @@ Airbnb is a classic asset-light platform:
 
 ### Capital Allocation
 
+**2026-12-06 capital review (Q3 10-Q, cover, Notes 3, 7, 11 and 13).** On October 15 there were 424,579,862 Class A and 162,962,335 Class B shares, 587,542,197 combined. Class C was zero. The cover lists 9.2M Class H shares. The consolidated balance sheet reports zero Class H shares outstanding and the FY2025 10-K identifies the wholly owned Host Endowment Fund as their holder. The A+B basis matches the economic share count used by the issuer. Full H-to-A conversion would lift the count to 596.742M and implied market capitalization to $107.688B at $180.46. It is a dilution sensitivity.
+
+At September 30, corporate cash and equivalents were $7.272B and short-term investments $5.318B. Deduct $2.371B of carrying-value debt for $10.219B of unrestricted net cash. Including $59M of restricted cash gives $10.278B on the older comparable definition. On the $2.5B notes face value the unrestricted net cash is $10.090B. The $7.420B of customer funds has an equal liability, including $7.359B of customer cash in the cash-flow reconciliation. The $1.536B of unearned fees is presented as a separate liability. Corporate cash starts from the two corporate asset lines only.
+
+Note 11 reports 4.4M shares for $712M in Q3 (about $162 per share from rounded counts), and 20.4M for $2.8B in the first nine months. The cash-flow statement shows $2.851B of nine-month cash paid for repurchases. September 30's remaining $2.7B and November's additional $12B sum to a $14.7B illustrative authorization envelope before subsequent use. Execution depends on management discretion. [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/abnb-20260930.htm) · [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/abnb-20251231.htm)
+
 - FY2025 share buybacks: $3.8B (83% of FCF)
 - ~~New $6B buyback program announced August 2025 ($5.6B remaining as of Dec 2025)~~ **(Updated 2026-08-07) Q2 2026 repurchases $1.1B; remaining authorization $3.4B as of 2026-06-30**
 - **Share-count trend (added 2026-08-07):** fully diluted share count went 673M (Jun 2024) → 652M (Jun 2025) → **634M (Jun 2026)**; common shares outstanding over the same period 634M → 613M → **590M**. The company states fully diluted share count is down roughly 10% since buybacks began in Q3 2022
@@ -278,6 +300,67 @@ Historical valuation basis: **Downside Scenario:** ~~If 2026 revenue growth fail
 
 ## 8. Valuation Context
 
+### 2026-12-06 re-anchor: regulatory filings and the December 4 close
+
+**Price source.** Nasdaq's ABNB historical regular-session closes for November 30 through December 4, in order, were $178.11, $184.54, $184.32, $182.18 and $180.46. The sum is $909.61 and the average is $181.922, versus $181.662 for the five sessions through December 3. CNBC's dated last price and Yahoo's regular-session daily series agree on $180.46. Nasdaq's quote-summary endpoint showed $180.50 for the same date. The calculation uses the historical series and the two corroborating regular-session records. Relative to the old report anchor of $160.47, $180.46 is +12.46%. [Nasdaq historical data](https://api.nasdaq.com/api/quote/ABNB/historical?assetclass=stocks&fromdate=2026-11-24&todate=2026-12-04&limit=20) · [CNBC quote](https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=ABNB&requestMethod=quick&output=json)
+
+**Operating bridge.** All dollar amounts are USD. FY2025 + 9M 2026 − 9M 2025, in billions: revenue 12.241 + 11.155 − 9.463 = 13.933, net income 2.511 + 2.866 − 2.170 = 3.207, operating income 2.544 + 2.865 − 2.275 = 3.134, OCF 4.646 + 4.486 − 4.120 = 5.012 and SBC 1.592 + 1.359 − 1.181 = 1.770. In the shareholder letter, Q4 2025 plus Q1–Q3 2026 gives adjusted EBITDA of 0.786 + 0.519 + 1.261 + 2.509 = 5.075 and FCF of 0.521 + 1.704 + 1.253 + 1.426 = 4.904. SBC is 12.70% of TTM revenue and 34.88% of adjusted EBITDA. At the new close, market cap = $180.46 × 587.542197M = $106.028B, and EV = $106.028B − $10.219B = $95.809B. Substituting face-value debt puts EV at $95.938B. The FY2026 base estimate of $14.405B revenue × 36% gives $5.186B adjusted EBITDA and a forward EV/adjusted EBITDA of 18.48x. The FY2026 estimate is guidance-derived. Analyst figures below retain their October 2 historical date. [Q3 shareholder letter](https://www.sec.gov/Archives/edgar/data/1559720/000119312526449727/d437988dex991.htm) · [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/abnb-20260930.htm) · [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/abnb-20251231.htm)
+
+### Current scenario grid and return bridge
+
+The period from December 4, 2026 through December 31, 2028 is 758 days (2.0753 years on ACT/365.25). At $180.46 the 0% / 8% / 10% exit hurdles are $180.46 / $211.71 / $219.93.
+
+- FY2026 revenue equals disclosed 9M revenue of $11.155B plus Q4 low/mid/high guidance of $3.22B/$3.25B/$3.28B. The bull/base/bear FY2026 margins are 36.1%/36.0%/35.5%; the bear margin is a research stress. FY2027 margins are the midpoint of FY2026 and FY2028 margins. The 2027/2028 growth paths, exit P/Es, FCF conversion and weights use the previous settings.
+- For each case, remaining FCF = sum of FY2026–28 adjusted EBITDA × scenario FCF conversion (105%/103%/98%), minus the $4.383B of YTD realized 2026 FCF. Buyback spend is 80% of remaining FCF, at research assumption prices of $210/$175/$130. Exit shares start at the October 15 A+B count and add 17M assumed future issuance net of share withholding, less modeled purchases. The 17M is the prior 20M issuance allowance rebased for elapsed Q3 against roughly 3M reported net shares issued. The 8M incremental dilution at exit is retained. September cash and October cover count are distinct disclosed snapshots; the modeled operating remainder starts in Q4. No unreported October–December repurchase is assumed.
+- FY2028 GAAP pretax earnings = adjusted EBITDA − SBC (11.5% of revenue) − $0.180B of D&A/other + $0.700B investment income − $0.050B other expense. Apply 19% tax and divide by diluted exit shares for GAAP EPS. Terminal value uses EPS × exit P/E. For the EV cross-check, exit net cash = $10.219B + remaining FCF − buybacks − $1.371B of future equity-tax withholding ($1.600B prior assumption less the $0.229B Q3 cash outflow). Net cash is reflected in the EV cross-check; investment income is already in the earnings bridge.
+
+| Case | FY26/27/28 revenue | FY27/28 growth | FY26/27/28 adj. EBITDA margin | FY26/27/28 adj. EBITDA | Q4 adj. EBITDA / FCF | Remaining FCF | Buyback spend @ average price / shares |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Bull | $14.435B/$16.745B/$19.256B | +16%/+15% | 36.1%/36.8%/37.5% | $5.211B/$6.162B/$7.221B | $0.922B / $1.089B | $15.141B | $12.113B @ $210 / 57.68M |
+| Base | $14.405B/$16.134B/$17.908B | +12%/+11% | 36.0%/36.0%/36.0% | $5.186B/$5.808B/$6.447B | $0.897B / $0.958B | $13.581B | $10.865B @ $175 / 62.09M |
+| Bear | $14.375B/$15.381B/$16.150B | +7%/+5% | 35.5%/34.5%/33.5% | $5.103B/$5.307B/$5.410B | $0.814B / $0.618B | $11.121B | $8.896B @ $130 / 68.43M |
+
+| Case | FY28 GAAP EBIT / net income | Exit basic / diluted shares | Exit net cash | FY28 GAAP EPS × exit P/E | Exit value/share | Total / annualized | Implied exit EV/adj. EBITDA | Weight |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bull | $4.827B / $4.436B | 546.86M / 554.86M | $11.876B | $7.99 × 32x | $255.84 | +41.77% / +18.32% | 17.73x | 30% |
+| Base | $4.208B / $3.935B | 542.46M / 550.46M | $11.564B | $7.15 × 26x | $185.84 | +2.98% / +1.43% | 13.84x | 40% |
+| Bear | $3.373B / $3.259B | 536.11M / 544.11M | $11.072B | $5.99 × 18x | $107.80 | -40.26% / -21.98% | 8.64x | 30% |
+| Weighted | — | — | — | — | $183.43 | +1.65% / +0.79% | — | 100% |
+
+### Sensitivity and reverse calculation (2026-12-06)
+
+At the new close, a four-turn P/E uplift yields +7.98%, and adding three points of revenue growth as well yields +10.73%. A four-turn P/E cut yields −7.00%. Converting all 9.2M H shares, with other inputs fixed, yields approximately −0.01% annualized. This spread and the exposure to AI-agent referrals and short-term rental regulation support low conviction.
+
+The reverse test solves for a constant FY2027 and FY2028 growth rate on $14.405B of FY2026 revenue. It retains the base margin, share and cash formulas, including the effect of higher growth on repurchases. With the base FY2028 EPS of $7.15, an 8% return requires about 29.62x at exit. At 26x the 8% target requires approximately 19.07% revenue growth in each of the next two years, versus the modeled +12%/+11%.
+
+| Change | Weighted value | Annualized return |
+| --- | --- | --- |
+| Central | $183.43 | +0.79% |
+| Exit P/E +4 | $211.65 | +7.98% |
+| Exit P/E −4 | $155.21 | -7.00% |
+| Exit P/E −6 | $141.10 | -11.18% |
+| Growth +3pp | $193.25 | +3.36% |
+| Growth −3pp | $173.94 | -1.76% |
+| Both up | $222.99 | +10.73% |
+| Both down | $147.19 | -9.35% |
+| Exit margin −1.5pp | $172.75 | -2.08% |
+| Exit SBC +1.5pp | $173.32 | -1.93% |
+| Bull-weighted 40/40/20 | $198.23 | +4.63% |
+| Bear-weighted 20/40/40 | $168.63 | -3.22% |
+| Full H conversion | $180.42 | -0.01% |
+
+| Exit P/E | Break-even | 8% annualized | 10% annualized |
+| --- | --- | --- | --- |
+| 20x | +25.26% ($22.60B) | +35.31% ($26.37B) | +37.79% ($27.35B) |
+| 24x | +14.41% ($18.86B) | +23.88% ($22.10B) | +26.21% ($22.95B) |
+| 26x | +9.85% ($17.38B) | +19.07% ($20.42B) | +21.34% ($21.21B) |
+| 30x | +2.01% ($14.99B) | +10.79% ($17.68B) | +12.95% ($18.38B) |
+| 32x | -1.40% ($14.01B) | +7.18% ($16.55B) | +9.30% ($17.21B) |
+
+### Historical multiples and scenario grids (through 2026-10-02)
+
+The prior tables retain their original basis. The current values appear above.
+
 ### Current Valuation
 
 > Historical valuation basis: **Update (2026-10-02): current anchor = 2026-10-01 close of $160.47, market cap $94.61B, EV $84.95B** (net cash $9.66B at 2026-06-30). The operating denominators are unchanged; only the price and its derived multiples moved, and the forward P/E is rebuilt from third-party consensus.
@@ -386,6 +469,21 @@ Historical valuation basis: **The expectations gap in one sentence:** at $160.47
 
 ## 9. Catalysts & Timeline
 
+### 2026-12-06 monitoring readings
+
+| Item | Reading and evidence date |
+|---|---|
+| `organic-growth-ex-fx` | **Upgrade leg literally met; no structured reading assigned** (November 5 disclosure). $4.869B ≥ $4.77B, +16% ex-FX ≥ +14%, and Q4 guidance of +16%–18% ≥ +13%. The downgrade leg is within its thresholds. The monitoring item keeps `latest` only. |
+| `nights-booked-growth` | **Within** (November 5 disclosure). +16% vs the below-7% trigger. |
+| `take-rate-ai-agents` | **Within** (November 5 disclosure and call). Q2/Q3 implied rates of 13.2%/17.6% exceed 12.7%. Management described limited referrals and bookings and a flat recent referral trend. |
+| `adj-ebitda-margin` | **Unclear** (November 5 disclosure). Guidance is ~36%, and the FY2026 actual remains pending. |
+| `regulation-supply` | **Within** on the reviewed Q3 disclosures (November 5). The Spanish surety bond addresses a contested fine. The reviewed earnings material contains no issuer designation of a material ban or cap. |
+| `valuation-hurdle-price` | **Breached, downgrade review leg met** (December 4 market close). The average of $181.922 exceeds $181 on the original scenario basis. |
+
+Next review follows Q4 results and any intervening disclosed events. The prior monitoring checklist is retained below with its original condition text.
+
+### Historical catalysts and monitoring checklist (through 2026-10-02)
+
 ### Near-Term (0-6 months)
 - ✅ ~~Q1 2026 earnings (guidance of 14-16% growth — can they deliver?)~~ **Q1 2026 reported: Revenue +17.9% YoY, beat! But earnings +3.9% only**
 - ✅ ~~⚡ Q2 2026 earnings (expected August 2026): Can full-year growth momentum sustain?~~ **Q2 2026 reported after the close on 2026-08-06: revenue +17%, net income $816M (+27%), FCF $1.253B (+30%), and both full-year revenue and margin guidance raised. The sustainability question was answered affirmatively this quarter.**
@@ -436,6 +534,24 @@ Historical valuation basis:    - Latest reading: 2026-10-01 close of $160.47, +5
 ---
 
 ## 10. Conclusion
+
+### 2026-12-06 decision on both met trigger legs
+
+**Retain cautious / low conviction.** The frozen downgrade obligation is the five-session price leg. Recalculation gives $181.662 at December 3 and $181.922 at December 4, above $181 under the original assumptions. With the original 30/40/30 weights and published marks of $253.47/$182.98/$105.43, the value is $180.862, or **+0.11% annualized at the required current close of $180.46** and −0.28% at the five-session average. The Q3-refreshed marks weight to $183.43, or **+0.79% at the close** and +0.40% at the average. The negative return on the old five-session basis warrants downgrade review. The central grids at the current close give positive returns, and the updated grid gives a positive return at the average too. The `bearish-avoid` stance change thus lacks confirmation.
+
+The operating upgrade leg also literally met its three conditions on November 5. The guide, margin and capital update raises the weighted mark by $2.57. The central cases at the current close earn less than 8%, leaving the `neutral-watch` upgrade unsupported. Low conviction reflects the downside under lower multiples and the upside when faster growth and higher multiples coincide. The published trigger clauses and the 2026-10-02 stance history entry are retained.
+
+### 2026-12-06 suggested trigger changes for Owner consideration
+
+| Existing leg | Status and consideration | Basis |
+|---|---|---|
+| Upgrade (1), five-session average ≤ $152 | Unmet. For a future review of the price level, the current grid's 8% equivalent is $156.35. | Price-derived: $183.43 ÷ 1.08^2.0753. |
+| Upgrade (2), Q3 results and Q4 guidance | **Already met.** Consider its successor after actual Q4 results are available. | November 5 Q3 shareholder letter and Q3 10-Q. |
+| Downgrade (6), five-session average ≥ $181 | **Already met.** Consider the updated grid's break-even price of $183.43 after independent review. | Original Nasdaq historical series and the price-derived Q3 grid. |
+
+### Historical valuation decisions (through 2026-10-02)
+
+The dated decisions below are preserved. The published trigger text at the end of this section continues to govern monitoring.
 
 Airbnb is a rare internet platform that combines a powerful brand, high margins, and an asset-light model. ~~$4.6B in FCF, a 38% FCF margin, and a $6B buyback program~~ **(2026-08-07) TTM FCF of $4.827B, a 37% TTM FCF margin, and $3.4B of remaining buyback authorization ($1.1B repurchased in Q2)** — from a cash flow perspective, this is a well-oiled money-printing machine.
 
