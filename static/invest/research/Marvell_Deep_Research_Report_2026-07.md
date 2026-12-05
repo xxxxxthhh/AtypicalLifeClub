@@ -1,13 +1,15 @@
 # Marvell Technology (MRVL) Deep Research Report
 
 Coverage date: 2026-07-04
-Last updated: 2026-12-04
+Last updated: 2026-12-05
 Ticker: NASDAQ: MRVL
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive Summary
+
+> **2026-12-01 · Marvell’s Q3 filing identifies NVIDIA’s preferred-stock financing**  Marvell’s FY2027 Q3 Form 10-Q confirms that it issued Series A convertible preferred stock to NVIDIA on March 31 for an aggregate $2.0 billion. Its nine-month financing cash-flow discussion identifies the proceeds from the preferred-stock issuance. The filing substantiates the equity financing. Its revenue breakdown is by end market and does not isolate recognized NVLink Fusion revenue or gross-margin contribution, leaving the trigger unresolved. Look for issuer disclosure identifying recognized NVLink Fusion program revenue and its gross-margin contribution. The report retains its historical valuation basis. The published stance and conviction are unchanged. [1](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000034/mrvl-20261031.htm) · [2](https://investor.marvell.com/news-events/press-releases/detail/1019/nvidia-ai-ecosystem-expands-as-marvell-joins-forces-through-nvlink-fusion)
 
 > **2026-12-01 · Marvell’s FY2027 revenue outlook also strengthened.** Marvell said its outlook had improved from approximately $12 billion at the previous call. Nine-month actual net revenue of $8.3123 billion plus the fourth-quarter guidance midpoint of $3.900 billion (±5%) implies FY2027 net revenue of about $12.2123 billion. Together with the higher FY2028 outlook, this leaves the monitored revenue-cut trigger unmet. The full-year figure incorporates guidance. The report retains its historical valuation basis, and the published stance and conviction are unchanged. [Earnings call](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133817/tm2630233d7_425.htm) · [Earnings exhibit](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm)
 
