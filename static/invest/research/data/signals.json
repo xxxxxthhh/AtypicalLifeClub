@@ -7744,5 +7744,28 @@
     "monitoringRefs": [
       "nrg-2026:leverage-buyback-discipline"
     ]
+  },
+  {
+    "id": "amazon-convertible-notes-closing-20261204",
+    "date": "2026-12-04",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Amazon 完成 130 亿美元可转换优先票据发行",
+      "en": "Amazon closes $13 billion convertible senior notes offering"
+    },
+    "detail": {
+      "zh": "Amazon 在 12 月 4 日的 8-K 披露，当日完成本金总额 130 亿美元、票息 0.75%、2030 年到期的可转换优先票据私募发行。扣除初始购买人折扣、未扣发行费用的估计所得款为 129.60 亿美元。 该笔交易提供融资现金流证据。后续财报仍需验证滚动十二个月自由现金流是否见底及可比长期债务变化，原合取读数维持不明。 核对下一份报表的融资现金流、长期债务以及重新计算的滚动自由现金流。 来源：https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
+      "en": "Amazon disclosed that it closed a private offering on December 4 of $13.0 billion in aggregate principal of 0.75% convertible senior notes due 2030. Estimated proceeds after initial purchasers’ discounts and before offering expenses were $12.960 billion. The transaction adds evidence about financing cash flow. The trailing free-cash-flow trough and the change in comparable long-term debt still depend on subsequent financial statements, leaving the combined trigger unclear. Check financing cash flow, long-term debt and recomputed trailing free cash flow in the next filing. Source: https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "AMZN"
+    ],
+    "reportIds": [
+      "amzn-2026"
+    ],
+    "monitoringRefs": [
+      "amzn-2026:ttm-free-cash-flow-trough"
+    ]
   }
 ]
