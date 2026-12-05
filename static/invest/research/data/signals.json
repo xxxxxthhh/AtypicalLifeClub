@@ -7836,5 +7836,28 @@
     "monitoringRefs": [
       "arista-2026:valuation-tolerance"
     ]
+  },
+  {
+    "id": "marvell-fy27-q3-nvlink-fusion-financing-disclosure",
+    "date": "2026-12-01",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Marvell 季报单列 NVIDIA 优先股融资",
+      "en": "Marvell’s Q3 filing identifies NVIDIA’s preferred-stock financing"
+    },
+    "detail": {
+      "zh": "Marvell 在 FY2027 Q3 的 10-Q 中确认，3 月 31 日向 NVIDIA 发行 A 系列可转换优先股，总购买价 20 亿美元。前九个月融资现金流分析列示了该笔优先股发行所得。 已确认的是股权融资。季报按终端市场披露收入，仍未单列 NVLink Fusion 的已确认收入或毛利贡献，原触发条件仍不明。 等待发行人直接披露 NVLink Fusion 项目开始确认收入及毛利贡献。 https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000034/mrvl-20261031.htm · https://investor.marvell.com/news-events/press-releases/detail/1019/nvidia-ai-ecosystem-expands-as-marvell-joins-forces-through-nvlink-fusion",
+      "en": "Marvell’s FY2027 Q3 Form 10-Q confirms that it issued Series A convertible preferred stock to NVIDIA on March 31 for an aggregate $2.0 billion. Its nine-month financing cash-flow discussion identifies the proceeds from the preferred-stock issuance. The filing substantiates the equity financing. Its revenue breakdown is by end market and does not isolate recognized NVLink Fusion revenue or gross-margin contribution, leaving the trigger unresolved. Look for issuer disclosure identifying recognized NVLink Fusion program revenue and its gross-margin contribution. https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000034/mrvl-20261031.htm · https://investor.marvell.com/news-events/press-releases/detail/1019/nvidia-ai-ecosystem-expands-as-marvell-joins-forces-through-nvlink-fusion"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "MRVL"
+    ],
+    "reportIds": [
+      "marvell-2026"
+    ],
+    "monitoringRefs": [
+      "marvell-2026:nvlink-fusion-economics"
+    ]
   }
 ]
