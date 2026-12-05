@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "digital-realty-2026",
+      "signalId": "digital-realty-q3-2026-commencement-lag-trigger",
+      "type": "facts",
+      "evidenceDate": "2026-10-29",
+      "title": {
+        "en": "Digital Realty’s new-lease commencement lag rises to 17 months",
+        "zh": "Digital Realty 新签租约开租滞后延长至 17 个月"
+      },
+      "change": {
+        "en": "The issuer reported a weighted-average lag of 17 months in Q3, up from nine in Q2. Q3 commencements were $207 million and quarter-end backlog was $1.846 billion at Digital Realty’s share.",
+        "zh": "发行人披露的加权平均滞后由 Q2 的 9 个月增至 Q3 的 17 个月。按 Digital Realty 权益计，Q3 开租对应 2.07 亿美元，季末积压为 18.46 亿美元。"
+      },
+      "meaning": {
+        "en": "New leases took eight months longer from signing to contractual commencement. The issuer did not break out commencements for acquired leases already in backlog.",
+        "zh": "新签租约到合同开租的时间较上季度拉长了 8 个月。发行人未单列既有积压中收购租约的开租情况。"
+      },
+      "next": {
+        "en": "Check subsequent issuer disclosures for actual commencements by year after accounting for acquired leases.",
+        "zh": "用后续发行人披露核对剔除收购后的分年实际开租进度。"
+      },
+      "id": "research-b905c5f135079c481edad24326bf677b6d2567f6fad7af12cc53e7939d42775b",
+      "publishedDate": "2026-12-05",
+      "company": "Digital Realty",
+      "ticker": "DLR"
+    },
+    {
       "reportId": "almonty-2026",
       "signalId": "almonty-sangdong-water-treatment-ramp-20261122",
       "type": "facts",
