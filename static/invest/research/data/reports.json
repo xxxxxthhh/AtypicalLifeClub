@@ -11040,13 +11040,14 @@
           "en": "Quarterly contra-revenue exceeds about 2% of revenue, or a new purchase-linked warrant is issued to a second customer"
         },
         "latest": {
-          "zh": "Q2 冲减收入 $10.2M / $392.4M = 2.60%（冲减前收入分母为 2.53%）；H1 $12.3M。均高于约 2% 单季阈值；1,663,042 股已解锁可行权、另 24,722 股很可能解锁，Holder 截至 06-30 未行权。冲减为非现金确认，但经济让利与未来稀释风险仍存在；不能把全部冲减归给单一权证批次或匿名最大客户。",
-          "en": "Q2 contra-revenue was $10.2M / $392.4M = 2.60% (2.53% using revenue before the reduction); H1 was $12.3M. The quarterly ratio exceeds ~2%; 1,663,042 shares were vested/exercisable and 24,722 probable of vesting, with no Holder exercise through June 30. Non-cash recognition still represents an economic give-back and potential dilution; do not assign the entire charge to one tranche or equate the Holder with the anonymous largest customer."
+          "zh": "Q3 10-Q（2026-11-04 申报）：权益变动表列单季权证冲减收入 $18.084M，占列报收入 $584.899M 的 3.09%（以冲减前收入为分母则为 3.00%），两种口径均超过约 2% 门槛。附注 9 披露截至 9 月 30 日，1,866,936 股对应权证已归属并可行权，另有 27,272 股很可能归属，Holder 尚未行权。申报将 2026 年 2 月采购挂钩权证列为发给同一 Holder，未证实向第二家客户发行。",
+          "en": "Q3 10-Q (filed 2026-11-04): the equity statement records $18.084M of quarterly warrant contra-revenue, 3.09% of $584.899M reported revenue (3.00% of revenue before the reduction). Both ratios exceed the ~2% threshold. Note 9 reports warrants covering 1,866,936 vested and exercisable shares and 27,272 shares probable of vesting at September 30, with no exercise by the Holder. The filing identifies the same Holder as the recipient of the February 2026 purchase-linked warrant and provides no confirmation of issuance to a second customer."
         },
         "nextCheck": "每季现金流量表的权证冲减收入行与毛利率 / quarterly warrant contra-revenue line in the cash-flow statement and gross margin",
         "nextCheckDate": "2026-11",
         "reading": "breached",
-        "readingAsOf": "2026-08-05"
+        "readingAsOf": "2026-08-05",
+        "readingNote": "结构化评级仍引用 2026-08-05 的 Q2 裁定。2026-11-04 申报的 Q3 数字再次证实同一门槛已触发，供独立复核。 / The structured grade still cites the Q2 adjudication dated 2026-08-05. Q3 figures filed on 2026-11-04 confirm the same threshold was exceeded and are available for independent review."
       },
       {
         "id": "scale-up-socket-absorption",
