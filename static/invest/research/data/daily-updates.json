@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "almonty-2026",
+      "signalId": "almonty-sangdong-water-treatment-ramp-20261122",
+      "type": "facts",
+      "evidenceDate": "2026-11-22",
+      "title": {
+        "en": "Almonty identifies water treatment as the bottleneck to continuous Sangdong operation",
+        "zh": "Almonty 披露 Sangdong 连续运行的水处理瓶颈"
+      },
+      "change": {
+        "en": "In Almonty’s November 8 newsletter, CEO Lewis Black said Sangdong began a 24-hour operating trial on November 1, stopped after ten hours when equipment broke, and reopened two hours later. On November 22 he identified water treatment as the bottleneck, said a replacement filter press was on site, and expected installation by November 29 and continuous operation by month-end.",
+        "zh": "Almonty 首席执行官 Lewis Black 在 11 月 8 日公司通讯中称，Sangdong 于 11 月 1 日开始全天试运行，十小时后因设备故障停机，两小时后重启。11 月 22 日，他称水处理是瓶颈，替换压滤机已到场，预计 11 月 29 日前完成安装、月底实现全天运行。"
+      },
+      "meaning": {
+        "en": "The newsletter gives a plant rating of 50,000 tonnes per month once running continuously. The disclosures reviewed leave installation, sustained 24-hour operation and achieved throughput unconfirmed. The original ramp-plan trigger remains unclear.",
+        "zh": "通讯给出连续运行后的额定月处理量 5 万吨。已核披露尚未确认安装完成、持续全天运行或实际处理量，原放量触发条件维持 unclear。"
+      },
+      "next": {
+        "en": "Check subsequent issuer disclosure for the actual installation date, sustained operating hours, Phase I throughput, concentrate output and unit cash cost against like-for-like ramp milestones.",
+        "zh": "核对后续发行人披露的安装完成日期、实际连续运行时长，以及一期实际处理量、精矿产量和单位现金成本，并与同口径爬坡里程碑对照。"
+      },
+      "id": "research-e5b6348da0bd4e58c0bdc541e27588ae11d36ab60990cbec00ef38338a90f868",
+      "publishedDate": "2026-12-05",
+      "company": "Almonty Industries",
+      "ticker": "ALM"
+    },
+    {
       "reportId": "alab-2026",
       "signalId": "alab-q3-2026-10q-warrant-monitoring-20261104",
       "type": "facts",
