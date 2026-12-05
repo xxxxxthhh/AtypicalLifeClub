@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "salesforce-2026",
+      "signalId": "salesforce-q3-gaap-margin-expectation-gap-20261203",
+      "type": "facts",
+      "evidenceDate": "2026-12-03",
+      "title": {
+        "en": "Salesforce quarterly GAAP operating margin expands year over year",
+        "zh": "Salesforce 单季 GAAP 经营利润率恢复同比扩张"
+      },
+      "change": {
+        "en": "FY2027 Q3 GAAP operating margin rose to 22.8% from 21.3% a year earlier, up about 1.5 percentage points.",
+        "zh": "FY2027 Q3 的 GAAP 经营利润率由上年同期的 21.3% 升至 22.8%，同比增加约 1.5 个百分点。"
+      },
+      "meaning": {
+        "en": "Margin expanded year over year, so the two monitoring conditions did not both hold for the quarter.",
+        "zh": "利润率已同比扩张，原监测的两项条件在本季没有同时成立。"
+      },
+      "next": {
+        "en": "Use the next quarterly filing to check whether operating margin continues to expand year over year.",
+        "zh": "用下一季申报验证经营利润率是否持续同比扩张。"
+      },
+      "id": "research-48a88aa4ef0d1181d9765e0e4f0a6cb6fc7bc9ece9ac635722708006562aa2fc",
+      "publishedDate": "2026-12-05",
+      "company": "Salesforce",
+      "ticker": "CRM"
+    },
+    {
       "reportId": "amzn-2026",
       "signalId": "amazon-convertible-notes-closing-20261204",
       "type": "facts",
