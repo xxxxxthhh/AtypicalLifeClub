@@ -1,13 +1,15 @@
 # Amazon.com (AMZN) Deep Research Report
 
 Coverage date: 2026-02-11
-Last updated: 2026-12-04
+Last updated: 2026-12-05
 Ticker: NASDAQ: AMZN
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive Summary
+
+> **2026-12-04 · Amazon closes $13 billion convertible senior notes offering** Amazon disclosed that it closed a private offering on December 4 of $13.0 billion in aggregate principal of 0.75% convertible senior notes due 2030. Estimated proceeds after initial purchasers’ discounts and before offering expenses were $12.960 billion. The transaction adds evidence about financing cash flow. The trailing free-cash-flow trough and the change in comparable long-term debt still depend on subsequent financial statements, leaving the combined trigger unclear. Check financing cash flow, long-term debt and recomputed trailing free cash flow in the next filing. The report retains the historical valuation basis of 2026-07-30 and its published stance and conviction. [December 4 Form 8-K](https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm)
 
 > **2026-12-01 monitoring update · Trainium use on Bedrock.** Amazon says Trainium powers most Amazon Bedrock traffic and Anthropic’s Claude models run on more than one million Trainium2 chips. It also restated OpenAI’s commitment to 2 GW of Trainium capacity starting in 2027. Bedrock traffic covers one service, and Anthropic’s chip count is customer-specific. The disclosure gives neither comparable AWS-wide accelerator shares nor actual deployments against the commitment schedule, so the substitution trigger remains unclear. The report retains its historical valuation basis and the published stance and conviction are unchanged. [Amazon disclosure](https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip)
 
