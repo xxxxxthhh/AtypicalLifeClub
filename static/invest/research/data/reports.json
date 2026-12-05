@@ -9695,7 +9695,7 @@
     ],
     "category": "tech",
     "date": "2026-07-04",
-    "lastUpdate": "2026-12-04",
+    "lastUpdate": "2026-12-05",
     "file": "/invest/research/reports/view.html?id=marvell-2026",
     "markdownFiles": {
       "zh": "/invest/research/Marvell_深度研究报告_2026-07.md",
@@ -9779,11 +9779,14 @@
           "en": "NVIDIA's $2B investment and NVLink Fusion move from ecosystem announcement to recognized revenue and margin contribution"
         },
         "latest": {
-          "zh": "Marvell 将提供 custom XPU 和 NVLink-compatible scale-up networking",
-          "en": "Marvell is expected to provide custom XPUs and NVLink-compatible scale-up networking"
+          "zh": "Marvell 在 FY2027 Q3 的 10-Q 中确认，3 月 31 日向 NVIDIA 发行 A 系列可转换优先股，总购买价 20 亿美元。前九个月融资现金流分析列示了该笔优先股发行所得。 已确认的是股权融资。季报按终端市场披露收入，仍未单列 NVLink Fusion 的已确认收入或毛利贡献，原触发条件仍不明。 来源 https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000034/mrvl-20261031.htm · https://investor.marvell.com/news-events/press-releases/detail/1019/nvidia-ai-ecosystem-expands-as-marvell-joins-forces-through-nvlink-fusion",
+          "en": "Marvell’s FY2027 Q3 Form 10-Q confirms that it issued Series A convertible preferred stock to NVIDIA on March 31 for an aggregate $2.0 billion. Its nine-month financing cash-flow discussion identifies the proceeds from the preferred-stock issuance. The filing substantiates the equity financing. Its revenue breakdown is by end market and does not isolate recognized NVLink Fusion revenue or gross-margin contribution, leaving the trigger unresolved. Sources https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000034/mrvl-20261031.htm · https://investor.marvell.com/news-events/press-releases/detail/1019/nvidia-ai-ecosystem-expands-as-marvell-joins-forces-through-nvlink-fusion"
         },
         "nextCheck": "NVLink Fusion 产品化 / productization milestones",
-        "nextCheckDate": "2026-12"
+        "nextCheckDate": "2026-12",
+        "reading": "unclear",
+        "readingAsOf": "2026-12-01",
+        "readingNote": "已确认的是股权融资。季报按终端市场披露收入，仍未单列 NVLink Fusion 的已确认收入或毛利贡献，原触发条件仍不明。 / The filing substantiates the equity financing. Its revenue breakdown is by end market and does not isolate recognized NVLink Fusion revenue or gross-margin contribution, leaving the trigger unresolved."
       },
       {
         "id": "celestial-ai-integration",

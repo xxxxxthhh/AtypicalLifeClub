@@ -1,13 +1,15 @@
 # Marvell Technology（MRVL）深度研究报告
 
 标的收录日期：2026-07-04
-最近更新日期：2026-12-04
+最近更新日期：2026-12-05
 代码：NASDAQ: MRVL
 免责声明：本报告仅用于信息与研究交流，不构成任何投资建议，请自行完成尽职调查。
 
 ---
 
 ## 执行摘要
+
+> **2026-12-01 · Marvell 季报单列 NVIDIA 优先股融资**  Marvell 在 FY2027 Q3 的 10-Q 中确认，3 月 31 日向 NVIDIA 发行 A 系列可转换优先股，总购买价 20 亿美元。前九个月融资现金流分析列示了该笔优先股发行所得。 已确认的是股权融资。季报按终端市场披露收入，仍未单列 NVLink Fusion 的已确认收入或毛利贡献，原触发条件仍不明。 等待发行人直接披露 NVLink Fusion 项目开始确认收入及毛利贡献。 估值沿用原历史口径。已发布立场和确信度沿用原记录。 [1](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000034/mrvl-20261031.htm) · [2](https://investor.marvell.com/news-events/press-releases/detail/1019/nvidia-ai-ecosystem-expands-as-marvell-joins-forces-through-nvlink-fusion)
 
 > **2026-12-01 · Marvell 的 FY2027 收入展望也有所改善。** 公司表示，FY2027 展望较上次电话会的约 120 亿美元增强。前三季实际净收入 83.123 亿美元，加上第四季指引中值 39 亿美元（±5%），隐含 FY2027 净收入约 122.123 亿美元。结合 FY2028 展望上调，两年均未触发收入展望下修条件。全年推算包含指引。估值沿用报告注明的历史口径，已发布的立场和确信度维持原裁定。 [业绩电话会](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133817/tm2630233d7_425.htm) · [业绩附件](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001104659-26-133339/tm2630963d1_ex99-1.htm)
 
