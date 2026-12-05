@@ -7858,8 +7858,8 @@
     "priceSymbol": "TSM",
     "title": "TSMC 深度研究报告 - AI 基建链的先进制程与封装公共约束",
     "titleEn": "TSMC Deep Research Report - The Advanced-Node and Packaging Constraint in AI Infrastructure",
-    "summary": "11 月 25 日 Form 6-K 披露，台积电及子公司 10 月取得房屋及设施共新台币 388 亿元。当月无董事会批准的资本拨款。 AI 基础设施书 foundry 层补位：TSMC 是整条链最硬的制造瓶颈，而不是又一个芯片设计公司。2026Q2 收入 US$40.20B（同比 +33.7%）落在指引区间上沿，毛利率 67.7% 高于 65.5-67.5% 指引；2nm 首次贡献 3% wafer revenue、7nm 及以下占 77%，HPC 占收入 66%。管理层把全年收入增速展望上调至略高于 40%，并把 2026 capex 从原 $52-56B 区间上调至 $60-64B；Q3 指引 US$44.6-45.8B。2026-07-31 重新锚定：ADR $403.31（2026-07-30 收盘）、约 $2.09T 市值、约 12.8x 2026E EV/Sales，隐含收入 CAGR 要求降至约 17%，低于未变的 20-22% 基准情景，预期差转为温和正向，立场由中性观察上调为偏多 / 中确信。",
-    "summaryEn": "The November 25 Form 6-K lists NT$38.8 billion in October buildings and facilities acquisitions by TSMC and its subsidiaries. It reports no board-approved capital appropriations for the month. Foundry-layer coverage for the AI-infrastructure book: TSMC is the hard manufacturing bottleneck in the chain, not another chip designer. Q2 2026 revenue was US$40.20B (+33.7% YoY), at the top of guidance, with gross margin of 67.7% above the 65.5-67.5% guide; 2nm contributed 3% of wafer revenue for the first time, 7nm-and-below reached 77%, and HPC was 66% of revenue. Management lifted full-year revenue growth to slightly above 40% and raised 2026 capex from the prior $52-56B range to $60-64B, while guiding Q3 revenue to US$44.6-45.8B. Re-anchored on 2026-07-31: the ADR closed at $403.31 on 2026-07-30, about $2.09T market cap and about 12.8x 2026E EV/Sales, cutting the implied revenue CAGR requirement to roughly 17% — below the unchanged 20-22% base case. The expectation gap turns modestly positive, so the stance moves from neutral watch to constructive / medium conviction.",
+    "summary": "台积电董事会 11 月 10 日批准约 409.267 亿美元的多用途资本拨款，列示用途包括先进封装。申报未单列封装金额或交付进度，交付瓶颈仍待核实。 11 月 25 日 Form 6-K 披露，台积电及子公司 10 月取得房屋及设施共新台币 388 亿元。当月无董事会批准的资本拨款。 AI 基础设施书 foundry 层补位：TSMC 是整条链最硬的制造瓶颈，而不是又一个芯片设计公司。2026Q2 收入 US$40.20B（同比 +33.7%）落在指引区间上沿，毛利率 67.7% 高于 65.5-67.5% 指引；2nm 首次贡献 3% wafer revenue、7nm 及以下占 77%，HPC 占收入 66%。管理层把全年收入增速展望上调至略高于 40%，并把 2026 capex 从原 $52-56B 区间上调至 $60-64B；Q3 指引 US$44.6-45.8B。2026-07-31 重新锚定：ADR $403.31（2026-07-30 收盘）、约 $2.09T 市值、约 12.8x 2026E EV/Sales，隐含收入 CAGR 要求降至约 17%，低于未变的 20-22% 基准情景，预期差转为温和正向，立场由中性观察上调为偏多 / 中确信。",
+    "summaryEn": "On November 10, TSMC’s board approved approximately US$40.9267 billion in capital appropriations across several purposes, including advanced packaging. The filing gives no separate packaging allocation or delivery timeline, so the delivery constraint remains unclear. The November 25 Form 6-K lists NT$38.8 billion in October buildings and facilities acquisitions by TSMC and its subsidiaries. It reports no board-approved capital appropriations for the month. Foundry-layer coverage for the AI-infrastructure book: TSMC is the hard manufacturing bottleneck in the chain, not another chip designer. Q2 2026 revenue was US$40.20B (+33.7% YoY), at the top of guidance, with gross margin of 67.7% above the 65.5-67.5% guide; 2nm contributed 3% of wafer revenue for the first time, 7nm-and-below reached 77%, and HPC was 66% of revenue. Management lifted full-year revenue growth to slightly above 40% and raised 2026 capex from the prior $52-56B range to $60-64B, while guiding Q3 revenue to US$44.6-45.8B. Re-anchored on 2026-07-31: the ADR closed at $403.31 on 2026-07-30, about $2.09T market cap and about 12.8x 2026E EV/Sales, cutting the implied revenue CAGR requirement to roughly 17% — below the unchanged 20-22% base case. The expectation gap turns modestly positive, so the stance moves from neutral watch to constructive / medium conviction.",
     "tags": [
       "晶圆代工",
       "AI基础设施",
@@ -7868,7 +7868,7 @@
     ],
     "category": "tech",
     "date": "2026-07-04",
-    "lastUpdate": "2026-12-04",
+    "lastUpdate": "2026-12-06",
     "file": "/invest/research/reports/view.html?id=tsmc-2026",
     "markdownFiles": {
       "zh": "/invest/research/TSMC_深度研究报告_2026-07.md",
@@ -7993,10 +7993,12 @@
           "en": "advanced packaging keeps constraining AI accelerator delivery, or expansion shifts the bottleneck to HBM / substrates / end demand"
         },
         "latest": {
-          "zh": "AI accelerator 供给不只取决于 wafer，也取决于 CoWoS/3DFabric 与 HBM 连接",
-          "en": "AI accelerator supply depends not only on wafers but also on CoWoS / 3DFabric and HBM integration"
+          "zh": "2026-11-10 Form 6-K：台积电董事会批准约 409.267 亿美元资本拨款，列示用途包括建置和升级先进封装、成熟及／或特殊制程产能。申报未单列封装款项、支出时间、CoWoS/3DFabric 产出或客户交付排期，也未披露 HBM、基板或终端需求是否成为新瓶颈。原触发条件的两个分支仍待核实。https://www.sec.gov/Archives/edgar/data/1046179/000104617926000797/tsm-boardx202611xx.htm",
+          "en": "The November 10, 2026 Form 6-K reports approximately US$40.9267 billion in capital appropriations, including installation and upgrade of advanced packaging, mature and/or specialty technology capacity among the listed purposes. The filing gives no packaging allocation, spending timeline, CoWoS/3DFabric output or customer delivery schedules, and does not show whether HBM, substrates or end demand became the bottleneck. Both parts of the original trigger remain unclear. https://www.sec.gov/Archives/edgar/data/1046179/000104617926000797/tsm-boardx202611xx.htm"
         },
-        "nextCheck": "先进封装扩产与客户交付 / packaging expansion and customer delivery cadence"
+        "nextCheck": "先进封装扩产与客户交付 / packaging expansion and customer delivery cadence",
+        "reading": "unclear",
+        "readingAsOf": "2026-11-10"
       },
       {
         "id": "customer-concentration",

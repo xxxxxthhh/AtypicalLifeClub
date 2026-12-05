@@ -1,11 +1,13 @@
 # TSMC (TSM) Deep Research Report
 
 Coverage date: 2026-07-04
-Last updated: 2026-12-04
+Last updated: 2026-12-06
 Ticker: NYSE: TSM / TWSE: 2330
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
+
+> **2026-12-06 advanced-packaging monitoring.** TSMC’s board approved approximately US$40.9267 billion in capital appropriations on November 10. The listed purposes include installation and upgrade of advanced packaging, mature and/or specialty technology capacity, alongside advanced process capacity, fab construction and other investments. The filing gives a combined authorization and leaves the packaging allocation, spending timetable and CoWoS/3DFabric output unspecified. Without customer delivery schedules and comparable HBM, substrate and end-demand data, both parts of the delivery-bottleneck trigger remain unclear. The historical valuation basis dated 2026-07-30 and the published stance and conviction are unchanged. [November 10 Form 6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000797/tsm-boardx202611xx.htm)
 
 > **2026-12-04 customer concentration and overseas fab monitoring.** The FY2025 Form 20-F puts the ten largest customers at 78% of annual net revenue, up from 76% in FY2024. The two largest accounted for 19% and 17% in FY2025, versus 22% and 12% in FY2024. The September 2026 financial statements separately put the ten largest customers at 87% of accounts receivable, versus 84% at December 2025 and 85% at September 2025. The filings give no customer names for these figures, customer production schedules or resulting advanced-node utilization changes. The concentration trigger remains unclear. Q3 2026 consolidated gross margin was 66.4%, calculated from NT$992.38 billion gross profit and NT$1,494.24 billion net revenue. The same filing discloses overseas fab subsidies, while the amount passed through in customer pricing and the structural margin impact by fab remain unquantified. The overseas fab trigger remains unclear. The historical valuation basis dated 2026-07-30 and the published stance and conviction are unchanged. [FY2025 Form 20-F](https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm) · [Q3 financial statements](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm)
 
