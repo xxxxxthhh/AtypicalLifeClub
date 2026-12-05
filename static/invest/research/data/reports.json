@@ -5350,7 +5350,7 @@
     ],
     "category": "tech",
     "date": "2026-02-11",
-    "lastUpdate": "2026-12-04",
+    "lastUpdate": "2026-12-05",
     "coverageTier": "full",
     "period": "FY2027 Q2",
     "versionType": "incremental",
@@ -5495,13 +5495,14 @@
           "en": "Core forward P/E exceeds 20x while GAAP operating margin has not returned to year-over-year expansion"
         },
         "latest": {
-          "zh": "按2026-08-27收盘$252.05与核心EPS约$13.71计，核心Forward P/E约18.38x；GAAP经营利润率为20.5%、同比-2.3pt。价格已高于两条中高置信度估值区间上沿，但18.38x仍低于20x门槛，评级为within。",
-          "en": "At the 2026-08-27 close of $252.05 and core EPS of about $13.71, core forward P/E is about 18.38x; GAAP operating margin is 20.5%, down 2.3pts year over year. The price is above both Med-High confidence valuation ranges, but 18.38x remains below the 20x threshold, so the reading is within."
+          "zh": "2026-12-03 提交的 FY2027 Q3 10-Q 显示，季度 GAAP 经营利润率约为 22.8%（26.57 亿美元 ÷ 116.30 亿美元），上年同期为 21.3%（21.88 亿美元 ÷ 102.59 亿美元），同比上升约 1.5 个百分点。历史估值口径仍为 2026-08-27 收盘 $252.05、核心 EPS 约 $13.71、核心 Forward P/E 约 18.38x。来源：https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm",
+          "en": "The FY2027 Q3 Form 10-Q filed 2026-12-03 gives quarterly GAAP operating margins of about 22.8% ($2.657B ÷ $11.630B) and 21.3% a year earlier ($2.188B ÷ $10.259B), an increase of about 1.5 percentage points. The historical valuation basis remains the 2026-08-27 close of $252.05, core EPS of about $13.71 and core forward P/E of about 18.38x. Source: https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm"
         },
         "nextCheck": "Next completed-session price ledger and FY2027 Q3 results",
         "nextCheckDate": "2026-11",
         "reading": "within",
-        "readingAsOf": "2026-08-27"
+        "readingAsOf": "2026-12-03",
+        "readingNote": "FY2027 Q3 合并 GAAP 经营利润率恢复同比扩张，因此原触发条件要求的两项同时成立在本季不满足。本次未计算当前核心 Forward P/E。 / Consolidated GAAP operating margin expanded year over year in FY2027 Q3, so the two conditions required by the trigger do not both hold for this quarter. Current core forward P/E was not calculated."
       }
     ]
   },
