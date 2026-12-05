@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "alab-2026",
+      "signalId": "alab-q3-2026-10q-warrant-monitoring-20261104",
+      "type": "facts",
+      "evidenceDate": "2026-11-04",
+      "title": {
+        "en": "Astera Labs Q3 customer-warrant contra-revenue reaches 3.09%, above the ~2% threshold",
+        "zh": "Astera Labs Q3 客户权证冲减占收入 3.09%，超过约 2% 门槛"
+      },
+      "change": {
+        "en": "The Q3 filing records $18.084M in customer-warrant contra-revenue, equal to 3.09% of reported revenue.",
+        "zh": "Q3 申报列示客户权证冲减收入 1,808.4 万美元，占列报收入的 3.09%。"
+      },
+      "meaning": {
+        "en": "The charge exceeds the existing roughly 2% threshold. The filing identifies the existing Holder as the recipient of the February warrant.",
+        "zh": "冲减超过既有约 2% 的门槛。申报显示 2 月新增权证发给原持有人。"
+      },
+      "next": {
+        "en": "Check the next quarterly filing for the size of the contra-revenue and any warrant issued to a second customer.",
+        "zh": "查阅下一份季度申报，核对冲减金额及是否向第二家客户发行权证。"
+      },
+      "id": "research-dee3a8ca8fdb886399d4501c96ee70a5d1709d0c850a79837a2fa58e9bb5bdb9",
+      "publishedDate": "2026-12-05",
+      "company": "Astera Labs",
+      "ticker": "ALAB"
+    },
+    {
       "reportId": "synopsys-2026",
       "signalId": "synopsys-ansys-revenue-bridge-and-multiphysics-fusion-2026-08",
       "type": "facts",
