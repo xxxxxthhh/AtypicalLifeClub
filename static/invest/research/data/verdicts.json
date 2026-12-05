@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29",
-  "dataAsOf": "2026-11-27",
+  "generatedAt": "2026-12-05",
+  "dataAsOf": "2026-12-04",
   "benchmark": "SMH",
   "entries": [
     {
@@ -1289,6 +1289,25 @@
       "bookBenchmarkChangePct": -8.7,
       "bookRelativePct": -2.1,
       "daysHeld": 29,
+      "migration": false,
+      "benchmarkSymbol": "SMH"
+    },
+    {
+      "reportId": "cadence-2026",
+      "fromStance": "neutral-watch",
+      "toStance": "cautious",
+      "toConviction": "low",
+      "startDate": "2026-07-31",
+      "startPrice": 332.82,
+      "endDate": "2026-12-05",
+      "endPrice": 292.62,
+      "changePct": -12.1,
+      "benchmarkChangePct": -18.5,
+      "relativePct": 6.4,
+      "bookBenchmarkSymbol": "SMH",
+      "bookBenchmarkChangePct": -18.5,
+      "bookRelativePct": 6.4,
+      "daysHeld": 127,
       "migration": false,
       "benchmarkSymbol": "SMH"
     },
