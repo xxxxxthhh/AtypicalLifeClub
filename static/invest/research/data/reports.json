@@ -1296,7 +1296,7 @@
     ],
     "category": "tech",
     "date": "2026-07-05",
-    "lastUpdate": "2026-12-02",
+    "lastUpdate": "2026-12-05",
     "file": "/invest/research/reports/view.html?id=synopsys-2026",
     "markdownFiles": {
       "zh": "/invest/research/Synopsys_深度研究报告_2026-07.md",
@@ -1387,8 +1387,8 @@
           "en": "Ansys revenue and simulation synergies expand the platform rather than dilute execution"
         },
         "latest": {
-          "zh": "FY2026 全年指引现含约 $2.98B 预期 Ansys 收入（此前约 $2.96B）；Ansys 在 Q3 FY2026 贡献 $622.2M、前九个月贡献 $2.2B，CFO 称 Ansys 当季表现强劲，公司同时上调全年营收、non-GAAP 经营利润率、每股收益与现金流指引。评为 `within`：平台口径在扩大而非稀释执行。证据边界：同比增幅系 Ansys 完整期间对上年同期部分期间，不是有机增长口径；另公司 2026-08-26 的 Form 8-K/A 披露董事会于 2026-08-21 将 2025-11-09 重组计划税前费用估计由 $300M-$350M 上调至 $425M-$500M，即区间两端增加 $125M-$150M、中点由 $325M 升至 $462.5M（+42.3%）。该文件并未将重组与 Ansys 整合相联系，此处不作该归因。",
-          "en": "FY2026 full-year guidance now includes about $2.98B of expected Ansys revenue, up from about $2.96B; Ansys contributed $622.2M in Q3 FY2026 and $2.2B over nine months, the CFO described a strong quarter from Ansys, and the company raised full-year revenue, non-GAAP operating margin, EPS and cash-flow guidance. Graded `within`: the platform caliber is expanding rather than diluting execution. Evidence limits: year-over-year growth compares a full period of Ansys against a partial prior-year period and is not an organic caliber; separately, the Form 8-K/A of 2026-08-26 discloses that on 2026-08-21 the Board raised the pre-tax charge estimate for the 2025-11-09 restructuring plan from $300M-$350M to $425M-$500M, increasing the endpoints by $125M-$150M and the midpoint from $325M to $462.5M (+42.3%). That filing does not connect the restructuring to the Ansys integration and no such attribution is made here."
+          "zh": "FY2026 全年指引含约 $2.98B 预期 Ansys 收入（此前约 $2.96B）。10-Q 列示，按本期完整期间对上年同期部分期间，Ansys 收入在 Q3 同比增加 $622.2M、前九个月增加约 $2.2B。这两个数字衡量同比增量。CFO 称 Ansys 当季表现强劲，公司上调全年营收、non-GAAP 经营利润率、每股收益与现金流指引。6 月 17 日，Synopsys 宣布首批 Multiphysics Fusion 解决方案已向客户开放部署，将 Synopsys EDA 与 Ansys 签核分析整合到时序签核、设计收敛、多芯粒设计和模拟设计流程。产品层面的整合与 Q3 收入增量支持现有读数，联合产品采用规模、收入与全年执行仍待复核。公司 2026-08-26 的 Form 8-K/A 披露董事会于 2026-08-21 将 2025-11-09 重组计划税前费用估计由 $300M–$350M 上调至 $425M–$500M，区间两端各增加 $125M 和 $150M，中点由 $325M 升至 $462.5M（+42.3%）。该文件未将重组与 Ansys 整合相联系。",
+          "en": "FY2026 guidance includes about $2.98B of expected Ansys revenue, up from about $2.96B. The Form 10-Q quantifies year-over-year Ansys revenue increases of $622.2M in Q3 and about $2.2B over nine months, comparing a full current period with a partial prior-year period. The CFO described a strong quarter from Ansys, and the company raised full-year revenue, non-GAAP operating margin, EPS and cash-flow guidance. On June 17, Synopsys announced customer availability of the first Multiphysics Fusion solutions, combining its EDA with Ansys signoff analysis for timing signoff, design closure, multi-die and analog workflows. The documented product integration and Q3 revenue increase support the existing reading. Adoption, sales of the joint products and full-year execution still need confirmation. Separately, the August 26 Form 8-K/A discloses that on August 21 the Board raised the pre-tax charge estimate for the November 9, 2025 restructuring plan from $300M–$350M to $425M–$500M. The endpoints increased by $125M and $150M and the midpoint rose from $325M to $462.5M (+42.3%). The filing does not link the restructuring to Ansys integration."
         },
         "nextCheck": "Q4/FY2026 财报 / Q4 and FY2026 results",
         "nextCheckDate": "2026-12",
