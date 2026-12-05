@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "tsmc-2026",
+      "signalId": "tsmc-board-packaging-appropriations-20261110",
+      "type": "facts",
+      "evidenceDate": "2026-11-10",
+      "title": {
+        "en": "TSMC’s November capital authorization includes advanced packaging",
+        "zh": "台积电 11 月董事会资本拨款用途包括先进封装"
+      },
+      "change": {
+        "en": "On November 10, TSMC authorized about US$40.9267 billion across several purposes, including installation and upgrades of advanced packaging, mature and/or specialty technology capacity.",
+        "zh": "台积电董事会 11 月 10 日批准多用途资本拨款约 409.267 亿美元，列示用途包括建置和升级先进封装、成熟及／或特殊制程产能。"
+      },
+      "meaning": {
+        "en": "The board approval confirms advanced packaging is among the authorized uses. The filing gives no dedicated allocation or output timeline, so the delivery constraint remains unclear.",
+        "zh": "董事会批准的用途涵盖先进封装。申报未列专用金额或产出时间，交付瓶颈仍待确认。"
+      },
+      "next": {
+        "en": "Check actual CoWoS/3DFabric capacity and customer deliveries alongside HBM, substrate and end-demand data.",
+        "zh": "核对 CoWoS/3DFabric 实际产能、客户交付及同期 HBM、基板和终端需求。"
+      },
+      "id": "research-1b9c26931e75c55797cfb5a5d6e9bc13450c49b5c092fd582d8733924c713cd1",
+      "publishedDate": "2026-12-06",
+      "company": "Taiwan Semiconductor Manufacturing Company",
+      "ticker": "TSM"
+    },
+    {
       "reportId": "digital-realty-2026",
       "signalId": "digital-realty-q3-2026-commencement-lag-trigger",
       "type": "facts",
