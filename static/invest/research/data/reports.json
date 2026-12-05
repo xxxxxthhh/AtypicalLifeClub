@@ -2301,7 +2301,7 @@
     ],
     "category": "tech",
     "date": "2026-06-30",
-    "lastUpdate": "2026-11-05",
+    "lastUpdate": "2026-12-05",
     "file": "/invest/research/reports/view.html?id=arista-2026",
     "markdownFiles": {
       "zh": "/invest/research/Arista_Networks_深度研究报告_2026-06.md",
@@ -2404,11 +2404,14 @@
           "en": "multiple compression if growth or margins miss"
         },
         "latest": {
-          "zh": "2026-07-31 估值重锚（非财报，仅价格）：2026-07-30 收盘 $171.02（较 2026-06-29 旧锚点 $164.10 涨约 4.2%）；市值约 $215.3B、EV 约 $203B，约 21x EV/TTM revenue、约 49x 非 GAAP 运行率 EPS、约 58x TTM GAAP 净利润。隐含三年营收 CAGR 要求升至约 30-38%（旧口径约 28-36%）。立场维持 neutral watch / 中确信；2026-08-04 的 Q2 财报是下一个真正的基本面检验点。",
-          "en": "2026-07-31 valuation re-anchor (price-only, not an earnings update): ANET closed at $171.02 on 2026-07-30 (about +4.2% from the old 2026-06-29 anchor of $164.10); market cap about $215.3B, EV about $203B, about 21x EV/TTM revenue, about 49x non-GAAP run-rate EPS, about 58x TTM GAAP net income. The implied three-year revenue CAGR requirement rises to about 30-38% (old caliber about 28-36%). Stance stays neutral watch / medium conviction; the 2026-08-04 Q2 print is the next real fundamentals test."
+          "zh": "2026-07-31 估值重锚（非财报，仅价格）：2026-07-30 收盘 $171.02（较 2026-06-29 旧锚点 $164.10 涨约 4.2%）；市值约 $215.3B、EV 约 $203B，约 21x EV/TTM revenue、约 49x 非 GAAP 运行率 EPS、约 58x TTM GAAP 净利润。隐含三年营收 CAGR 要求升至约 30-38%（旧口径约 28-36%）。立场维持 neutral watch / 中确信；2026-08-04 的 Q2 财报是下一个真正的基本面检验点。 Arista 5 月指引为第二季收入约 28 亿美元、非 GAAP 营业利润率 46%–47%。8 月 4 日披露的实绩为 30.36 亿美元（同比增长 37.7%）及 49.9%，分别较指引高约 8.4% 和较区间上限高 2.9 个百分点。 按该报告既有的 Q2 公司指引基准，收入和营业利润率均未落空。该读数限于业绩与指引对照，未衡量交易倍数变化。 来源 https://www.sec.gov/Archives/edgar/data/1596532/000159653226000074/ex991q126-earningsrelease.htm · https://www.sec.gov/Archives/edgar/data/1596532/000159653226000174/ex991q226-earningsrelease.htm",
+          "en": "2026-07-31 valuation re-anchor (price-only, not an earnings update): ANET closed at $171.02 on 2026-07-30 (about +4.2% from the old 2026-06-29 anchor of $164.10); market cap about $215.3B, EV about $203B, about 21x EV/TTM revenue, about 49x non-GAAP run-rate EPS, about 58x TTM GAAP net income. The implied three-year revenue CAGR requirement rises to about 30-38% (old caliber about 28-36%). Stance stays neutral watch / medium conviction; the 2026-08-04 Q2 print is the next real fundamentals test. In May, Arista guided to about $2.8 billion in Q2 revenue and a 46%–47% non-GAAP operating margin. On August 4 it reported $3.036 billion in revenue, up 37.7% year over year and about 8.4% above guidance, and a 49.9% non-GAAP operating margin, 2.9 percentage points above the guided range. Neither metric missed the company guidance used as the report’s Q2 benchmark. This reading covers the results against guidance. It does not measure trading multiples. Sources https://www.sec.gov/Archives/edgar/data/1596532/000159653226000074/ex991q126-earningsrelease.htm · https://www.sec.gov/Archives/edgar/data/1596532/000159653226000174/ex991q226-earningsrelease.htm"
         },
         "nextCheck": "2026-Q2 财报 / Q2 earnings",
-        "nextCheckDate": "2026-08"
+        "nextCheckDate": "2026-08",
+        "reading": "within",
+        "readingAsOf": "2026-08-04",
+        "readingNote": "按该报告既有的 Q2 公司指引基准，收入和营业利润率均未落空。该读数限于业绩与指引对照，未衡量交易倍数变化。 / Neither metric missed the company guidance used as the report’s Q2 benchmark. This reading covers the results against guidance. It does not measure trading multiples."
       }
     ],
     "conviction": "medium",
