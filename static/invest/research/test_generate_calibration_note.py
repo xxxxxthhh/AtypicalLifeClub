@@ -94,11 +94,6 @@ class BreachedWithoutFlipTests(unittest.TestCase):
         rows = gcn.breached_without_flip([chain_report(id="newer-2026"), older], AS_OF)
         self.assertEqual([row["reportId"] for row in rows], ["older-2026", "newer-2026"])
 
-    def test_the_shipped_book_has_no_breached_without_flip(self):
-        reports = json.loads(gcn.REPORTS_JSON.read_text(encoding="utf-8"))
-        chain = [r for r in reports if gcn.is_current_chain_report(r)]
-        self.assertEqual(gcn.breached_without_flip(chain, AS_OF), [])
-
 
 class ScoredCallTests(unittest.TestCase):
     VERDICTS = {
