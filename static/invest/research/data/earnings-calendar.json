@@ -819,7 +819,7 @@
     },
     {
       "reportId": "axti-2026",
-      "company": "AXT Inc.",
+      "company": "AXT Inc",
       "expectedDate": "2026-10-29",
       "precision": "day",
       "status": "stale",
