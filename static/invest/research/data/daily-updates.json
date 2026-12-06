@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "crdo-2026",
+      "signalId": "credo-fy27-q2-cash-flow-less-sbc",
+      "type": "facts",
+      "evidenceDate": "2026-12-02",
+      "title": {
+        "en": "Credo Q2 free cash flow after stock-based compensation turns positive",
+        "zh": "Credo Q2 自由现金流扣除股权激励后转正"
+      },
+      "change": {
+        "en": "Q2 operating cash flow was $152.729M and cash capex was $30.902M. Free cash flow after stock-based compensation was positive $19.854M, following negative $5.030M in Q1.",
+        "zh": "Q2 经营现金流为 1.52729 亿美元，现金资本开支为 3090.2 万美元，自由现金流扣除股权激励后为正 1985.4 万美元，Q1 为负 503.0 万美元。"
+      },
+      "meaning": {
+        "en": "Cash generation improved for one quarter. The condition requires two consecutive positive quarters.",
+        "zh": "单季现金流改善，连续两季为正的监测条件仍待满足。"
+      },
+      "next": {
+        "en": "Recompute operating cash flow, cash capex and stock-based compensation on the same basis from the Q3 Form 10-Q.",
+        "zh": "按 Q3 10-Q 同口径复算经营现金流、现金资本开支及股权激励。"
+      },
+      "id": "research-617f7a7e83f4321ea47c49c87c0066252068bc82acb73d0e56b4eeca89feaa90",
+      "publishedDate": "2026-12-06",
+      "company": "Credo",
+      "ticker": "CRDO"
+    },
+    {
       "reportId": "tsmc-2026",
       "signalId": "tsmc-board-packaging-appropriations-20261110",
       "type": "facts",
