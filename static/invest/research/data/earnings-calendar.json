@@ -444,7 +444,7 @@
     },
     {
       "reportId": "paypal-2026",
-      "company": "PayPal Holdings Inc.",
+      "company": "PayPal Holdings, Inc.",
       "expectedDate": "2026-10-27",
       "precision": "day",
       "status": "stale",
