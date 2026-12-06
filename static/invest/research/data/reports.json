@@ -13377,8 +13377,8 @@
     "priceSymbol": "CRDO",
     "title": "Credo 深度研究报告 - 从有源铜缆到光学的架构与每股现金流检验",
     "titleEn": "Credo Deep Research Report - Testing Architecture and Cash per Share from Copper to Optics",
-    "summary": "2026-12-01 FY2027 Q2：实际收入 $540.189M，高于 $525M—$535M 指引；非 GAAP 毛利率 67.6%。Q2 单季现金流及 FY2027 光学组合收入实绩待披露。 2026-10-19 首次完整覆盖：以 2026-10-16 常规收盘 $169.70、187.951918M 股为锚，市值 $31.895B、EV $31.141B，19.57x EV/TTM 收入、14.16x 自估 FY2027E 收入。谨慎／中确信：20/50/30 情景加权 2029 年每股终值 $179.50、年化 +1.89%，低于 8% 参照及 10% 风险调整门槛；基准 FY2027—2030 CAGR 29.7%，10% 回报反需 38.3%。AEC 超过 90% 是收入增量口径，四家终端占 84%；光学超过 $500M 为公司 FY2027 预期，非 DustPhotonics 单体实际。",
-    "summaryEn": "December 1 FY2027 Q2 results: $540.189M revenue exceeded the $525M–$535M guide, and non-GAAP gross margin was 67.6%. Q2 standalone cash flow and FY2027 optical-portfolio actuals still await disclosure. Initial full coverage on 2026-10-19 at the 2026-10-16 regular close of $169.70 and 187.951918M issued shares: $31.895B market cap, $31.141B EV, 19.57x EV/TTM revenue and 14.16x report-estimated FY2027E revenue. Cautious / medium conviction: the 20/50/30 grid gives $179.50 weighted 2029 terminal value and +1.89% annualized, below both the 8% reference and 10% risk-adjusted hurdle. Base FY2027-2030 revenue CAGR is 29.7%, versus 38.3% needed for a 10% return. AECs contributed more than 90% of the revenue increment, not total revenue; four end customers represented 84%. More than $500M of FY2027 optical revenue is a portfolio expectation, not actual DustPhotonics stand-alone revenue.",
+    "summary": "2026-12-01 FY2027 Q2：实际收入 $540.189M，高于 $525M—$535M 指引；非 GAAP 毛利率 67.6%。12 月 2 日提交的 10-Q 与 Q1 申报相减，得出 Q2 单季经营现金流 $152.729M，自由现金流 $121.827M，扣除股权激励后为正 $19.854M，Q1 为负 $5.030M。FY2027 光学组合收入实绩仍待披露。 2026-10-19 首次完整覆盖：以 2026-10-16 常规收盘 $169.70、187.951918M 股为锚，市值 $31.895B、EV $31.141B，19.57x EV/TTM 收入、14.16x 自估 FY2027E 收入。谨慎／中确信：20/50/30 情景加权 2029 年每股终值 $179.50、年化 +1.89%，低于 8% 参照及 10% 风险调整门槛；基准 FY2027—2030 CAGR 29.7%，10% 回报反需 38.3%。AEC 超过 90% 是收入增量口径，四家终端占 84%；光学超过 $500M 为公司 FY2027 预期，非 DustPhotonics 单体实际。",
+    "summaryEn": "December 1 FY2027 Q2 results: $540.189M revenue exceeded the $525M–$535M guide, and non-GAAP gross margin was 67.6%. Subtracting the Q1 figures from the six-month totals in the Form 10-Q filed December 2 gives Q2 operating cash flow of $152.729M, free cash flow of $121.827M and free cash flow after stock-based compensation of positive $19.854M, versus negative $5.030M in Q1. FY2027 optical-portfolio actuals still await disclosure. Initial full coverage on 2026-10-19 at the 2026-10-16 regular close of $169.70 and 187.951918M issued shares: $31.895B market cap, $31.141B EV, 19.57x EV/TTM revenue and 14.16x report-estimated FY2027E revenue. Cautious / medium conviction: the 20/50/30 grid gives $179.50 weighted 2029 terminal value and +1.89% annualized, below both the 8% reference and 10% risk-adjusted hurdle. Base FY2027-2030 revenue CAGR is 29.7%, versus 38.3% needed for a 10% return. AECs contributed more than 90% of the revenue increment, not total revenue; four end customers represented 84%. More than $500M of FY2027 optical revenue is a portfolio expectation, not actual DustPhotonics stand-alone revenue.",
     "category": "tech",
     "tags": [
       "AI基础设施",
@@ -13387,7 +13387,7 @@
       "光连接"
     ],
     "date": "2026-10-19",
-    "lastUpdate": "2026-12-03",
+    "lastUpdate": "2026-12-06",
     "file": "/invest/research/reports/view.html?id=crdo-2026",
     "markdownFiles": {
       "zh": "/invest/research/Credo_深度研究报告_2026-10.md",
