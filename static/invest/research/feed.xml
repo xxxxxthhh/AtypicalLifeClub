@@ -6,6 +6,13 @@
     <description>Company research updates from Atypical Life Club.</description>
     <language>zh-CN</language>
     <item>
+      <title>Credo 深度研究报告 - 从有源铜缆到光学的架构与每股现金流检验 / Credo Deep Research Report - Testing Architecture and Cash per Share from Copper to Optics</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=crdo-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=crdo-2026#crdo-2026@2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-01 FY2027 Q2：实际收入 $540.189M，高于 $525M—$535M 指引；非 GAAP 毛利率 67.6%。12 月 2 日提交的 10-Q 与 Q1 申报相减，得出 Q2 单季经营现金流 $152.729M，自由现金流 $121.827M，扣除股权激励后为正 $19.854M，Q1 为负 $5.030M。FY2027 光学组合收入实绩仍待披露。 2026-10-19 首次完整覆盖：以 2026-10-16 常规收盘 $169.70、187.951918M 股为锚，市值 $31.895B、EV $31.141B，19.57x EV/TTM 收入、14.16x 自估 FY2027E 收入。谨慎／中确信：20/50/30 情景加权 2029 年每股终值 $179.50、年化 +1.89%，低于 8% 参照及 10% 风险调整门槛；基准 FY2027—2030 CAGR 29.7%，10% 回报反需 38.3%。AEC 超过 90% 是收入增量口径，四家终端占 84%；光学超过 $500M 为公司 FY2027 预期，非 DustPhotonics 单体实际。</description>
+    </item>
+    <item>
       <title>TSMC 深度研究报告 - AI 基建链的先进制程与封装公共约束 / TSMC Deep Research Report - The Advanced-Node and Packaging Constraint in AI Infrastructure</title>
       <link>https://atypicallife.club/invest/research/reports/view.html?id=tsmc-2026</link>
       <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=tsmc-2026#tsmc-2026@2026-12-06</guid>
@@ -158,13 +165,6 @@
       <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=amd-2026#amd-2026@2026-12-04</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
       <description>2026-11-05 — Q3 2026 10-Q（0000002488-26-000191，2026-11-04 申报）：AMD 分别于 2025 年 10 月和 2026 年 2 月向两家客户发行认股权证，各可购买至多 1.6 亿股；截至 2026-09-26 没有任何认股权证股份归属或可行权。10-Q 称公司只供应 Helios 所用的部分产品，不制造也不销售完整的 Helios 机架方案。 2026-11-04 — Q3 2026（季度截至 2026-09-26；8-K Ex 99.1 与演示稿，2026-11-03）收入 $13,377M（同比 +45%、环比 +16%），公司称超过指引上沿；Data Center 收入 $8,546M（同比 +97%、环比 +27%），分部营业利润 $2,882M；GAAP／非 GAAP 毛利率 54%／56%，GAAP／非 GAAP 摊薄 EPS $1.46／$2.09。Q4 2026 指引：收入约 $17B（±3%）、非 GAAP 毛利率约 55%。 公司称 Anthropic、Meta、Microsoft、OpenAI、Oracle Cloud Infrastructure 已在首批 Helios 机架上运行模型和负载，MI450 系列已上市并计入 Data Center 增长驱动；稿内没有已出货吉瓦数或 Meta 首个 1GW 的完成情况。ROCm 10 已发布。公司另称已宣布拟收购 World Labs 与 Taalas 的协议，稿内未给对价。 估值与立场仍按 2026-07-30 历史基础；Q3 实绩与新指引待 Mode B 重算，价格、估值数字、立场和确信度本包未更新。</description>
-    </item>
-    <item>
-      <title>Credo 深度研究报告 - 从有源铜缆到光学的架构与每股现金流检验 / Credo Deep Research Report - Testing Architecture and Cash per Share from Copper to Optics</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=crdo-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=crdo-2026#crdo-2026@2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-12-01 FY2027 Q2：实际收入 $540.189M，高于 $525M—$535M 指引；非 GAAP 毛利率 67.6%。Q2 单季现金流及 FY2027 光学组合收入实绩待披露。 2026-10-19 首次完整覆盖：以 2026-10-16 常规收盘 $169.70、187.951918M 股为锚，市值 $31.895B、EV $31.141B，19.57x EV/TTM 收入、14.16x 自估 FY2027E 收入。谨慎／中确信：20/50/30 情景加权 2029 年每股终值 $179.50、年化 +1.89%，低于 8% 参照及 10% 风险调整门槛；基准 FY2027—2030 CAGR 29.7%，10% 回报反需 38.3%。AEC 超过 90% 是收入增量口径，四家终端占 84%；光学超过 $500M 为公司 FY2027 预期，非 DustPhotonics 单体实际。</description>
     </item>
     <item>
       <title>Kioxia 铠侠深度研究报告 - NAND 发明者的 AI 存储超级周期与顶峰定价 / Kioxia Deep Research Report - The NAND Inventor's AI Storage Supercycle and Peak-Cycle Pricing</title>
