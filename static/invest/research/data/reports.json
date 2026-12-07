@@ -5354,7 +5354,7 @@
     ],
     "category": "tech",
     "date": "2026-02-11",
-    "lastUpdate": "2026-12-05",
+    "lastUpdate": "2026-12-07",
     "coverageTier": "full",
     "period": "FY2027 Q2",
     "versionType": "incremental",
@@ -5477,14 +5477,14 @@
           "en": "The FY2027 free-cash-flow growth guide of about 4-5% is cut"
         },
         "latest": {
-          "zh": "FY2027 自由现金流同比增速指引维持约 4%–5%。Q3 经营现金流 16.34 亿美元，现金资本开支 1.68 亿美元，自由现金流 14.66 亿美元，同比约 −32.7%。",
-          "en": "FY2027 FCF growth guidance held at about 4%–5%. Q3 operating cash flow was $1.634B and cash capex $168M, implying $1.466B of FCF, down about 32.7% YoY."
+          "zh": "FY2027 自由现金流同比增速指引维持约 4%–5%。Q3 经营现金流 16.34 亿美元，现金资本开支 1.68 亿美元，自由现金流 14.66 亿美元，同比约 −32.7%。12 月 3 日提交的 10-Q 披露，11 月以账上现金完成对 Listen Labs 的收购，收购日对价初估约 19 亿美元。Cresta 另行签约，现金对价约 27 亿美元，尚待交割。",
+          "en": "FY2027 FCF growth guidance held at about 4%–5%. Q3 operating cash flow was $1.634B and cash capex $168M, implying $1.466B of FCF, down about 32.7% YoY. The December 3 Form 10-Q discloses that Salesforce closed the Listen Labs acquisition in November using balance-sheet cash, with preliminary consideration of about $1.9B. The separate agreement to buy Cresta for about $2.7B in cash awaits closing."
         },
         "nextCheck": "FY2027 Q3 results (timing not yet issuer-confirmed)",
         "nextCheckDate": "2026-11",
         "reading": "within",
         "readingAsOf": "2026-12-02",
-        "readingNote": "FY2027 自由现金流同比增速指引维持约 4%–5%。Q3 经营现金流 16.34 亿美元，现金资本开支 1.68 亿美元，自由现金流 14.66 亿美元，同比约 −32.7%。 / FY2027 FCF growth guidance held at about 4%–5%. Q3 operating cash flow was $1.634B and cash capex $168M, implying $1.466B of FCF, down about 32.7% YoY."
+        "readingNote": "Q3 业绩稿的 FY2027 自由现金流增速指引维持约 4%–5%。12 月 3 日季报补充披露两项期后收购，现金与杠杆的实际变化待下一期申报。 / The Q3 release maintained FY2027 FCF growth guidance at about 4%–5%. The December 3 filing adds two subsequent acquisition events. Check the next filing for the actual effect on cash and leverage."
       },
       {
         "id": "valuation-expectation-gap",
