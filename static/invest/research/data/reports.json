@@ -11351,27 +11351,6 @@
         "nextCheck": "Amkor 与同层竞争者每季的产能、配给与交期口径，以及台积电的 CoWoS / 3DFabric 产能评论（事件驱动）/ quarterly capacity, allocation and lead-time commentary from Amkor and its peers, plus TSMC's CoWoS / 3DFabric capacity commentary (event-driven)",
         "reading": "unclear",
         "readingAsOf": "2026-10-29"
-      },
-      {
-        "id": "valuation-multiple-vs-capital-cycle",
-        "thesis": "either",
-        "theme": "valuation",
-        "metric": {
-          "zh": "估值倍数相对资本周期的位置",
-          "en": "Valuation multiple against the capital cycle"
-        },
-        "trigger": {
-          "zh": "EV/EBITDA 在自由现金流仍为负时升到约 12 倍以上（下调依据），或在自由现金流转正时压缩到约 7 倍以下（上调依据）",
-          "en": "EV/EBITDA rises above ~12x while free cash flow is still negative (downgrade evidence), or compresses below ~7x while free cash flow turns positive (upgrade evidence)"
-        },
-        "latest": {
-          "zh": "以 2026-07-30 收盘 $48.26 与 10-Q 封面 248,452,472 股计，市值约 $11.99B、企业价值约 $11.96B（净现金约 $26.5M）：约 21.6x 追溯 GAAP 市盈率、约 1.60x EV/追溯收入、约 8.6x EV/追溯 EBITDA（$1,391.5M）、约 18.6x EV/追溯经营利润、约 2.58x 市净率、约 18.6x 本报告 FY2026E EPS 约 $2.60；但 EV/（追溯 EBITDA 减追溯资本开支）为 $11.96B ÷ $24.6M，且追溯自由现金流为 -$172.4M；股价较 2026-06-22 收盘高点 $93.55 低 48.4%；提示：约 $15 亿预付款于 2027 年到账后将同时体现为现金与合同负债，简单的“市值减净现金”会把企业价值低估约 $15 亿",
-          "en": "At the 2026-07-30 close of $48.26 and the 248,452,472 shares on the 10-Q cover, market cap is about $11.99B and enterprise value about $11.96B (net cash ~$26.5M): about 21.6x trailing GAAP earnings, 1.60x EV/TTM revenue, 8.6x EV/TTM EBITDA ($1,391.5M), 18.6x EV/TTM operating income, 2.58x book and about 18.6x this report's FY2026E EPS of roughly $2.60. But EV over TTM EBITDA minus TTM capex is $11.96B divided by $24.6M, and trailing free cash flow is -$172.4M. The price is 48.4% below the 2026-06-22 closing high of $93.55. Note for future grading: once the ~$1.5B prepayment lands in 2027 it will sit as cash and as a contract liability simultaneously, so a naive market-cap-minus-net-cash EV will understate enterprise value by about $1.5B"
-        },
-        "nextCheck": "每季价格账本与 Q3/Q4 的 EBITDA 与自由现金流实绩 / quarterly price ledger and Q3/Q4 EBITDA and free-cash-flow actuals",
-        "nextCheckDate": "2026-10",
-        "reading": "within",
-        "readingAsOf": "2026-07-30"
       }
     ],
     "stanceRationale": {
