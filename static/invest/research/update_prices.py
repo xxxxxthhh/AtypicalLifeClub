@@ -15,6 +15,7 @@ from urllib.parse import quote, urlencode
 from urllib.request import Request, urlopen
 from dataclasses import dataclass
 from datetime import date, datetime, time, timedelta, timezone
+from decimal import Decimal
 from pathlib import Path
 from typing import Final, Union
 from zoneinfo import ZoneInfo
@@ -414,16 +415,16 @@ def build_price_entries(
         report_id = report_string(report, "id")
         symbol = report_string(report, "priceSymbol")
         price_as_of = parse_day(report.get("priceAsOf"), f"{report_id}.priceAsOf")
+        prior = previous.get(report_id)
+        known = (prior or {}).get("splitEvents") or []
         try:
             anchors = [price_as_of] + [
                 parse_day(stance_price_date(h), "stanceHistory price date")
                 for h in report.get("stanceHistory") or []
             ]
             quotes, currency, events = fetch_quotes(symbol, min(anchors) - timedelta(days=10), attempted_at, include_splits=True)
-            if previous.get(report_id, {}).get("splitEvents"):
-                known = previous[report_id]["splitEvents"]
-                if any(event not in events for event in known):
-                    raise PriceDataUnavailable("previously observed split action disappeared")
+            if any(event not in events for event in known):
+                raise PriceDataUnavailable("previously observed split action disappeared")
             # Keep corporate actions from today's intraday row even when its
             # price is excluded: the provider already adjusts earlier closes.
             quotes = completed_quotes(symbol, quotes, observed_at)
@@ -439,10 +440,20 @@ def build_price_entries(
                 fresh_through=latest_completed_calendar_day(symbol, observed_at),
                 split_events=events,
             )
+            # Yahoo can restate old closes before reporting the split action.
+            if prior and prior.get("baseDate") == entry["baseDate"] and not any(event not in known for event in events):
+                prior_base = finite_float(prior.get("basePrice"))
+                if prior_base is not None and prior_base > 0:
+                    # Compare the published decimals so exactly 1% is allowed.
+                    prior_price = Decimal(str(prior_base))
+                    change = abs(Decimal(str(entry["basePrice"])) - prior_price)
+                    if change > prior_price * Decimal("0.01"):
+                        raise PriceDataUnavailable(
+                            f"basePrice changed from {prior_base} to {entry['basePrice']} by more than 1% without a new split action"
+                        )
             print(f"  {str(entry['status']).upper()} {symbol}: {entry['lastClose']} ({entry['lastDate']})")
         except Exception as exc:
             failure_count += 1
-            prior = previous.get(report_id)
             if prior and prior.get("baseDate") != iso_day(price_as_of):
                 prior = None
             entry = build_failure_entry(report_id, symbol, attempted_at, prior)

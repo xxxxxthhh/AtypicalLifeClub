@@ -84,6 +84,79 @@ class PriceEntryTests(unittest.TestCase):
         self.assertEqual(entries[0]["status"], "missing")
         self.assertNotIn("baseDate", entries[0])
 
+    def test_early_split_adjustment_carries_forward_only_affected_symbol(self):
+        report = {
+            "id": "sandisk-2026", "priceSymbol": "SNDK", "priceAsOf": "2026-08-17",
+            "stanceHistory": [{"date": "2026-08-18", "priceAsOf": "2026-08-17", "price": 1786.85}],
+        }
+        other = {"id": "other", "priceSymbol": "OTHER", "priceAsOf": "2026-08-17"}
+        base_day = date(2026, 8, 17)
+        raw_quotes = [
+            update_prices.PriceQuote(base_day, 1786.85),
+            update_prices.PriceQuote(date(2026, 10, 29), 977.69),
+            update_prices.PriceQuote(date(2026, 11, 18), 776.22),
+        ]
+        prior = update_prices.build_ok_entry(report, raw_quotes, date(2026, 11, 19), "USD")
+        other_prior = update_prices.build_ok_entry(
+            other, [update_prices.PriceQuote(base_day, 100)], date(2026, 11, 19), "USD",
+        )
+        quotes = [
+            update_prices.PriceQuote(base_day, 223.3562469482422),
+            update_prices.PriceQuote(date(2026, 10, 29), 122.21125),
+            update_prices.PriceQuote(date(2026, 11, 18), 97.0275),
+            update_prices.PriceQuote(date(2026, 11, 19), 94.395),
+        ]
+        other_quotes = [update_prices.PriceQuote(base_day, 100),
+                        update_prices.PriceQuote(date(2026, 11, 19), 110)]
+        observed_at = datetime(2026, 11, 20, 2, 55, tzinfo=timezone.utc)
+        with patch.object(update_prices, "fetch_quotes", side_effect=[(quotes, "USD", []), (other_quotes, "USD", [])]):
+            entries, failures = update_prices.build_price_entries(
+                [report, other], observed_at, {report["id"]: prior, other["id"]: other_prior},
+            )
+
+        self.assertEqual(failures, 1)
+        self.assertEqual(entries[0], {**prior, "status": "carried-forward", "attemptedAt": "2026-11-20"})
+        self.assertFalse(update_prices.entry_is_stale(entries[0]))
+        self.assertEqual(entries[1]["lastDate"], "2026-11-19")
+        self.assertEqual(entries[1]["lastClose"], 110)
+
+        split_events = [{"date": "2026-11-20", "ratio": 8.0}]
+        split_day_quotes = [*quotes, update_prices.PriceQuote(date(2026, 11, 20), 79.24)]
+        with patch.object(update_prices, "fetch_quotes", return_value=(split_day_quotes, "USD", split_events)):
+            entries, failures = update_prices.build_price_entries(
+                [report], datetime(2026, 11, 20, 22, tzinfo=timezone.utc), {report["id"]: entries[0]},
+            )
+
+        self.assertEqual(failures, 0)
+        self.assertEqual(entries[0]["status"], "ok")
+        self.assertEqual(entries[0]["baseDate"], prior["baseDate"])
+        self.assertEqual(entries[0]["basePrice"], 223.3562)
+        self.assertEqual(entries[0]["lastClose"], 79.24)
+        self.assertEqual(entries[0]["splitEvents"], split_events)
+
+    def test_base_price_guard_allows_exactly_one_percent_and_new_anchor_dates(self):
+        report = {"id": "sample", "priceSymbol": "TEST", "priceAsOf": "2026-08-17"}
+        events = [{"date": "2026-09-01", "ratio": 2.0}]
+        prior = update_prices.build_ok_entry(
+            report, [update_prices.PriceQuote(date(2026, 8, 17), 100.01)],
+            date(2026, 9, 1), "USD", split_events=events,
+        )
+        observed_at = datetime(2026, 9, 2, 22, tzinfo=timezone.utc)
+        for anchor, close, expected_failures in (
+            (date(2026, 8, 17), 101.0101, 0),  # Exactly +1%.
+            (date(2026, 8, 17), 99.0099, 0),  # Exactly -1%.
+            (date(2026, 8, 17), 101.0102, 1),
+            (date(2026, 8, 18), 140, 0),
+        ):
+            with self.subTest(anchor=anchor, close=close):
+                quotes = [update_prices.PriceQuote(anchor, close)]
+                with patch.object(update_prices, "fetch_quotes", return_value=(quotes, "USD", events)):
+                    entries, failures = update_prices.build_price_entries(
+                        [{**report, "priceAsOf": anchor.isoformat()}], observed_at, {report["id"]: prior},
+                    )
+                self.assertEqual(failures, expected_failures)
+                self.assertEqual(entries[0]["basePrice"], prior["basePrice"] if expected_failures else close)
+
     def test_nasdaq_fallback_recovers_exact_missing_anchor(self):
         report = {"id": "seagate-2026", "priceSymbol": "STX", "priceAsOf": "2026-09-22"}
         quotes = [
