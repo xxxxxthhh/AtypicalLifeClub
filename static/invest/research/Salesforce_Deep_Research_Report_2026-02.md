@@ -1,11 +1,13 @@
 # Salesforce (CRM) Deep Research Report
 
 Coverage date: 2026-02-11
-Last updated: 2026-12-05
+Last updated: 2026-12-07
 Ticker: NYSE: CRM
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
+
+> **2026-12-03 Form 10-Q · November acquisitions.** Salesforce reports that it completed the acquisition of Listen Labs in November using balance-sheet cash. It estimated acquisition-date consideration at approximately $1.9 billion on a preliminary basis. Separately, Salesforce agreed to acquire Cresta for approximately $2.7 billion in cash, subject to customary adjustments and closing conditions, including regulatory approvals. The company expects that deal to close in FY2028 Q1. Both events occurred after the October 31 quarter-end. The quarter’s reported balance sheet precedes the completed transaction, and the next filing can show its effect on cash and leverage. The report retains its historical valuation basis. [Form 10-Q, Note 13](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm)
 
 > **FY2027 Q3 monitoring update · GAAP operating margin expands year over year.** The December 3 Form 10-Q reports $2.657 billion in operating income on $11.630 billion in revenue, versus $2.188 billion on $10.259 billion a year earlier. The resulting GAAP margins were 22.8% and 21.3%, respectively, an increase of about 1.5 percentage points. The margin condition in `valuation-expectation-gap` is therefore false for the quarter, so the combined trigger is within bounds. The report retains its historical valuation basis. The published stance and conviction are unchanged. [Form 10-Q](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm)
 
