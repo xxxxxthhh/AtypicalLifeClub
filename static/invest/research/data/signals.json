@@ -104,9 +104,15 @@
       "en": "Salesforce's December 3 Form 10-Q shows FY2027 Q3 GAAP operating margin of 22.8% ($2.657B ÷ $11.630B), versus 21.3% a year earlier ($2.188B ÷ $10.259B), up about 1.5 percentage points. Margin expanded year over year, so the combined trigger remains within bounds for the quarter. Check the next quarterly results for continued margin expansion. Source: https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm"
     },
     "crossChecks": [],
-    "tickers": ["CRM"],
-    "reportIds": ["salesforce-2026"],
-    "monitoringRefs": ["salesforce-2026:valuation-expectation-gap"]
+    "tickers": [
+      "CRM"
+    ],
+    "reportIds": [
+      "salesforce-2026"
+    ],
+    "monitoringRefs": [
+      "salesforce-2026:valuation-expectation-gap"
+    ]
   },
   {
     "id": "nrg-gas-asset-sale-hsr-early-termination-20261203",
@@ -167,9 +173,15 @@
       "en": "The September quarter Form 10-Q reports revenue by customer facility location: China $2.886B (+67.6% sequentially), Korea $1.634B (+24.2%), Taiwan $1.482B (−18.1%), and Korea and Taiwan combined $3.116B (−0.3%). June-quarter bases use FY2026 less the first nine months. On October 21, management expected a significantly lower China revenue share for December. At the December 1 UBS conference, the CFO did not confirm the analyst’s estimated China revenue decline. The September filing reiterates the adverse effects of existing export licensing requirements without quantifying a new quarterly impact. Korea and Taiwan’s regional totals do not isolate HBM or advanced-logic demand or quantify its offset. Sources: https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm · https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm · https://www.sec.gov/Archives/edgar/data/707549/000070754926000022/lrcx-20260329.htm · https://investor.lamresearch.com/content/dam/investor/image/LRCX-USQ_Transcript_2026-10-21.pdf · https://investor.lamresearch.com/content/dam/investor/image/LRCX-USQ_Transcript_2026-12-01.pdf"
     },
     "crossChecks": [],
-    "tickers": ["LRCX"],
-    "reportIds": ["lam-research-2026"],
-    "monitoringRefs": ["lam-research-2026:china-korea-taiwan-mix"]
+    "tickers": [
+      "LRCX"
+    ],
+    "reportIds": [
+      "lam-research-2026"
+    ],
+    "monitoringRefs": [
+      "lam-research-2026:china-korea-taiwan-mix"
+    ]
   },
   {
     "id": "constellation-calpine-pjm-divestiture-close-20261125",
@@ -184,9 +196,15 @@
       "en": "On November 25, Constellation confirmed it had sold roughly 4.4 GW of predominantly gas-fired PJM generation assets across five facilities in Delaware and Pennsylvania to LS Power. The company said the sale completed the required Calpine acquisition divestitures. The release did not disclose consideration or net proceeds. The effect on net debt and free cash flow awaits a subsequent filing. Source: https://www.constellationenergy.com/news/2026/11/constellation-completes-divestiture-of-legacy-calpine-pjm-generation-assets-to-ls-power.html"
     },
     "crossChecks": [],
-    "tickers": ["CEG"],
-    "reportIds": ["constellation-energy-2026"],
-    "monitoringRefs": ["constellation-energy-2026:debt-capex-discipline"]
+    "tickers": [
+      "CEG"
+    ],
+    "reportIds": [
+      "constellation-energy-2026"
+    ],
+    "monitoringRefs": [
+      "constellation-energy-2026:debt-capex-discipline"
+    ]
   },
   {
     "id": "tsmc-customer-concentration-20261113",
@@ -201,9 +219,15 @@
       "en": "The FY2025 Form 20-F puts the ten largest customers at 78% of net revenue versus 76% in FY2024. The largest two accounted for 19% and 17% versus 22% and 12%. At September 2026, the top ten accounted for 87% of receivables, versus 85% a year earlier and 84% at December 2025. Revenue and receivables measure different things. The filings leave customer identities, schedule changes and resulting advanced-node utilization unverified. Sources: https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm · https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
     },
     "crossChecks": [],
-    "tickers": ["TSM"],
-    "reportIds": ["tsmc-2026"],
-    "monitoringRefs": ["tsmc-2026:customer-concentration"]
+    "tickers": [
+      "TSM"
+    ],
+    "reportIds": [
+      "tsmc-2026"
+    ],
+    "monitoringRefs": [
+      "tsmc-2026:customer-concentration"
+    ]
   },
   {
     "id": "tsmc-overseas-fab-margin-context-20261113",
@@ -218,9 +242,15 @@
       "en": "TSMC's Q3 financial statements show NT$992.38 billion gross profit and NT$1,494.24 billion net revenue, implying 66.4% gross margin. Note 28 describes overseas fab subsidies. The quarter was above 60% on a consolidated basis. Site-level ramp cost pass-through and structural margin remain unverified. Source: https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
     },
     "crossChecks": [],
-    "tickers": ["TSM"],
-    "reportIds": ["tsmc-2026"],
-    "monitoringRefs": ["tsmc-2026:overseas-fab-margin-drag"]
+    "tickers": [
+      "TSM"
+    ],
+    "reportIds": [
+      "tsmc-2026"
+    ],
+    "monitoringRefs": [
+      "tsmc-2026:overseas-fab-margin-drag"
+    ]
   },
   {
     "id": "nrg-buyback-execution-and-authorization-20261109",
@@ -6412,9 +6442,15 @@
       "en": "At US$160/lb spot, the Q3 MD&A lowers the 2029 and 2030 realization estimates from US$101 and US$106/lb in Q2 to US$98 and US$104/lb, meeting the original monitoring condition. Cameco attributes this primarily to a pricing-method correction for one contract and says it does not indicate a significant portfolio change. The derived gaps between the quarterly realized price and the quarter-end long-term indicator were US$25.29, US$27.71 and US$30.72/lb across Q1–Q3. Convergence across delivery years remains open. Sources: https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf"
     },
     "crossChecks": [],
-    "tickers": ["CCJ"],
-    "reportIds": ["cameco-2026"],
-    "monitoringRefs": ["cameco-2026:realized-vs-market-price-gap"]
+    "tickers": [
+      "CCJ"
+    ],
+    "reportIds": [
+      "cameco-2026"
+    ],
+    "monitoringRefs": [
+      "cameco-2026:realized-vs-market-price-gap"
+    ]
   },
   {
     "id": "cameco-key-lake-outage-schedule-20261030",
@@ -6567,9 +6603,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:mrr-cabinet-yield"
+    ]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6584,9 +6626,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["EQIX"],
-    "reportIds": ["eqix-2026"],
-    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:xscale-jv-economics"
+    ]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6601,9 +6649,15 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": ["GEV"],
-    "reportIds": ["gevernova-2026"],
-    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
+    "tickers": [
+      "GEV"
+    ],
+    "reportIds": [
+      "gevernova-2026"
+    ],
+    "monitoringRefs": [
+      "gevernova-2026:valuation-wind-drag"
+    ]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -7244,9 +7298,15 @@
       "en": "Exhibit 99.2 to the November 12 Form 6-K reports that anonymous Customers E, D and C accounted for 33%, 22% and 15% of Q3 revenue. The reported whole percentages sum to 55% for the largest two and 70% for all three. The filing omits customer names, leaving Microsoft and Meta's combined share and trend unresolved. The original trigger remains unclear. https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm"
     },
     "crossChecks": [],
-    "tickers": ["NBIS"],
-    "reportIds": ["nebius-2026"],
-    "monitoringRefs": ["nebius-2026:concentration-convergence"]
+    "tickers": [
+      "NBIS"
+    ],
+    "reportIds": [
+      "nebius-2026"
+    ],
+    "monitoringRefs": [
+      "nebius-2026:concentration-convergence"
+    ]
   },
   {
     "id": "nebius-q3-arr-rpo-timing-20261112",
@@ -7261,9 +7321,15 @@
       "en": "The November 12 shareholder letter reports $6.4B of September-end ARR versus $3.0B in June, and $38.7B of RPO versus $37.5B. Management previously guided to $7B–$9B of December ARR and now expects to exceed $7B in February. ARR annualizes one month's revenue and ending RPO measures unsatisfied obligations. Comparable utilization and conversion rates are still needed for both companies, so the trigger remains unclear. https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm"
     },
     "crossChecks": [],
-    "tickers": ["NBIS"],
-    "reportIds": ["nebius-2026"],
-    "monitoringRefs": ["nebius-2026:model-vs-balance-sheet"]
+    "tickers": [
+      "NBIS"
+    ],
+    "reportIds": [
+      "nebius-2026"
+    ],
+    "monitoringRefs": [
+      "nebius-2026:model-vs-balance-sheet"
+    ]
   },
   {
     "id": "oklo-nrc-licensing-q3-filing-20261106",
@@ -7784,9 +7850,15 @@
       "en": "On December 1, Amazon said Trainium powers most Amazon Bedrock traffic and Anthropic's Claude models run on more than one million Trainium2 chips. OpenAI committed to 2 GW of Trainium capacity starting in 2027. Bedrock usage is insufficient to assess merchant GPU share across AWS, and the 2 GW remains a future commitment. The original trigger still requires comparable deployment milestones, AWS accelerator mix, and fulfillment disclosures. Source: https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
     },
     "crossChecks": [],
-    "tickers": ["AMZN"],
-    "reportIds": ["amzn-2026"],
-    "monitoringRefs": ["amzn-2026:trainium-merchant-silicon-substitution"]
+    "tickers": [
+      "AMZN"
+    ],
+    "reportIds": [
+      "amzn-2026"
+    ],
+    "monitoringRefs": [
+      "amzn-2026:trainium-merchant-silicon-substitution"
+    ]
   },
   {
     "id": "alphabet-q3-2026-ai-mode-monetization-20261028",
@@ -7801,9 +7873,15 @@
       "en": "Q3 Search & other revenue rose 11.99% year over year to US$63.350 billion, above the roughly 10% threshold. On the earnings call, Google's Chief Business Officer attributed part of the deceleration from Q2 to lower monetization as AI Mode queries grew, with foreign exchange the largest driver. The call and Form 10-Q provide no like-for-like revenue per query for AI Mode or AI Overviews versus classic Search, leaving the full trigger unresolved. Sources: https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf · https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
     },
     "crossChecks": [],
-    "tickers": ["GOOG"],
-    "reportIds": ["alphabet-2026"],
-    "monitoringRefs": ["alphabet-2026:search-vs-ai-answers"]
+    "tickers": [
+      "GOOG"
+    ],
+    "reportIds": [
+      "alphabet-2026"
+    ],
+    "monitoringRefs": [
+      "alphabet-2026:search-vs-ai-answers"
+    ]
   },
   {
     "id": "bloom-energy-q3-2026-product-gross-margin-20261022",
@@ -7818,9 +7896,15 @@
       "en": "The October 22 release puts Q3 product gross margin at 37.9% GAAP and 38.4% non-GAAP, up from 36.5% and 37.2% in Q2. Q3 non-GAAP gross margin of 34.5% is company-wide. Operating cash flow moved from a $226.432M inflow to a $27.147M outflow. Follow up on new orders, actual output and deliveries, and collections against documented expectations. Sources: https://www.bloomenergy.com/news/bloom-energy-reports-record-third-quarter-2026-financial-results-and-raises-full-year-2026-guidance/ · https://www.sec.gov/Archives/edgar/data/1664703/000162828026050150/ex991_q226financialresults.htm"
     },
     "crossChecks": [],
-    "tickers": ["BE"],
-    "reportIds": ["bloom-energy-2026"],
-    "monitoringRefs": ["bloom-energy-2026:valuation-execution-stack"]
+    "tickers": [
+      "BE"
+    ],
+    "reportIds": [
+      "bloom-energy-2026"
+    ],
+    "monitoringRefs": [
+      "bloom-energy-2026:valuation-execution-stack"
+    ]
   },
   {
     "id": "synopsys-ansys-revenue-bridge-and-multiphysics-fusion-2026-08",
@@ -7859,9 +7943,15 @@
       "en": "The Q3 10-Q refreshes the evidence for the customer-warrant monitor. The structured grade still cites the Q2 adjudication. The equity statement records $18.084M of contra-revenue, equal to 3.09% of $584.899M reported revenue or 3.00% before the reduction. Note 9 reports warrants covering 1,866,936 vested and exercisable shares and 27,272 shares probable of vesting at September 30, with no exercise by the Holder. The February purchase-linked warrant went to the same Holder. The filing provides no confirmation of issuance to a second customer. Source: https://www.sec.gov/Archives/edgar/data/1736297/000173629726000045/alab-20260930.htm"
     },
     "crossChecks": [],
-    "tickers": ["ALAB"],
-    "reportIds": ["alab-2026"],
-    "monitoringRefs": ["alab-2026:customer-warrant-contra-revenue"]
+    "tickers": [
+      "ALAB"
+    ],
+    "reportIds": [
+      "alab-2026"
+    ],
+    "monitoringRefs": [
+      "alab-2026:customer-warrant-contra-revenue"
+    ]
   },
   {
     "id": "digital-realty-q3-2026-commencement-lag-trigger",
@@ -7876,9 +7966,15 @@
       "en": "Digital Realty’s Q2 and Q3 filings show the weighted-average lag from signing to contractual commencement increased by eight months, from nine to 17. Q3 commencements were $207 million and quarter-end backlog was $1.846 billion at Digital Realty’s share. Progress against the acquisition-adjusted schedule remains unverified. Sources: https://www.sec.gov/Archives/edgar/data/1297996/000110465926086270/0001104659-26-086270.txt · https://www.sec.gov/Archives/edgar/data/1297996/000110465926120212/0001104659-26-120212.txt"
     },
     "crossChecks": [],
-    "tickers": ["DLR"],
-    "reportIds": ["digital-realty-2026"],
-    "monitoringRefs": ["digital-realty-2026:backlog-commencement-lag"]
+    "tickers": [
+      "DLR"
+    ],
+    "reportIds": [
+      "digital-realty-2026"
+    ],
+    "monitoringRefs": [
+      "digital-realty-2026:backlog-commencement-lag"
+    ]
   },
   {
     "id": "tsmc-board-packaging-appropriations-20261110",
@@ -7893,9 +7989,15 @@
       "en": "TSMC’s November 10 Form 6-K reports approximately US$40.9267 billion in capital appropriations across several purposes, including installation and upgrade of advanced packaging, mature and/or specialty technology capacity. The filing gives no packaging allocation, CoWoS/3DFabric production start, customer delivery information or evidence on HBM, substrates or end demand. Whether packaging still constrains deliveries or the bottleneck has moved remains unclear. Source: https://www.sec.gov/Archives/edgar/data/1046179/000104617926000797/tsm-boardx202611xx.htm"
     },
     "crossChecks": [],
-    "tickers": ["TSM"],
-    "reportIds": ["tsmc-2026"],
-    "monitoringRefs": ["tsmc-2026:cowos-3dfabric-capacity"]
+    "tickers": [
+      "TSM"
+    ],
+    "reportIds": [
+      "tsmc-2026"
+    ],
+    "monitoringRefs": [
+      "tsmc-2026:cowos-3dfabric-capacity"
+    ]
   },
   {
     "id": "salesforce-listen-labs-cresta-acquisitions-20261203",
@@ -7910,9 +8012,15 @@
       "en": "In Note 13 of the FY2027 Q3 Form 10-Q filed December 3, Salesforce disclosed that it completed the Listen Labs acquisition in November using balance-sheet cash, with preliminary consideration of approximately $1.9 billion. The separate agreement to buy Cresta for about $2.7 billion in cash is subject to customary adjustments and closing conditions. Salesforce expects Cresta to close in FY2028 Q1. Both events occurred after the October 31 quarter-end. Verify the effect on cash and leverage in a subsequent filing. https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm"
     },
     "crossChecks": [],
-    "tickers": ["CRM"],
-    "reportIds": ["salesforce-2026"],
-    "monitoringRefs": ["salesforce-2026:leverage-and-fcf-durability"]
+    "tickers": [
+      "CRM"
+    ],
+    "reportIds": [
+      "salesforce-2026"
+    ],
+    "monitoringRefs": [
+      "salesforce-2026:leverage-and-fcf-durability"
+    ]
   },
   {
     "id": "alphabet-mode-b-q3-funding-valuation-20261127",
@@ -7939,6 +8047,29 @@
       "alphabet-2026:depreciation-wave",
       "alphabet-2026:tpu-external-monetization",
       "alphabet-2026:adtech-remedy-outcome"
+    ]
+  },
+  {
+    "id": "axti-tongmei-share-transfer-and-redemption-20261112",
+    "date": "2026-11-12",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "AXT 披露通美股份收购交割及原投资人赎回选择",
+      "en": "AXT discloses Tongmei share purchase closing and legacy investor elections"
+    },
+    "detail": {
+      "zh": "11 月 12 日提交的 Q3 10-Q 披露，AXT 于 10 月 29 日完成收购通美 5,135,475 股，价格为人民币 40,621,600 元（约 610 万美元）。原投资人无人选择按原价赎回，13 家中有 12 家放弃未来赎回权并保留股份；另一家因内部规则退出，部分股份转让第三方，余股由通美回购。10 月 27 日签署的私募截至申报日尚未交割，73.40% 是满额认购假设下的持股比例。后续核对最低额交割或延期、新投资人赎回通知及实际持股是否低于 65%。https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm",
+      "en": "The Q3 Form 10-Q filed November 12 discloses that AXT closed the purchase of 5,135,475 Tongmei shares on October 29 for RMB 40,621,600 (about $6.1 million). No legacy investor elected redemption at the original price. Twelve of thirteen surrendered future redemption rights and retained their shares. The remaining investor exited under its internal rules through a partial transfer to a third party and a repurchase of the balance by Tongmei. The separate October 27 placement had not closed as of the filing. The 73.40% ownership estimate assumes maximum subscription. Check for the minimum closing or extension, any redemption notice under the new agreements and actual ownership against the 65% threshold. https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "AXTI"
+    ],
+    "reportIds": [
+      "axti-2026"
+    ],
+    "monitoringRefs": [
+      "axti-2026:tongmei-minority-listing"
     ]
   }
 ]
