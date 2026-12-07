@@ -14,7 +14,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Final, Union
 
-from price_basis import split_adjusted_price
+from price_basis import split_adjusted_price, stance_price_date
 
 
 Json = Union[None, bool, int, float, str, list["Json"], dict[str, "Json"]]
@@ -153,8 +153,8 @@ def validate_price_entry(
             try:
                 split_adjusted_price(1, entry["baseDate"], events, entry["priceBasisDate"])
                 for h in report.get("stanceHistory") or []:
-                    if h["date"] == entry["baseDate"]:
-                        expected = split_adjusted_price(h["price"], h["date"], events, entry["priceBasisDate"])
+                    if stance_price_date(h) == entry["baseDate"]:
+                        expected = split_adjusted_price(h["price"], entry["baseDate"], events, entry["priceBasisDate"])
                         if abs(entry["basePrice"] / expected - 1) > 0.01:
                             fail(label + " split-adjusted base differs from recorded anchor")
             except (ValueError, KeyError, TypeError, OverflowError) as exc:

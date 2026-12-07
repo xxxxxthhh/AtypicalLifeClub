@@ -3775,7 +3775,8 @@
         "date": "2026-07-07",
         "stance": "cautious",
         "conviction": "medium",
-        "price": 2090.71
+        "price": 2090.71,
+        "priceAsOf": "2026-06-26"
       },
       {
         "date": "2026-07-29",
@@ -3788,6 +3789,7 @@
         "stance": "neutral-watch",
         "conviction": "medium",
         "price": 1279.96,
+        "priceAsOf": "2026-07-30",
         "note": {
           "zh": "所有者 Q1 裁定：$1,279.96 下隐含可持续 EPS 约 $85-107，仍低于顶峰指引，谨慎调整为观望中性。",
           "en": "Owner Q1 ruling: at $1,279.96 implied sustainable EPS (~$85-107) is still below the peak guide; cautious moves to neutral-watch."
@@ -3798,6 +3800,7 @@
         "stance": "neutral-watch",
         "conviction": "medium",
         "price": 1786.85,
+        "priceAsOf": "2026-08-17",
         "note": {
           "zh": "价格与 10-K 重锚：2026-08-17 收盘 $1,786.85 下，12-15x 框架隐含 EPS $119.12-148.90，12x 端约为 Q4 年化的 94.8%，但尚未跨过约 $1,884 的降级阈值。10-K 确认 $598 亿 NBM RPO、数量承诺、定价机制与财务担保；FY2027 bit 覆盖和 Q1 交付未验证，维持观望中性/中确信。",
           "en": "Price and 10-K re-anchor: at the 2026-08-17 close of $1,786.85, the 12-15x frame implies $119.12-$148.90 of EPS and the 12x end is about 94.8% of Q4 annualized, but the roughly $1,884 downgrade threshold has not fired. The 10-K confirms $59.8B of NBM RPO, volume commitments, pricing mechanisms, and financial guarantees; FY2027 bit coverage and Q1 delivery remain unverified, so neutral-watch / medium holds."

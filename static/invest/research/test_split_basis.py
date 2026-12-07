@@ -13,6 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import update_prices as p
 import update_verdicts as v
 import validate_prices as vp
+import validate_reports as vr
 import validate_verdicts as vv
 from price_basis import split_adjusted_price
 
@@ -58,6 +59,96 @@ class SplitBasisTests(unittest.TestCase):
         state.seen.clear()
         with redirect_stdout(StringIO()),self.assertRaises(SystemExit):
             vv.validate_open_entry(out,0,state)
+
+    def test_sndk_split_checks_the_session_referenced_by_each_stance(self):
+        report = {
+            "id": "sandisk-2026",
+            "priceSymbol": "SNDK",
+            "priceAsOf": "2026-08-17",
+            "stanceHistory": [
+                {"date": "2026-06-26", "price": 2090.71},
+                {"date": "2026-07-07", "priceAsOf": "2026-06-26", "price": 2090.71},
+                {"date": "2026-07-29", "price": 1015.89},
+                {"date": "2026-07-31", "priceAsOf": "2026-07-30", "price": 1279.96},
+                {"date": "2026-08-18", "priceAsOf": "2026-08-17", "price": 1786.85},
+            ],
+        }
+        original = copy.deepcopy(report)
+        quotes = [
+            p.PriceQuote(date(2026, 6, 26), 261.33875),
+            p.PriceQuote(date(2026, 7, 7), 202.2125),
+            p.PriceQuote(date(2026, 7, 29), 126.98625),
+            p.PriceQuote(date(2026, 7, 30), 159.995),
+            p.PriceQuote(date(2026, 7, 31), 151.85375),
+            p.PriceQuote(date(2026, 8, 17), 223.3562469482422),
+            p.PriceQuote(date(2026, 8, 18), 203.2225),
+            p.PriceQuote(date(2026, 10, 29), 122.21125),
+            p.PriceQuote(date(2026, 11, 19), 94.395),
+            p.PriceQuote(date(2026, 11, 20), 79.24),
+            p.PriceQuote(date(2026, 12, 4), 102.46),
+        ]
+        events = [{"date": "2026-11-20", "ratio": 8.0}]
+        observed = datetime(2026, 12, 4, 22, tzinfo=timezone.utc)
+        with patch.object(p, "fetch_quotes", return_value=(quotes, "USD", events)):
+            entries, failed = p.build_price_entries([report], observed, {})
+
+        self.assertEqual(failed, 0)
+        entry = entries[0]
+        self.assertEqual(entry["status"], "ok")
+        self.assertEqual(entry["lastDate"], "2026-12-04")
+        self.assertEqual(entry["basePrice"], 223.3562)
+        self.assertEqual(entry["splitEvents"], events)
+        self.assertEqual(entry["priceBasisDate"], "2026-12-04")
+        self.assertEqual(report, original)
+        vp.validate_prices_data({"generatedAt": "2026-12-04", "entries": [entry]}, [report])
+
+        bad_quotes = quotes.copy()
+        bad_quotes[5] = p.PriceQuote(date(2026, 8, 17), 210)
+        with self.assertRaisesRegex(p.PriceDataUnavailable, "split basis disagrees"):
+            p.build_ok_entry(report, bad_quotes, observed.date(), "USD", split_events=events)
+        bad_entry = {**entry, "basePrice": 210, "changePct": -51.2}
+        output = StringIO()
+        with redirect_stdout(output), self.assertRaises(SystemExit):
+            vp.validate_prices_data({"generatedAt": "2026-12-04", "entries": [bad_entry]}, [report])
+        self.assertIn("split-adjusted base differs from recorded anchor", output.getvalue())
+
+    def test_post_split_stance_can_reference_a_pre_split_close(self):
+        history = self.report["stanceHistory"]
+        history.append({**history[-1], "date": "2026-09-29", "priceAsOf": "2026-09-28", "price": 53340})
+        price = self.entry()
+        prices = (
+            p.PriceQuote(date(2026, 7, 31), 100),
+            p.PriceQuote(date(2026, 9, 29), 111),
+            p.PriceQuote(date(2026, 9, 30), 112),
+        )
+        benchmarks = {"SMH": v.BenchmarkSeries("SMH", prices)}
+        price.update(status="ok", attemptedAt="2026-09-30", lastDate="2026-09-30",
+                     lastClose=18000, priceBasisDate="2026-09-30")
+
+        opened = v.open_call_entry(self.report, price, benchmarks, "SMH", date(2026, 9, 30))
+        self.assertEqual(opened["stanceDate"], "2026-09-29")
+        self.assertEqual(opened["recordedPriceAtStance"], 53340)
+        self.assertEqual(opened["priceAtStance"], 17780)
+        state = vv.OpenEntryValidationState(
+            {"kioxia-2026"}, set(), {"kioxia-2026": price},
+            {"default": "SMH", "symbols": {"SMH": {}}}, {"kioxia-2026": self.report},
+        )
+        vv.validate_open_entry(opened, 0, state)
+        closed = v.closed_interval_entries(self.report, benchmarks, "SMH", price)[0]
+        self.assertEqual(closed["endDate"], "2026-09-29")
+        self.assertEqual(closed["endPrice"], 17780)
+
+    def test_stance_price_date_must_be_valid_and_no_later_than_stance(self):
+        stance = self.report["stanceHistory"][0]
+        stance["priceAsOf"] = "2026-07-30"
+        vr.validate_stance_history(self.report, 0)
+        for price_date in ("2026-07-32", "2026-08-01"):
+            with self.subTest(price_date=price_date):
+                stance["priceAsOf"] = price_date
+                output = StringIO()
+                with redirect_stdout(output), self.assertRaises(SystemExit):
+                    vr.validate_stance_history(self.report, 0)
+                self.assertIn("stanceHistory[0].priceAsOf", output.getvalue())
 
     def test_partially_adjusted_history_is_not_published_as_crash(self):
         bad=[p.PriceQuote(date(2026,7,31),46500),p.PriceQuote(date(2026,9,25),55780),p.PriceQuote(date(2026,9,28),17780)]

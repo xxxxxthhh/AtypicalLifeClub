@@ -16,7 +16,7 @@ from pathlib import Path
 from typing import Final, Union
 
 import calibration_history
-from price_basis import split_adjusted_price
+from price_basis import split_adjusted_price, stance_price_date
 
 
 Json = Union[None, bool, int, float, str, list["Json"], dict[str, "Json"]]
@@ -305,7 +305,7 @@ def validate_open_entry(
             fail(f"{label} split basis requires matching recorded stance date")
         original = history[-1]["price"]
         try:
-            expected = split_adjusted_price(original, entry["stanceDate"], price_entry["splitEvents"], price_entry["priceBasisDate"])
+            expected = split_adjusted_price(original, stance_price_date(history[-1]), price_entry["splitEvents"], price_entry["priceBasisDate"])
         except (ValueError, KeyError, TypeError) as exc:
             fail(f"{label} invalid split basis: {exc}")
         if abs(price_at_stance - expected) > PRICE_TOLERANCE or entry.get("recordedPriceAtStance") != original or entry.get("priceBasisDate") != price_entry.get("priceBasisDate"):

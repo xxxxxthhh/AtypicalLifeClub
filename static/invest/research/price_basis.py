@@ -3,6 +3,11 @@ from datetime import date
 import math
 
 
+def stance_price_date(stance) -> str:
+    """Return the session of the recorded price, defaulting to the stance date."""
+    return stance.get("priceAsOf", stance["date"])
+
+
 def split_adjusted_price(price, anchor, events, basis_date):
     anchor = date.fromisoformat(anchor)
     basis = date.fromisoformat(basis_date)

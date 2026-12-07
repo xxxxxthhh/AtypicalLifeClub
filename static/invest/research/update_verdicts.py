@@ -27,7 +27,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Final, Union
 
-from price_basis import split_adjusted_price
+from price_basis import split_adjusted_price, stance_price_date
 
 from update_prices import (
     PriceDataUnavailable,
@@ -225,7 +225,7 @@ def open_call_entry(
         return entry
     if price_entry.get("splitEvents"):
         original = price_at_stance
-        price_at_stance = split_adjusted_price(original, iso_day(stance_date), price_entry["splitEvents"], price_entry["priceBasisDate"])
+        price_at_stance = split_adjusted_price(original, stance_price_date(last), price_entry["splitEvents"], price_entry["priceBasisDate"])
         entry["recordedPriceAtStance"] = original
         entry["priceAtStance"] = round(price_at_stance, 4)
         entry["priceBasisDate"] = price_entry["priceBasisDate"]
@@ -270,8 +270,8 @@ def closed_interval_entries(
         start_price = float(start["price"])
         end_price = float(end["price"])
         if price_entry and price_entry.get("splitEvents"):
-            start_price = split_adjusted_price(start_price, iso_day(start_date), price_entry["splitEvents"], price_entry["priceBasisDate"])
-            end_price = split_adjusted_price(end_price, iso_day(end_date), price_entry["splitEvents"], price_entry["priceBasisDate"])
+            start_price = split_adjusted_price(start_price, stance_price_date(start), price_entry["splitEvents"], price_entry["priceBasisDate"])
+            end_price = split_adjusted_price(end_price, stance_price_date(end), price_entry["splitEvents"], price_entry["priceBasisDate"])
         change_pct = pct_change(start_price, end_price)
         benchmark_change = benchmark_change_pct(benchmarks[interval_symbol], start_date, end_date)
         book_benchmark_change = benchmark_change_pct(benchmarks[LEGACY_BENCHMARK], start_date, end_date)

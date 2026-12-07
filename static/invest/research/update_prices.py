@@ -21,7 +21,7 @@ from zoneinfo import ZoneInfo
 
 import yfinance as yf
 
-from price_basis import split_adjusted_price
+from price_basis import split_adjusted_price, stance_price_date
 
 
 Json = Union[None, bool, int, float, str, list["Json"], dict[str, "Json"]]
@@ -198,9 +198,10 @@ def build_ok_entry(
             raise PriceDataUnavailable("discontinuous close series requires source review")
     events = split_events or []
     for historical in report.get("stanceHistory") or []:
-        if events and any(e["date"] > historical["date"] for e in events):
-            expected = split_adjusted_price(historical["price"], historical["date"], events, iso_day(attempted_at))
-            observed = [q.close for q in quotes if iso_day(q.date) == historical["date"]]
+        anchor = stance_price_date(historical)
+        if events and any(e["date"] > anchor for e in events):
+            expected = split_adjusted_price(historical["price"], anchor, events, iso_day(attempted_at))
+            observed = [q.close for q in quotes if iso_day(q.date) == anchor]
             # Only exact-session comparisons; historical weekend seeds need no
             # invented close. Material disagreement fails closed, never divides
             # the provider's quote a second time.
@@ -414,7 +415,10 @@ def build_price_entries(
         symbol = report_string(report, "priceSymbol")
         price_as_of = parse_day(report.get("priceAsOf"), f"{report_id}.priceAsOf")
         try:
-            anchors = [price_as_of] + [parse_day(h["date"], "stanceHistory.date") for h in report.get("stanceHistory") or []]
+            anchors = [price_as_of] + [
+                parse_day(stance_price_date(h), "stanceHistory price date")
+                for h in report.get("stanceHistory") or []
+            ]
             quotes, currency, events = fetch_quotes(symbol, min(anchors) - timedelta(days=10), attempted_at, include_splits=True)
             if previous.get(report_id, {}).get("splitEvents"):
                 known = previous[report_id]["splitEvents"]

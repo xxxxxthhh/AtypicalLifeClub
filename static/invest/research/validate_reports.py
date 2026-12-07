@@ -375,6 +375,12 @@ def validate_stance_history(report, report_idx):
             fail(f"{prefix} dates must be ascending: {previous_date} -> {entry_date}")
         previous_date = entry_date
 
+        if "priceAsOf" in entry:
+            price_as_of = entry["priceAsOf"]
+            parse_date(price_as_of, f"{entry_prefix}.priceAsOf")
+            if datetime.strptime(price_as_of, "%Y-%m-%d") > datetime.strptime(entry_date, "%Y-%m-%d"):
+                fail(f"{entry_prefix}.priceAsOf must be on or before date")
+
         price = entry.get("price")
         if isinstance(price, bool) or not isinstance(price, (int, float)) or price <= 0:
             fail(f"{entry_prefix}.price must be a positive number: {price}")
