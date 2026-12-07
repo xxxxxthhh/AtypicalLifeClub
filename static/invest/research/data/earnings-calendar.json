@@ -618,11 +618,12 @@
       "company": "Oracle",
       "expectedDate": "2026-12-14",
       "precision": "day",
-      "status": "estimated",
-      "session": "unspecified",
-      "sourceUrl": "https://semiboard.com/ticker/ORCL/2026-09-10.html",
-      "sourceType": "monitoring",
-      "verifiedAt": "2026-12-06"
+      "status": "issuer-confirmed",
+      "session": "after-close",
+      "sourceUrl": "https://www.prnewswire.com/news-releases/oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-earnings-announcement-302958203.html",
+      "sourceType": "issuer-ir",
+      "verifiedAt": "2026-12-07",
+      "fiscalPeriod": "Q2 FY2027"
     },
     {
       "reportId": "marvell-2026",
