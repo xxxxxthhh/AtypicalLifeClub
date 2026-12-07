@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "salesforce-2026",
+      "signalId": "salesforce-listen-labs-cresta-acquisitions-20261203",
+      "type": "facts",
+      "evidenceDate": "2026-12-03",
+      "title": {
+        "en": "Salesforce closes Listen Labs acquisition and agrees to buy Cresta",
+        "zh": "Salesforce 完成 Listen Labs 收购并签约收购 Cresta"
+      },
+      "change": {
+        "en": "Salesforce closed Listen Labs using balance-sheet cash, with preliminary consideration of about $1.9 billion. The separately agreed cash acquisition of Cresta for about $2.7 billion still awaits closing.",
+        "zh": "Salesforce 以账上现金完成 Listen Labs 收购，收购日对价初步估计约 19 亿美元。Cresta 交易已签约，现金对价约 27 亿美元，仍待交割。"
+      },
+      "meaning": {
+        "en": "Both events followed the October 31 quarter-end. The completed Listen Labs acquisition has already used cash.",
+        "zh": "两项均为 10 月 31 日季末后事项，只有完成的 Listen Labs 收购已使用现金。"
+      },
+      "next": {
+        "en": "Use the next filing to reconcile cash and leverage and verify the Cresta approvals and closing.",
+        "zh": "根据后续 10-Q 核对现金及杠杆变化，并跟踪 Cresta 审批和实际交割。"
+      },
+      "id": "research-22d5603edeb4bd597be8fee46d4784a71375b7fddab2f737f40301d1ffdbb77f",
+      "publishedDate": "2026-12-07",
+      "company": "Salesforce",
+      "ticker": "CRM"
+    },
+    {
       "reportId": "crdo-2026",
       "signalId": "credo-fy27-q2-cash-flow-less-sbc",
       "type": "facts",
