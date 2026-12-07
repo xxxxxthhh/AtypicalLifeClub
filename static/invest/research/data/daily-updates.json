@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "axti-2026",
+      "signalId": "axti-tongmei-share-transfer-and-redemption-20261112",
+      "type": "facts",
+      "evidenceDate": "2026-11-12",
+      "title": {
+        "en": "AXT discloses Tongmei share purchase closing and legacy investor elections",
+        "zh": "AXT 披露通美股份收购交割及原投资人赎回选择"
+      },
+      "change": {
+        "en": "AXT disclosed that it acquired 5,135,475 Tongmei shares and that no legacy investor elected redemption at the original price. Twelve of thirteen surrendered future redemption rights.",
+        "zh": "AXT 披露已购入 5,135,475 股通美股份，原投资人无人选择按原价赎回。13 家中有 12 家放弃未来赎回权。"
+      },
+      "meaning": {
+        "en": "The filing confirms the share purchase closed. The separate Tongmei placement remained pending as of the filing, and current ownership still needs confirmation.",
+        "zh": "申报证实股份收购已交割。另一笔通美私募截至申报日仍待交割，实际最新持股比例有待披露。"
+      },
+      "next": {
+        "en": "Check the minimum placement closing or extension, any new investor redemption notice, and actual AXT ownership against the 65% threshold.",
+        "zh": "核对私募最低额交割或延期、新投资人赎回通知及 AXT 实际持股是否低于 65%。"
+      },
+      "id": "research-67db290d47089eb52689d7ccaad089254da9cc6bbd857dc1ac6305edd3e6c299",
+      "publishedDate": "2026-12-08",
+      "company": "AXT Inc",
+      "ticker": "AXTI"
+    },
+    {
       "reportId": "salesforce-2026",
       "signalId": "salesforce-listen-labs-cresta-acquisitions-20261203",
       "type": "facts",
