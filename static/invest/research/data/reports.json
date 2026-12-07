@@ -6714,24 +6714,6 @@
           "en": "YTD return faded from +20.14% to +5.45%; AUM $7.99B (+8%)"
         },
         "nextCheck": "关税后的价格传导 / post-decision transmission"
-      },
-      {
-        "id": "earnings-delivery",
-        "thesis": "bull",
-        "theme": "valuation",
-        "metric": {
-          "zh": "成分股盈利兑现",
-          "en": "Holdings earnings delivery"
-        },
-        "trigger": {
-          "zh": "加权 P/E 因盈利增长而非价格下跌继续消化",
-          "en": "the weighted P/E keeps compressing via earnings, not price declines"
-        },
-        "latest": {
-          "zh": "加权 P/E 从 30-35x 压缩至 17.74x（盈利兑现）",
-          "en": "weighted P/E compressed from 30-35x to 17.74x (earnings delivery)"
-        },
-        "nextCheck": "成分股财报季 / holdings earnings season"
       }
     ],
     "conviction": "medium",
@@ -7119,24 +7101,6 @@
         "nextCheckDate": "2026-10",
         "reading": "unclear",
         "readingAsOf": "2026-10-14"
-      },
-      {
-        "id": "annualized-pe",
-        "thesis": "bear",
-        "theme": "valuation",
-        "metric": {
-          "zh": "年化 P/E",
-          "en": "Annualized P/E"
-        },
-        "trigger": {
-          "zh": "增长不及预期时约 88x Q1 年化 P/E 压缩",
-          "en": "the ~88x annualized-Q1 P/E compresses if growth disappoints"
-        },
-        "latest": {
-          "zh": "历史估值快照（2026-07-31）：收盘 RMB 64.30、市值约 RMB 29.6B，按 Q1 年化口径 P/E 约 66x、P/S 约 4.9x。2026 H1 实际业绩已经取代 Q1 年化分母，但本次监测更新没有使用当前价格、最新股本和 H1 分母完成估值重建，因此不得把该倍数当作当前值，也不据此改变中性／观察、中确信立场。",
-          "en": "Historical valuation snapshot (2026-07-31): close RMB 64.30, market cap about RMB 29.6B, with a Q1-annualized P/E of about 66x and P/S of about 4.9x. Actual H1 2026 results now supersede the Q1-annualized denominator, but this monitoring update does not perform a current-price valuation rebuild using the latest share count and H1 denominator. The multiple must not be treated as current and does not change the neutral/watch, medium-conviction stance."
-        },
-        "nextCheck": "完整 H1 当前价格估值重建 / full H1 current-price valuation rebuild"
       }
     ],
     "conviction": "medium",
