@@ -297,7 +297,6 @@
         "monitoringIds": [
           "fund-forward-valuation",
           "consensus-revisions",
-          "foundry-memory-confirmation",
           "export-control-sensitivity"
         ]
       }
@@ -316,25 +315,6 @@
     ],
     "monitoring": [
       {
-        "id": "top-holding-concentration",
-        "thesis": "bear",
-        "theme": "concentration",
-        "metric": {
-          "zh": "NVIDIA 与 TSMC 合计权重",
-          "en": "NVIDIA plus TSMC weight"
-        },
-        "trigger": {
-          "zh": "VanEck 日度持仓中 NVDA + TSM 合计权重高于 33%",
-          "en": "NVDA + TSM combined weight above 33% in VanEck daily holdings"
-        },
-        "latest": {
-          "zh": "2026-10-01 为 28.43%（NVDA 19.27%、TSM 9.16%），2026-08-31 至 2026-10-01 间的指数调整之后；2026-08-31 月报 32.36%（22.82% / 9.54%）；2026-07-01 为 27.59%",
-          "en": "28.43% on 2026-10-01 (NVDA 19.27%, TSM 9.16%) after the index change between 2026-08-31 and 2026-10-01; 32.36% in the 2026-08-31 factsheet (22.82% / 9.54%); 27.59% on 2026-07-01"
-        },
-        "nextCheck": "下一次指数调整（调整频率本次未核实） / Next index review (cadence not verified in this backfill)",
-        "nextCheckDate": "2026-12"
-      },
-      {
         "id": "equipment-confirmation",
         "thesis": "either",
         "theme": "demand",
@@ -351,25 +331,6 @@
           "en": "Nasdaq consensus (2026-10-01): CY2027 EPS growth AMAT +31.2%, KLAC +32.9%, LRCX +34.0%, ASML +32.9%. AMAT Q3 FY2026 revenue was $9,115M (+25% y/y), with Q4 guided at $10,250M ± $500M (8-K, 2026-08-13)"
         },
         "nextCheck": "ASML 2026 年 Q3 业绩，2026 年 10 月中旬（估计） / ASML Q3 2026 results, mid-October 2026 (estimated)",
-        "nextCheckDate": "2026-10"
-      },
-      {
-        "id": "foundry-memory-confirmation",
-        "thesis": "either",
-        "theme": "demand",
-        "metric": {
-          "zh": "存储与代工一致预期",
-          "en": "Memory and foundry consensus"
-        },
-        "trigger": {
-          "zh": "Micron 或 SK hynix 的 CY2028 一致预期 EPS 较 2026-10-01 水平（日历年折算 $155.88 / $37.38）下调超过 15%",
-          "en": "CY2028 consensus EPS for Micron or SK hynix cut by more than 15% from the 2026-10-01 levels ($155.88 / $37.38, calendarized)"
-        },
-        "latest": {
-          "zh": "Micron 于 2026-09-30 公布 FY2026 Q4（8 月季度）EPS $33.19。一致预期：Micron FY Aug-2028 $164.16、FY Aug-2029 $139.33；SK hynix 每 ADS CY2028 $37.38、CY2029 $26.97；TSMC 每 ADR CY2026-28 为 $16.56 / $21.33 / $25.92。本次补录未抓取 TSMC 月度营收",
-          "en": "Micron reported FQ4 FY2026 (August quarter) EPS of $33.19 on 2026-09-30. Consensus is $164.16 for FY Aug-2028 and $139.33 for FY Aug-2029; SK hynix is $37.38 for CY2028 and $26.97 for CY2029 per ADS; TSMC is $16.56 / $21.33 / $25.92 per ADR for CY2026-28. TSMC monthly revenue was not fetched in this backfill"
-        },
-        "nextCheck": "TSMC 2026 年 Q3 业绩，2026 年 10 月（估计） / TSMC Q3 2026 results, October 2026 (estimated)",
         "nextCheckDate": "2026-10"
       },
       {
@@ -2693,7 +2654,6 @@
         "en": "Move back to neutral-watch if Q3 orders/book-to-bill stays above 1.5x, backlog keeps growing, liquid-cooling/power-equipment share improves, and adjusted operating margin runs above the 23% guide path, with the forward multiple having retreated.",
         "monitoringIds": [
           "orders-backlog-cadence",
-          "liquid-cooling-competition",
           "valuation-multiple"
         ]
       },
@@ -2702,7 +2662,6 @@
         "en": "Move to bearish-avoid if orders/book-to-bill approaches or falls below 1x, backlog starts rolling over, liquid-cooling competition compresses gross or incremental margin, or hyperscaler capex guidance enters a digestion phase — any single piece of weakening business evidence against the ~43.6x forward multiple.",
         "monitoringIds": [
           "orders-backlog-cadence",
-          "liquid-cooling-competition",
           "ai-capex-digestion"
         ]
       }
@@ -2796,24 +2755,6 @@
         "reading": "within",
         "readingAsOf": "2026-10-28",
         "readingNote": "Q3 未出现指引落空这一触发前提。保留 2026-08-17 历史估值口径。 / Q3 did not meet the guide-miss prerequisite. The historical August 17 valuation basis is retained."
-      },
-      {
-        "id": "liquid-cooling-competition",
-        "thesis": "bear",
-        "theme": "execution",
-        "metric": {
-          "zh": "液冷竞争与份额",
-          "en": "Liquid-cooling competition & share"
-        },
-        "trigger": {
-          "zh": "施耐德/伊顿在 100kW+ 机柜液冷代际中挤压份额或利润率",
-          "en": "Schneider/Eaton squeeze share or margin through the 100kW+ rack liquid-cooling transition"
-        },
-        "latest": {
-          "zh": "一线电力+热管理供应商；公开份额/TAM 口径分散需按行业来源跟踪",
-          "en": "tier-1 power+thermal supplier; public share/TAM estimates fragmented, track via industry sources"
-        },
-        "nextCheck": "行业份额与订单数据 / industry share & order data"
       },
       {
         "id": "ai-capex-digestion",
@@ -6696,24 +6637,6 @@
           "en": "COMEX copper ~$13,531/t ($6.14/lb), above February's bull-case ceiling; flat COPX price reflects tariff uncertainty"
         },
         "nextCheck": "232 决定 / Section 232 decision"
-      },
-      {
-        "id": "copper-price-transmission",
-        "thesis": "either",
-        "theme": "pricing",
-        "metric": {
-          "zh": "铜价向净值传导",
-          "en": "Copper-to-NAV transmission"
-        },
-        "trigger": {
-          "zh": "关税落地后铜价涨幅是否传导至矿企盈利与 ETF 价格",
-          "en": "post-tariff, whether copper strength transmits into miner earnings and the ETF price"
-        },
-        "latest": {
-          "zh": "YTD 回报从 +20.14% 回落至 +5.45%；AUM $79.9 亿（+8%）",
-          "en": "YTD return faded from +20.14% to +5.45%; AUM $7.99B (+8%)"
-        },
-        "nextCheck": "关税后的价格传导 / post-decision transmission"
       }
     ],
     "conviction": "medium",
@@ -6726,16 +6649,14 @@
         "zh": "若铜价在关税扰动消退后仍维持 $12,000-13,000/吨以上、LME/上期所库存继续下降、COPX 维持接近 NAV 且 AUM/资金流入继续增长，则上调至 bullish。",
         "en": "Move to bullish if copper still holds above $12,000-13,000/tonne after tariff noise fades, LME / SHFE inventories keep falling, COPX stays near NAV, and AUM / inflows keep growing.",
         "monitoringIds": [
-          "section-232-tariff",
-          "copper-price-transmission"
+          "section-232-tariff"
         ]
       },
       "downgrade": {
         "zh": "若关税溢价回落使 COMEX 铜跌回 $10,000-11,000/吨区间、中国需求或电网投资走弱、库存持续上升，或 COPX 出现明显 NAV 折价和资金流出，则下调至 neutral-watch 或 cautious。",
         "en": "Move to neutral-watch or cautious if tariff-premium reversal pulls COMEX copper back into the $10,000-11,000/tonne range, China demand or grid spending weakens, inventories keep rising, or COPX develops a visible NAV discount and outflows.",
         "monitoringIds": [
-          "section-232-tariff",
-          "copper-price-transmission"
+          "section-232-tariff"
         ]
       }
     },
@@ -8351,26 +8272,6 @@
         "reading": "unclear",
         "readingAsOf": "2026-11-25",
         "readingNote": "PJM 交割公告确认 Calpine 收购所需剥离已完成，未披露对价、净所得款、交割后净债务或自由现金流。Q3 的净债务环比下降、资本开支同比增加，现有披露仍无法厘清 Calpine 整合、核电延寿、重启或扩容支出是否同时加大净债务和自由现金流压力。 / The PJM closing release confirms completion of the required Calpine acquisition divestitures and does not disclose consideration, net proceeds, post-close net debt or free cash flow. Q3 net debt fell sequentially and capital expenditures rose year over year. Available disclosures still leave unclear whether integration, nuclear life-extension, restart or uprate spending increased both net-debt and free-cash-flow pressure."
-      },
-      {
-        "id": "ai-power-valuation-risk",
-        "thesis": "bear",
-        "theme": "valuation",
-        "metric": {
-          "zh": "AI 电力估值溢价",
-          "en": "AI-power valuation premium"
-        },
-        "trigger": {
-          "zh": "AI capex 或数据中心建设预期下修，但 CEG 仍按高电力稀缺溢价交易",
-          "en": "AI capex or data-center buildout expectations get cut while CEG still trades on a large power-scarcity premium"
-        },
-        "latest": {
-          "zh": "2026-07-30 的 $263.56 与旧指引倍数仅为历史估值快照；Q2 指引上调、债务与 FCF 尚未纳入完整估值，且本次 CEG 文件不能独立判断 AI capex 是否被下修，因此当前读数不明。",
-          "en": "The $263.56 price and old-guide multiples at 2026-07-30 are a historical valuation snapshot only. The raised Q2 guide, debt and FCF have not been incorporated into a complete valuation, and the CEG filing alone cannot establish whether AI capex expectations were cut, so the current reading is unclear."
-        },
-        "nextCheck": "AI capex 指引与完整电力股估值 / AI capex guides and full power-equity valuation",
-        "reading": "unclear",
-        "readingAsOf": "2026-08-06"
       }
     ],
     "conviction": "medium",
@@ -8395,8 +8296,7 @@
         "monitoringIds": [
           "crane-restart-regulatory",
           "debt-capex-discipline",
-          "pjm-capacity-pricing",
-          "ai-power-valuation-risk"
+          "pjm-capacity-pricing"
         ]
       }
     },
@@ -8549,24 +8449,6 @@
         "reading": "unclear",
         "readingAsOf": "2026-11-09",
         "readingNote": "季末口径已核实，交割后的同口径杠杆及现金流仍待披露。 / Quarter-end measures verified; comparable post-close leverage and cash flow remain open."
-      },
-      {
-        "id": "merchant-power-valuation",
-        "thesis": "bear",
-        "theme": "valuation",
-        "metric": {
-          "zh": "merchant power 估值波动",
-          "en": "Merchant-power valuation volatility"
-        },
-        "trigger": {
-          "zh": "AI 电力需求预期或容量价格回落时，VST 的高 beta 估值更快收缩",
-          "en": "Vistra's high-beta multiple compresses faster if AI power-demand expectations or capacity prices roll over"
-        },
-        "latest": {
-          "zh": "$151.05、约 $50.9B 市值、约 $70.2B EV",
-          "en": "$151.05, about $50.9B market cap and about $70.2B EV"
-        },
-        "nextCheck": "电力股估值与容量价格 / power-equity multiples and capacity prices"
       }
     ],
     "conviction": "medium",
