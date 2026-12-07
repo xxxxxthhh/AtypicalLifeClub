@@ -521,12 +521,12 @@
       "reportId": "alphabet-2026",
       "symbol": "GOOG",
       "status": "carried-forward",
-      "attemptedAt": "2026-11-29",
-      "baseDate": "2026-07-30",
-      "basePrice": 333.68,
+      "attemptedAt": "2026-11-28",
+      "baseDate": "2026-11-27",
+      "basePrice": 272.44,
       "lastDate": "2026-11-27",
       "lastClose": 272.44,
-      "changePct": -18.4,
+      "changePct": 0.0,
       "currency": "USD"
     },
     {
