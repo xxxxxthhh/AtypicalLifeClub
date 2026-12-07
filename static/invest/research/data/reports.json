@@ -12779,7 +12779,7 @@
     ],
     "category": "tech",
     "date": "2026-09-25",
-    "lastUpdate": "2026-11-27",
+    "lastUpdate": "2026-12-08",
     "file": "/invest/research/reports/view.html?id=axti-2026",
     "markdownFiles": {
       "zh": "/invest/research/AXT_深度研究报告_2026-09.md",
@@ -12912,14 +12912,14 @@
           "en": "The Tongmei placement minimum failing to close by 2026-12-20 without an extension; or a placement investor delivering a redemption notice under the 2026-10-27 agreements; or AXT falling below 65% of Tongmei"
         },
         "latest": {
-          "zh": "2026-10-27 协议（8-K 2026-10-28）：投资人认购通美普通股最低 RMB 19.1235 亿（约 $2.85 亿）、最高 RMB 36.686 亿（约 $5.45 亿）；AXT 以 $4 亿等值人民币认购 342,998,797 股；满额后 AXT 持股约 73.40%（现约 85.5%）。预计 2026 年 12 月交割、不保证完成；最低额 2026-12-20 前未交割则终止（可协商延期）。投资人有 1 席董事、清算优先、分配优先与赎回权（三年内无合格 IPO 等情形，认购价加 8% 复利）。2026-11-02 HKEXnews 在审列表无通美。RMB 3.244 亿旧赎回权选择情况待 Q3 10-Q。",
-          "en": "2026-10-27 agreements (8-K 2026-10-28): investors subscribe for Tongmei ordinary shares of a minimum of RMB 1.91235B (about $285M) and a maximum of RMB 3.66864B (about $545M); AXT subscribes for 342,998,797 shares for the RMB equivalent of $400M; AXT owns about 73.40% at the maximum (about 85.5% now). Closing is expected in December 2026 and is not assured; the agreement terminates if the minimum has not closed by 2026-12-20, with an extension to be considered. Investors get one board seat, a liquidation preference, distribution priority and a redemption right (no Qualified IPO within three years and other events, at the subscription price plus 8% compounding). No Tongmei entry on HKEXnews's active list at 2026-11-02. Elections under the RMB 324.4M old redemption right await the Q3 10-Q."
+          "zh": "2026-11-12 Q3 10-Q：AXT 于 10 月 29 日以人民币 40,621,600 元（约 610 万美元）完成收购 5,135,475 股通美股份。原投资人无人选择按原价赎回，13 家中 12 家保留股份并放弃未来赎回权，另一家因内部规则退出，部分股份转让第三方，余股由通美回购。10 月 27 日签署的私募截至申报日尚未交割。认购额下限约 2.85 亿美元，上限约 5.45 亿美元；AXT 拟投入等值 4 亿美元。73.40% 是私募满额时的预计持股。最低额交割期限为 2026-12-20，若必要政府批准尚未取得，协议各方同意合理考虑延期。",
+          "en": "Q3 Form 10-Q filed November 12, 2026: AXT closed the purchase of 5,135,475 Tongmei shares on October 29 for RMB 40,621,600 (about $6.1 million). No legacy investor elected redemption at the original price. Twelve of thirteen retained their shares and surrendered future redemption rights. The remaining investor exited under its internal rules through a partial transfer to a third party and a repurchase of the balance by Tongmei. The October 27 placement had not closed as of the filing. Outside commitments range from about $285 million to about $545 million, and AXT agreed to contribute the RMB equivalent of $400 million. The estimated 73.40% ownership assumes maximum subscription. The minimum closing deadline is December 20, 2026, with an extension to be considered if required government approvals remain pending."
         },
         "reading": "unclear",
-        "readingAsOf": "2026-10-28",
+        "readingAsOf": "2026-11-12",
         "nextCheck": "2026-12-20 交割期限、Q3 2026 10-Q 与 HKEXnews / the 2026-12-20 closing date, the Q3 2026 10-Q and HKEXnews",
         "nextCheckDate": "2026-12",
-        "readingNote": "赎回通知未发生（权利在交割后才生效，主要事件约在 2029 年 12 月）、持股仍约 85.5%；交割腿要到 2026-12-20 才可判定，故 unclear。旧的「全额赎回且港股发行使持股低于 75%」字面腿未发生；73.4% 已作为网格归属比例定价。 / No redemption notice has been delivered (the right takes effect after closing, with the main event around December 2029) and ownership is still about 85.5%; the closing leg cannot be decided until 2026-12-20, so the reading is unclear. The old literal leg, full redemption plus a Hong Kong offering below 75%, has not occurred; 73.4% is priced as the grid's attribution."
+        "readingNote": "申报覆盖截至 11 月 12 日的私募进度。原投资人的退出属于旧安排，不能据此认定有新投资人按 10 月 27 日协议发出赎回通知。仍需发行人披露最低额交割或延期、任何新协议下的赎回通知及可核对的实际持股，以判断 65% 门槛。 / The filing covers placement progress through November 12. The legacy investor’s exit arose under the prior arrangements and does not establish a redemption notice under the October 27 agreements. An issuer disclosure of the minimum closing or extension, any redemption notice under the new agreements and actual ownership against the 65% threshold is still needed."
       }
     ],
     "stanceRationale": {
