@@ -11291,7 +11291,7 @@
     ],
     "category": "tech",
     "date": "2026-07-31",
-    "lastUpdate": "2026-12-03",
+    "lastUpdate": "2026-12-08",
     "file": "/invest/research/reports/view.html?id=kioxia-2026",
     "markdownFiles": {
       "zh": "/invest/research/Kioxia_深度研究报告_2026-07.md",
@@ -11302,6 +11302,7 @@
     "versionLabel": "2026H1 Initial Coverage",
     "moduleContract": "heading-comment-v1",
     "highlights": [
+      "2026-12-04 铠侠批准上限 2.2 万亿日元、最多 4 亿股的回购，并披露已就拟议美国 ADS 上市及发行保密提交 Form F-1 草案。实际回购和发行条款待核实。",
       "2026-11-26 铠侠与 NVIDIA 披露约 1.1 PB 原始 SSD 容量的 GPU 有效内存扩展概念验证；GP2 计划于 2027 年底前提供部分客户评估样品，采购与供需数据仍待核实。",
       "Q2 FY2026（2026-10-30 发布）营收 ¥2,480.0B、营业利润 ¥1,994.7B（营业利润率 80.43%，Q1 71.87%）、归母净利润 ¥1,355.7B",
       "Q3 展望（公司预测）营收 ¥2,500.0B、营业利润 ¥1,995.0B，假设 ¥157/美元；业绩稿仍称不提供全年度计划",
@@ -11428,14 +11429,14 @@
           "en": "Buyback execution lagging far below the ceiling or a still-absent dividend policy weakens the capital-return case; enlargement after reaching net cash strengthens it"
         },
         "latest": {
-          "en": "Kioxia’s October 30 board resolution formalized a policy of maintaining net cash, making flexible buybacks and paying progressive dividends after allowing for future investment, with a medium- to long-term goal of returning 100% of excess funds. The November 6 filing confirms ¥799.998B repurchased against the ¥800B ceiling and an approved ¥47.937B first interim dividend, effective December 8. Payment and additional repurchase authorization remain to be verified. The November 6 filing records 16,133,500 shares repurchased on a pre-split basis. The approved dividend is ¥90 per share before the October 1 three-for-one split, or ¥30 after the split, with a September 30 record date.",
-          "zh": "铠侠 10 月 30 日董事会通过股东回报方针：在为未来投资预留资金后维持净现金、灵活回购并实施渐进式分红，中长期将全部盈余资金用于股东回报。11 月 6 日半年度报告确认，已执行回购 7,999.98 亿日元，上限为 8,000 亿日元；首次中期派息获批，合计 479.37 亿日元，12 月 8 日生效。实际付款和新增回购授权仍待核实。 半年度报告记录拆股前回购 16,133,500 股。股权登记日为 9 月 30 日，获批股息为拆股前每股 90 日元，按 10 月 1 日一拆三换算为每股 30 日元。"
+          "en": "Kioxia’s October 30 board resolution formalized a policy of maintaining net cash, making flexible buybacks and paying progressive dividends after allowing for future investment, with a medium- to long-term goal of returning 100% of excess funds. The November 6 filing confirms ¥799.998B repurchased against the ¥800B ceiling and an approved ¥47.937B first interim dividend, effective December 8. The December 4 board resolution authorized further open-market repurchases of up to ¥2.2T and 400M shares from December 21, 2026 through March 31, 2027. A separate notice disclosed a confidential draft Form F-1 for a proposed U.S. ADS listing and offering. Dividend payment and new repurchase execution remain to be verified. The November 6 filing records 16,133,500 shares repurchased on a pre-split basis. The approved dividend is ¥90 per share before the October 1 three-for-one split, or ¥30 after the split, with a September 30 record date.",
+          "zh": "铠侠 10 月 30 日董事会通过股东回报方针：在为未来投资预留资金后维持净现金、灵活回购并实施渐进式分红，中长期将全部盈余资金用于股东回报。11 月 6 日半年度报告确认，已执行回购 7,999.98 亿日元，上限为 8,000 亿日元；首次中期派息获批，合计 479.37 亿日元，12 月 8 日生效。12 月 4 日董事会批准于 2026 年 12 月 21 日至 2027 年 3 月 31 日在市场回购最多 4 亿股、上限 2.2 万亿日元，另披露已就拟议赴美上市及发行 ADS 保密提交 Form F-1 草案。实际派息和新增回购执行情况待核实。半年度报告记录拆股前回购 16,133,500 股。股权登记日为 9 月 30 日，获批股息为拆股前每股 90 日元，按 10 月 1 日一拆三换算为每股 30 日元。"
         },
         "nextCheck": "Q2 FY2026 disclosure (~Nov 2026)",
         "nextCheckDate": "2026-11",
         "reading": "unclear",
-        "readingAsOf": "2026-11-06",
-        "readingNote": "原回购额度几乎全部执行，正式分红方针已获批准，两项减分条件均无证据支持。净现金转正后是否新增回购仍待核实。 / The original buyback ceiling was nearly used in full and a formal dividend policy was approved. The conditions for weakening have no supporting evidence. Additional repurchases after reaching net cash remain unverified."
+        "readingAsOf": "2026-12-04",
+        "readingNote": "原回购额度几乎全部执行，分红方针已获批准。12 月 4 日董事会批准新增回购，金额上限 2.2 万亿日元，执行窗口自 12 月 21 日开始。实际回购、拟议 ADS 的条款及两者对净现金和流通股的净影响待核实。 / The original ceiling was nearly used in full and the dividend policy was approved. The December 4 board resolution authorizes a further buyback, capped at ¥2.2T, from December 21. Execution, proposed ADS terms and the combined effect on net cash and outstanding shares remain open."
       },
       {
         "id": "nand-supply-gap",

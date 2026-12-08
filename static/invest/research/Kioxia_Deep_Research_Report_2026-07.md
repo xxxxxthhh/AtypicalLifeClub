@@ -3,7 +3,7 @@
 > **2026-10-31 review of monitoring**: Q2 FY2026 (released 2026-10-30) operating margin rose to 80.43% from Q1's 71.87%, so peak-margin-mean-reversion is within; capacity-discipline stays unclear (K3 site preparation and a capex plan, but no equipment-investment decision and no Samsung / SK / YMTC evidence in this window); h1-guidance-delivery, capital-returns-execution and nand-supply-gap are not re-graded in this factual pass.
 
 Coverage date: 2026-07-31
-Last updated: 2026-12-03
+Last updated: 2026-12-08
 Ticker: TSE: 285A
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence. All prices and market caps are point-in-time snapshots; financial figures follow the company's disclosed basis.
 
@@ -14,6 +14,8 @@ Disclaimer: This report is for informational and research purposes only. It does
 ---
 
 ## Executive Summary <!-- report-module:overview -->
+
+> **2026-12-04 capital update.** Kioxia Holdings’ board authorized Tokyo Stock Exchange purchases of up to 400 million common shares (25.0% of outstanding shares excluding treasury shares as of November 30), subject to a ¥2.2 trillion cash ceiling, from December 21, 2026 through March 31, 2027. Kioxia says it received dividends from a consolidated subsidiary and, once provisional account closing is completed in December, expects a ¥2.2149 trillion profit for the April 1–November 30 closing period to be included in the distributable amount. In a separate notice it said it had confidentially submitted a draft Form F-1 for a proposed U.S. ADS listing and offering. Timing, size and price are undetermined and the proposal remains subject to SEC review and other conditions. The company intends to use some or all of the acquired treasury shares in the offering and some or all of the offering proceeds for repurchases to offset dilution. Actual purchases, offering terms and the net effect on cash and outstanding shares remain open. The report retains the September 29 historical valuation basis and the published stance and conviction. [Buyback authorization](https://ssl4.eir-parts.net/doc/285A/tdnet/2926372/00.pdf) · [Draft ADS registration](https://ssl4.eir-parts.net/doc/285A/tdnet/2926374/00.pdf)
 
 > **2026-11-29 monitoring update — Kioxia and NVIDIA test SSD-backed GPU memory extension.** On November 26, Kioxia reported a proof of concept using NVIDIA SCADA and 144 XD8 SSDs rated at 7.68 TB each in a GB200 NVL72 rack, for 1,105.92 TB of raw SSD capacity (about 1.1 PB, calculated). According to Kioxia, the architecture has the potential to support 2 trillion 512-byte vectors. In a separate release, Kioxia planned to make GP2 evaluation samples available to select customers by the end of 2027. The releases give a technical data point for `nand-supply-gap`. Hyperscaler order timing, procurement volumes and the 2026–2027 NAND balance remain unverified, leaving the reading unclear. The report retains its September 29 historical valuation basis and the published stance and conviction. [Joint test](https://www.kioxia.com/en-jp/business/news/2026/20261126-1.html) · [GP2 release](https://www.kioxia.com/en-jp/business/news/2026/20261126-2.html)
 
