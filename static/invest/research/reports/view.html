@@ -7,27 +7,27 @@
     <link rel="stylesheet" href="/invest/theme-adapter.css">
     <link rel="stylesheet" href="/invest/styles.css">
     <link rel="stylesheet" href="/invest/research/report-style.css">
+    <link rel="stylesheet" href="/invest/research/research-viz.css">
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 </head>
 <body class="research-reference-page report-detail-page">
     <div class="report-progress" id="reportProgress" aria-hidden="true"></div>
-    <header class="shell-header">
+    <header class="shell-header research-compact-header">
         <div class="shell-header-inner">
             <div class="shell-brand">
-                <div class="shell-brand-title shell-breadcrumb" aria-label="Breadcrumb">
-                    <a class="shell-breadcrumb-link" href="/invest/research/">Research</a>
+                <div class="shell-brand-title shell-breadcrumb" id="pageBreadcrumb" aria-label="Breadcrumb">
+                    <a class="shell-breadcrumb-link" id="breadcrumbResearch" href="/invest/research/">Research</a>
                     <span class="shell-breadcrumb-separator">/</span>
                     <span class="shell-breadcrumb-current" id="reportBreadcrumbCurrent" aria-current="page">Report</span>
                 </div>
-                <span class="shell-brand-subtitle">Report Detail</span>
             </div>
-            <nav class="shell-nav" aria-label="Page controls">
+            <nav class="shell-nav" id="pageControls" aria-label="Page controls">
                 <div class="lang-switch" id="languageSwitch" role="group" aria-label="Language switch">
                     <button class="lang-btn" type="button" data-lang="zh">中文</button>
                     <span class="divider">/</span>
                     <button class="lang-btn" type="button" data-lang="en">EN</button>
                 </div>
-                <button class="research-theme-toggle" id="researchThemeToggle" type="button" aria-label="Toggle theme">
+                <button class="research-theme-toggle" id="researchThemeToggle" type="button" aria-label="Toggle theme" aria-pressed="false">
                     <span class="research-theme-mark" aria-hidden="true"></span>
                 </button>
             </nav>
@@ -50,13 +50,14 @@
         <article class="report-panel">
             <header class="report-hero">
                 <div class="report-hero-controls">
-                    <div class="report-badge">Personal Research Note</div>
+                    <div class="report-badge" id="reportBadge">Personal Research Note</div>
                     <div class="report-stance" id="reportStance" hidden></div>
                 </div>
                 <p class="report-stance-rationale" id="reportStanceRationale" hidden></p>
                 <h1 id="heroTitle">Loading...</h1>
                 <h2 id="heroSubtitle"></h2>
                 <div class="report-meta-info" id="heroMeta"></div>
+                <div class="report-verdict-card" id="verdictCard" hidden></div>
                 <div class="previous-report-preview" id="previousReportPreview" hidden></div>
                 <div class="mode-notice" id="modeNotice" hidden></div>
                 <div class="related-signals" id="relatedSignals" hidden></div>
@@ -66,6 +67,7 @@
     </main>
 
     <script type="module">
+        import { loadResearchData, buildModel, monitoringItemsFor, verdictCardHtml, stanceChipHtml } from '/invest/research/research-viz.mjs';
         import {
             buildModuleDiff,
             buildReportModules,
@@ -79,6 +81,12 @@
         const VIEW_LABELS = {
             zh: {
                 moduleView: '模块阅读',
+                research: '研究中心',
+                breadcrumb: '页面路径',
+                report: '报告',
+                researchNote: '个人研究笔记',
+                controls: '页面控件',
+                languageSwitch: '语言选择',
                 fullReport: '完整报告',
                 previousArchive: '上一版归档',
                 previousMode: '正在查看上一版原文，不代表当前结论',
@@ -91,6 +99,8 @@
                 openSignal: '打开信号',
                 removedModule: '当前最新版已不保留该模块内容',
                 noModuleContent: '该模块暂无内容',
+                triggerSummary: (n) => `触发条件 · ${n} 项关联监控`,
+                tableRegion: '报告表格，可横向滚动',
                 noPreviousModuleContent: '上一版没有对应模块内容',
                 unchanged: '未变化',
                 added: '新增',
@@ -108,6 +118,12 @@
             },
             en: {
                 moduleView: 'Modules',
+                research: 'Research',
+                breadcrumb: 'Breadcrumb',
+                report: 'Report',
+                researchNote: 'Personal Research Note',
+                controls: 'Page controls',
+                languageSwitch: 'Language switch',
                 fullReport: 'Full Report',
                 previousArchive: 'Previous Archive',
                 previousMode: 'Viewing the previous report, not the current conclusion',
@@ -120,6 +136,8 @@
                 openSignal: 'Open signal',
                 removedModule: 'This module is not retained in the latest report',
                 noModuleContent: 'No content in this module yet',
+                triggerSummary: (n) => `Stance triggers · ${n} linked ${n === 1 ? 'monitor' : 'monitors'}`,
+                tableRegion: 'Report table, scrolls horizontally',
                 noPreviousModuleContent: 'No matching previous module content',
                 unchanged: 'Unchanged',
                 added: 'Added',
@@ -306,6 +324,7 @@
 
         function bindViewSwitch(report) {
             const root = document.getElementById('viewSwitch');
+            if (root) root.setAttribute('aria-label', (typeof currentLang !== 'undefined' && currentLang === 'en') ? 'Report reading mode' : '报告阅读模式');
             if (!root) return;
 
             root.hidden = false;
@@ -447,6 +466,7 @@
             markdownContent.innerHTML = visibleModules.length
                 ? visibleModules.map((module) => renderReportModule(module, lang, options)).join('')
                 : `<div class="diff-empty">${escapeHtml((VIEW_LABELS[lang] || VIEW_LABELS.en).noModuleContent)}</div>`;
+            wrapReportTables(markdownContent, lang);
             renderModuleNavigation(modules, lang);
             addSmoothScrolling();
         }
@@ -469,6 +489,7 @@
                 allowDiff: !!selectedModule.previous,
                 includeDiff: !!options.includeDiff,
             });
+            wrapReportTables(markdownContent, lang);
             renderModuleNavigation(modules, lang);
             bindModuleDiffToggle();
         }
@@ -618,10 +639,16 @@
             heroTitle.textContent = title || (lang === 'en' ? 'Research Report' : '研究报告');
             heroSubtitle.textContent = report.company || '';
             document.title = `${title || 'Research Report'} | Invest`;
-            const breadcrumbCurrent = document.getElementById('reportBreadcrumbCurrent');
-            if (breadcrumbCurrent) {
-                breadcrumbCurrent.textContent = shortTicker(report.ticker || report.priceSymbol || report.id) || 'Report';
-            }
+            const chrome = VIEW_LABELS[lang];
+            const research = document.getElementById('breadcrumbResearch');
+            research.textContent = chrome.research;
+            research.href = `/invest/research/?lang=${lang}`;
+            document.getElementById('pageBreadcrumb').setAttribute('aria-label', chrome.breadcrumb);
+            document.getElementById('pageControls').setAttribute('aria-label', chrome.controls);
+            document.getElementById('languageSwitch').setAttribute('aria-label', chrome.languageSwitch);
+            document.getElementById('reportBadge').textContent = chrome.researchNote;
+            document.getElementById('reportBreadcrumbCurrent').textContent =
+                shortTicker(report.ticker || report.priceSymbol || report.id) || chrome.report;
 
             const labels = lang === 'en'
                 ? { date: 'Date', ticker: 'Ticker', tier: 'Tier', update: 'Updated' }
@@ -693,9 +720,20 @@
             const convictionText = report.conviction
                 ? convictionLabels[lang]?.[report.conviction] || convictionLabels.en[report.conviction] || report.conviction
                 : '';
-            root.hidden = false;
+            root.hidden = !document.getElementById('verdictCard')?.hidden;
             root.className = `report-stance ${report.stance}`;
-            root.textContent = convictionText ? `${stanceText} · ${convictionText}` : stanceText;
+            root.innerHTML = stanceChipHtml(report.stance, report.conviction, lang) || escapeHtml(convictionText ? `${stanceText} · ${convictionText}` : stanceText);
+
+            // Current reports get the structured verdict card (stance, anchor vs last,
+            // relative performance, stance history, triggers linked to monitoring readings).
+            if (report.isCurrent !== false) {
+                if (rationaleRoot) {
+                    rationaleRoot.hidden = true;
+                    rationaleRoot.textContent = '';
+                }
+                void renderVerdictCard(report, lang);
+                return;
+            }
 
             if (rationaleRoot) {
                 const rationale = report.stanceRationale
@@ -708,6 +746,62 @@
             }
         }
 
+        const narrowTriggerLayout = window.matchMedia('(max-width: 760px)');
+        narrowTriggerLayout.addEventListener('change', ({ matches }) => {
+            const disclosure = document.querySelector('.report-trigger-group');
+            if (disclosure) disclosure.open = !matches;
+        });
+
+        let verdictModelPromise = null;
+        async function renderVerdictCard(report, lang) {
+            const root = document.getElementById('verdictCard');
+            if (!root) return;
+            try {
+                verdictModelPromise ||= loadResearchData(['verdicts', 'prices', 'earnings']).then((data) => buildModel({
+                    ...data,
+                    reports: [...reportsById.values()]
+                }));
+                const model = await verdictModelPromise;
+                if (currentReport !== report || currentLang !== lang) return;
+                const triggersWereOpen = root.querySelector('.report-trigger-group')?.open;
+                root.innerHTML = verdictCardHtml(report, model, lang, { enhanced: true });
+                root.hidden = !root.firstElementChild;
+                document.getElementById('reportStance').hidden = !root.hidden;
+                if (!root.hidden) groupReportTriggers(root.firstElementChild, report, lang, triggersWereOpen);
+            } catch (error) {
+                if (currentReport !== report || currentLang !== lang) return;
+                console.warn('Failed to render verdict card:', error);
+                root.hidden = true;
+                document.getElementById('reportStance').hidden = false;
+            }
+        }
+
+        function groupReportTriggers(card, report, lang, triggersWereOpen) {
+            const triggers = card.querySelectorAll(':scope > .rv-vc-triggers, :scope > .rv-trigger-more');
+            if (!triggers.length) return;
+            const linked = new Set(['upgrade', 'downgrade'].flatMap((side) => report.stanceTriggers?.[side]?.monitoringIds || []));
+            const count = new Set(monitoringItemsFor(report).filter(({ id }) => linked.has(id)).map(({ id }) => id)).size;
+            const disclosure = document.createElement('details');
+            disclosure.className = 'report-trigger-group';
+            disclosure.open = !narrowTriggerLayout.matches || Boolean(triggersWereOpen);
+            const summary = document.createElement('summary');
+            summary.textContent = VIEW_LABELS[lang].triggerSummary(count);
+            triggers[0].before(disclosure);
+            disclosure.append(summary, ...triggers);
+        }
+
+        function wrapReportTables(root, lang) {
+            root.querySelectorAll('table').forEach((table) => {
+                const wrapper = document.createElement('div');
+                wrapper.className = 'report-table-scroll';
+                wrapper.setAttribute('role', 'region');
+                wrapper.setAttribute('aria-label', VIEW_LABELS[lang].tableRegion);
+                wrapper.tabIndex = 0;
+                table.before(wrapper);
+                wrapper.append(table);
+            });
+        }
+
         function shortTicker(value) {
             const text = String(value || '').trim();
             const withoutExchange = text.includes(':') ? text.split(':').slice(1).join(':').trim() : text;
@@ -716,6 +810,7 @@
 
         function renderViewSwitch(report, lang) {
             const root = document.getElementById('viewSwitch');
+            if (root) root.setAttribute('aria-label', (typeof currentLang !== 'undefined' && currentLang === 'en') ? 'Report reading mode' : '报告阅读模式');
             if (!root) return;
             const labels = VIEW_LABELS[lang] || VIEW_LABELS.en;
 

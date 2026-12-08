@@ -7,7 +7,79 @@
     <link rel="stylesheet" href="/invest/theme-adapter.css">
     <link rel="stylesheet" href="/invest/styles.css">
     <link rel="stylesheet" href="/invest/research/styles.css">
+    <link rel="stylesheet" href="/invest/research/research-viz.css">
     <style>
+        .verdict-overview { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 24px; }
+        .verdict-overview > div { min-width: 0; }
+        .score-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-bottom: 16px; }
+        .score-controls label { display: flex; align-items: center; gap: 6px; font-size: 0.8rem; color: var(--rv-muted); }
+        .score-controls select, .score-controls button {
+            font: inherit;
+            color: var(--rv-ink);
+            background: var(--rv-panel);
+            border: 1px solid var(--rv-line);
+            border-radius: 6px;
+            padding: 4px 9px;
+        }
+        .score-controls button { font-size: 0.8rem; cursor: pointer; }
+        .score-controls button[aria-pressed="true"] { border-color: var(--rv-ink); font-weight: 700; }
+        .score-claim { margin: 0 0 6px; font-size: 1.15rem; line-height: 1.45; }
+        .score-scroll { overflow-x: auto; padding-bottom: 4px; }
+        .score-scroll .rv-strip a:focus-visible .rv-dot { outline: 2px solid var(--accent); outline-offset: 2px; }
+        .score-scroll .rv-callout, .score-scroll .rv-median { pointer-events: none; }
+        .score-axis, .score-misses, .calibration-comparison {
+            color: var(--rv-muted);
+            font-size: 0.82rem;
+            margin: 6px 0;
+        }
+        .score-axis { text-align: center; }
+        .score-misses a { color: var(--rv-alert); text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+        .calibration-trend { border-left: 1px solid var(--rv-line); padding-left: 24px; }
+        .calibration-trend h3 { font-size: 0.82rem; margin: 12px 0 3px; }
+        .ledger-hero .hero-title { margin-top: 0; }
+        #ledgerStats { grid-template-columns: minmax(0, 1.5fr) repeat(3, minmax(0, 1fr)); }
+        .ledger-stat-sample { font-size: 0.76rem; font-weight: 650; color: var(--rv-muted); white-space: nowrap; }
+        .ledger-stat-split { margin: 0.3rem 0 0; color: var(--rv-muted); font-size: 0.73rem; line-height: 1.35; }
+        .ledger-stat-split span { display: inline-block; margin-inline-end: 0.35rem; }
+        .calibration-chart-head { display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem; }
+        .calibration-chart-head strong { font-family: var(--rv-mono); font-size: 0.92rem; white-space: nowrap; }
+        .ledger-filter { margin: 0; color: var(--rv-muted); font-size: 0.8rem; }
+        .ledger-filter button {
+            margin-inline-start: 8px; padding: 2px 7px; font: inherit; cursor: pointer;
+            border: 1px solid var(--rv-line); border-radius: 5px; color: var(--accent); background: var(--rv-panel);
+        }
+        .ledger-table tr { scroll-margin-top: 5rem; }
+        .ledger-table tr.ledger-selected { background: var(--accent-soft); outline: 2px solid var(--accent); outline-offset: -2px; }
+        .migration-table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 0.82rem; }
+        .migration-table th, .migration-table td { padding: 7px 4px; text-align: center; border: 1px solid var(--rv-line); overflow-wrap: anywhere; }
+        .migration-table th { color: color-mix(in srgb, var(--tone, var(--rv-ink)) 60%, var(--rv-ink)); }
+        .migration-table td { font-family: var(--rv-mono); }
+        .migration-table td small { display: block; color: color-mix(in srgb, var(--rv-muted) 55%, var(--rv-ink)); font-size: 0.73rem; }
+        .migration-table .migration-count { background: color-mix(in srgb, var(--accent) var(--migration-density), var(--rv-panel)); }
+        .migration-wrap { margin: 0 0 1rem; }
+        @media (max-width: 760px) {
+            .ledger-page .ledger-hero { margin-top: 12px; padding: 13px 14px; }
+            .ledger-hero .hero-title { font-size: 1.55rem; }
+            .ledger-hero .hero-subtitle { margin-top: 4px; font-size: 0.85rem; line-height: 1.4; }
+            #ledgerStats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; margin-top: 10px; }
+            #ledgerStats .research-stat-card { padding: 8px 9px; }
+            #ledgerStats .research-stat-label { margin-top: 4px; line-height: 1.25; }
+            #ledgerStats .research-stat-value { font-size: 1.15rem; }
+            .ledger-page .verdict-overview { margin-top: 12px; padding: 14px; }
+            .score-controls { gap: 5px 8px; margin-bottom: 8px; }
+            .score-controls select, .score-controls button { padding-inline: 5px; }
+            .score-claim { font-size: 0.94rem; line-height: 1.35; }
+        }
+        .ledger-table .rv-hit-row .ledger-name { box-shadow: inset 3px 0 var(--tone); }
+        .ledger-table .rv-miss-row .ledger-name { box-shadow: inset 3px 0 var(--rv-alert); }
+        .ledger-closed summary { cursor: pointer; }
+        .ledger-closed summary h3 { display: inline; }
+        .ledger-closed[open] summary { margin-bottom: 10px; }
+        @media (max-width: 900px) {
+            .verdict-overview { grid-template-columns: minmax(0, 1fr); }
+            .calibration-trend { border-left: 0; padding-left: 0; border-top: 1px solid var(--rv-line); padding-top: 16px; }
+            .calibration-charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 12px; }
+        }
         .ledger-fact-note {
             margin-top: 10px;
             font-size: 0.85rem;
@@ -34,12 +106,20 @@
         }
         .ledger-table th,
         .ledger-table td {
-            padding: 10px 14px;
+            padding: 9px 8px;
             text-align: left;
             border-bottom: 1px solid var(--research-line-2);
             white-space: nowrap;
         }
+        .ledger-table th:first-child { width: 16%; }
+        .ledger-table .ledger-name {
+            min-width: 120px;
+            max-width: 220px;
+            white-space: normal;
+            overflow-wrap: anywhere;
+        }
         .ledger-table th {
+            white-space: normal;
             font-size: 0.72rem;
             letter-spacing: 0.05em;
             text-transform: uppercase;
@@ -52,12 +132,19 @@
             text-align: right;
             font-family: var(--research-mono, ui-monospace, monospace);
         }
-        .ledger-table th.sortable {
+        .ledger-table .ledger-sort {
+            padding: 0;
+            border: 0;
+            color: inherit;
+            background: transparent;
+            font: inherit;
+            letter-spacing: inherit;
+            text-transform: inherit;
             cursor: pointer;
-            user-select: none;
         }
-        .ledger-table th.sortable[aria-sort="descending"]::after { content: " ↓"; }
-        .ledger-table th.sortable[aria-sort="ascending"]::after { content: " ↑"; }
+        .ledger-table .ledger-sort:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+        .ledger-table th[aria-sort="descending"] .ledger-sort::after { content: " ↓"; }
+        .ledger-table th[aria-sort="ascending"] .ledger-sort::after { content: " ↑"; }
         .ledger-name a {
             color: var(--research-ink);
             font-weight: 600;
@@ -69,16 +156,7 @@
             font-size: 0.72rem;
             color: var(--research-muted);
         }
-        .stance-chip {
-            display: inline-block;
-            padding: 2px 9px;
-            border: 1px solid var(--research-line);
-            border-radius: 999px;
-            font-size: 0.78rem;
-            color: var(--research-ink-2);
-            background: var(--research-faint);
-        }
-        .stance-chip .conv { color: var(--research-muted); }
+
         /* Direction is carried by the sign + caret glyph, never by color (DESIGN §2). */
         .delta .caret { opacity: 0.65; margin-left: 3px; font-size: 0.8em; }
         .muted-cell { color: var(--research-muted); }
@@ -135,88 +213,67 @@
         .calib-card .calib-median { font-family: var(--research-mono, monospace); font-size: 1.1rem; margin-top: 4px; }
         .calib-card .calib-sub { font-size: 0.72rem; color: var(--research-muted); margin-top: 2px; }
         .calibration-note { color: var(--research-muted); font-size: 0.8rem; margin-top: 12px; }
-        .book-reference,
-        .drift-panel {
-            margin-top: 18px;
-            border-top: 1px solid var(--research-line);
-            padding-top: 16px;
-        }
-        .ledger-mini-heading {
-            margin: 0 0 8px;
-            font-size: 0.95rem;
-            color: var(--research-ink);
-        }
-        .book-reference-line,
-        .drift-meta {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-        }
-        .metric-pill {
-            border: 1px solid var(--research-line);
-            border-radius: 6px;
-            padding: 6px 8px;
-            background: var(--research-panel);
-            color: var(--research-ink-2);
-            font-size: 0.78rem;
-        }
-        .metric-pill strong {
-            font-family: var(--research-mono, monospace);
-            color: var(--research-ink);
-            font-weight: 700;
-        }
-        .drift-svg {
-            display: block;
-            width: 100%;
-            height: auto;
-            margin-top: 10px;
-            border: 1px solid var(--research-line);
-            border-radius: var(--radius, 12px);
-            background: var(--research-panel);
-        }
-        .drift-grid-line { stroke: var(--research-line-2); stroke-width: 1; }
-        .drift-line-median { fill: none; stroke: var(--research-ink); stroke-width: 2; }
-        .drift-line-beat { fill: none; stroke: var(--research-muted); stroke-width: 2; stroke-dasharray: 5 4; }
+
         .ledger-links { margin-top: 26px; }
     </style>
 </head>
-<body class="research-reference-page">
-    <header class="shell-header">
+<body class="research-reference-page ledger-page">
+    <header class="shell-header research-compact-header">
         <div class="shell-header-inner">
             <div class="shell-brand">
-                <div class="shell-brand-title shell-breadcrumb" aria-label="Breadcrumb">
-                    <a class="shell-breadcrumb-link" href="/invest/research/">Research</a>
+                <div class="shell-brand-title shell-breadcrumb" id="pageBreadcrumb" aria-label="Breadcrumb">
+                    <a class="shell-breadcrumb-link" id="breadcrumbResearch" href="/invest/research/">Research</a>
                     <span class="shell-breadcrumb-separator">/</span>
-                    <span class="shell-breadcrumb-current" aria-current="page">Verdict Ledger</span>
+                    <span class="shell-breadcrumb-current" id="breadcrumbCurrent" aria-current="page">Verdict Ledger</span>
                 </div>
-                <span class="shell-brand-subtitle" id="shellSubtitle">Stance track record vs benchmark</span>
             </div>
-            <nav class="shell-nav">
-                <a href="/invest/research/" id="navBack">Back to Research</a>
-                <a href="/invest/research/monitoring-dashboard.html" id="navMonitoring">Monitoring</a>
+            <a class="shell-related-link" href="/invest/research/monitoring-dashboard.html" id="navMonitoring">Monitoring</a>
+            <nav class="shell-nav" id="pageControls" aria-label="Page controls">
                 <div class="lang-switch" id="languageSwitch" role="group" aria-label="Language switch">
                     <button class="lang-opt" type="button" data-lang="zh" aria-pressed="false">中文</button>
                     <span class="divider">/</span>
                     <button class="lang-opt active" type="button" data-lang="en" aria-pressed="true">EN</button>
                 </div>
+                <button class="research-theme-toggle" id="researchThemeToggle" type="button" aria-label="Toggle dark theme" aria-pressed="false">
+                    <span class="research-theme-mark" aria-hidden="true"></span>
+                </button>
             </nav>
         </div>
     </header>
 
     <main class="shell">
-        <section class="hero research-command-hero research-hero">
-            <div class="research-hero-kicker" id="pageKicker">VERDICT LEDGER · RESEARCH</div>
+        <section class="hero research-command-hero ledger-hero">
             <h1 class="hero-title" id="pageTitle">Verdict Ledger</h1>
-            <p class="hero-subtitle" id="pageSubtitle">Every published stance scored against its per-layer benchmark over the same window, so opinions carry a track record.</p>
-            <p class="ledger-fact-note" id="factNote">Relative return vs each report's benchmark is the score; a call that trails its benchmark is a miss even when it is up. Calibration is grouped by benchmark bucket, and the book-level SMH reference line keeps the all-calls comparison explicit. Migration rows (the legacy→v5 re-labelling) stay scored vs SMH. No red/green — the sign carries direction.</p>
+            <p class="hero-subtitle" id="pageSubtitle">Open and closed calls scored against their assigned benchmarks.</p>
             <div class="research-hero-stat-grid" id="ledgerStats" aria-label="Verdict ledger statistics">
                 <div class="research-stat-card"><div class="research-stat-value">--</div><div class="research-stat-label">Loading</div></div>
+            </div>
+        </section>
+
+        <section class="section verdict-overview" aria-labelledby="scoreHeading">
+            <div>
+                <div class="research-header-row"><h2 id="scoreHeading">Verdict Scorecard</h2></div>
+                <div class="score-controls">
+                    <div id="scorePeriod" role="group" aria-label="Call period">
+                        <button type="button" id="scoreOpenBtn" aria-pressed="true">Open</button>
+                        <button type="button" id="scoreClosedBtn" aria-pressed="false">Closed</button>
+                    </div>
+                    <label for="scoreBenchmark"><span id="scoreBenchmarkLabel">Benchmark</span><select id="scoreBenchmark"></select></label>
+                </div>
+                <div id="scoreNarrative" aria-live="polite"></div>
+                <div class="score-scroll" id="scorePlot"></div>
+                <p class="ledger-fact-note" id="factNote"></p>
+            </div>
+            <div class="calibration-trend">
+                <div class="research-header-row"><h2 id="trendHeading">SMH Calibration Trend</h2></div>
+                <div id="calibrationTrend"></div>
             </div>
         </section>
 
         <section class="section">
             <div class="research-header-row">
                 <h2 id="openHeading">Open Calls</h2>
+                <p class="ledger-filter"><span id="openFilter" aria-live="polite"></span><button id="clearBenchmark" type="button" hidden>Clear filter</button></p>
             </div>
             <p class="ledger-section-intro" id="openIntro">Live positions: each report's current stance vs its benchmark since the stance date. Sortable by relative delta.</p>
             <div class="ledger-table-wrap">
@@ -240,28 +297,29 @@
             </div>
         </section>
 
-        <section class="section">
-            <div class="research-header-row">
-                <h2 id="closedHeading">Closed Intervals</h2>
-            </div>
-            <p class="ledger-section-intro" id="closedIntro">Completed stance windows from stanceHistory. Legacy→v5 re-labellings are flagged "migration" and do not count as calls.</p>
-            <div class="ledger-table-wrap">
-                <table class="ledger-table" id="closedTable">
-                    <thead></thead>
-                    <tbody></tbody>
-                </table>
-            </div>
+        <section class="section" aria-labelledby="migrationHeading">
+            <div class="research-header-row"><h2 id="migrationHeading">Stance Transition Matrix</h2></div>
+            <p class="ledger-section-intro" id="migrationIntro"></p>
+            <div class="ledger-table-wrap migration-wrap" id="migrationMatrix"></div>
+            <details class="ledger-closed">
+                <summary><h3 id="closedHeading">Closed Intervals</h3></summary>
+                <p class="ledger-section-intro" id="closedIntro">Completed stance windows from stanceHistory. Legacy→v5 re-labellings are flagged "migration" and do not count as calls.</p>
+                <div class="ledger-table-wrap">
+                    <table class="ledger-table" id="closedTable">
+                        <thead></thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </details>
         </section>
 
         <section class="section">
             <div class="research-header-row">
-                <h2 id="calibHeading">Calibration</h2>
+                <h2 id="calibHeading">Benchmark Breakdown</h2>
             </div>
-            <p class="ledger-section-intro" id="calibIntro">Scored calls are grouped by benchmark bucket: median relative delta per stance, plus each bucket's non-neutral beat-rate. The separate book-level line uses SMH for every scored call.</p>
+            <p class="ledger-section-intro" id="calibIntro"></p>
             <div class="calibration-buckets" id="calibrationGrid"></div>
             <p class="calibration-note" id="calibrationNote"></p>
-            <div class="book-reference" id="bookReference"></div>
-            <div class="drift-panel" id="driftPanel"></div>
             <div class="ledger-links hero-links">
                 <a class="hero-link" href="/invest/research/monitoring-dashboard.html" id="linkMonitoring">Book-Level Monitoring Dashboard <span class="hero-link-arrow" aria-hidden="true">→</span></a>
                 <a class="hero-link" href="/invest/research/" id="linkResearch">All reports <span class="hero-link-arrow" aria-hidden="true">→</span></a>
@@ -274,44 +332,54 @@
     <script src="/shared/report-utils.js"></script>
     <script src="/shared/lang-switch.js"></script>
     <script src="/invest/research/tracking-rules.js"></script>
-    <script>
-        const REPORTS_DATA_URL = "/invest/research/data/reports.json";
-        const VERDICTS_DATA_URL = "/invest/research/data/verdicts.json";
-        const BENCHMARKS_DATA_URL = "/invest/research/data/benchmarks.json";
-        const CALIBRATION_HISTORY_DATA_URL = "/invest/research/data/calibration-history.json";
-        const TRIGGER_DUTIES_DATA_URL = "/invest/research/data/trigger-duties.json";
+    <script type="module">
+        import {
+            STANCE_ORDER, STANCE_TONE, biggestMisses, buildModel, directionOutcome,
+            lineChartSvg, loadResearchData, relBarHtml, shortTicker, signedPct, stanceChipHtml,
+            stanceGroups, stanceLabel, stripPlotSvg, vt, ymdMs
+        } from "/invest/research/research-viz.mjs";
 
-        const STANCE_ORDER = ["bullish", "constructive", "neutral-watch", "cautious", "bearish-avoid"];
         const BOOK_BENCHMARK = "SMH";
+        const CALIBRATION_WINDOW_MS = 90 * 86_400_000;
 
         const PAGE_LABELS = {
             zh: {
-                documentTitle: "判断记录 | Atypical Life Club",
-                pageKicker: "判断记录 · 研究台账",
-                pageTitle: "判断记录",
-                pageSubtitle: "每一个公开立场都相对其分层基准、在同一时间窗内打分，让判断留下可复盘的记录。",
-                factNote: "相对各报告基准的超额收益就是分数：即便绝对上涨，跑输基准也算 miss。校准按 benchmark bucket 分组；单独的全书 SMH 参考线保留所有判断 vs SMH 的比较。迁移行（legacy→v5 改标）仍按 SMH 计。不使用红绿灯——方向由正负号表达。",
-                shellSubtitle: "立场记录 vs 基准",
-                navBack: "返回研报中心",
+                documentTitle: "判断台账 | Atypical Life Club",
+                pageTitle: "判断台账",
+                pageSubtitle: "在场与已关闭判断均按各自指定基准计分。",
+                factNote: "方向命中率排除中性与迁移区间。偏多预期跑赢指定基准，谨慎与回避预期跑输。",
+                breadcrumb: "页面路径",
+                research: "研究中心",
+                controls: "页面控件",
+                languageSwitch: "语言选择",
                 navMonitoring: "监控仪表盘",
-                statBenchmark: "书本默认",
-                statScored: "已计分",
-                statBuckets: "基准桶",
-                statMedian: "SMH 中位数",
-                statBeat: "全书跑赢 SMH",
+                statsLabel: "判断台账统计",
+                statOpen: "在场判断",
+                statScored: "已计分区间",
+                statBuckets: "指定基准",
+                statDirection: "方向命中率",
+                statBreakdown: (label, hits, total) => `${label} ${hits}/${total}`,
                 openHeading: "在场判断",
-                openIntro: "在场仓位：每篇报告的当前立场自 stance 日期以来相对其基准的表现，可按相对幅度排序。",
+                openIntro: "每篇报告自当前立场起始日以来相对其指定基准的表现，可按相对收益排序。",
                 triggerWatchHeading: "触发监视",
                 triggerWatchIntro: "已与公开立场触发条件挂钩的监测项读数为「已触发」，且自该评级之后立场未变动的报告。表为空即为健康状态。",
                 colBreachedMetric: "已触发指标",
                 colDaysSinceBreach: "触发后天数",
                 colBreachDate: "评级日期",
-                triggerWatchTag: "已触发未复核",
+                triggerWatchTag: "待重新裁定（按规则推断）",
                 emptyTriggerWatch: "暂无已触发未复核的报告。",
-                closedHeading: "已闭合区间",
+                closedHeading: "已关闭区间",
+                openFilter: (benchmark, shown, total) => `${benchmark ? `基准 ${benchmark}` : "全部基准"} · ${shown}/${total} 项`,
+                clearBenchmark: "清除筛选",
+                migrationHeading: "立场迁移矩阵",
+                migrationIntro: "行是起始立场，列是期末立场。每格为已关闭区间次数及相对各自基准的收益中位数，排除标记为迁移的区间。",
+                migrationAxis: "起始 ↓ / 期末 →",
+                trendScope: "近 90 天 · 统一以 SMH 为基准。",
+                trendBreaks: "虚线标记样本扩张（新增至少 10 个计分区间）。",
+                themeToggle: "切换深色主题",
                 closedIntro: "来自 stanceHistory 的已完成立场窗口。legacy→v5 改标标注为 migration，不计为一次判断。",
-                calibHeading: "校准",
-                calibIntro: "已计分判断按 benchmark bucket 分组：各立场相对中位数，以及每个桶内非中性判断跑赢该基准的比例。单独的全书参考线统一使用 SMH。",
+                calibHeading: "分基准统计",
+                calibIntro: "合计在场和已关闭的已计分判断，按基准比较各立场相对收益中位数，以及非中性判断跑赢比例。",
                 colReport: "报告",
                 colStance: "立场",
                 colStanceDate: "立场日期",
@@ -329,43 +397,48 @@
                 stateNoPrice: "无价格",
                 stateStale: "过期",
                 migrationTag: "迁移",
-                beatSuffix: (n, d) => `${n}/${d}`,
-                calibMedianLabel: "相对中位数",
                 calibCountLabel: (n) => `${n} 项`,
                 calibBeat: (n, d, pct, sym) => `非中性跑赢 ${sym}：${n}/${d}（${pct}）`,
                 calibNoScored: "暂无已计分判断（回填后需等待窗口拉开）。",
-                bookReferenceHeading: "全书 SMH 参考线",
-                bookReferenceMetric: (count, median, beats, denom, pct) => `${count} 项 · 中位数 ${median} · 非中性跑赢 SMH ${beats}/${denom}（${pct}）`,
-                driftHeading: "校准漂移",
-                driftIntro: "来自 calibration-history.json 的每日快照。",
-                driftWarming: (count) => `真实历史目前 ${count} 天；积累到 7 天后显示漂移折线。`,
-                driftMedianLabel: "SMH 中位数",
-                driftBeatLabel: "跑赢率",
-                driftDaysLabel: (count) => `${count} 天`,
-                driftNoData: "暂无校准历史。",
+                scoreHeading: "判断成绩单",
+                scorePeriod: "判断区间",
+                scoreOpen: "在场",
+                scoreClosed: "已关闭",
+                scoreAll: "全部基准",
+                scoreCount: (n) => `${n} 个判断`,
+                scoreResult: (stance, hits, n, beats) => `${stance}判断 ${n} 个中 ${hits} 个${beats ? "跑赢" : "跑输"}基准`,
+                scoreJoin: "，",
+                scoreMisses: "最大反例",
+                scoreLegend: "相对基准（%） · 竖线为组内中位数 · 空心点为方向判错",
+                scoreEmpty: "此筛选下暂无可计分判断。",
+                trendHeading: "SMH 校准走势",
+                trendMedian: "全书相对 SMH 中位数",
+                trendBeat: "非中性判断跑赢 SMH 占比（50% 参考线）",
+                trendComparison: (start, end, m0, m1, b0, b1) => `从 ${start} 到 ${end}，全书相对 SMH 的中位数从 ${m0} 变为 ${m1}，非中性判断跑赢 SMH 的占比从 ${b0} 变为 ${b1}。`,
+                trendNoData: "暂无校准历史。",
                 emptyOpen: "暂无在场判断。",
                 emptyClosed: "暂无已闭合区间。",
                 linkMonitoring: "全书监控仪表盘",
                 linkResearch: "全部报告",
                 disclaimer: "免责声明：本页仅用于研究与信息交流，不构成投资建议，请自行完成尽职调查。",
                 loadError: "判断记录加载失败，请稍后重试。",
-                stances: { "bullish": "看多", "constructive": "偏多", "neutral-watch": "中性观察", "cautious": "谨慎", "high-risk-watch": "高风险观察", "bearish-avoid": "回避" },
-                convictions: { "high": "高确信", "medium": "中确信", "low": "低确信" }
             },
             en: {
                 documentTitle: "Verdict Ledger | Atypical Life Club",
-                pageKicker: "Verdict Ledger · Research Ledger",
                 pageTitle: "Verdict Ledger",
-                pageSubtitle: "Every published stance scored against its per-layer benchmark over the same window, so opinions carry a track record.",
-                factNote: "Relative return vs each report's benchmark is the score; a call that trails its benchmark is a miss even when it is up. Calibration is grouped by benchmark bucket, and the book-level SMH reference line keeps the all-calls comparison explicit. Migration rows (the legacy→v5 re-labelling) stay scored vs SMH. No red/green — the sign carries direction.",
-                shellSubtitle: "Stance track record vs benchmark",
-                navBack: "Back to Research",
+                pageSubtitle: "Open and closed calls scored against their assigned benchmarks.",
+                factNote: "Direction hit rate excludes neutral calls and migrations. Positive calls anticipate outperformance, while cautious and avoid calls anticipate underperformance.",
+                breadcrumb: "Breadcrumb",
+                research: "Research",
+                controls: "Page controls",
+                languageSwitch: "Language switch",
                 navMonitoring: "Monitoring",
-                statBenchmark: "Book default",
-                statScored: "Scored",
-                statBuckets: "Benchmark buckets",
-                statMedian: "SMH median",
-                statBeat: "Book beating SMH",
+                statsLabel: "Verdict ledger statistics",
+                statOpen: "Open calls",
+                statScored: "Scored intervals",
+                statBuckets: "Assigned benchmarks",
+                statDirection: "Direction hit rate",
+                statBreakdown: (label, hits, total) => `${label} ${hits}/${total}`,
                 openHeading: "Open Calls",
                 openIntro: "Live positions: each report's current stance vs its benchmark since the stance date. Sortable by relative delta.",
                 triggerWatchHeading: "Trigger Watch",
@@ -373,12 +446,20 @@
                 colBreachedMetric: "Breached metric",
                 colDaysSinceBreach: "Days since breach",
                 colBreachDate: "Graded",
-                triggerWatchTag: "breached, not yet re-adjudicated",
+                triggerWatchTag: "Awaiting reassessment (rule-based)",
                 emptyTriggerWatch: "No breached-and-unreviewed reports.",
                 closedHeading: "Closed Intervals",
+                openFilter: (benchmark, shown, total) => `${benchmark ? `${benchmark} benchmark` : "All benchmarks"} · ${shown}/${total} calls`,
+                clearBenchmark: "Clear filter",
+                migrationHeading: "Stance Transition Matrix",
+                migrationIntro: "Rows show starting stances and columns show ending stances. Each cell shows the count and median return relative to the intervals’ assigned benchmarks. Migration intervals are excluded.",
+                migrationAxis: "From ↓ / To →",
+                trendScope: "Last 90 days, using SMH for both curves.",
+                trendBreaks: "Dashed lines mark sample expansions of at least 10 scored intervals.",
+                themeToggle: "Toggle dark theme",
                 closedIntro: "Completed stance windows from stanceHistory. Legacy→v5 re-labellings are flagged \"migration\" and do not count as calls.",
-                calibHeading: "Calibration",
-                calibIntro: "Scored calls are grouped by benchmark bucket: median relative delta per stance, plus each bucket's non-neutral beat-rate. The separate book-level line uses SMH for every scored call.",
+                calibHeading: "Benchmark Breakdown",
+                calibIntro: "Totals include scored open and closed calls. Each benchmark shows median relative return by stance and the share of non-neutral calls that beat it.",
                 colReport: "Report",
                 colStance: "Stance",
                 colStanceDate: "Stance date",
@@ -396,33 +477,35 @@
                 stateNoPrice: "no price",
                 stateStale: "stale",
                 migrationTag: "migration",
-                beatSuffix: (n, d) => `${n}/${d}`,
-                calibMedianLabel: "Median relative",
                 calibCountLabel: (n) => `${n} calls`,
                 calibBeat: (n, d, pct, sym) => `Non-neutral beating ${sym}: ${n}/${d} (${pct})`,
                 calibNoScored: "No scored calls yet (windows need to open after the backfill).",
-                bookReferenceHeading: "Book-level SMH reference",
-                bookReferenceMetric: (count, median, beats, denom, pct) => `${count} calls · median ${median} · non-neutral beating SMH ${beats}/${denom} (${pct})`,
-                driftHeading: "Calibration Drift",
-                driftIntro: "Daily snapshots from calibration-history.json.",
-                driftWarming: (count) => `${count} real history day${count === 1 ? "" : "s"} so far; the drift line appears after 7 days accrue.`,
-                driftMedianLabel: "SMH median",
-                driftBeatLabel: "Beat-rate",
-                driftDaysLabel: (count) => `${count} days`,
-                driftNoData: "No calibration history yet.",
+                scoreHeading: "Verdict Scorecard",
+                scorePeriod: "Call period",
+                scoreOpen: "Open",
+                scoreClosed: "Closed",
+                scoreAll: "All benchmarks",
+                scoreCount: (n) => `${n} scored ${n === 1 ? "call" : "calls"}`,
+                scoreResult: (stance, hits, n, beats) => `${hits} of ${n} ${stance.toLowerCase()} ${n === 1 ? "call" : "calls"} correctly anticipated ${beats ? "outperformance" : "underperformance"}`,
+                scoreJoin: ". ",
+                scoreMisses: "Largest misses",
+                scoreLegend: "Relative to benchmark (%) · Vertical marks show medians · Hollow dots mark direction misses",
+                scoreEmpty: "No scored calls match these filters.",
+                trendHeading: "SMH Calibration Trend",
+                trendMedian: "Book median vs SMH",
+                trendBeat: "Non-neutral calls beating SMH (50% reference)",
+                trendComparison: (start, end, m0, m1, b0, b1) => `From ${start} to ${end}, the book median vs SMH went from ${m0} to ${m1}, and the share of non-neutral calls beating SMH went from ${b0} to ${b1}.`,
+                trendNoData: "No calibration history yet.",
                 emptyOpen: "No open calls.",
                 emptyClosed: "No closed intervals.",
                 linkMonitoring: "Book-Level Monitoring Dashboard",
                 linkResearch: "All reports",
                 disclaimer: "This page is for research and information only. It is not investment advice. Please do your own due diligence.",
                 loadError: "Failed to load the verdict ledger. Please try again later.",
-                stances: { "bullish": "Bullish", "constructive": "Constructive", "neutral-watch": "Neutral", "cautious": "Cautious", "high-risk-watch": "High-Risk Watch", "bearish-avoid": "Avoid" },
-                convictions: { "high": "High conviction", "medium": "Medium conviction", "low": "Low conviction" }
             }
         };
 
         const state = {
-            benchmark: "SMH",
             benchmarks: {},
             calibrationHistory: [],
             reports: [],
@@ -431,58 +514,64 @@
             closed: [],
             triggerDuties: null,
             openSortDir: "desc",
-            loadFailed: false
+            scorePeriod: "open",
+            scoreCompact: false,
+            scoreBenchmark: "",
+            selectedRowId: "",
+            verdictsUnavailable: false
         };
 
         let currentLang = chooseInitialLanguage();
 
         document.addEventListener("DOMContentLoaded", async () => {
             bindLanguageSwitch();
+            bindThemeToggle();
+            document.getElementById("scoreOpenBtn").addEventListener("click", () => changeScorePeriod("open"));
+            document.getElementById("scoreClosedBtn").addEventListener("click", () => changeScorePeriod("closed"));
+            document.getElementById("scoreBenchmark").addEventListener("change", (event) => {
+                changeScoreBenchmark(event.target.value);
+            });
+            document.getElementById("openTable").addEventListener("click", (event) => {
+                if (!event.target.closest("#sortRelative")) return;
+                state.openSortDir = state.openSortDir === "desc" ? "asc" : "desc";
+                renderOpenTable();
+                document.getElementById("sortRelative").focus({ preventScroll: true });
+            });
+            document.getElementById("clearBenchmark").addEventListener("click", () => {
+                changeScoreBenchmark("");
+                document.getElementById("scoreBenchmark").focus({ preventScroll: true });
+            });
+            document.querySelector(".verdict-overview").addEventListener("click", (event) => {
+                const anchor = event.target.closest('a[href^="#ledger-row-"]');
+                if (!anchor || event.button !== 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+                event.preventDefault();
+                revealScoreRow(anchor.getAttribute("href"));
+            });
+            window.addEventListener("hashchange", () => revealScoreRow(location.hash));
             await loadData();
+            const plot = document.getElementById("scorePlot");
+            state.scoreCompact = plot.clientWidth < 520;
             renderPage();
+            revealScoreRow(location.hash);
+            new ResizeObserver(([entry]) => {
+                const compact = entry.contentRect.width < 520;
+                if (compact === state.scoreCompact) return;
+                state.scoreCompact = compact;
+                renderScorecard();
+            }).observe(plot);
         });
 
         async function loadData() {
-            try {
-                const [reportsResponse, verdictsResponse, benchmarksResponse, historyResponse] = await Promise.all([
-                    fetch(REPORTS_DATA_URL, { cache: "no-store" }),
-                    fetch(VERDICTS_DATA_URL, { cache: "no-store" }),
-                    fetch(BENCHMARKS_DATA_URL, { cache: "no-store" }),
-                    fetch(CALIBRATION_HISTORY_DATA_URL, { cache: "no-store" })
-                ]);
-                if (!reportsResponse.ok) throw new Error(`reports HTTP ${reportsResponse.status}`);
-                if (!verdictsResponse.ok) throw new Error(`verdicts HTTP ${verdictsResponse.status}`);
-                if (!benchmarksResponse.ok) throw new Error(`benchmarks HTTP ${benchmarksResponse.status}`);
-                if (!historyResponse.ok) throw new Error(`calibration history HTTP ${historyResponse.status}`);
-                const reports = await reportsResponse.json();
-                const verdicts = await verdictsResponse.json();
-                const benchmarks = await benchmarksResponse.json();
-                const calibrationHistory = await historyResponse.json();
-                state.reports = Array.isArray(reports) ? reports : [];
-                state.reportsById = new Map(state.reports.map((r) => [r.id, r]));
-                state.benchmark = verdicts.benchmark || "SMH";
-                state.benchmarks = benchmarks && typeof benchmarks === "object" ? benchmarks : {};
-                state.calibrationHistory = Array.isArray(calibrationHistory) ? calibrationHistory : [];
-                state.open = Array.isArray(verdicts.entries) ? verdicts.entries : [];
-                state.closed = Array.isArray(verdicts.closed) ? verdicts.closed : [];
-                state.triggerDuties = await loadTriggerDuties();
-                state.loadFailed = false;
-            } catch (error) {
-                console.error("Failed to load verdict ledger:", error);
-                state.loadFailed = true;
-            }
-        }
-
-        // Host-written duty states are optional display data; absence keeps the plain tag.
-        async function loadTriggerDuties() {
-            try {
-                const response = await fetch(TRIGGER_DUTIES_DATA_URL, { cache: "no-store" });
-                if (!response.ok) return null;
-                const value = await response.json();
-                return value && typeof value === "object" ? value : null;
-            } catch (error) {
-                return null;
-            }
+            const data = await loadResearchData(["reports", "verdicts", "benchmarks", "calibration", "triggerDuties"], { optionalKeys: ["triggerDuties"] });
+            const model = buildModel(data);
+            state.reports = model.reports;
+            state.reportsById = model.reportById;
+            state.benchmarks = data.benchmarks || {};
+            state.calibrationHistory = model.calibration;
+            state.open = model.verdictEntries;
+            state.closed = model.closed;
+            state.verdictsUnavailable = !data.verdicts;
+            state.triggerDuties = data.triggerDuties;
         }
 
         function renderPage() {
@@ -490,15 +579,31 @@
             document.documentElement.lang = currentLang === "en" ? "en" : "zh-CN";
             document.title = labels.documentTitle;
             renderLanguageSwitchUI(currentLang);
-            setText("pageKicker", labels.pageKicker);
+            syncLanguageQuery(currentLang);
+            syncThemeButton();
             setText("pageTitle", labels.pageTitle);
             setText("pageSubtitle", labels.pageSubtitle);
             setText("factNote", labels.factNote);
-            setText("shellSubtitle", labels.shellSubtitle);
-            setText("navBack", labels.navBack);
+            document.getElementById("ledgerStats").setAttribute("aria-label", labels.statsLabel);
+            setText("breadcrumbResearch", labels.research);
+            setText("breadcrumbCurrent", labels.pageTitle);
+            document.getElementById("breadcrumbResearch").href = `/invest/research/?lang=${currentLang}`;
+            document.getElementById("pageBreadcrumb").setAttribute("aria-label", labels.breadcrumb);
+            document.getElementById("pageControls").setAttribute("aria-label", labels.controls);
+            document.getElementById("languageSwitch").setAttribute("aria-label", labels.languageSwitch);
             setText("navMonitoring", labels.navMonitoring);
+            document.getElementById("navMonitoring").href = `/invest/research/monitoring-dashboard.html?lang=${currentLang}`;
+            setText("scoreHeading", labels.scoreHeading);
+            setText("scoreOpenBtn", labels.scoreOpen);
+            setText("scoreClosedBtn", labels.scoreClosed);
+            setText("scoreBenchmarkLabel", labels.colBenchmark);
+            setText("trendHeading", labels.trendHeading);
+            document.getElementById("scorePeriod").setAttribute("aria-label", labels.scorePeriod);
             setText("openHeading", labels.openHeading);
             setText("openIntro", labels.openIntro);
+            setText("clearBenchmark", labels.clearBenchmark);
+            setText("migrationHeading", labels.migrationHeading);
+            setText("migrationIntro", labels.migrationIntro);
             setText("triggerWatchHeading", labels.triggerWatchHeading);
             setText("triggerWatchIntro", labels.triggerWatchIntro);
             setText("closedHeading", labels.closedHeading);
@@ -510,64 +615,62 @@
             setText("disclaimer", labels.disclaimer);
 
             renderStats();
+            renderScorecard();
+            renderCalibrationTrend();
             renderOpenTable();
             renderTriggerWatchTable();
+            renderMigrationMatrix();
             renderClosedTable();
             renderCalibration();
-            renderBookReference();
-            renderDriftChart();
         }
 
         function scoredOpen() {
-            return state.open.filter((e) => typeof e.relativePct === "number");
+            return state.open.filter((entry) => Number.isFinite(entry.relativePct));
         }
 
-        // All scored calls (any benchmark) — open scored + non-migration closed.
-        // Each keeps its benchmarkSymbol so downstream never averages across yardsticks.
+        // Each scored interval retains its assigned benchmark and period.
         function allScoredCalls() {
-            const openCalls = scoredOpen().map((entry) => ({
-                stance: entry.stance,
-                relativePct: entry.relativePct,
-                bookRelativePct: entry.bookRelativePct,
-                benchmarkSymbol: entry.benchmarkSymbol
+            const openCalls = scoredOpen().map(({ stance, relativePct, benchmarkSymbol }) => ({
+                stance, relativePct, benchmarkSymbol, period: "open"
             }));
-            const closedCalls = state.closed
-                .filter((entry) => !entry.migration && typeof entry.relativePct === "number")
-                .map((entry) => ({
-                    stance: entry.fromStance,
-                    relativePct: entry.relativePct,
-                    bookRelativePct: entry.bookRelativePct,
-                    benchmarkSymbol: entry.benchmarkSymbol
+            const closedCalls = state.closed.filter((entry) => !entry.migration && Number.isFinite(entry.relativePct))
+                .map(({ fromStance, relativePct, benchmarkSymbol }) => ({
+                    stance: fromStance, relativePct, benchmarkSymbol, period: "closed"
                 }));
             return openCalls.concat(closedCalls);
         }
 
-        function bookReferenceCalls() {
-            return allScoredCalls().filter((entry) => typeof entry.bookRelativePct === "number");
-        }
-
         function renderStats() {
             const labels = getLabels();
-            const root = document.getElementById("ledgerStats");
             const scored = allScoredCalls();
-            const bookCalls = bookReferenceCalls();
-            const buckets = new Set(scored.map((e) => e.benchmarkSymbol).filter(Boolean)).size;
-            const nonNeutral = bookCalls.filter((e) => e.stance !== "neutral-watch");
-            const beats = nonNeutral.filter((e) => e.bookRelativePct > 0).length;
-            const medianRel = bookCalls.length ? median(bookCalls.map((e) => e.bookRelativePct)) : null;
-            const beatPct = nonNeutral.length ? `${Math.round((beats / nonNeutral.length) * 100)}%` : "—";
+            const tally = { open: { hits: 0, total: 0 }, closed: { hits: 0, total: 0 } };
+            for (const entry of scored) {
+                const result = directionOutcome(entry.stance, entry.relativePct);
+                if (result !== "hit" && result !== "miss") continue;
+                tally[entry.period].total += 1;
+                if (result === "hit") tally[entry.period].hits += 1;
+            }
+            const hits = tally.open.hits + tally.closed.hits;
+            const total = tally.open.total + tally.closed.total;
+            const buckets = new Set(scored.map((entry) => entry.benchmarkSymbol).filter(Boolean)).size;
             const cards = [
-                [state.benchmark, labels.statBenchmark],
-                [String(scored.length), labels.statScored],
-                [String(buckets), labels.statBuckets],
-                [medianRel === null ? "—" : signedPct(medianRel), labels.statMedian],
-                [beatPct, labels.statBeat]
+                [state.open.length, labels.statOpen],
+                [scored.length, labels.statScored],
+                [buckets, labels.statBuckets]
             ];
-            root.innerHTML = cards.map(([value, label]) => `
+            const split = [[labels.scoreOpen, tally.open], [labels.scoreClosed, tally.closed]]
+                .map(([label, stat]) => `<span>${escapeHtml(labels.statBreakdown(label, stat.hits, stat.total))}</span>`).join(" ");
+            document.getElementById("ledgerStats").innerHTML = `
                 <div class="research-stat-card">
-                    <div class="research-stat-value">${escapeHtml(value)}</div>
-                    <div class="research-stat-label">${escapeHtml(label)}</div>
-                </div>`).join("");
+                    <div class="research-stat-value">${ratePct(total ? hits / total : null)}${total ? ` <span class="ledger-stat-sample">(${hits}/${total})</span>` : ""}</div>
+                    <div class="research-stat-label">${escapeHtml(labels.statDirection)}</div>
+                    ${total ? `<p class="ledger-stat-split">${split}</p>` : ""}
+                </div>
+                ${cards.map(([value, label]) => `
+                    <div class="research-stat-card">
+                        <div class="research-stat-value">${state.verdictsUnavailable ? "—" : value}</div>
+                        <div class="research-stat-label">${escapeHtml(label)}</div>
+                    </div>`).join("")}`;
         }
 
         function renderOpenTable() {
@@ -583,42 +686,45 @@
                     <th class="num">${escapeHtml(labels.colPriceAtStance)}</th>
                     <th class="num">${escapeHtml(labels.colNow)}</th>
                     <th class="num">${escapeHtml(labels.colChange)}</th>
-                    <th class="num sortable" id="sortRelative" role="columnheader" aria-sort="${state.openSortDir === "desc" ? "descending" : "ascending"}">${escapeHtml(labels.colRelative)}</th>
+                    <th class="num" scope="col" aria-sort="${state.openSortDir === "desc" ? "descending" : "ascending"}">
+                        <button id="sortRelative" class="ledger-sort" type="button">${escapeHtml(labels.colRelative)}</button>
+                    </th>
                     <th>${escapeHtml(labels.colBenchmark)}</th>
                     <th class="num">${escapeHtml(labels.colDays)}</th>
                     <th>${escapeHtml(labels.colFlag)}</th>
                 </tr>`;
 
-            const rows = state.open.slice().sort(openSorter);
+            const rows = state.open.filter((entry) => !state.scoreBenchmark || entry.benchmarkSymbol === state.scoreBenchmark).sort(openSorter);
+            const clear = document.getElementById("clearBenchmark");
+            clear.hidden = !state.scoreBenchmark;
+            setText("openFilter", labels.openFilter(state.scoreBenchmark, rows.length, state.open.length));
             if (!rows.length) {
-                body.innerHTML = `<tr><td colspan="10" class="muted-cell">${escapeHtml(labels.emptyOpen)}</td></tr>`;
+                body.innerHTML = `<tr><td colspan="10" class="muted-cell">${escapeHtml((state.verdictsUnavailable ? labels.loadError : state.scoreBenchmark ? labels.scoreEmpty : labels.emptyOpen))}</td></tr>`;
                 return;
             }
             body.innerHTML = rows.map((entry) => {
                 const report = state.reportsById.get(entry.reportId);
-                const scored = typeof entry.relativePct === "number";
+                const scored = Number.isFinite(entry.relativePct);
+                const outcome = directionOutcome(entry.stance, entry.relativePct);
+                const rowClass = outcome === "miss" ? "rv-miss-row"
+                    : outcome === "hit" ? `rv-hit-row rv-tone-${STANCE_TONE[entry.stance]}` : "";
+                const outcomeLabel = outcome === "na" ? "" : vt(currentLang, outcome === "neutral" ? "neutralPt" : outcome);
                 return `
-                    <tr>
+                    <tr ${ledgerRowAttributes(entry, false, rowClass)} title="${escapeHtml(outcomeLabel)}">
                         <td class="ledger-name">${reportNameCell(report, entry.reportId)}</td>
                         <td>${stanceChip(entry.stance, entry.conviction)}</td>
                         <td>${escapeHtml(entry.stanceDate || "—")}</td>
                         <td class="num">${formatPrice(entry.priceAtStance)}</td>
                         <td class="num">${scored ? formatPrice(entry.lastClose) : "—"}</td>
                         <td class="num">${scored ? deltaCell(entry.changePct) : "<span class=\"muted-cell\">—</span>"}</td>
-                        <td class="num">${scored ? deltaCell(entry.relativePct) : "<span class=\"muted-cell\">—</span>"}</td>
+                        <td class="num">${relBarHtml(entry.relativePct)}</td>
                         <td>${benchmarkTag(entry.benchmarkSymbol)}</td>
                         <td class="num">${Number.isFinite(entry.daysHeld) ? entry.daysHeld : "—"}</td>
                         <td>${statusTag(entry, scored)}</td>
                     </tr>`;
             }).join("");
 
-            const sortHeader = document.getElementById("sortRelative");
-            if (sortHeader) {
-                sortHeader.addEventListener("click", () => {
-                    state.openSortDir = state.openSortDir === "desc" ? "asc" : "desc";
-                    renderOpenTable();
-                });
-            }
+
         }
 
         function openSorter(a, b) {
@@ -673,6 +779,45 @@
             return metric[currentLang] || metric.en || metric.zh || item.id || "—";
         }
 
+        function renderMigrationMatrix() {
+            const labels = getLabels();
+            const root = document.getElementById("migrationMatrix");
+            const transitions = new Map();
+            const destinations = new Set();
+            let maxCount = 1;
+            for (const entry of state.closed) {
+                if (entry.migration || !entry.fromStance || !entry.toStance) continue;
+                if (!transitions.has(entry.fromStance)) transitions.set(entry.fromStance, new Map());
+                const byDestination = transitions.get(entry.fromStance);
+                if (!byDestination.has(entry.toStance)) byDestination.set(entry.toStance, []);
+                const values = byDestination.get(entry.toStance);
+                values.push(entry.relativePct);
+                maxCount = Math.max(maxCount, values.length);
+                destinations.add(entry.toStance);
+            }
+            if (!transitions.size) {
+                root.textContent = state.verdictsUnavailable ? labels.loadError : labels.emptyClosed;
+                return;
+            }
+            const ordered = (stances) => [...new Set([...STANCE_ORDER, ...stances])].filter((stance) => stances.has(stance));
+            const toStances = ordered(destinations);
+            const heading = (stance, scope) => `<th scope="${scope}" class="rv-tone-${STANCE_TONE[stance] || "neutral"}">${escapeHtml(stanceLabel(stance, currentLang, true))}</th>`;
+            const rows = ordered(new Set(transitions.keys())).map((from) => {
+                const cells = toStances.map((to) => {
+                    const values = transitions.get(from).get(to) || [];
+                    const scored = values.filter(Number.isFinite);
+                    const result = scored.length ? signedPct(median(scored)) : "—";
+                    const density = Math.round(values.length / maxCount * 18);
+                    return `<td class="migration-count" style="--migration-density: ${density}%">${values.length}<small>${result}</small></td>`;
+                }).join("");
+                return `<tr>${heading(from, "row")}${cells}</tr>`;
+            }).join("");
+            root.innerHTML = `<table class="migration-table" aria-describedby="migrationIntro">
+                <thead><tr><th scope="col">${escapeHtml(labels.migrationAxis)}</th>${toStances.map((stance) => heading(stance, "col")).join("")}</tr></thead>
+                <tbody>${rows}</tbody>
+            </table>`;
+        }
+
         function renderClosedTable() {
             const labels = getLabels();
             const table = document.getElementById("closedTable");
@@ -690,20 +835,20 @@
                     <th>${escapeHtml(labels.colFlag)}</th>
                 </tr>`;
             if (!state.closed.length) {
-                body.innerHTML = `<tr><td colspan="8" class="muted-cell">${escapeHtml(labels.emptyClosed)}</td></tr>`;
+                body.innerHTML = `<tr><td colspan="8" class="muted-cell">${escapeHtml((state.verdictsUnavailable ? labels.loadError : labels.emptyClosed))}</td></tr>`;
                 return;
             }
             const rows = state.closed.slice().sort((a, b) => (a.startDate < b.startDate ? 1 : -1));
             body.innerHTML = rows.map((row) => {
                 const report = state.reportsById.get(row.reportId);
                 return `
-                    <tr>
+                    <tr ${ledgerRowAttributes(row, true)}>
                         <td class="ledger-name">${reportNameCell(report, row.reportId)}</td>
                         <td>${escapeHtml(stanceName(row.fromStance))} → ${escapeHtml(stanceName(row.toStance))}</td>
                         <td class="muted-cell">${escapeHtml(row.startDate)} → ${escapeHtml(row.endDate)}</td>
                         <td class="num">${Number.isFinite(row.daysHeld) ? row.daysHeld : "—"}</td>
                         <td class="num">${deltaCell(row.changePct)}</td>
-                        <td class="num">${deltaCell(row.relativePct)}</td>
+                        <td class="num">${relBarHtml(row.relativePct)}</td>
                         <td>${benchmarkTag(row.benchmarkSymbol)}</td>
                         <td>${row.migration ? `<span class="flag-tag">${escapeHtml(labels.migrationTag)}</span>` : ""}</td>
                     </tr>`;
@@ -717,7 +862,7 @@
             const scored = allScoredCalls();
             if (!scored.length) {
                 grid.innerHTML = "";
-                note.textContent = labels.calibNoScored;
+                note.textContent = state.verdictsUnavailable ? labels.loadError : labels.calibNoScored;
                 return;
             }
             const byBenchmark = new Map();
@@ -759,67 +904,143 @@
             note.textContent = buckets.map(([symbol, calls]) => labels.bucketNote(symbol, calls.length)).join(" · ");
         }
 
-        function renderBookReference() {
-            const labels = getLabels();
-            const root = document.getElementById("bookReference");
-            const calls = bookReferenceCalls();
-            if (!calls.length) {
-                root.innerHTML = "";
-                return;
-            }
-            const nonNeutral = calls.filter((e) => e.stance !== "neutral-watch");
-            const beats = nonNeutral.filter((e) => e.bookRelativePct > 0).length;
-            const pct = nonNeutral.length ? `${Math.round((beats / nonNeutral.length) * 100)}%` : "—";
-            const medianRel = signedPct(median(calls.map((e) => e.bookRelativePct)));
-            root.innerHTML = `
-                <h3 class="ledger-mini-heading">${escapeHtml(labels.bookReferenceHeading)}</h3>
-                <div class="book-reference-line">
-                    <span class="metric-pill">${escapeHtml(labels.bookReferenceMetric(calls.length, medianRel, beats, nonNeutral.length, pct))}</span>
-                </div>`;
+        function changeScoreBenchmark(benchmark) {
+            state.scoreBenchmark = benchmark;
+            renderScorecard();
+            renderOpenTable();
         }
 
-        function renderDriftChart() {
+        function ledgerRowId(entry, closed) {
+            const key = closed ? ["closed", entry.reportId, entry.startDate, entry.endDate].join("-") : `open-${entry.reportId}`;
+            return `ledger-row-${key}`;
+        }
+
+        function ledgerRowAttributes(entry, closed, rowClass = "") {
+            const id = ledgerRowId(entry, closed);
+            const classes = [rowClass, id === state.selectedRowId ? "ledger-selected" : ""].filter(Boolean);
+            return `id="${escapeHtml(id)}" tabindex="-1" class="${classes.join(" ")}"`;
+        }
+
+        function revealScoreRow(hash) {
+            if (!hash.startsWith("#ledger-row-")) return;
+            let id;
+            try { id = decodeURIComponent(hash.slice(1)); } catch { return; }
+            let row = document.getElementById(id);
+            if (!row && state.scoreBenchmark && id.startsWith("ledger-row-open-")) {
+                changeScoreBenchmark("");
+                row = document.getElementById(id);
+            }
+            if (!row) return;
+            document.getElementById(state.selectedRowId)?.classList.remove("ledger-selected");
+            state.selectedRowId = id;
+            const details = row.closest("details");
+            if (details) details.open = true;
+            row.classList.add("ledger-selected");
+            row.focus({ preventScroll: true });
+            row.scrollIntoView({ block: "center", inline: "nearest" });
+        }
+
+        function changeScorePeriod(period) {
+            state.scorePeriod = period;
+            renderScorecard();
+        }
+
+        function renderScorecard() {
             const labels = getLabels();
-            const root = document.getElementById("driftPanel");
-            const rows = state.calibrationHistory
-                .filter((row) => row && typeof row.date === "string")
-                .slice()
-                .sort((a, b) => a.date.localeCompare(b.date));
-            if (!rows.length) {
-                root.innerHTML = `
-                    <h3 class="ledger-mini-heading">${escapeHtml(labels.driftHeading)}</h3>
-                    <p class="calibration-note">${escapeHtml(labels.driftNoData)}</p>`;
+            const closed = state.scorePeriod === "closed";
+            const stances = closed ? "fromStance" : "stance";
+            const source = closed ? state.closed.filter((entry) => entry.migration !== true) : state.open;
+            const benchmarkEntries = state.open.concat(state.closed.filter((entry) => !entry.migration));
+            const benchmarks = Array.from(new Set(benchmarkEntries.map((entry) => entry.benchmarkSymbol).filter(Boolean)))
+                .sort((a, b) => benchmarkSortKey(a).localeCompare(benchmarkSortKey(b)));
+            if (!benchmarks.includes(state.scoreBenchmark)) state.scoreBenchmark = "";
+            document.getElementById("scoreOpenBtn").setAttribute("aria-pressed", !closed);
+            document.getElementById("scoreClosedBtn").setAttribute("aria-pressed", closed);
+            const filter = document.getElementById("scoreBenchmark");
+            filter.innerHTML = `<option value="">${escapeHtml(labels.scoreAll)}</option>` + benchmarks.map((symbol) =>
+                `<option value="${escapeHtml(symbol)}">${escapeHtml(symbol)}</option>`).join("");
+            filter.value = state.scoreBenchmark;
+            filter.disabled = !benchmarks.length;
+
+            const entries = source.filter((entry) => Number.isFinite(entry.relativePct)
+                && (!state.scoreBenchmark || state.scoreBenchmark === entry.benchmarkSymbol));
+            const groups = stanceGroups(entries, stances);
+            const narrative = document.getElementById("scoreNarrative");
+            const plot = document.getElementById("scorePlot");
+            if (!groups.length) {
+                narrative.textContent = state.verdictsUnavailable ? labels.loadError : labels.scoreEmpty;
+                plot.innerHTML = "";
                 return;
             }
-            const last = rows[rows.length - 1];
-            const latestMedian = typeof last.medianRelativePct === "number" ? signedPct(last.medianRelativePct) : "—";
-            const latestBeat = typeof last.nonNeutralBeatRate === "number" ? ratePct(last.nonNeutralBeatRate) : "—";
-            if (rows.length < 7) {
-                root.innerHTML = `
-                    <h3 class="ledger-mini-heading">${escapeHtml(labels.driftHeading)}</h3>
-                    <div class="drift-meta">
-                        <span class="metric-pill"><strong>${escapeHtml(latestMedian)}</strong> ${escapeHtml(labels.driftMedianLabel)}</span>
-                        <span class="metric-pill"><strong>${escapeHtml(latestBeat)}</strong> ${escapeHtml(labels.driftBeatLabel)}</span>
-                        <span class="metric-pill">${escapeHtml(labels.driftWarming(rows.length))}</span>
-                    </div>`;
+
+            const leadStances = ["cautious", "constructive", "bullish", "bearish-avoid", "high-risk-watch"];
+            const leadGroups = leadStances.map((stance) => groups.find((g) => g.stance === stance)).filter(Boolean).slice(0, 2);
+            const conclusion = leadGroups.map((group) => {
+                const beats = directionOutcome(group.stance, 1) === "hit";
+                return labels.scoreResult(stanceLabel(group.stance, currentLang), group.hits, group.n, beats);
+            }).join(labels.scoreJoin);
+            const misses = biggestMisses(entries, 3, stances);
+            const label = (entry) => {
+                const report = state.reportsById.get(entry.reportId);
+                return shortTicker(report?.ticker) || report?.priceSymbol || entry.reportId;
+            };
+            const href = (entry) => `#${encodeURIComponent(ledgerRowId(entry, closed))}`;
+            const missLinks = misses.map((entry) =>
+                `<a href="${escapeHtml(href(entry))}">${escapeHtml(label(entry))} ${signedPct(entry.relativePct)}</a>`).join(" · ");
+            narrative.innerHTML = `
+                <p class="score-claim"><strong>${escapeHtml(conclusion || labels.scoreCount(entries.length))}</strong></p>
+                ${missLinks ? `<p class="score-misses">${escapeHtml(labels.scoreMisses)} · ${missLinks}</p>` : ""}`;
+            plot.innerHTML = stripPlotSvg(groups, { lang: currentLang, stanceKey: stances, href, label, highlight: misses, compact: state.scoreCompact,
+                detail: (entry) => entry.startDate && entry.endDate ? `${entry.startDate} → ${entry.endDate}` : (entry.stanceDate ? `${entry.stanceDate} →` : "") })
+                + `<p class="score-axis">${escapeHtml(labels.scoreLegend)}</p>`;
+        }
+
+        function renderCalibrationTrend() {
+            const labels = getLabels();
+            const root = document.getElementById("calibrationTrend");
+            const rows = state.calibrationHistory.map((row) => ({ ...row, time: ymdMs(row?.date) }))
+                .filter((row) => Number.isFinite(row.time))
+                .sort((a, b) => a.time - b.time);
+            const last = rows.at(-1);
+            if (!last) {
+                root.textContent = labels.trendNoData;
                 return;
             }
-            const recent = rows.slice(-30);
-            const medianPoints = sparklinePoints(recent, (row) => row.medianRelativePct, 18, 54);
-            const beatPoints = sparklinePoints(recent, (row) => row.nonNeutralBeatRate, 96, 54, [0, 1]);
+            const period = rows.filter((row) => row.time >= last.time - CALIBRATION_WINDOW_MS);
+            const start = period[0];
+            const expansions = period.slice(1).flatMap((row, i) => row.scoredCount - period[i].scoredCount >= 10
+                ? [{ time: row.time, date: row.date, from: period[i].scoredCount, to: row.scoredCount }] : []);
+            const breaks = expansions.map((entry) => entry.time);
+            const formatDate = new Intl.DateTimeFormat(currentLang === "zh" ? "zh-CN" : "en-US", {
+                year: "numeric", month: "short", day: "numeric", timeZone: "UTC"
+            });
+            const comparison = labels.trendComparison(formatDate.format(start.time), formatDate.format(last.time),
+                signedPct(start.medianRelativePct), signedPct(last.medianRelativePct),
+                ratePct(start.nonNeutralBeatRate), ratePct(last.nonNeutralBeatRate));
+            const charts = [
+                { title: labels.trendMedian, getValue: (row) => row.medianRelativePct, reference: 0, tickSize: 5, format: (value) => signedPct(value, 0) },
+                { title: labels.trendBeat, getValue: (row) => Number.isFinite(row.nonNeutralBeatRate) ? row.nonNeutralBeatRate * 100 : null,
+                    reference: 50, tickSize: 10, format: (value) => `${Math.round(value)}%` }
+            ];
             root.innerHTML = `
-                <h3 class="ledger-mini-heading">${escapeHtml(labels.driftHeading)}</h3>
-                <div class="drift-meta">
-                    <span class="metric-pill"><strong>${escapeHtml(latestMedian)}</strong> ${escapeHtml(labels.driftMedianLabel)}</span>
-                    <span class="metric-pill"><strong>${escapeHtml(latestBeat)}</strong> ${escapeHtml(labels.driftBeatLabel)}</span>
-                    <span class="metric-pill">${escapeHtml(labels.driftDaysLabel(recent.length))}</span>
-                </div>
-                <svg class="drift-svg" viewBox="0 0 720 170" role="img" aria-label="${escapeHtml(labels.driftHeading)}">
-                    <line class="drift-grid-line" x1="24" y1="45" x2="696" y2="45"></line>
-                    <line class="drift-grid-line" x1="24" y1="123" x2="696" y2="123"></line>
-                    <polyline class="drift-line-median" points="${escapeHtml(medianPoints)}"></polyline>
-                    <polyline class="drift-line-beat" points="${escapeHtml(beatPoints)}"></polyline>
-                </svg>`;
+                <p class="calibration-comparison">${escapeHtml(labels.trendScope)} ${escapeHtml(comparison)}</p>
+                <div class="calibration-charts">${charts.map(({ title, getValue, reference, tickSize, format }, i) => {
+                    const values = period.map((row) => ({ t: row.time, v: getValue(row) }));
+                    const finite = values.map(({ v }) => v).filter(Number.isFinite);
+                    const min = Math.min(reference, ...finite);
+                    const max = Math.max(reference, ...finite);
+                    const step = Math.max(1, Math.ceil((max - min) / (4 * tickSize))) * tickSize;
+                    const low = Math.floor((min - reference) / step);
+                    const high = Math.ceil((max - reference) / step);
+                    const yTicks = Array.from({ length: high - low + 1 }, (_, tick) => reference + (low + tick) * step);
+                    const svg = lineChartSvg([{ label: title, values, className: i === 0 ? "rv-s-a" : "rv-s-b" }], {
+                        yDomain: [yTicks[0], yTicks.at(-1)], yTicks, yFormat: format, refLine: reference, ariaLabel: title, breaks
+                    });
+                    const latest = i === 0 ? signedPct(last.medianRelativePct) : ratePct(last.nonNeutralBeatRate);
+                    return `<div><div class="calibration-chart-head"><h3>${escapeHtml(title)}</h3><strong>${latest}</strong></div>${svg || "—"}</div>`;
+                }).join("")}</div>
+                ${expansions.length ? `<p class="calibration-comparison">${escapeHtml(labels.trendBreaks)}
+                    ${expansions.map(({ date, from, to }) => `${escapeHtml(date)} (${from} → ${to})`).join(" · ")}</p>` : ""}`;
         }
 
         // ─── helpers ───
@@ -835,48 +1056,27 @@
         }
 
         function ratePct(value) {
-            return `${Math.round(value * 100)}%`;
+            return Number.isFinite(value) ? `${Math.round(value * 100)}%` : "—";
         }
 
-        function sparklinePoints(rows, accessor, top, height, fixedDomain) {
-            const values = rows.map(accessor).filter((value) => typeof value === "number");
-            if (!values.length) return "";
-            const domain = fixedDomain || [Math.min(...values), Math.max(...values)];
-            let [min, max] = domain;
-            if (min === max) {
-                min -= 1;
-                max += 1;
-            }
-            const left = 24;
-            const width = 672;
-            return rows.map((row, index) => {
-                const value = accessor(row);
-                if (typeof value !== "number") return null;
-                const x = rows.length === 1 ? left + width : left + (width * index) / (rows.length - 1);
-                const y = top + height - ((value - min) / (max - min)) * height;
-                return `${x.toFixed(1)},${y.toFixed(1)}`;
-            }).filter(Boolean).join(" ");
+        function reportHref(reportId) {
+            return `/invest/research/reports/view.html?id=${encodeURIComponent(reportId)}&lang=${currentLang}`;
         }
 
         function reportNameCell(report, reportId) {
             const name = report ? reportCompanyName(report) : reportId;
-            const href = report ? `/invest/research/reports/view.html?id=${encodeURIComponent(reportId)}` : "#";
+            const href = reportHref(reportId);
             const ticker = report && report.ticker ? report.ticker : "";
             return `<a href="${escapeHtml(href)}">${escapeHtml(name)}</a>${ticker ? `<span class="ledger-ticker">${escapeHtml(ticker)}</span>` : ""}`;
         }
 
         function stanceChip(stance, conviction) {
-            const labels = getLabels();
-            const stanceText = stanceName(stance);
-            const convText = conviction ? labels.convictions[conviction] || conviction : "";
-            return `<span class="stance-chip">${escapeHtml(stanceText)}${convText ? ` · <span class="conv">${escapeHtml(convText)}</span>` : ""}</span>`;
+            return stanceChipHtml(stance, conviction, currentLang);
         }
 
         function stanceName(stance) {
-            const labels = getLabels();
-            return labels.stances[stance] || stance || "—";
+            return stanceLabel(stance, currentLang);
         }
-
         function benchmarkTag(symbol) {
             if (!symbol) return `<span class="muted-cell">—</span>`;
             return `<span class="flag-tag">${escapeHtml(symbol)}</span>`;
@@ -896,10 +1096,6 @@
             return `<span class="delta">${signedPct(value)}<span class="caret" aria-hidden="true">${caret}</span></span>`;
         }
 
-        function signedPct(value) {
-            const sign = value > 0 ? "+" : "";
-            return `${sign}${value.toFixed(1)}%`;
-        }
 
         function formatPrice(value) {
             if (typeof value !== "number") return "—";
@@ -932,6 +1128,28 @@
         function setText(id, value) {
             const el = document.getElementById(id);
             if (el && value != null) el.textContent = value;
+        }
+
+        function bindThemeToggle() {
+            const button = document.getElementById("researchThemeToggle");
+            button.addEventListener("click", () => {
+                const dark = document.documentElement.dataset.theme !== "dark";
+                const theme = dark ? "dark" : "light";
+                document.documentElement.dataset.theme = theme;
+                document.body.classList.toggle("dark", dark);
+                try { localStorage.setItem("pref-theme", theme); } catch { /* Theme remains active on this page. */ }
+                syncThemeButton();
+            });
+            window.addEventListener("storage", (event) => {
+                if (event.key === "pref-theme") syncThemeButton();
+            });
+        }
+
+        function syncThemeButton() {
+            const button = document.getElementById("researchThemeToggle");
+            const dark = document.documentElement.dataset.theme === "dark";
+            button.setAttribute("aria-pressed", dark);
+            button.setAttribute("aria-label", getLabels().themeToggle);
         }
 
         function bindLanguageSwitch() {

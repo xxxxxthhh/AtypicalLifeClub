@@ -1,5 +1,8 @@
 let reports = [];
 let pricesByReportId = new Map();
+let verdictsByReportId = new Map();
+let verdictsLoaded = false;
+let layerTitles = new Map();
 let reportsLoadFailed = false;
 let pricesLoadedSuccessfully = false;
 let currentLang = chooseInitialLanguage();
@@ -8,23 +11,10 @@ const PRICES_DATA_URL = '/invest/research/data/prices.json';
 const CURRENCY_DATA_URL = '/invest/currency/data/historical.json';
 const METALS_DATA_URL = '/invest/metals/data/historical.json';
 const SIGNALS_DATA_URL = '/invest/research/data/signals.json';
-
-const CATEGORY_LABELS = {
-    zh: {
-        all: '全部',
-        nuclear: '核能',
-        tech: '科技',
-        energy: '能源',
-        other: '其他'
-    },
-    en: {
-        all: 'All',
-        nuclear: 'Nuclear',
-        tech: 'Technology',
-        energy: 'Energy',
-        other: 'Other'
-    }
-};
+const VERDICTS_DATA_URL = '/invest/research/data/verdicts.json';
+const COVERAGE_DATA_URL = '/invest/research/data/coverage-map.json';
+const STANCE_SORT = { bullish: 0, constructive: 1, 'neutral-watch': 2, cautious: 3, 'high-risk-watch': 4, 'bearish-avoid': 5 };
+const STANCE_TONES = { bullish: 'pos', constructive: 'pos', 'neutral-watch': 'neutral', cautious: 'caution', 'high-risk-watch': 'neg', 'bearish-avoid': 'neg' };
 
 // Stance v2 labels (research-hub v5): chips must keep reading the legacy enum
 // (high-risk-watch) until the backfill retires it from top-level stances.
@@ -92,10 +82,13 @@ const I18N = {
         pathChainTitle: '理解产业链',
         pathChainCopy: '沿着 AI 基建层级阅读，并理解每篇报告承担的验证角色。',
         pathBrowseTitle: '浏览公司',
-        pathBrowseCopy: '按研究集合与主题筛选最新公司和 ETF 研究。',
+        pathBrowseCopy: '按研究集合与立场筛选最新公司和 ETF 研究。',
         pathRecentTitle: '查看近期变化',
         pathRecentCopy: '检查监控信号、复核候选与跨链验证。',
-        listTitle: '报告列表',
+        listTitle: '全部研究',
+        themeToggle: '深色模式',
+        metalGold: '黄金',
+        metalCopper: '铜',
         visibleCount: (count) => `显示 ${count} 篇报告`,
         collectionLabel: '研究集合',
         collectionAria: '研究集合筛选',
@@ -103,12 +96,12 @@ const I18N = {
         collectionChain: '产业链研究',
         collectionLibrary: '研究资料库',
         collectionReview: '待复核',
-        categoryLabel: '主题',
-        filterAria: '研报分类筛选',
+        stanceFilterLabel: '立场',
+        stanceFilterAria: '按立场筛选研报',
         filterAll: '全部',
-        filterNuclear: '核能',
-        filterTech: '科技',
-        filterEnergy: '能源',
+        homeLoading: '加载中…',
+        homeLinksAria: '研究栏目',
+        verdictDrawerAria: '判断卡',
         searchPlaceholder: '搜索代码 / 公司 / 标题',
         searchAria: '搜索研报',
         letterAria: '按代码首字母筛选',
@@ -122,7 +115,12 @@ const I18N = {
         priceDataAsOf: (date) => `数据截至 ${date}`,
         sinceReport: (change, date) => `自报告 ${change}（基准 ${date}）`,
         rerunCandidate: '复核候选 / rerun candidate',
-        latestSignal: '最新信号'
+        latestSignal: '最新信号',
+        colCompany: '公司', colStance: '立场', colRelative: '相对基准', colChange: '期间涨跌', colLayer: '链层', colUpdated: '更新',
+        sortLabel: '排序', sortUpdated: '最近更新', sortRelative: '相对表现', sortStance: '立场', sortTicker: '代码',
+        breadcrumbAria: '面包屑导航', langSwitchAria: '语言切换',
+        offChain: '链外', notScored: '待打分', offChainNoScore: '链外·不打分',
+        sinceStance: (date) => `立场日 ${date}`, sinceBasis: (date) => `报告锚点 ${date}`
     },
     en: {
         documentTitle: 'Invest Research | Atypical Life Club',
@@ -142,10 +140,13 @@ const I18N = {
         pathChainTitle: 'Understand the chain',
         pathChainCopy: 'Follow the AI infrastructure layers and the role each report plays.',
         pathBrowseTitle: 'Browse companies',
-        pathBrowseCopy: 'Filter the latest company and ETF research by collection and theme.',
+        pathBrowseCopy: 'Filter the latest company and ETF research by collection and stance.',
         pathRecentTitle: 'Inspect recent changes',
         pathRecentCopy: 'Review monitoring signals, rerun candidates, and cross-checks.',
-        listTitle: 'Report List',
+        listTitle: 'All research',
+        themeToggle: 'Dark mode',
+        metalGold: 'Gold',
+        metalCopper: 'Copper',
         visibleCount: (count) => `${count} report${count === 1 ? '' : 's'} shown`,
         collectionLabel: 'Collection',
         collectionAria: 'Research collection filter',
@@ -153,12 +154,12 @@ const I18N = {
         collectionChain: 'Chain book',
         collectionLibrary: 'Research library',
         collectionReview: 'Review candidates',
-        categoryLabel: 'Theme',
-        filterAria: 'Research category filter',
+        stanceFilterLabel: 'Stance',
+        stanceFilterAria: 'Filter reports by stance',
         filterAll: 'All',
-        filterNuclear: 'Nuclear',
-        filterTech: 'Technology',
-        filterEnergy: 'Energy',
+        homeLoading: 'Loading…',
+        homeLinksAria: 'Research sections',
+        verdictDrawerAria: 'Verdict card',
         searchPlaceholder: 'Search ticker / company / title',
         searchAria: 'Search reports',
         letterAria: 'Filter by ticker initial',
@@ -172,27 +173,35 @@ const I18N = {
         priceDataAsOf: (date) => `Data as of ${date}`,
         sinceReport: (change, date) => `${change} since report (basis ${date})`,
         rerunCandidate: 'Rerun candidate',
-        latestSignal: 'Latest signal'
+        latestSignal: 'Latest signal',
+        colCompany: 'Company', colStance: 'Stance', colRelative: 'vs benchmark', colChange: 'Price change', colLayer: 'Layer', colUpdated: 'Updated',
+        sortLabel: 'Sort', sortUpdated: 'Latest update', sortRelative: 'Relative performance', sortStance: 'Stance', sortTicker: 'Ticker',
+        breadcrumbAria: 'Breadcrumb', langSwitchAria: 'Language switch',
+        offChain: 'Off-chain', notScored: 'Awaiting score', offChainNoScore: 'Off-chain · not scored',
+        sinceStance: (date) => `stance ${date}`, sinceBasis: (date) => `report basis ${date}`
     }
 };
 
 const filterState = {
     collection: 'all',
-    category: 'all',
+    stance: 'all',
     letter: 'all',
-    query: ''
+    query: '',
+    sort: 'updated'
 };
 
 document.addEventListener('DOMContentLoaded', async () => {
+    bindThemeToggle();
     bindLanguageSwitch();
     applyStaticTranslations();
+    bindRowNavigation();
     await loadReportsData();
     setupFilters();
     setupSearch();
     buildLetterStrip();
     renderReports();
     updateStats();
-    void loadPricesData()
+    void Promise.all([loadPricesData(), loadVerdictsData(), loadLayerTitles()])
         .then(() => renderReports())
         .catch((error) => console.error('Failed to render reports after price refresh:', error));
     await loadMarketContext();
@@ -239,6 +248,31 @@ async function loadPricesData() {
     }
 }
 
+async function loadVerdictsData() {
+    try {
+        const response = await fetch(VERDICTS_DATA_URL, { cache: 'no-store' });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const data = await response.json();
+        verdictsByReportId = new Map((data?.entries || []).map((entry) => [entry.reportId, entry]));
+        verdictsLoaded = Array.isArray(data?.entries);
+    } catch (error) {
+        console.warn('Failed to load verdicts:', error);
+        verdictsByReportId = new Map();
+    }
+}
+
+async function loadLayerTitles() {
+    try {
+        const response = await fetch(COVERAGE_DATA_URL, { cache: 'no-store' });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const data = await response.json();
+        layerTitles = new Map((data?.layers || []).map((layer) => [layer.id, layer.title]));
+    } catch (error) {
+        console.warn('Failed to load coverage layers:', error);
+        layerTitles = new Map();
+    }
+}
+
 function tickerLetter(report) {
     const raw = String(report.ticker || '').trim();
     const symbol = raw.includes(':') ? raw.split(':').slice(1).join(':') : raw;
@@ -277,7 +311,7 @@ async function loadMarketContext() {
 
         root.innerHTML = `
             <a class="market-context-item" href="${escapeHtml(withLang('/invest/currency/'))}">USD/CNY ${formatNumber(cny, 4)}</a>
-            <a class="market-context-item" href="${escapeHtml(withLang('/invest/metals/'))}">Gold ${formatNumber(gold, 1)} · Copper ${formatNumber(copper, 3)}</a>
+            <a class="market-context-item" href="${escapeHtml(withLang('/invest/metals/'))}">${escapeHtml(t('metalGold'))} ${formatNumber(gold, 1)} · ${escapeHtml(t('metalCopper'))} ${formatNumber(copper, 3)}</a>
             <a class="market-context-item" href="${escapeHtml(withLang(`/invest/research/monitoring-dashboard.html#${signalAnchor(newestSignal)}`))}">${escapeHtml(t('latestSignal'))} ${escapeHtml(newestSignal.date || '')} · ${escapeHtml(localizeSignal(newestSignal.title))}</a>
         `;
         root.hidden = false;
@@ -310,7 +344,7 @@ function applyFilters() {
     const query = filterState.query.trim().toLowerCase();
     let list = reports.filter((report) => {
         if (!matchesCollection(report)) return false;
-        if (filterState.category !== 'all' && report.category !== filterState.category) return false;
+        if (filterState.stance !== 'all' && report.stance !== filterState.stance) return false;
         if (filterState.letter !== 'all' && tickerLetter(report) !== filterState.letter) return false;
         if (query) {
             const haystack = [report.ticker, report.company, report.title, report.titleEn, report.id];
@@ -319,8 +353,18 @@ function applyFilters() {
         return true;
     });
 
-    if (filterState.letter !== 'all') {
-        list = [...list].sort((a, b) => String(a.ticker || '').localeCompare(String(b.ticker || '')));
+    const relOf = (report) => {
+        const verdict = verdictsByReportId.get(report.id);
+        if (typeof verdict?.relativePct === 'number') return verdict.relativePct;
+        return -Infinity;
+    };
+    const tickerKey = (report) => shortTickerText(report.ticker);
+    if (filterState.sort === 'relative') {
+        list = [...list].sort((a, b) => relOf(b) - relOf(a));
+    } else if (filterState.sort === 'stance') {
+        list = [...list].sort((a, b) => (STANCE_SORT[a.stance] ?? 9) - (STANCE_SORT[b.stance] ?? 9) || relOf(b) - relOf(a));
+    } else if (filterState.sort === 'ticker') {
+        list = [...list].sort((a, b) => tickerKey(a).localeCompare(tickerKey(b)));
     }
     return list;
 }
@@ -331,10 +375,7 @@ function matchesCollection(report) {
 
     if (filterState.collection === 'library') return isLibraryReportIncludingBenchmarkOnly(report);
 
-    if (filterState.collection === 'review') {
-        if (!pricesLoadedSuccessfully || !window.ResearchTracking) return false;
-        return window.ResearchTracking.isRerunCandidate(report, pricesByReportId.get(report.id));
-    }
+    if (filterState.collection === 'review') return isReviewCandidate(report);
 
     return true;
 }
@@ -343,8 +384,16 @@ function isLibraryReportIncludingBenchmarkOnly(report) {
     return !report.chainLayer;
 }
 
+function isReviewCandidate(report) {
+    return pricesLoadedSuccessfully && Boolean(window.ResearchTracking?.isRerunCandidate(report, pricesByReportId.get(report.id)));
+}
+
 function renderReports() {
     const grid = document.getElementById('reportsGrid');
+    const reviewLabel = document.querySelector('[data-collection="review"]');
+    if (reviewLabel && pricesLoadedSuccessfully && !reportsLoadFailed && window.ResearchTracking) {
+        reviewLabel.textContent = t('collectionReview') + ' (' + reports.filter(isReviewCandidate).length + '/' + reports.length + ')';
+    }
     if (reportsLoadFailed) {
         renderEmptyState(t('loadError'));
         return;
@@ -357,43 +406,28 @@ function renderReports() {
     }
 
     grid.innerHTML = filteredReports.map((report) => {
-        const highlights = reportHighlights(report);
         const reportHref = escapeHtml(reportUrl(report));
         const reportTitle = escapeHtml(reportTitleText(report));
-        const summary = escapeHtml(reportSummaryText(report));
+        const verdict = verdictsByReportId.get(report.id);
+        const price = pricesByReportId.get(report.id);
+        const outcome = verdictOutcome(report.stance, verdict?.relativePct);
+        const tone = STANCE_TONES[report.stance] || 'neutral';
         return `
-        <article class="report-card report-card-clickable" data-href="${reportHref}" tabindex="0" role="link" aria-label="${reportTitle}">
-            <div class="report-main">
-                <div class="report-headline">
-                    <div class="report-company">${escapeHtml(reportCompanyText(report))} (${escapeHtml(report.ticker)})</div>
-                    <span class="report-category">${escapeHtml(categoryLabel(report.category))}</span>
-                </div>
-                <h3 class="report-title">${reportTitle}</h3>
-                <p class="report-summary">${summary}</p>
-                <div class="report-meta">
-                    <span>${escapeHtml(t('reportDate'))} ${escapeHtml(report.date)}</span>
-                    <span>${escapeHtml(t('updated'))} ${escapeHtml(report.lastUpdate)}</span>
-                </div>
-                ${renderTrackingChips(report)}
-                <div class="report-tags">
-                    ${reportTags(report).map((tag) => `<span class="tag">${escapeHtml(tag)}</span>`).join('')}
-                </div>
-                ${highlights.length ? `
-                <ul class="report-highlights">
-                    ${highlights.map((h) => `<li>${escapeHtml(h)}</li>`).join('')}
-                </ul>
-                ` : ''}
-            </div>
-            <div class="report-footer">
-                <a href="${reportHref}" class="read-more">${escapeHtml(t('readReport'))}</a>
-                <span class="update-badge">ID: ${escapeHtml(report.id)}</span>
-            </div>
-        </article>
-    `;
+        <tr class="report-row rv-tone-${tone}${outcome === 'hit' ? ' rv-hit-row' : outcome === 'miss' ? ' rv-miss-row' : ''}">
+            <td class="rt-company">
+                <a href="${reportHref}" class="rt-name">${escapeHtml(reportCompanyText(report))}</a>
+                <span class="rt-ticker">${escapeHtml(shortTickerText(report.ticker))}</span>
+                <span class="rt-title">${reportTitle}</span>
+            </td>
+            <td class="rt-stance">${renderStanceChip(report)}</td>
+            <td class="rt-rel">${verdict ? renderRelBar(verdict.relativePct, verdict.benchmarkSymbol) : `<span class="rt-muted">${escapeHtml(!verdictsLoaded ? '—' : report.chainLayer ? t('notScored') : t('offChainNoScore'))}</span>`}</td>
+            <td class="rt-change">${renderChangeCell(verdict, price)}</td>
+            <td class="rt-layer">${escapeHtml(layerText(report.chainLayer))}</td>
+            <td class="rt-updated"><span class="rt-num">${escapeHtml(report.lastUpdate || '')}</span></td>
+        </tr>`;
     }).join('');
 
-    updateVisibleResultCount(grid.querySelectorAll('.report-card').length);
-    bindCardNavigation();
+    updateVisibleResultCount(filteredReports.length);
 }
 
 function renderTrackingChips(report) {
@@ -408,8 +442,46 @@ function renderStanceChip(report) {
     const conviction = report.conviction
         ? CONVICTION_LABELS[currentLang]?.[report.conviction] || CONVICTION_LABELS.en[report.conviction] || report.conviction
         : '';
-    const text = conviction ? `${stance} · ${conviction}` : stance;
-    return `<span class="tag price-chip stance-chip">${escapeHtml(text)}</span>`;
+    const tone = STANCE_TONES[report.stance] || 'neutral';
+    return `<span class="rv-stance-chip rv-tone-${tone}${report.conviction === 'low' ? ' rv-conv-low' : ''}"><span class="rv-chip-dot" aria-hidden="true"></span>${escapeHtml(stance)}${conviction ? `<span class="rv-chip-conv">${escapeHtml(conviction)}</span>` : ''}</span>`;
+}
+
+function verdictOutcome(stance, rel) {
+    if (typeof rel !== 'number' || !Number.isFinite(rel)) return 'na';
+    if (stance === 'bullish' || stance === 'constructive') return rel > 0 ? 'hit' : 'miss';
+    if (stance === 'cautious' || stance === 'high-risk-watch' || stance === 'bearish-avoid') return rel < 0 ? 'hit' : 'miss';
+    return 'neutral';
+}
+
+function renderRelBar(value, benchmark) {
+    if (typeof value !== 'number' || !Number.isFinite(value)) return '<span class="rt-muted">—</span>';
+    const width = (Math.min(Math.abs(value), 50) / 50 * 50).toFixed(1);
+    return `<span class="rv-relbar" title="${escapeHtml(formatPercent(value))} vs ${escapeHtml(benchmark || '')}"><span class="rv-relbar-track"><span class="rv-relbar-fill rv-relbar-${value >= 0 ? 'pos' : 'neg'}" style="width:${width}%"></span></span><span class="rv-relbar-value">${escapeHtml(formatPercent(value))}</span></span><span class="rt-sub">${escapeHtml(benchmark || '')}</span>`;
+}
+
+// Scored rows use the ledger window (stanceDate → lastDate) so the price move and the
+// relative column describe the same interval; unscored rows fall back to the report
+// price basis and say so.
+function renderChangeCell(verdict, price) {
+    if (typeof verdict?.changePct === 'number') {
+        return `<span class="rt-num">${escapeHtml(formatPercent(verdict.changePct))}</span><span class="rt-sub">${escapeHtml(t('sinceStance', verdict.stanceDate || ''))}</span>`;
+    }
+    if (typeof price?.changePct === 'number') {
+        return `<span class="rt-num">${escapeHtml(formatPercent(price.changePct))}</span><span class="rt-sub">${escapeHtml(t('sinceBasis', price.baseDate || ''))}</span>`;
+    }
+    return '<span class="rt-muted">—</span>';
+}
+
+function shortTickerText(ticker) {
+    const first = String(ticker || '').split('/')[0].trim();
+    return (first.includes(':') ? first.split(':').slice(1).join(':') : first).trim() || String(ticker || '');
+}
+
+function layerText(layerId) {
+    if (!layerId) return t('offChain');
+    const title = layerTitles.get(layerId);
+    if (!title) return layerId;
+    return currentLang === 'en' ? (title.en || title.zh || layerId) : (title.zh || title.en || layerId);
 }
 
 function renderTierChip(report) {
@@ -440,16 +512,17 @@ function renderRerunChip(report) {
 }
 
 function formatPercent(value) {
-    if (window.ResearchTracking) return window.ResearchTracking.formatPercent(value);
+    if (window.ResearchTracking) return window.ResearchTracking.formatPercent(value).replace(/^-/, '−');
     if (typeof value !== 'number' || !Number.isFinite(value)) return '—';
     const rounded = Math.abs(value) < 0.05 ? 0 : value;
-    return `${rounded > 0 ? '+' : ''}${rounded.toFixed(1)}%`;
+    const sign = rounded < 0 ? '−' : rounded > 0 ? '+' : '';
+    return `${sign}${Math.abs(rounded).toFixed(1)}%`;
 }
 
 function renderEmptyState(message) {
     const grid = document.getElementById('reportsGrid');
     if (!grid) return;
-    grid.innerHTML = `<div class="empty-state">${escapeHtml(message)}</div>`;
+    grid.innerHTML = `<tr><td colspan="6" class="empty-state">${escapeHtml(message)}</td></tr>`;
     updateVisibleResultCount(0);
 }
 
@@ -460,7 +533,20 @@ function updateVisibleResultCount(count) {
 
 function setupFilters() {
     setupExclusiveFilter('[data-collection]', 'collection', 'collection');
-    setupExclusiveFilter('[data-filter]', 'category', 'filter');
+    renderStanceFilters();
+}
+
+function renderStanceFilters() {
+    const root = document.getElementById('stanceFilters');
+    if (!root) return;
+    const seen = new Set(reports.map((report) => report.stance));
+    const choices = ['all', ...Object.keys(STANCE_SORT).filter((stance) => seen.has(stance))];
+    root.innerHTML = choices.map((stance) => {
+        const active = stance === filterState.stance;
+        const label = stance === 'all' ? t('filterAll') : STANCE_LABELS[currentLang][stance];
+        return `<button class="filter-btn${active ? ' active' : ''}" type="button" data-stance-filter="${stance}" aria-pressed="${active}">${escapeHtml(label)}</button>`;
+    }).join('');
+    setupExclusiveFilter('[data-stance-filter]', 'stance', 'stanceFilter');
 }
 
 function setupExclusiveFilter(selector, stateKey, datasetKey) {
@@ -479,6 +565,13 @@ function setupExclusiveFilter(selector, stateKey, datasetKey) {
 }
 
 function setupSearch() {
+    const sort = document.getElementById('reportSort');
+    if (sort) {
+        sort.addEventListener('change', () => {
+            filterState.sort = sort.value;
+            renderReports();
+        });
+    }
     const input = document.getElementById('reportSearch');
     if (!input) return;
     input.addEventListener('input', () => {
@@ -496,7 +589,7 @@ function buildLetterStrip() {
     if (present.has('#')) letters.push('#');
 
     strip.innerHTML = [
-        `<button class="letter-btn${filterState.letter === 'all' ? ' active' : ''}" type="button" data-letter="all">${escapeHtml(categoryLabel('all'))}</button>`,
+        `<button class="letter-btn${filterState.letter === 'all' ? ' active' : ''}" type="button" data-letter="all">${escapeHtml(t('filterAll'))}</button>`,
         ...letters.map((letter) =>
             `<button class="letter-btn${filterState.letter === letter ? ' active' : ''}" type="button" data-letter="${letter}" ${present.has(letter) ? '' : 'disabled'}>${letter}</button>`)
     ].join('');
@@ -510,22 +603,11 @@ function buildLetterStrip() {
     });
 }
 
-function bindCardNavigation() {
-    const cards = document.querySelectorAll('.report-card-clickable[data-href]');
-    cards.forEach((card) => {
-        const targetUrl = card.dataset.href;
-        if (!targetUrl) return;
-
-        card.addEventListener('click', (event) => {
-            if (event.target.closest('a, button')) return;
-            window.location.href = targetUrl;
-        });
-
-        card.addEventListener('keydown', (event) => {
-            if (event.key !== 'Enter' && event.key !== ' ') return;
-            event.preventDefault();
-            window.location.href = targetUrl;
-        });
+function bindRowNavigation() {
+    document.getElementById('reportsGrid')?.addEventListener('click', (event) => {
+        if (event.target.closest('a, button') || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || window.getSelection()?.toString()) return;
+        const link = event.target.closest('.report-row')?.querySelector('.rt-name');
+        if (link) window.location.assign(link.href);
     });
 }
 
@@ -533,6 +615,7 @@ function updateStats() {
     const reportCountEl = document.getElementById('reportCount');
     const companyCountEl = document.getElementById('companyCount');
     const updateDateEl = document.getElementById('updateDate');
+    if (!reportCountEl || !companyCountEl || !updateDateEl) return;
 
     reportCountEl.textContent = String(reports.length);
     companyCountEl.textContent = String(new Set(reports.map((r) => r.company)).size);
@@ -556,10 +639,6 @@ function labels() {
 function t(key, ...args) {
     const value = labels()[key];
     return typeof value === 'function' ? value(...args) : value || key;
-}
-
-function categoryLabel(category) {
-    return CATEGORY_LABELS[currentLang]?.[category] || CATEGORY_LABELS.en[category] || category || CATEGORY_LABELS[currentLang].other;
 }
 
 function tierLabel(tier) {
@@ -655,6 +734,27 @@ function updateLocalizedLinks() {
     });
 }
 
+function bindThemeToggle() {
+    const button = document.getElementById('researchThemeToggle');
+    function renderTheme(dark) {
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+        document.body.classList.toggle('dark', dark);
+        button?.setAttribute('aria-pressed', String(dark));
+    }
+
+    button?.addEventListener('click', () => {
+        const dark = document.documentElement.dataset.theme !== 'dark';
+        try {
+            window.localStorage.setItem('pref-theme', dark ? 'dark' : 'light');
+        } catch { /* The current page still uses the selected theme. */ }
+        renderTheme(dark);
+    });
+    window.addEventListener('storage', (event) => {
+        if (event.key === 'pref-theme' || event.key === null) renderTheme(event.newValue === 'dark');
+    });
+    renderTheme(document.documentElement.dataset.theme === 'dark');
+}
+
 function bindLanguageSwitch() {
     const root = document.getElementById('languageSwitch');
     if (!root) return;
@@ -665,6 +765,7 @@ function bindLanguageSwitch() {
             currentLang = nextLang;
             saveLanguage(currentLang);
             applyStaticTranslations();
+            renderStanceFilters();
             buildLetterStrip();
             renderReports();
             updateStats();

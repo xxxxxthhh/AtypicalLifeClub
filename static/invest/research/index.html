@@ -4,17 +4,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Invest Research | Atypical Life Club</title>
+    <script>
+        document.documentElement.dataset.theme = 'light';
+        try {
+            if (localStorage.getItem('pref-theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+        } catch { /* Keep the default when storage is unavailable. */ }
+    </script>
+    <script defer src="/shared/theme-switcher.js"></script>
     <link rel="alternate" type="application/rss+xml" title="Atypical Life Club Research Reports" href="/invest/research/feed.xml">
     <link rel="stylesheet" href="/invest/theme-adapter.css">
     <link rel="stylesheet" href="/invest/styles.css">
     <link rel="stylesheet" href="/invest/research/styles.css">
     <link rel="stylesheet" href="/invest/research/daily-updates.css">
+    <link rel="stylesheet" href="/invest/research/research-viz.css">
+    <link rel="stylesheet" href="/invest/research/home.css">
 </head>
-<body>
+<body class="research-home">
     <header class="shell-header">
         <div class="shell-header-inner">
             <div class="shell-brand">
-                <div class="shell-brand-title shell-breadcrumb" aria-label="Breadcrumb">
+                <div class="shell-brand-title shell-breadcrumb" aria-label="Breadcrumb" data-i18n-aria-label="breadcrumbAria">
                     <span class="shell-breadcrumb-current" aria-current="page">Research</span>
                 </div>
                 <span class="shell-brand-subtitle" data-i18n="shellSubtitle">Company Notes & Deep Dives</span>
@@ -24,69 +33,37 @@
                 <a href="/invest/research/" class="active">Research</a>
                 <a href="/invest/currency/">Currency</a>
                 <a href="/invest/metals/">Metals</a>
-                <div class="lang-switch" id="languageSwitch" role="group" aria-label="Language switch">
+            </nav>
+            <div class="home-header-controls">
+                <div class="lang-switch" id="languageSwitch" role="group" aria-label="Language switch" data-i18n-aria-label="langSwitchAria">
                     <button class="lang-opt" type="button" data-lang="zh" aria-pressed="false">中文</button>
                     <span class="divider">/</span>
                     <button class="lang-opt active" type="button" data-lang="en" aria-pressed="true">EN</button>
                 </div>
-            </nav>
+                <button class="research-theme-toggle" id="researchThemeToggle" type="button" aria-label="Dark mode" data-i18n-aria-label="themeToggle" aria-pressed="false">
+                    <span class="research-theme-mark" aria-hidden="true"></span>
+                </button>
+            </div>
         </div>
     </header>
 
-    <main class="shell">
-        <section class="hero research-command-hero research-hero">
-            <div class="research-hero-kicker">RESEARCH</div>
-            <h1 class="hero-title" data-i18n="heroTitle">Research Center</h1>
-            <p class="hero-subtitle" data-i18n="heroSubtitle">Choose a reading path, then narrow the current research set without losing context.</p>
-            <div class="hero-links">
-                <a class="hero-link" href="/invest/research/verdict-ledger.html?lang=en" data-lang-href="/invest/research/verdict-ledger.html" data-i18n="ledgerLink">Verdict Ledger <span class="hero-link-arrow" aria-hidden="true">→</span></a>
-                <a class="hero-link" href="/invest/research/reviews/?lang=en" data-lang-href="/invest/research/reviews/" data-i18n="reviewsLink">Semiannual Reviews <span class="hero-link-arrow" aria-hidden="true">→</span></a>
-                <a class="hero-link" href="/invest/research/feed.xml" data-i18n="rssLink">RSS Feed <span class="hero-link-arrow" aria-hidden="true">→</span></a>
+    <main class="shell home-shell">
+        <section class="home-status" id="homeStatus" aria-live="polite"></section>
+
+        <section class="home-hero" aria-labelledby="homeHeadline">
+            <div class="home-hero-main">
+                <div class="research-hero-kicker" id="homeKicker">RESEARCH</div>
+                <h1 class="home-headline" id="homeHeadline">Research Center</h1>
+                <p class="home-sub" id="homeSub"></p>
+                <div class="home-scorecard" id="homeScorecard"><p class="rv-muted" data-i18n="homeLoading">Loading…</p></div>
             </div>
-            <div class="research-hero-stat-grid">
-                <div class="research-stat-card">
-                    <div class="research-stat-value" id="reportCount">--</div>
-                    <div class="research-stat-label" data-i18n="statReports">Reports</div>
-                </div>
-                <div class="research-stat-card">
-                    <div class="research-stat-value" id="companyCount">--</div>
-                    <div class="research-stat-label" data-i18n="statCompanies">Companies</div>
-                </div>
-                <div class="research-stat-card">
-                    <div class="research-stat-value" id="updateDate">--</div>
-                    <div class="research-stat-label" data-i18n="statUpdated">Latest Update</div>
-                </div>
-            </div>
+            <aside class="home-calibration" id="homeCalibration"></aside>
         </section>
+        <nav class="hero-links home-links" id="homeLinks" aria-label="Research sections" data-i18n-aria-label="homeLinksAria"></nav>
 
-        <nav class="reading-paths" aria-label="Research reading paths" data-i18n-aria-label="pathNavAria">
-            <a class="reading-path" href="/invest/research/coverage-map.html?lang=en" data-lang-href="/invest/research/coverage-map.html">
-                <span class="reading-path-index" aria-hidden="true">01</span>
-                <span class="reading-path-copy">
-                    <strong data-i18n="pathChainTitle">Understand the chain</strong>
-                    <span data-i18n="pathChainCopy">Follow the AI infrastructure layers and the role each report plays.</span>
-                </span>
-                <span class="reading-path-arrow" aria-hidden="true">→</span>
-            </a>
-            <a class="reading-path" href="#report-list">
-                <span class="reading-path-index" aria-hidden="true">02</span>
-                <span class="reading-path-copy">
-                    <strong data-i18n="pathBrowseTitle">Browse companies</strong>
-                    <span data-i18n="pathBrowseCopy">Filter the latest company and ETF research by collection and theme.</span>
-                </span>
-                <span class="reading-path-arrow" aria-hidden="true">↓</span>
-            </a>
-            <a class="reading-path" href="/invest/research/monitoring-dashboard.html?lang=en" data-lang-href="/invest/research/monitoring-dashboard.html">
-                <span class="reading-path-index" aria-hidden="true">03</span>
-                <span class="reading-path-copy">
-                    <strong data-i18n="pathRecentTitle">Inspect recent changes</strong>
-                    <span data-i18n="pathRecentCopy">Review monitoring signals, rerun candidates, and cross-checks.</span>
-                </span>
-                <span class="reading-path-arrow" aria-hidden="true">→</span>
-            </a>
-        </nav>
+        <section class="home-section" id="homeWatch"></section>
 
-        <section class="market-context-strip" id="marketContextStrip" hidden></section>
+        <section class="home-section" id="homeMap"></section>
 
         <section id="daily-updates" aria-labelledby="daily-updates-title">
             <h2 id="daily-updates-title">Research updates</h2>
@@ -94,11 +71,11 @@
             <noscript>Enable JavaScript to view the research updates preview.</noscript>
         </section>
 
-        <section class="section" id="report-list">
-            <div class="research-header-row">
-                <h2 data-i18n="listTitle">Report List</h2>
-                <p class="visible-result-count" id="visibleResultCount" role="status" aria-live="polite">--</p>
-            </div>
+        <details class="section" id="report-list">
+            <summary class="report-list-summary">
+                <span data-i18n="listTitle">All research</span>
+                <span class="visible-result-count" id="visibleResultCount" role="status" aria-live="polite">--</span>
+            </summary>
             <div class="filter-rail">
                 <div class="filter-set">
                     <span class="filter-label" data-i18n="collectionLabel">Collection</span>
@@ -110,28 +87,48 @@
                     </div>
                 </div>
                 <div class="filter-set">
-                    <span class="filter-label" data-i18n="categoryLabel">Theme</span>
-                    <div class="filter-buttons" role="group" aria-label="Research category filter" data-i18n-aria-label="filterAria">
-                        <button class="filter-btn active" type="button" data-filter="all" data-i18n="filterAll" aria-pressed="true">All</button>
-                        <button class="filter-btn" type="button" data-filter="nuclear" data-i18n="filterNuclear" aria-pressed="false">Nuclear</button>
-                        <button class="filter-btn" type="button" data-filter="tech" data-i18n="filterTech" aria-pressed="false">Technology</button>
-                        <button class="filter-btn" type="button" data-filter="energy" data-i18n="filterEnergy" aria-pressed="false">Energy</button>
-                    </div>
+                    <span class="filter-label" data-i18n="stanceFilterLabel">Stance</span>
+                    <div class="filter-buttons" id="stanceFilters" role="group" aria-label="Filter reports by stance" data-i18n-aria-label="stanceFilterAria"></div>
                 </div>
             </div>
             <div class="index-toolbar">
+                <label class="report-sort"><span data-i18n="sortLabel">Sort</span>
+                    <select id="reportSort">
+                        <option value="updated" data-i18n="sortUpdated">Latest update</option>
+                        <option value="relative" data-i18n="sortRelative">Relative performance</option>
+                        <option value="stance" data-i18n="sortStance">Stance</option>
+                        <option value="ticker" data-i18n="sortTicker">Ticker</option>
+                    </select>
+                </label>
                 <input type="search" id="reportSearch" class="report-search" placeholder="Search ticker / company / title" aria-label="Search reports" data-i18n-placeholder="searchPlaceholder" data-i18n-aria-label="searchAria">
                 <div class="letter-strip" id="letterStrip" role="group" aria-label="Filter by ticker initial" data-i18n-aria-label="letterAria"></div>
             </div>
-            <div class="reports-grid" id="reportsGrid"></div>
-        </section>
+            <div class="report-table-wrap">
+                <table class="report-table">
+                    <thead>
+                        <tr>
+                            <th scope="col" data-i18n="colCompany">Company</th>
+                            <th scope="col" data-i18n="colStance">Stance</th>
+                            <th scope="col" data-i18n="colRelative">vs benchmark</th>
+                            <th scope="col" data-i18n="colChange">Since anchor</th>
+                            <th scope="col" data-i18n="colLayer">Layer</th>
+                            <th scope="col" data-i18n="colUpdated">Updated</th>
+                        </tr>
+                    </thead>
+                    <tbody id="reportsGrid"></tbody>
+                </table>
+            </div>
+        </details>
+
+        <section class="market-context-strip" id="marketContextStrip" hidden></section>
+        <dialog class="verdict-drawer" id="verdictDrawer" aria-label="Verdict card" data-i18n-aria-label="verdictDrawerAria"></dialog>
     </main>
 
-    <script src="/shared/theme-switcher.js"></script>
     <script src="/shared/lang-switch.js"></script>
     <script src="/shared/report-utils.js"></script>
     <script src="/invest/research/tracking-rules.js"></script>
     <script src="/invest/research/app.js"></script>
     <script type="module" src="/invest/research/daily-updates.mjs?v=20261113-live-1"></script>
+    <script type="module" src="/invest/research/home.mjs"></script>
 </body>
 </html>

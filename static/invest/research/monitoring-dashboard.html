@@ -8,7 +8,123 @@
     <link rel="stylesheet" href="/invest/theme-adapter.css">
     <link rel="stylesheet" href="/invest/styles.css">
     <link rel="stylesheet" href="/invest/research/styles.css">
+    <link rel="stylesheet" href="/invest/research/research-viz.css">
     <style>
+        .reading-status {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(12rem, 0.34fr);
+            gap: 20px;
+            margin: 12px 0 28px;
+            padding: 16px 20px;
+            border: 1px solid var(--rv-line);
+            border-radius: 12px;
+            background: var(--rv-panel);
+        }
+        .reading-controls, .reading-legend, .reading-legend li {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px;
+        }
+        .reading-controls button {
+            border: 1px solid var(--rv-line);
+            border-radius: 6px;
+            color: var(--rv-ink);
+            background: var(--rv-panel);
+            padding: 4px 10px;
+            font: inherit;
+            font-size: 0.8rem;
+            cursor: pointer;
+        }
+        .reading-controls button[aria-pressed="true"] { border-color: var(--rv-ink); font-weight: 700; }
+        .monitor-hero .reading-controls { margin-top: 12px; }
+        .monitor-disclosure summary { cursor: pointer; }
+        .monitor-disclosure summary h2 { display: inline; }
+        .monitor-disclosure p { color: var(--rv-muted); font-size: 0.85rem; }
+        .breach-table-wrap { overflow-x: auto; margin-bottom: 24px; }
+        .breach-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+        .breach-table th, .breach-table td { padding: 0.45rem; text-align: left; border-bottom: 1px solid var(--rv-line); vertical-align: top; }
+        .breach-table th { color: var(--rv-muted); }
+        .breach-table .breach-company { white-space: nowrap; }
+        .breach-table .breach-company .rv-pip { margin-inline-end: 4px; }
+        .breach-table button { border: 0; padding: 0; text-align: left; color: var(--accent); background: none; font: inherit; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+        .evidence-tools { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 4px 12px; }
+        .evidence-tools label { color: var(--rv-muted); font-size: 0.8rem; }
+        .evidence-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }
+        .evidence-controls label { display: flex; align-items: center; gap: 4px; }
+        .evidence-tools :is(select, input) { color: var(--rv-ink); background: var(--rv-panel); border: 1px solid var(--rv-line); border-radius: 6px; font: inherit; padding: 4px; }
+        #evidenceSearch { width: min(13rem, 48vw); }
+        .evidence-skip { display: inline-block; margin-bottom: 8px; font-size: 0.8rem; }
+        #afterEvidenceMatrix { scroll-margin-top: 6rem; }
+        .evidence-pip { scroll-margin-inline-start: 175px; scroll-margin-top: 3rem; }
+        .evidence-pip.is-match { background: var(--accent-soft); box-shadow: inset 0 0 0 1px var(--accent); }
+        .reading-status-bar { display: flex; gap: 2px; margin: 0 0 8px; }
+        .reading-status-bar .rv-pip { flex: var(--reading-count) 1 0; min-width: 0; width: auto; height: 14px; }
+        .reading-legend { gap: 8px 16px; margin: 0; padding: 0; list-style: none; font-size: 0.8rem; }
+        .reading-legend .rv-num, .reading-overdue strong, .evidence-ticker { font-family: var(--rv-mono); }
+        .reading-overdue {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            border-left: 1px solid var(--rv-line);
+            padding-left: 20px;
+            color: var(--rv-muted);
+            font-size: 0.82rem;
+        }
+        .reading-overdue strong { font-size: inherit; font-weight: 600; }
+        .evidence-heading { margin: 0 0 4px; }
+        .evidence-hint { margin: 0 0 10px; font-size: 0.85rem; color: var(--rv-muted); }
+        .evidence-scroll {
+            overflow: auto;
+            max-height: 29rem;
+            margin-bottom: 24px;
+            border: 1px solid var(--rv-line);
+            border-radius: 12px;
+            background: var(--rv-panel);
+        }
+        .evidence-table { width: 100%; min-width: 930px; border-collapse: separate; border-spacing: 0; table-layout: fixed; }
+        .evidence-table th, .evidence-table td { border-bottom: 1px solid var(--rv-line); padding: 4px 8px; text-align: left; }
+        .evidence-table thead th, .evidence-table .evidence-company { position: sticky; background: var(--rv-panel); }
+        .evidence-table thead th { top: 0; z-index: 2; color: var(--rv-muted); font-size: 0.75rem; line-height: 1.3; padding-block: 8px; }
+        .evidence-table .evidence-company { left: 0; z-index: 1; width: 173px; border-right: 1px solid var(--rv-line); }
+        .evidence-table thead .evidence-company { z-index: 3; }
+        .evidence-table .evidence-group { color: var(--rv-ink); background: color-mix(in srgb, var(--rv-line) 45%, var(--rv-panel)); font-size: 0.77rem; padding: 5px 8px; }
+        .evidence-ticker { font-size: 0.83rem; color: var(--rv-ink); text-decoration: underline; text-underline-offset: 2px; }
+        .evidence-company .rv-stance-chip { margin-left: 4px; font-size: 0.7rem; }
+        .evidence-table .rv-pips { gap: 1px; }
+        .evidence-pip {
+            display: inline-grid;
+            place-items: center;
+            width: 20px;
+            height: 20px;
+            padding: 0;
+            border: 0;
+            border-radius: 3px;
+            background: transparent;
+            cursor: pointer;
+        }
+        .evidence-pip .rv-pip { width: 12px; height: 12px; }
+        .evidence-pip:hover .rv-pip, .evidence-pip:focus-visible .rv-pip { outline: 1px solid var(--rv-ink); outline-offset: 2px; }
+        .evidence-detail {
+            box-sizing: border-box;
+            width: min(36rem, calc(100% - 24px));
+            max-height: calc(100% - 24px);
+            border: 1px solid var(--rv-line);
+            border-radius: 12px;
+            padding: 16px 20px;
+            color: var(--rv-ink);
+            background: var(--rv-panel);
+            box-shadow: 0 10px 48px color-mix(in srgb, var(--rv-ink) 22%, transparent);
+        }
+        .evidence-detail-close { float: right; cursor: pointer; border: 1px solid var(--rv-line); border-radius: 6px; padding: 3px 7px; color: inherit; background: var(--rv-panel); }
+        .evidence-detail h3 { font-size: 1.12rem; margin: 4px 72px 8px 0; }
+        .evidence-detail dl { margin-bottom: 0; }
+        .evidence-detail dt { font-size: 0.78rem; font-weight: 700; color: var(--rv-muted); }
+        .evidence-detail dd { margin: 2px 0 9px; font-size: 0.9rem; overflow-wrap: anywhere; }
+        @media (max-width: 760px) {
+            .reading-status { grid-template-columns: minmax(0, 1fr); }
+            .reading-overdue { border-left: 0; border-top: 1px solid var(--rv-line); padding: 8px 0 0; }
+        }
         body.monitoring-page {
             --research-shell-width: 1200px;
         }
@@ -81,7 +197,7 @@
             text-transform: uppercase;
         }
 
-        /* --- shared chips (all deliberately neutral: factual board, no status colors) --- */
+        /* --- shared metadata chips --- */
         .chip {
             display: inline-flex;
             align-items: center;
@@ -96,17 +212,6 @@
             white-space: nowrap;
         }
 
-        .chip-stance {
-            color: var(--content);
-        }
-
-        .verdict-distribution {
-            margin: 0.4rem 0 0;
-            color: var(--secondary);
-            font-family: var(--research-mono, ui-monospace, "SF Mono", Menlo, Consolas, monospace);
-            font-size: 0.76rem;
-            letter-spacing: 0.02em;
-        }
 
         .viz-module {
             margin-top: 1rem;
@@ -190,10 +295,6 @@
             padding: 0 0.9rem 0.9rem;
         }
 
-        .event-chip-row a {
-            text-decoration: none;
-        }
-
         .matrix-scroll {
             margin-top: 1rem;
             overflow-x: auto;
@@ -245,25 +346,7 @@
 
         .matrix-cell {
             min-width: 56px;
-            height: 42px;
-        }
-
-        .matrix-cell-button {
-            width: 100%;
-            min-height: 34px;
-            border: 1px solid transparent;
-            border-radius: 8px;
-            color: var(--content);
-            font-weight: 750;
-            cursor: pointer;
-            transition: transform 0.16s ease, border-color 0.16s ease;
-        }
-
-        .matrix-cell-button:hover,
-        .matrix-cell-button:focus-visible {
-            outline: none;
-            transform: translateY(-1px);
-            border-color: color-mix(in srgb, var(--accent) 46%, var(--border));
+            height: 32px;
         }
 
         .matrix-density-1 {
@@ -280,83 +363,6 @@
 
         .matrix-cell-empty {
             color: var(--tertiary);
-        }
-
-        /* --- view 1: verdict board --- */
-        .verdict-stack {
-            margin-top: 1rem;
-            display: grid;
-            gap: 0.9rem;
-        }
-
-        .verdict-layer {
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            background: linear-gradient(160deg, var(--entry), color-mix(in srgb, var(--entry) 94%, var(--surface-2)));
-            overflow: hidden;
-        }
-
-        .verdict-layer-header {
-            padding: 0.75rem 0.9rem;
-            display: flex;
-            align-items: baseline;
-            justify-content: space-between;
-            gap: 1rem;
-            border-bottom: 1px solid var(--border);
-        }
-
-        .verdict-layer-title {
-            margin: 0;
-            font-size: 0.98rem;
-        }
-
-        .verdict-rows {
-            display: grid;
-        }
-
-        .verdict-row {
-            display: grid;
-            grid-template-columns: minmax(180px, 1.35fr) minmax(130px, 0.9fr) minmax(150px, 1fr) minmax(110px, 0.8fr) minmax(140px, 1fr) auto;
-            gap: 0.6rem;
-            align-items: center;
-            padding: 0.62rem 0.9rem;
-            border-bottom: 1px solid color-mix(in srgb, var(--border) 60%, transparent);
-            font-size: 0.86rem;
-        }
-
-        .verdict-row:last-child {
-            border-bottom: none;
-        }
-
-        .verdict-name {
-            min-width: 0;
-        }
-
-        .verdict-name a {
-            font-weight: 650;
-            color: var(--content);
-            text-decoration: none;
-        }
-
-        .verdict-name a:hover {
-            color: var(--accent);
-        }
-
-        .verdict-ticker {
-            display: block;
-            color: var(--secondary);
-            font-size: 0.74rem;
-        }
-
-        .verdict-cell-label {
-            display: block;
-            color: var(--secondary);
-            font-size: 0.68rem;
-        }
-
-        .verdict-link {
-            font-size: 0.78rem;
-            white-space: nowrap;
         }
 
         .stance-ledger-scroll {
@@ -457,132 +463,11 @@
             font-size: 0.78rem;
         }
 
-        /* --- view 2: kill-criteria board --- */
-        .board-controls {
-            margin-top: 0.9rem;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.55rem;
-            align-items: center;
-        }
-
-        .board-controls .control-label {
-            font-size: 0.78rem;
-            color: var(--secondary);
-        }
-
-        .control-group {
-            display: inline-flex;
-            border: 1px solid var(--border);
-            border-radius: 999px;
-            overflow: hidden;
-        }
-
-        .control-group button {
-            border: none;
-            background: transparent;
-            color: var(--secondary);
-            font-size: 0.78rem;
-            font-weight: 600;
-            padding: 0.32rem 0.72rem;
-            cursor: pointer;
-        }
-
-        .control-group button.active {
-            background: color-mix(in srgb, var(--accent) 16%, var(--entry));
-            color: var(--content);
-        }
-
-        .criteria-stack {
-            margin-top: 0.9rem;
-            display: grid;
-            gap: 0.9rem;
-        }
-
-        .criteria-group {
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            background: var(--entry);
-            overflow: hidden;
-        }
-
-        .criteria-group-header {
-            padding: 0.7rem 0.9rem;
-            border-bottom: 1px solid var(--border);
-            display: flex;
-            align-items: baseline;
-            justify-content: space-between;
-            gap: 0.8rem;
-        }
-
-        .criteria-group-title {
-            margin: 0;
-            font-size: 0.95rem;
-        }
-
-        .criteria-table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 0.83rem;
-        }
-
-        .criteria-table th,
-        .criteria-table td {
-            text-align: left;
-            vertical-align: top;
-            padding: 0.55rem 0.7rem;
-            border-bottom: 1px solid color-mix(in srgb, var(--border) 55%, transparent);
-        }
-
-        .criteria-table tr:last-child td {
-            border-bottom: none;
-        }
-
-        .criteria-table th {
-            font-size: 0.72rem;
-            color: var(--secondary);
-            font-weight: 650;
-            white-space: nowrap;
-        }
-
-        .criteria-metric {
-            font-weight: 650;
-            color: var(--content);
-        }
-
-        .criteria-report-link {
-            display: block;
-            font-size: 0.72rem;
-            color: var(--secondary);
-            text-decoration: none;
-            margin-top: 0.15rem;
-        }
-
-        .criteria-report-link:hover {
-            color: var(--accent);
-        }
-
-        .criteria-next {
-            color: var(--secondary);
-            white-space: normal;
-        }
-
-        /* v6 trigger loop: grade chip stays a neutral text chip (DESIGN.md — no
-           red/green/amber judgment colors; the word carries the meaning). */
-        .reading-grade {
-            margin-top: 0.3rem;
-        }
-
-        .reading-grade .reading-ungraded {
-            font-size: 0.72rem;
-            color: var(--secondary);
-        }
-
         /* --- view 3: risk-anchor spotlight --- */
         .spotlight-grid {
             margin-top: 1rem;
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
             gap: 0.9rem;
         }
 
@@ -618,39 +503,6 @@
             display: flex;
             flex-wrap: wrap;
             gap: 0.4rem;
-        }
-
-        .spotlight-items {
-            display: grid;
-        }
-
-        .spotlight-item {
-            padding: 0.68rem 0.9rem;
-            border-bottom: 1px solid color-mix(in srgb, var(--border) 55%, transparent);
-            display: grid;
-            gap: 0.28rem;
-            font-size: 0.83rem;
-        }
-
-        .spotlight-item:last-child {
-            border-bottom: none;
-        }
-
-        .spotlight-item-title {
-            display: flex;
-            align-items: center;
-            gap: 0.45rem;
-            font-weight: 650;
-        }
-
-        .spotlight-item p {
-            margin: 0;
-            color: var(--secondary);
-        }
-
-        .spotlight-item p strong {
-            color: var(--content);
-            font-weight: 650;
         }
 
         /* --- cross-check radar --- */
@@ -691,7 +543,7 @@
 
         .radar-rule-label {
             display: block;
-            color: var(--tertiary);
+            color: var(--rv-muted);
             font-size: 0.7rem;
             font-weight: 750;
             text-transform: uppercase;
@@ -731,6 +583,16 @@
             color: var(--secondary);
         }
 
+        .signal-history > summary {
+            padding: 0.55rem 0.9rem;
+            color: var(--accent);
+            font-size: 0.8rem;
+            cursor: pointer;
+        }
+
+        .signal-history:not([open]) .signal-collapse,
+        .signal-history[open] .signal-expand { display: none; }
+
         .monitoring-events {
             margin-top: 1.2rem;
         }
@@ -747,29 +609,29 @@
             font-size: 0.83rem;
         }
 
-        .monitoring-event {
+        details.radar-signal {
             display: block;
         }
 
-        .monitoring-event summary {
+        details.radar-signal > summary {
             cursor: pointer;
             list-style: none;
         }
 
-        .monitoring-event summary::-webkit-details-marker {
+        details.radar-signal > summary::-webkit-details-marker {
             display: none;
         }
 
-        .monitoring-event summary::before {
+        details.radar-signal > summary::before {
             content: "▸";
-            color: var(--tertiary);
+            color: var(--rv-muted);
         }
 
-        .monitoring-event[open] summary::before {
+        details.radar-signal[open] > summary::before {
             content: "▾";
         }
 
-        .monitoring-event p {
+        .radar-signal p {
             margin-top: 0.4rem;
             overflow-wrap: anywhere;
         }
@@ -914,21 +776,12 @@
                 gap: 0.35rem;
             }
 
-            .verdict-row {
-                grid-template-columns: 1fr 1fr;
-            }
-
             .rerun-row {
                 grid-template-columns: 1fr;
             }
 
             .radar-rule {
                 grid-template-columns: 1fr;
-            }
-
-            .criteria-table th:nth-child(3),
-            .criteria-table td:nth-child(3) {
-                display: none;
             }
 
             .viz-module {
@@ -942,23 +795,22 @@
     </style>
 </head>
 <body class="research-reference-page monitoring-page">
-    <header class="shell-header">
+    <header class="shell-header research-compact-header">
         <div class="shell-header-inner">
             <div class="shell-brand">
-                <div class="shell-brand-title shell-breadcrumb" aria-label="Breadcrumb">
-                    <a class="shell-breadcrumb-link" href="/invest/research/">Research</a>
+                <div class="shell-brand-title shell-breadcrumb" id="pageBreadcrumb" aria-label="Breadcrumb">
+                    <a class="shell-breadcrumb-link" id="breadcrumbResearch" href="/invest/research/">Research</a>
                     <span class="shell-breadcrumb-separator">/</span>
-                    <span class="shell-breadcrumb-current" aria-current="page">Monitoring</span>
+                    <span class="shell-breadcrumb-current" id="breadcrumbCurrent" aria-current="page">Monitoring</span>
                 </div>
-                <span class="shell-brand-subtitle">Book-Level Monitoring Dashboard</span>
             </div>
-            <nav class="shell-nav" aria-label="Page controls">
+            <nav class="shell-nav" id="pageControls" aria-label="Page controls">
                 <div class="lang-switch" id="languageSwitch" role="group" aria-label="Language switch">
                     <button class="lang-opt" type="button" data-lang="zh" aria-pressed="false">中文</button>
                     <span class="divider">/</span>
                     <button class="lang-opt active" type="button" data-lang="en" aria-pressed="true">EN</button>
                 </div>
-                <button class="research-theme-toggle" id="researchThemeToggle" type="button" aria-label="Toggle theme">
+                <button class="research-theme-toggle" id="researchThemeToggle" type="button" aria-label="Toggle theme" aria-pressed="false">
                     <span class="research-theme-mark" aria-hidden="true"></span>
                 </button>
             </nav>
@@ -971,8 +823,12 @@
                 <div class="research-hero-copy monitor-hero-copy">
                     <div class="research-hero-kicker" id="pageKicker">BOOK MONITORING · RESEARCH</div>
                     <h1 class="hero-title" id="pageTitle">全书监控仪表盘</h1>
-                    <p class="hero-subtitle" id="pageSubtitle">把每篇链上报告的判断、数据新鲜度与关键证伪条件放在同一页。</p>
-                    <p class="fact-note research-fact-note" id="factNote">事实看板：仅展示各报告已发布的触发条件与最新读数，不作红绿灯式信号判断。</p>
+                    <p class="hero-subtitle" id="pageSubtitle">各报告的监控读数、证伪条件和跨公司校验。</p>
+                    <p class="fact-note research-fact-note" id="factNote">页首计数、越界清单和论据矩阵随报告范围切换；财报与交叉校验保留各自的覆盖范围。</p>
+                    <div class="reading-controls" id="readingScope" role="group" aria-label="Monitoring scope">
+                        <button type="button" id="monitorAllBtn" aria-pressed="true">All current</button>
+                        <button type="button" id="monitorChainBtn" aria-pressed="false">AI chain</button>
+                    </div>
                     <div class="research-hero-stat-grid" id="monitorStats" aria-label="Monitoring dashboard statistics">
                         <div class="research-stat-card">
                             <div class="research-stat-value">--</div>
@@ -983,11 +839,43 @@
             </div>
         </section>
 
-        <section class="section" id="earningsRadarSection">
+        <section class="section" aria-labelledby="readingStatusHeading">
             <div class="monitor-section-header research-section-header">
                 <div class="research-section-titlebar">
                     <span class="research-section-number">01</span>
-                    <h2 id="earningsRadarHeading">14D Earnings &amp; Catalyst Radar</h2>
+                    <h2 id="readingStatusHeading">Monitoring Readings</h2>
+                    <span class="research-section-rule" aria-hidden="true"></span>
+                </div>
+            </div>
+            <div class="reading-status">
+                <div id="readingBreakdown"></div>
+                <div class="reading-overdue" id="readingOverdue"></div>
+            </div>
+            <h2 class="evidence-heading" id="breachHeading">Breached Readings</h2>
+            <div class="breach-table-wrap" id="breachWatch"></div>
+            <div class="evidence-tools">
+                <h2 class="evidence-heading" id="evidenceHeading">Evidence Matrix</h2>
+                <div class="evidence-controls">
+                    <label for="evidenceSearch"><span id="evidenceSearchLabel">Search</span> <input type="search" id="evidenceSearch"></label>
+                    <label for="evidenceThesis"><span id="thesisLabel">Thesis</span> <select id="evidenceThesis"></select></label>
+                </div>
+            </div>
+            <p class="evidence-hint" id="evidenceHint">Select a square to see its trigger, reading and next check.</p>
+            <a class="evidence-skip" href="#afterEvidenceMatrix" id="evidenceSkip">Skip matrix</a>
+            <span class="evidence-hint" id="evidenceMatchCount" role="status"></span>
+            <div class="evidence-scroll" id="evidenceMatrix" role="region" aria-labelledby="evidenceHeading"></div>
+            <div class="evidence-detail" id="evidenceDetail" popover role="dialog" aria-labelledby="evidenceDetailHeading">
+                <button class="evidence-detail-close" type="button" id="evidenceClose" popovertarget="evidenceDetail" popovertargetaction="hide" autofocus>Close</button>
+                <div id="evidenceDetailContent"></div>
+            </div>
+        </section>
+
+
+        <section class="section" id="earningsRadarSection" aria-labelledby="afterEvidenceMatrix">
+            <div class="monitor-section-header research-section-header">
+                <div class="research-section-titlebar">
+                    <span class="research-section-number">02</span>
+                    <h2 id="afterEvidenceMatrix" tabindex="-1">14D Earnings &amp; Catalyst Radar</h2>
                     <span class="research-section-rule" aria-hidden="true"></span>
                 </div>
                 <p id="earningsRadarIntro">财报日历中未来 14 天与过去 14 天的日精度事件；只有月份或日期未知的记录折叠为一行计数。</p>
@@ -996,57 +884,40 @@
                 <div class="loading-state">Loading earnings radar...</div>
             </div>
         </section>
+        <details class="section monitor-disclosure" id="nextCheckSection">
+            <summary><h2 id="nextCheckHeading">Next-Check Timeline</h2></summary>
+            <p id="nextCheckIntro"></p>
+            <div class="viz-module" id="nextCheckTimeline"></div>
+        </details>
 
-        <section class="section">
-            <div class="monitor-section-header research-section-header">
-                <div class="research-section-titlebar">
-                    <span class="research-section-number">02</span>
-                    <h2 id="verdictHeading">Verdict Board</h2>
-                    <span class="research-section-rule" aria-hidden="true"></span>
-                </div>
-                <p id="verdictIntro">按立场（看多 → 回避）分组列出每篇报告的公开判断、确信度、价格快照日期与所反映的财报期。</p>
-                <p class="verdict-distribution" id="verdictDistribution" hidden></p>
-            </div>
-            <div class="viz-module" id="freshnessStrip">
-                <div class="loading-state">Loading freshness strip...</div>
-            </div>
-            <div class="verdict-stack" id="verdictStack">
-                <div class="loading-state">Loading dashboard...</div>
-            </div>
-        </section>
+        <details class="section monitor-disclosure" id="stanceLedgerSection">
+            <summary><h2 id="stanceLedgerHeading">Stance Price Ledger</h2></summary>
+            <p id="stanceLedgerIntro"></p>
+            <div class="stance-ledger-scroll" id="stanceLedger"></div>
+        </details>
 
-        <section class="section" id="stanceLedgerSection">
-            <div class="monitor-section-header research-section-header">
-                <div class="research-section-titlebar">
-                    <span class="research-section-number">03</span>
-                    <h2 id="stanceLedgerHeading">Stance Ledger</h2>
-                    <span class="research-section-rule" aria-hidden="true"></span>
-                </div>
-                <p id="stanceLedgerIntro">按报告记录价格基准、最新收盘与自报告以来变化；缺价或沿用旧价不折算为零漂移。</p>
-            </div>
-            <div class="stance-ledger-scroll" id="stanceLedger">
-                <div class="loading-state">Loading stance ledger...</div>
-            </div>
-        </section>
+        <details class="section monitor-disclosure" id="rerunQueueSection">
+            <summary><h2 id="rerunQueueHeading">Rerun Queue</h2></summary>
+            <p id="rerunQueueIntro"></p>
+            <div class="rerun-queue" id="rerunQueue"></div>
+        </details>
 
-        <section class="section" id="rerunQueueSection">
-            <div class="monitor-section-header research-section-header">
-                <div class="research-section-titlebar">
-                    <span class="research-section-number alt">04</span>
-                    <h2 id="rerunQueueHeading">Rerun Queue</h2>
-                    <span class="research-section-rule" aria-hidden="true"></span>
-                </div>
-                <p id="rerunQueueIntro">队列只排序复核工作：年龄 / 60 + 漂移 / 25；人工决定是否重跑，不自动触发。</p>
-            </div>
-            <div class="rerun-queue" id="rerunQueue">
-                <div class="loading-state">Loading rerun queue...</div>
-            </div>
-        </section>
+        <details class="section monitor-disclosure" id="themeMatrixSection">
+            <summary><h2 id="matrixHeading">Theme × Layer Matrix</h2></summary>
+            <p id="matrixIntro"></p>
+            <div id="themeLayerMatrix"></div>
+        </details>
+
+        <details class="section monitor-disclosure" id="spotlightSection">
+            <summary><h2 id="spotlightHeading">Risk-Anchor Spotlight</h2></summary>
+            <p id="spotlightIntro"></p>
+            <div class="spotlight-grid" id="spotlightGrid"></div>
+        </details>
 
         <section class="section" id="radarSection">
             <div class="monitor-section-header research-section-header">
                 <div class="research-section-titlebar">
-                    <span class="research-section-number alt">05</span>
+                    <span class="research-section-number alt">03</span>
                     <h2 id="radarHeading">Cross-Check Radar</h2>
                     <span class="research-section-rule" aria-hidden="true"></span>
                 </div>
@@ -1056,70 +927,6 @@
                 <div class="loading-state">Loading cross-check radar...</div>
             </div>
             <div class="monitoring-events" id="monitoringEvents"></div>
-        </section>
-
-        <section class="section" id="nextCheckSection">
-            <div class="monitor-section-header research-section-header">
-                <div class="research-section-titlebar">
-                    <span class="research-section-number">06</span>
-                    <h2 id="nextCheckHeading">Next-Check Timeline</h2>
-                    <span class="research-section-rule" aria-hidden="true"></span>
-                </div>
-                <p id="nextCheckIntro">按月份排列所有可定期复核的监控项；事件驱动项保留为独立入口。</p>
-            </div>
-            <div class="viz-module" id="nextCheckTimeline">
-                <div class="loading-state">Loading next-check timeline...</div>
-            </div>
-        </section>
-
-        <section class="section">
-            <div class="monitor-section-header research-section-header">
-                <div class="research-section-titlebar">
-                    <span class="research-section-number">07</span>
-                    <h2 id="criteriaHeading">Kill-Criteria Board</h2>
-                    <span class="research-section-rule" aria-hidden="true"></span>
-                </div>
-                <p id="criteriaIntro">所有报告的监控项汇总为一张可筛选清单：指标、触发条件、最新读数与下次核查节点。</p>
-            </div>
-            <div class="board-controls">
-                <span class="control-label" id="groupLabel">分组</span>
-                <div class="control-group" id="groupControls" role="group">
-                    <button type="button" data-group="report" class="active" id="groupByReportBtn">按报告</button>
-                    <button type="button" data-group="theme" id="groupByThemeBtn">按主题</button>
-                </div>
-                <span class="control-label" id="thesisLabel">论点方向</span>
-                <div class="control-group" id="thesisControls" role="group">
-                    <button type="button" data-thesis="all" class="active" id="thesisAllBtn">全部</button>
-                    <button type="button" data-thesis="bull">Bull</button>
-                    <button type="button" data-thesis="bear">Bear</button>
-                    <button type="button" data-thesis="either">Either</button>
-                </div>
-            </div>
-            <div class="criteria-stack" id="criteriaStack"></div>
-        </section>
-
-        <section class="section" id="themeMatrixSection">
-            <div class="monitor-section-header research-section-header">
-                <div class="research-section-titlebar">
-                    <span class="research-section-number alt">08</span>
-                    <h2 id="matrixHeading">Theme × Layer Matrix</h2>
-                    <span class="research-section-rule" aria-hidden="true"></span>
-                </div>
-                <p id="matrixIntro">按主题和链条层级查看监控注意力密度；计数跟随当前论点方向筛选。</p>
-            </div>
-            <div id="themeLayerMatrix"></div>
-        </section>
-
-        <section class="section">
-            <div class="monitor-section-header research-section-header">
-                <div class="research-section-titlebar">
-                    <span class="research-section-number alt">09</span>
-                    <h2 id="spotlightHeading">Risk-Anchor Spotlight</h2>
-                    <span class="research-section-rule" aria-hidden="true"></span>
-                </div>
-                <p id="spotlightIntro">风险锚与其架构校验对照组并排：同层两份报告的监控项互为读数。</p>
-            </div>
-            <div class="spotlight-grid" id="spotlightGrid"></div>
         </section>
 
         <footer class="monitor-footer">
@@ -1136,25 +943,41 @@
     <script src="/shared/report-utils.js"></script>
     <script src="/shared/lang-switch.js"></script>
     <script src="/invest/research/tracking-rules.js"></script>
-    <script>
-        const REPORTS_DATA_URL = "/invest/research/data/reports.json";
-        const COVERAGE_MAP_URL = "/invest/research/data/coverage-map.json";
-        const SIGNALS_DATA_URL = "/invest/research/data/signals.json";
-        const PRICES_DATA_URL = "/invest/research/data/prices.json";
-        const EARNINGS_CALENDAR_URL = "/invest/research/data/earnings-calendar.json";
+    <script type="module">
+        import {
+            STANCE_ORDER, buildModel, freshness, loadResearchData, monitoringItemsFor,
+            readingKey, shortTicker, stanceChipHtml, stanceLabel, triggerIds, vt
+        } from "/invest/research/research-viz.mjs";
+
         const EARNINGS_RADAR_DAYS = 14;
+        const READING_ORDER = ["within", "unclear", "breached", "none"];
+        const EVIDENCE_THEMES = [
+            "demand", "execution", "valuation", "pricing", "leverage-solvency",
+            "concentration", "regulatory", "optionality", "circularity"
+        ];
 
         const PAGE_LABELS = {
             zh: {
                 documentTitle: "全书监控仪表盘 | Atypical Life Club",
                 pageKicker: "全书监控 · 研究台账",
+                breadcrumb: "页面路径",
+                research: "研究中心",
+                breadcrumbCurrent: "监控仪表盘",
+                controls: "页面控件",
+                languageSwitch: "语言选择",
                 pageTitle: "全书监控仪表盘",
-                pageSubtitle: "把每篇链上报告的判断、数据新鲜度与关键证伪条件放在同一页。",
-                factNote: "事实看板：仅展示各报告已发布的触发条件与最新读数，不作红绿灯式信号判断。",
-                chainReportsStat: "链上报告",
+                pageSubtitle: "各报告的监控读数、证伪条件和跨公司校验。",
+                factNote: "页首计数、越界清单和论据矩阵随报告范围切换；财报与交叉校验保留各自的覆盖范围。",
+                reportsStat: "当前报告",
                 monitoringItemsStat: "监控项",
-                rerunStat: "复核候选",
-                signalStat: "信号记录",
+                breachedStat: "越界读数",
+                pendingStat: "待重裁报告",
+                breachHeading: "越界读数",
+                breachState: "裁定状态",
+                breachInferred: "待重新裁定（按规则推断）",
+                breachUnlinked: "未关联立场触发条件",
+                breachOlder: "读数早于当前立场",
+                breachEmpty: "此范围内暂无越界读数。",
                 earningsRadarHeading: "14 天财报与催化剂雷达",
                 earningsRadarIntro: "财报日历中未来 14 天与过去 14 天的日精度事件，按事件本地时区计算天数；只有月份或日期未知的记录折叠为一行计数。",
                 earningsUpcoming: "未来 14 天",
@@ -1185,20 +1008,34 @@
                     "during-market": "盘中",
                     "unspecified": "时段未定"
                 },
-                verdictHeading: "判断与新鲜度总览",
-                verdictIntro: "按立场（看多 → 回避）分组列出每篇报告的公开判断、确信度、价格快照日期与所反映的财报期。",
-                distributionLabel: "立场分布",
-                noStanceLabel: "未标注立场",
-                freshnessCaption: "价格快照日期越靠左越早；圆点只表达日期，不表达好坏。",
-                todayLabel: "今天",
+                readingStatusHeading: "监控读数",
+                readingScope: "监控范围",
+                monitorAll: "全部当前",
+                monitorChain: "AI 链",
+                overdueHeading: "报告内检查日早于今天。后续检查不会更新此日期。",
+                evidenceHeading: "论据矩阵",
+                evidenceHint: "用方向键在方块间移动，按 Enter 查看触发条件、最新读数和下次检查。",
+                evidenceSearch: "搜索",
+                evidenceSearchHint: "代码、指标、条件、读数",
+                evidenceSkip: "跳过矩阵",
+                evidenceMatches: (n) => `${n} 条匹配`,
+                evidenceTheme: "主题",
+                reportedPeriod: "财报期",
+                showAllSignals: (n) => `展开全部 ${n} 条`,
+                showFewerSignals: "收起较早记录",
+                evidenceEmpty: "当前筛选下暂无论据。",
+                evidenceReport: "报告",
+                evidenceOther: "其他主题",
+                evidenceDate: "读数评级日期",
+                evidenceClose: "关闭",
                 stanceLedgerHeading: "立场价格台账",
                 stanceLedgerIntro: "按报告记录价格基准、最新收盘与自报告以来变化；缺价或沿用旧价不折算为零漂移。",
                 rerunQueueHeading: "复核候选队列",
                 rerunQueueIntro: "队列只排序复核工作：年龄 / 60 + 漂移 / 25；人工决定是否重跑，不自动触发。",
                 radarHeading: "交叉校验雷达",
                 radarIntro: "覆盖地图的链级 if/then 校验规则与实际观察到的链级事件放在同一屏：有信号记录的规则排在前面，信号按日期倒序。",
-                ifLabel: "If",
-                thenLabel: "Then",
+                ifLabel: "如果",
+                thenLabel: "则",
                 radarNoSignals: "暂无信号记录",
                 monitoringEventsHeading: (count) => `公司监测事件（${count}）`,
                 monitoringEventsIntro: "单家公司的监测读数和事件。它们不确认任何跨公司规则，所以不放进上面的雷达。按事件日倒序，点开看正文和来源。",
@@ -1206,31 +1043,21 @@
                 supersededBy: (id) => `已由 ${id} 取代`,
                 nextCheckHeading: "下次核查时间轴",
                 nextCheckIntro: "按月份排列所有可定期复核的监控项；事件驱动项保留为独立入口。",
-                nextCheckCaption: "圆点按当前论点方向筛选；月份早于本月只是位置事实，不使用警示色。",
+                nextCheckCaption: "按报告内日期分月，随所选范围和论点方向筛选。选择圆点查看读数。",
                 thisMonthLabel: "本月",
                 eventDrivenLabel: (n) => `事件驱动 · ${n} 项`,
                 matrixHeading: "主题 × 层级矩阵",
-                matrixIntro: "按主题和链条层级查看监控注意力密度；计数跟随当前论点方向筛选。",
-                matrixCaption: "点击非空单元格会切到按主题分组，并滚动到对应主题。",
+                matrixIntro: "AI 链各层的监控项按主题计数，随论点方向筛选。",
                 matrixEmpty: "当前筛选下没有可展示的监控项。",
-                criteriaHeading: "Kill-Criteria 看板",
-                criteriaIntro: "所有报告的监控项汇总为一张可筛选清单：指标、触发条件、最新读数与下次核查节点。",
                 spotlightHeading: "风险锚对照",
-                spotlightIntro: "风险锚与其架构校验对照组并排：同层两份报告的监控项互为读数。",
-                groupLabel: "分组",
-                groupByReport: "按报告",
-                groupByTheme: "按主题",
+                spotlightIntro: "同层风险锚与架构校验报告，可从论据矩阵查看各自读数。",
                 thesisLabel: "论点方向",
                 thesisAll: "全部",
                 colMetric: "监控指标",
-                colThesis: "方向",
                 colTrigger: "触发条件",
                 colLatest: "最新读数",
                 colNext: "下次核查",
-                priceAsOf: "价格快照",
-                reportedPeriod: "财报期",
                 stanceLabel: "立场",
-                priceFact: "价格事实",
                 priceUnavailable: "无价格数据",
                 priceStatusOk: "最新",
                 priceStatusCarried: "沿用旧价",
@@ -1248,37 +1075,16 @@
                 colChangeSinceReport: "自报告变化",
                 colPriceAsOf: "最近收盘",
                 colLastUpdate: "最后尝试",
-                daysAgo: (n) => `${n} 天前`,
                 readReport: "阅读报告",
                 itemsCount: (n) => `${n} 条监控项`,
                 reportsCount: (n) => `${n} 篇报告`,
                 ungroupedTheme: "未标注主题（按报告）",
-                readingUngraded: "读数未评级",
-                readingGraded: (text, date) => `${text} · ${date}`,
-                readings: {
-                    "within": "阈内",
-                    "breached": "已触发",
-                    "unclear": "读数不明"
-                },
-                emptyBoard: "暂无携带监控项的链上报告。",
+                emptyBoard: "此范围内暂无监控项。",
                 loadError: "仪表盘数据加载失败，请稍后重试。",
                 backToResearch: "返回完整报告列表",
                 toCoverageMap: "查看覆盖地图",
-                toVerdictLedger: "判断记录",
+                toVerdictLedger: "判断台账",
                 disclaimer: "免责声明：本页仅用于研究框架展示和信息交流，不构成任何投资建议，请自行完成尽职调查。",
-                stances: {
-                    "bullish": "看多",
-                    "constructive": "偏多",
-                    "neutral-watch": "中性观察",
-                    "cautious": "谨慎",
-                    "high-risk-watch": "高风险观察",
-                    "bearish-avoid": "回避"
-                },
-                convictions: {
-                    "high": "高确信",
-                    "medium": "中确信",
-                    "low": "低确信"
-                },
                 themes: {
                     "concentration": "客户集中",
                     "leverage-solvency": "杠杆与偿付",
@@ -1290,18 +1096,29 @@
                     "regulatory": "监管与政策",
                     "valuation": "估值容错"
                 },
-                theses: { bull: "Bull", bear: "Bear", either: "Either" }
+                theses: { bull: "多头", bear: "空头", either: "双向" }
             },
             en: {
                 documentTitle: "Book-Level Monitoring Dashboard | Atypical Life Club",
                 pageKicker: "Book Monitoring · Research Ledger",
+                breadcrumb: "Breadcrumb",
+                research: "Research",
+                breadcrumbCurrent: "Monitoring",
+                controls: "Page controls",
+                languageSwitch: "Language switch",
                 pageTitle: "Book-Level Monitoring Dashboard",
-                pageSubtitle: "Every chain report's published stance, data freshness, and thesis-breaking checks on one page.",
-                factNote: "Factual board: shows each report's published triggers and latest readings only — no traffic-light status judgments.",
-                chainReportsStat: "Chain reports",
-                monitoringItemsStat: "Monitor items",
-                rerunStat: "Rerun candidates",
-                signalStat: "Signals",
+                pageSubtitle: "Monitoring readings, falsification criteria and cross-company checks.",
+                factNote: "The headline counts, breach list and evidence matrix follow the report scope. Earnings and cross-checks retain their own coverage.",
+                reportsStat: "Current reports",
+                monitoringItemsStat: "Monitoring items",
+                breachedStat: "Breached readings",
+                pendingStat: "Reports awaiting reassessment",
+                breachHeading: "Breached Readings",
+                breachState: "Review status",
+                breachInferred: "Awaiting reassessment (rule-based)",
+                breachUnlinked: "No linked stance trigger",
+                breachOlder: "Reading predates current stance",
+                breachEmpty: "No breached readings in this scope.",
                 earningsRadarHeading: "14D Earnings & Catalyst Radar",
                 earningsRadarIntro: "Day-precision events from the earnings calendar in the next and last 14 days, counted in each event's local timezone; month-only or unknown dates fold into one count line.",
                 earningsUpcoming: "Upcoming 14D",
@@ -1332,12 +1149,26 @@
                     "during-market": "during market",
                     "unspecified": "session unspecified"
                 },
-                verdictHeading: "Verdict Board",
-                verdictIntro: "Each report's published stance and conviction, price-snapshot date, and reported fiscal period, grouped by stance (bullish → avoid).",
-                distributionLabel: "Stance distribution",
-                noStanceLabel: "No stance",
-                freshnessCaption: "Older price snapshots sit farther left; dots encode date only, not quality.",
-                todayLabel: "today",
+                readingStatusHeading: "Monitoring Readings",
+                readingScope: "Monitoring scope",
+                monitorAll: "All current",
+                monitorChain: "AI chain",
+                overdueHeading: "Report check dates before today. Later checks leave these dates unchanged.",
+                evidenceHeading: "Evidence Matrix",
+                evidenceHint: "Use the arrow keys to move between squares. Press Enter to inspect a reading.",
+                evidenceSearch: "Search",
+                evidenceSearchHint: "Ticker, metric, trigger or reading",
+                evidenceSkip: "Skip matrix",
+                evidenceMatches: (n) => `${n} ${n === 1 ? "match" : "matches"}`,
+                evidenceTheme: "Theme",
+                reportedPeriod: "Reported period",
+                showAllSignals: (n) => `Show all ${n} entries`,
+                showFewerSignals: "Hide older entries",
+                evidenceEmpty: "No evidence matches these filters.",
+                evidenceReport: "Report",
+                evidenceOther: "Other themes",
+                evidenceDate: "Graded on",
+                evidenceClose: "Close",
                 stanceLedgerHeading: "Stance Price Ledger",
                 stanceLedgerIntro: "Report-level price basis, latest close, and change since publication; missing or carried-forward data never becomes zero drift.",
                 rerunQueueHeading: "Rerun Queue",
@@ -1353,31 +1184,21 @@
                 supersededBy: (id) => `Superseded by ${id}`,
                 nextCheckHeading: "Next-Check Timeline",
                 nextCheckIntro: "Monitoring items with dateable reads are bucketed by month; event-driven checks stay first-class.",
-                nextCheckCaption: "Dots follow the active thesis filter; months before this month are positional facts, not warning colors.",
+                nextCheckCaption: "Grouped by dates in the reports and filtered by scope and thesis. Select a dot to inspect the reading.",
                 thisMonthLabel: "this month",
                 eventDrivenLabel: (n) => `Event-driven · ${n} item${n === 1 ? "" : "s"}`,
                 matrixHeading: "Theme × Layer Matrix",
-                matrixIntro: "Monitoring density by theme and chain layer; counts follow the active thesis filter.",
-                matrixCaption: "Click a non-empty cell to group the criteria board by theme and jump to that theme.",
+                matrixIntro: "Counts by theme and layer for AI-chain monitoring items, filtered by thesis.",
                 matrixEmpty: "No monitoring items under the current filter.",
-                criteriaHeading: "Kill-Criteria Board",
-                criteriaIntro: "All monitoring items flattened into one filterable list: metric, trigger, latest reading, next check.",
                 spotlightHeading: "Risk-Anchor Spotlight",
-                spotlightIntro: "The risk anchor and its architecture-check control group side by side; each report's monitoring items read on the other.",
-                groupLabel: "Group by",
-                groupByReport: "By report",
-                groupByTheme: "By theme",
+                spotlightIntro: "Risk anchors and their architecture checks by layer. Open the matching evidence row to inspect readings.",
                 thesisLabel: "Thesis",
                 thesisAll: "All",
                 colMetric: "Metric",
-                colThesis: "Thesis",
                 colTrigger: "Trigger",
                 colLatest: "Latest reading",
                 colNext: "Next check",
-                priceAsOf: "Price as of",
-                reportedPeriod: "Reported period",
                 stanceLabel: "Stance",
-                priceFact: "Price fact",
                 priceUnavailable: "No price data",
                 priceStatusOk: "Fresh",
                 priceStatusCarried: "Carried forward",
@@ -1395,37 +1216,16 @@
                 colChangeSinceReport: "Change since report",
                 colPriceAsOf: "Latest close",
                 colLastUpdate: "Last attempt",
-                daysAgo: (n) => `${n}d ago`,
                 readReport: "Read report",
                 itemsCount: (n) => `${n} monitoring item${n === 1 ? "" : "s"}`,
                 reportsCount: (n) => `${n} report${n === 1 ? "" : "s"}`,
                 ungroupedTheme: "No theme tag (grouped by report)",
-                readingUngraded: "Not yet graded",
-                readingGraded: (text, date) => `${text} · ${date}`,
-                readings: {
-                    "within": "Within",
-                    "breached": "Breached",
-                    "unclear": "Unclear"
-                },
-                emptyBoard: "No chain reports with monitoring items yet.",
+                emptyBoard: "No monitoring items in this scope.",
                 loadError: "Dashboard data failed to load. Please try again later.",
                 backToResearch: "Back to full report list",
                 toCoverageMap: "View coverage map",
                 toVerdictLedger: "Verdict Ledger",
                 disclaimer: "Disclaimer: This page is for research-framework display and information exchange only. It does not constitute investment advice. Please conduct your own due diligence.",
-                stances: {
-                    "bullish": "Bullish",
-                    "constructive": "Constructive",
-                    "neutral-watch": "Neutral",
-                    "cautious": "Cautious",
-                    "high-risk-watch": "High-Risk Watch",
-                    "bearish-avoid": "Avoid"
-                },
-                convictions: {
-                    "high": "High conviction",
-                    "medium": "Medium conviction",
-                    "low": "Low conviction"
-                },
                 themes: {
                     "concentration": "Concentration",
                     "leverage-solvency": "Leverage & solvency",
@@ -1451,8 +1251,13 @@
             signals: [],
             pricesByReportId: new Map(),
             earningsCalendar: null,
-            groupMode: "report",
-            thesisFilter: "all"
+            reportsUnavailable: false,
+            monitoringScope: "all",
+            evidenceItems: new Map(),
+            triggerDuties: null,
+            thesisFilter: "all",
+            evidenceQuery: "",
+            evidenceFocus: ""
         };
 
         let currentLang = chooseInitialLanguage();
@@ -1460,7 +1265,49 @@
         document.addEventListener("DOMContentLoaded", async () => {
             bindLanguageSwitch();
             bindThemeToggle();
-            bindBoardControls();
+            document.getElementById("monitorAllBtn").addEventListener("click", () => changeMonitoringScope("all"));
+            document.getElementById("monitorChainBtn").addEventListener("click", () => changeMonitoringScope("chain"));
+            document.getElementById("evidenceThesis").addEventListener("change", (event) => {
+                state.thesisFilter = event.target.value;
+                renderEvidenceMatrix(scopedReports());
+                renderNextCheckTimeline();
+                renderThemeLayerMatrix();
+            });
+            const matrix = document.getElementById("evidenceMatrix");
+            matrix.addEventListener("keydown", moveEvidenceFocus);
+            matrix.addEventListener("focusin", (event) => {
+                if (event.target.matches(".evidence-pip")) setEvidenceFocus(event.target);
+            });
+            document.getElementById("evidenceSearch").addEventListener("input", (event) => {
+                state.evidenceQuery = event.target.value;
+                renderEvidenceMatrix(scopedReports());
+            });
+            document.getElementById("evidenceSkip").addEventListener("click", (event) => {
+                event.preventDefault();
+                document.getElementById("afterEvidenceMatrix").focus();
+            });
+            const detail = document.getElementById("evidenceDetail");
+            document.querySelector("main").addEventListener("click", (event) => {
+                const spotlightLink = event.target.closest("[data-evidence-report]");
+                if (spotlightLink && (state.thesisFilter !== "all" || state.evidenceQuery)) {
+                    state.thesisFilter = "all";
+                    state.evidenceQuery = "";
+                    document.getElementById("evidenceThesis").value = "all";
+                    document.getElementById("evidenceSearch").value = "";
+                    renderMonitoringScope();
+                }
+                const control = event.target.closest("[data-monitor-item]");
+                if (!control) return;
+                const entry = state.evidenceItems.get(control.dataset.monitorItem);
+                if (!entry) return;
+                if (control.matches("a") && (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)) return;
+                event.preventDefault();
+                renderEvidenceDetail(entry);
+                if (!detail.matches(":popover-open")) detail.showPopover(control instanceof HTMLElement ? { source: control } : undefined);
+            });
+            detail.addEventListener("click", (event) => {
+                if (event.target.closest('a[href^="#signal-"]')) detail.hidePopover();
+            });
             await loadData();
             renderPage();
             revealHashTarget();
@@ -1477,7 +1324,9 @@
         function revealHashTarget() {
             const target = document.getElementById(window.location.hash.slice(1));
             if (!target) return;
-            if (target.tagName === "DETAILS") target.open = true;
+            for (let parent = target; parent; parent = parent.parentElement) {
+                if (parent.tagName === "DETAILS") parent.open = true;
+            }
             target.scrollIntoView({ block: "start" });
         }
 
@@ -1490,56 +1339,17 @@
         }
 
         async function loadData() {
-            try {
-                const [reportsResponse, coverageResponse, signalsResponse, pricesResponse, calendarResponse] = await Promise.all([
-                    fetch(REPORTS_DATA_URL, { cache: "no-store" }),
-                    fetch(COVERAGE_MAP_URL, { cache: "no-store" }),
-                    fetch(SIGNALS_DATA_URL, { cache: "no-store" }),
-                    fetch(PRICES_DATA_URL, { cache: "no-store" }).catch(() => null),
-                    fetch(EARNINGS_CALENDAR_URL, { cache: "no-store" }).catch(() => null)
-                ]);
-
-                if (!reportsResponse.ok) throw new Error(`reports HTTP ${reportsResponse.status}`);
-                if (!coverageResponse.ok) throw new Error(`coverage HTTP ${coverageResponse.status}`);
-
-                const reports = await reportsResponse.json();
-                const coverage = await coverageResponse.json();
-                const signals = signalsResponse.ok ? await signalsResponse.json() : [];
-                const prices = await optionalJson(pricesResponse);
-                const calendar = await optionalJson(calendarResponse);
-
-                state.layers = Array.isArray(coverage.layers) ? coverage.layers : [];
-                state.crossChecks = Array.isArray(coverage.crossChecks) ? coverage.crossChecks : [];
-                state.signals = (Array.isArray(signals) ? signals : [])
-                    .slice()
-                    .sort((a, b) => parseReportDate(b.date) - parseReportDate(a.date));
-                state.currentReports = (Array.isArray(reports) ? reports : [])
-                    .filter(isCurrentReport);
-                state.chainReports = state.currentReports.filter((r) => r.chainLayer);
-                state.pricesByReportId = indexPriceEntries(prices);
-                state.earningsCalendar = calendar && Array.isArray(calendar.entries) ? calendar : null;
-                state.loadFailed = false;
-            } catch (error) {
-                console.error("Failed to load monitoring dashboard:", error);
-                state.layers = [];
-                state.crossChecks = [];
-                state.signals = [];
-                state.chainReports = [];
-                state.currentReports = [];
-                state.pricesByReportId = new Map();
-                state.earningsCalendar = null;
-                state.loadFailed = true;
-            }
-        }
-
-        async function optionalJson(response) {
-            if (!response || !response.ok) return null;
-            try {
-                return await response.json();
-            } catch (error) {
-                console.warn("Failed to parse optional data:", error);
-                return null;
-            }
+            const data = await loadResearchData(["reports", "coverage", "signals", "prices", "earnings", "triggerDuties"], { optionalKeys: ["triggerDuties"] });
+            const model = buildModel({ reports: data.reports, coverage: data.coverage, signals: data.signals });
+            state.layers = model.layers;
+            state.crossChecks = Array.isArray(data.coverage?.crossChecks) ? data.coverage.crossChecks : [];
+            state.signals = model.signals.slice().sort((a, b) => parseReportDate(b.date) - parseReportDate(a.date));
+            state.currentReports = model.current;
+            state.chainReports = state.currentReports.filter((report) => report.chainLayer);
+            state.pricesByReportId = indexPriceEntries(data.prices);
+            state.earningsCalendar = Array.isArray(data.earnings?.entries) ? data.earnings : null;
+            state.reportsUnavailable = !Array.isArray(data.reports);
+            state.triggerDuties = data.triggerDuties;
         }
 
         function indexPriceEntries(data) {
@@ -1558,13 +1368,28 @@
             syncLanguageQuery(currentLang);
 
             setText("pageKicker", labels.pageKicker);
+            setText("breadcrumbResearch", labels.research);
+            setText("breadcrumbCurrent", labels.breadcrumbCurrent);
+            document.getElementById("breadcrumbResearch").href = `/invest/research/?lang=${currentLang}`;
+            document.getElementById("pageBreadcrumb").setAttribute("aria-label", labels.breadcrumb);
+            document.getElementById("pageControls").setAttribute("aria-label", labels.controls);
+            document.getElementById("languageSwitch").setAttribute("aria-label", labels.languageSwitch);
             setText("pageTitle", labels.pageTitle);
             setText("pageSubtitle", labels.pageSubtitle);
             setText("factNote", labels.factNote);
-            setText("earningsRadarHeading", labels.earningsRadarHeading);
+            setText("afterEvidenceMatrix", labels.earningsRadarHeading);
             setText("earningsRadarIntro", labels.earningsRadarIntro);
-            setText("verdictHeading", labels.verdictHeading);
-            setText("verdictIntro", labels.verdictIntro);
+            setText("readingStatusHeading", labels.readingStatusHeading);
+            setText("monitorAllBtn", labels.monitorAll);
+            setText("monitorChainBtn", labels.monitorChain);
+            document.getElementById("readingScope").setAttribute("aria-label", labels.readingScope);
+            setText("evidenceHeading", labels.evidenceHeading);
+            setText("breachHeading", labels.breachHeading);
+            setText("evidenceHint", labels.evidenceHint);
+            setText("evidenceSearchLabel", labels.evidenceSearch);
+            setText("evidenceSkip", labels.evidenceSkip);
+            document.getElementById("evidenceSearch").placeholder = labels.evidenceSearchHint;
+            setText("evidenceClose", labels.evidenceClose);
             setText("stanceLedgerHeading", labels.stanceLedgerHeading);
             setText("stanceLedgerIntro", labels.stanceLedgerIntro);
             setText("rerunQueueHeading", labels.rerunQueueHeading);
@@ -1573,72 +1398,40 @@
             setText("radarIntro", labels.radarIntro);
             setText("nextCheckHeading", labels.nextCheckHeading);
             setText("nextCheckIntro", labels.nextCheckIntro);
-            setText("criteriaHeading", labels.criteriaHeading);
-            setText("criteriaIntro", labels.criteriaIntro);
             setText("matrixHeading", labels.matrixHeading);
             setText("matrixIntro", labels.matrixIntro);
             setText("spotlightHeading", labels.spotlightHeading);
             setText("spotlightIntro", labels.spotlightIntro);
-            setText("groupLabel", labels.groupLabel);
-            setText("groupByReportBtn", labels.groupByReport);
-            setText("groupByThemeBtn", labels.groupByTheme);
             setText("thesisLabel", labels.thesisLabel);
-            setText("thesisAllBtn", labels.thesisAll);
             setText("disclaimerText", labels.disclaimer);
             setText("backToResearch", labels.backToResearch);
             setText("toCoverageMap", labels.toCoverageMap);
             setText("toVerdictLedger", labels.toVerdictLedger);
-            renderMonitorStats();
-
-            if (state.loadFailed) {
-                document.getElementById("earningsRadar").innerHTML = `<div class="empty-state">${escapeHtml(labels.loadError)}</div>`;
-                document.getElementById("freshnessStrip").innerHTML = `<div class="empty-state">${escapeHtml(labels.loadError)}</div>`;
-                document.getElementById("verdictStack").innerHTML = `<div class="empty-state">${escapeHtml(labels.loadError)}</div>`;
-                document.getElementById("stanceLedger").innerHTML = `<div class="empty-state">${escapeHtml(labels.loadError)}</div>`;
-                document.getElementById("rerunQueue").innerHTML = `<div class="empty-state">${escapeHtml(labels.loadError)}</div>`;
-                document.getElementById("radarStack").innerHTML = "";
-                document.getElementById("nextCheckTimeline").innerHTML = "";
-                document.getElementById("criteriaStack").innerHTML = "";
-                document.getElementById("themeLayerMatrix").innerHTML = "";
-                document.getElementById("spotlightGrid").innerHTML = "";
-                return;
-            }
+            const thesis = document.getElementById("evidenceThesis");
+            const options = { all: labels.thesisAll, ...labels.theses };
+            thesis.innerHTML = Object.entries(options).map(([key, label]) => `<option value="${key}">${escapeHtml(label)}</option>`).join("");
+            thesis.value = state.thesisFilter;
 
             renderEarningsRadar();
-            renderFreshnessStrip();
-            renderVerdictBoard();
-            renderStanceLedger();
-            renderRerunQueue();
+            renderMonitoringScope();
             renderRadar();
             renderMonitoringEvents();
-            renderNextCheckTimeline();
-            renderCriteriaBoard();
-            renderThemeLayerMatrix();
-            renderSpotlight();
         }
 
-        function renderMonitorStats() {
-            const root = document.getElementById("monitorStats");
-            if (!root) return;
+        function renderMonitorStats(reports, itemCount, breaches) {
             const labels = getLabels();
-            const monitoringCount = state.chainReports.reduce((sum, report) => {
-                const items = Array.isArray(report.monitoring) ? report.monitoring : [];
-                return sum + items.length;
-            }, 0);
-            const rerunCount = state.currentReports
-                .map(rerunItem)
-                .filter((item) => item && item.isCandidate)
-                .length;
+            const pendingReports = new Set(breaches.filter(({ pending }) => pending).map(({ report }) => report.id));
             const stats = [
-                { value: String(state.chainReports.length), label: labels.chainReportsStat },
-                { value: String(monitoringCount), label: labels.monitoringItemsStat },
-                { value: String(rerunCount), label: labels.rerunStat },
-                { value: String(state.signals.length), label: labels.signalStat }
+                [reports.length, labels.reportsStat],
+                [itemCount, labels.monitoringItemsStat],
+                [breaches.length, labels.breachedStat],
+                [pendingReports.size, labels.pendingStat]
             ];
-            root.innerHTML = stats.map((stat) => `
+            document.getElementById("monitorStats").setAttribute("aria-label", currentLang === "en" ? "Monitoring dashboard statistics" : "监控仪表盘统计");
+            document.getElementById("monitorStats").innerHTML = stats.map(([value, label]) => `
                 <div class="research-stat-card">
-                    <div class="research-stat-value">${escapeHtml(stat.value)}</div>
-                    <div class="research-stat-label">${escapeHtml(stat.label)}</div>
+                    <div class="research-stat-value">${state.reportsUnavailable ? "—" : value}</div>
+                    <div class="research-stat-label">${escapeHtml(label)}</div>
                 </div>
             `).join("");
         }
@@ -1649,25 +1442,8 @@
             return `${base}${joiner}lang=${currentLang}`;
         }
 
-        function freshnessInfo(report) {
-            const labels = getLabels();
-            if (!report.priceAsOf) return "";
-            // parseReportDate (shared/report-utils.js) returns a millisecond timestamp, 0 on failure.
-            const asOfMs = parseReportDate(report.priceAsOf);
-            if (!asOfMs) return escapeHtml(report.priceAsOf);
-            const days = Math.max(0, Math.round((Date.now() - asOfMs) / 86400000));
-            return `${escapeHtml(report.priceAsOf)} · ${escapeHtml(labels.daysAgo(days))}`;
-        }
-
         function stanceChip(report) {
-            const labels = getLabels();
-            if (!report.stance) return "";
-            const stanceText = labels.stances[report.stance] || report.stance;
-            const convictionText = report.conviction
-                ? labels.convictions[report.conviction] || report.conviction
-                : "";
-            const text = convictionText ? `${stanceText} · ${convictionText}` : stanceText;
-            return `<span class="chip chip-stance">${escapeHtml(text)}</span>`;
+            return stanceChipHtml(report.stance, report.conviction, currentLang);
         }
 
         function priceEntry(report) {
@@ -1695,21 +1471,6 @@
                 return `<span class="chip">${escapeHtml(labels.priceStatusCarried)}</span>`;
             }
             return `<span class="chip">${escapeHtml(labels.priceStatusOk)}</span>`;
-        }
-
-        function priceFact(report) {
-            const labels = getLabels();
-            const entry = priceEntry(report);
-            if (!entry || entry.status === "missing") {
-                return `<span class="price-fact price-fact-muted">${escapeHtml(labels.priceUnavailable)}</span>`;
-            }
-            const staleText = entry.status === "carried-forward" && entry.lastDate
-                ? `<span class="ledger-subtext">${escapeHtml(labels.priceDataAsOf(entry.lastDate))}</span>`
-                : "";
-            return `
-                <span class="price-fact">${escapeHtml(formatPercent(entry.changePct))} · ${escapeHtml(formatClose(entry))}</span>
-                ${staleText}
-            `;
         }
 
         function priceSortValue(report) {
@@ -1751,18 +1512,11 @@
             return new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()));
         }
 
-        function addDays(date, days) {
-            return new Date(date.getTime() + days * 86400000);
-        }
 
         function addMonths(date, months) {
             return new Date(Date.UTC(date.getUTCFullYear(), date.getUTCMonth() + months, 1));
         }
 
-        function dateFromYmd(value) {
-            const timestamp = parseReportDate(value);
-            return timestamp ? new Date(timestamp) : null;
-        }
 
         function dateFromYm(value) {
             const match = String(value || "").match(/^(\d{4})-(0[1-9]|1[0-2])$/);
@@ -1786,95 +1540,246 @@
             return months;
         }
 
-        function scaledX(date, start, end, width, padding) {
-            const span = Math.max(1, end.getTime() - start.getTime());
-            const ratio = (date.getTime() - start.getTime()) / span;
-            return padding + ratio * (width - padding * 2);
-        }
 
         function labelX(x, width, edgePadding = 40) {
             return Math.max(edgePadding, Math.min(width - edgePadding, x));
         }
 
-        function assignStackRows(items, minGap) {
-            const rows = [];
-            return items
-                .slice()
-                .sort((a, b) => a.x - b.x)
-                .map((item) => {
-                    let rowIndex = rows.findIndex((row) => row.every((x) => Math.abs(x - item.x) >= minGap));
-                    if (rowIndex === -1) {
-                        rowIndex = rows.length;
-                        rows.push([]);
-                    }
-                    rows[rowIndex].push(item.x);
-                    return { ...item, stackRow: rowIndex };
-                });
+
+        function changeMonitoringScope(scope) {
+            state.monitoringScope = scope;
+            renderMonitoringScope();
         }
 
-        function renderFreshnessStrip() {
-            const root = document.getElementById("freshnessStrip");
-            const labels = getLabels();
-            if (!root) return;
+        function monitoringEntryKey(report, item) {
+            return `${report.id}:${item.id}`;
+        }
 
-            const datedReports = state.chainReports
-                .map((report) => ({ report, date: dateFromYmd(report.priceAsOf) }))
-                .filter(({ date }) => date);
-            if (!datedReports.length) {
-                root.innerHTML = `<div class="empty-state">${escapeHtml(labels.emptyBoard)}</div>`;
+        function renderMonitoringScope() {
+            const aiChain = state.monitoringScope === "chain";
+            const reports = scopedReports();
+            const entries = reports.flatMap((report) => monitoringItemsFor(report).map((item) => ({ report, item })));
+            state.evidenceItems = new Map(entries.map((entry) => [monitoringEntryKey(entry.report, entry.item), entry]));
+            const breaches = breachRows(reports, entries);
+            document.getElementById("monitorAllBtn").setAttribute("aria-pressed", !aiChain);
+            document.getElementById("monitorChainBtn").setAttribute("aria-pressed", aiChain);
+            renderMonitorStats(reports, entries.length, breaches);
+            renderReadingBreakdown(reports, entries.map(({ item }) => item));
+            renderBreachWatch(breaches);
+            renderEvidenceMatrix(reports);
+            renderNextCheckTimeline();
+            renderStanceLedger();
+            renderRerunQueue();
+            renderThemeLayerMatrix();
+            renderSpotlight();
+        }
+
+        function breachRows(reports, entries) {
+            const labels = getLabels();
+            const tracking = window.ResearchTracking;
+            const activeRows = tracking?.buildTriggerWatchRows(reports, undefined, state.triggerDuties) || [];
+            const active = new Set(activeRows.flatMap((row) => row.items.map((item) => monitoringEntryKey(row.report, item))));
+            return entries.filter(({ item }) => readingKey(item) === "breached").map(({ report, item }) => {
+                const key = monitoringEntryKey(report, item);
+                const pendingReview = active.has(key);
+                // Resolve duties per reading so one metric cannot borrow a sibling’s review status.
+                const duty = pendingReview && state.triggerDuties
+                    ? tracking.buildTriggerWatchRows([{ ...report, monitoring: [item] }], undefined, state.triggerDuties)[0]?.duty
+                    : null;
+                const status = duty ? tracking.triggerDutyLabel(duty, currentLang)
+                    : pendingReview ? labels.breachInferred
+                    : triggerIds(report).has(item.id) ? labels.breachOlder : labels.breachUnlinked;
+                return { report, item, status, pending: pendingReview && duty?.status !== "owner_maintained" };
+            }).sort((a, b) => Number(b.pending) - Number(a.pending)
+                || String(b.item.readingAsOf || "").localeCompare(String(a.item.readingAsOf || "")));
+        }
+
+        function renderBreachWatch(rows) {
+            const labels = getLabels();
+            const root = document.getElementById("breachWatch");
+            if (!rows.length) {
+                root.innerHTML = `<p class="rv-muted">${escapeHtml(state.reportsUnavailable ? labels.loadError : labels.breachEmpty)}</p>`;
+                return;
+            }
+            root.innerHTML = `<table class="breach-table" aria-labelledby="breachHeading">
+                <thead><tr>
+                    <th scope="col">${escapeHtml(labels.evidenceReport)}</th>
+                    <th scope="col">${escapeHtml(labels.colMetric)}</th>
+                    <th scope="col">${escapeHtml(labels.evidenceDate)}</th>
+                    <th scope="col">${escapeHtml(labels.breachState)}</th>
+                </tr></thead>
+                <tbody>${rows.map(({ report, item, status }) => `<tr>
+                    <td class="breach-company"><span class="rv-pip rv-pip-breached" aria-hidden="true"></span><a href="${escapeHtml(reportUrl(report))}">${escapeHtml(shortTicker(report.ticker) || reportCompanyName(report))}</a></td>
+                    <td><button type="button" data-monitor-item="${escapeHtml(monitoringEntryKey(report, item))}">${escapeHtml(localize(item.metric) || item.id)}</button></td>
+                    <td>${escapeHtml(item.readingAsOf || "—")}</td>
+                    <td>${escapeHtml(status)}</td>
+                </tr>`).join("")}</tbody>
+            </table>`;
+        }
+
+        function renderReadingBreakdown(reports, items) {
+            const labels = getLabels();
+            const readings = vt(currentLang, "reading");
+            const counts = Object.fromEntries(READING_ORDER.map((reading) => [reading, 0]));
+            for (const item of items) counts[readingKey(item)] += 1;
+            const segments = READING_ORDER.filter((reading) => counts[reading]).map((reading) =>
+                `<span class="rv-pip rv-pip-${reading}" style="--reading-count: ${counts[reading]}"></span>`).join("");
+            const legend = READING_ORDER.map((reading) =>
+                `<li><span class="rv-pip rv-pip-${reading}" aria-hidden="true"></span>${escapeHtml(readings[reading])} <strong class="rv-num">${counts[reading]}</strong></li>`).join("");
+            const root = document.getElementById("readingBreakdown");
+            const overdueRoot = document.getElementById("readingOverdue");
+            if (state.reportsUnavailable) {
+                root.innerHTML = "";
+                overdueRoot.innerHTML = "";
+                return;
+            }
+            root.innerHTML = `<div class="reading-status-bar" aria-hidden="true">${segments}</div><ul class="reading-legend">${legend}</ul>`;
+            const { dated, overdue } = freshness(buildModel({ reports }));
+            overdueRoot.innerHTML = `<strong>${overdue} / ${dated}</strong><span>${escapeHtml(labels.overdueHeading)}</span>`;
+        }
+
+        function setEvidenceFocus(pip) {
+            const previous = document.querySelector("#evidenceMatrix .evidence-pip[tabindex='0']");
+            if (previous && previous !== pip) previous.tabIndex = -1;
+            pip.tabIndex = 0;
+            state.evidenceFocus = pip.dataset.monitorItem;
+        }
+
+        function moveEvidenceFocus(event) {
+            const pip = event.target;
+            if (!pip.matches(".evidence-pip") || event.altKey || event.ctrlKey || event.metaKey) return;
+            if (event.key === "Enter") {
+                event.preventDefault();
+                pip.click();
+                return;
+            }
+            const directions = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -1, ArrowDown: 1 };
+            const direction = directions[event.key];
+            if (!direction) return;
+            event.preventDefault();
+            let next;
+            if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+                const pips = [...event.currentTarget.querySelectorAll(".evidence-pip")];
+                next = pips[pips.indexOf(pip) + direction];
+            } else {
+                const row = pip.closest("tr");
+                const col = pip.closest("td").cellIndex;
+                const offset = [...pip.parentElement.children].indexOf(pip);
+                const rows = row.closest("table").rows;
+                for (let index = row.rowIndex + direction; index >= 0 && index < rows.length; index += direction) {
+                    const cells = [...rows[index].cells].filter((cell) => cell.querySelector(".evidence-pip"));
+                    if (!cells.length) continue;
+                    const nearest = cells.reduce((a, b) => Math.abs(a.cellIndex - col) <= Math.abs(b.cellIndex - col) ? a : b);
+                    const pips = nearest.querySelectorAll(".evidence-pip");
+                    next = pips[Math.min(offset, pips.length - 1)];
+                    break;
+                }
+            }
+            if (next) {
+                next.focus({ preventScroll: true });
+                next.scrollIntoView({ block: "nearest", inline: "nearest" });
+            }
+        }
+
+        function evidenceSearchText(value) {
+            return String(value ?? "").normalize("NFKC").toLowerCase();
+        }
+
+        function matchesEvidenceSearch(report, item, terms) {
+            if (!terms.length) return true;
+            const text = [report.ticker, report.priceSymbol, ...[item.metric, item.trigger, item.latest].flatMap((value) =>
+                typeof value === "string" ? [value] : [value?.zh, value?.en])];
+            const searchable = evidenceSearchText(text.join("\n"));
+            return terms.every((term) => searchable.includes(term));
+        }
+
+        function renderEvidenceMatrix(scoped) {
+            const terms = evidenceSearchText(state.evidenceQuery).trim().split(/\s+/).filter(Boolean);
+            const matching = new Map(scoped.map((report) => [report.id, monitoringItemsFor(report)
+                .filter((item) => matchesThesis(item) && matchesEvidenceSearch(report, item, terms))]));
+            const reports = scoped.filter((report) => matching.get(report.id).length
+                || (!terms.length && state.thesisFilter === "all" && report.stance));
+            const items = reports.flatMap((report) => matching.get(report.id));
+            const labels = getLabels();
+            const readings = vt(currentLang, "reading");
+            const root = document.getElementById("evidenceMatrix");
+            const detail = document.getElementById("evidenceDetail");
+            document.getElementById("evidenceMatchCount").textContent = terms.length ? labels.evidenceMatches(items.length) : "";
+            if (detail.matches(":popover-open")) detail.hidePopover();
+            if (!reports.length) {
+                root.innerHTML = `<div class="empty-state">${escapeHtml(state.reportsUnavailable ? labels.loadError : labels.evidenceEmpty)}</div>`;
                 return;
             }
 
-            const minDate = new Date(Math.min(...datedReports.map(({ date }) => date.getTime())));
-            const today = currentUtcDay();
-            const start = addDays(minDate, -14);
-            const end = today.getTime() > minDate.getTime() ? today : addDays(minDate, 1);
-            const width = 760;
-            const padding = 54;
-            const points = assignStackRows(datedReports.map(({ report, date }) => ({
-                report,
-                date,
-                x: scaledX(date, start, end, width, padding)
-            })), 16);
-            const rowCount = Math.max(1, ...points.map((point) => point.stackRow + 1));
-            const plotBottom = 58 + rowCount * 14;
-            const height = plotBottom + 34;
-            const months = monthRange(start, end);
-            const monthLines = months.map((key) => {
-                const date = dateFromYm(key);
-                const x = scaledX(date, start, end, width, padding);
-                return `
-                    <line class="viz-gridline" x1="${x.toFixed(1)}" y1="18" x2="${x.toFixed(1)}" y2="${plotBottom}" />
-                    <text class="viz-label" x="${labelX(x, width).toFixed(1)}" y="${height - 10}" text-anchor="middle">${escapeHtml(key)}</text>
-                `;
+            const themeOf = (item) => EVIDENCE_THEMES.includes(item.theme) ? item.theme : "other";
+            const themes = items.some((item) => themeOf(item) === "other") ? [...EVIDENCE_THEMES, "other"] : EVIDENCE_THEMES;
+            const byStance = new Map();
+            for (const report of reports) {
+                if (!byStance.has(report.stance)) byStance.set(report.stance, []);
+                byStance.get(report.stance).push(report);
+            }
+            const orderedStances = [...new Set([...STANCE_ORDER, ...byStance.keys()])].filter((stance) => byStance.has(stance));
+            const groupRows = orderedStances.map((stance) => {
+                const group = byStance.get(stance).sort((a, b) => reportCompanyName(a).localeCompare(reportCompanyName(b), currentLang));
+                const rows = group.map((report) => {
+                    const monitoring = matching.get(report.id);
+                    const ticker = shortTicker(report.ticker) || reportCompanyName(report);
+                    const name = reportCompanyName(report);
+                    const cells = themes.map((theme) => {
+                        const pips = monitoring.filter((item) => themeOf(item) === theme).map((item) => {
+                            const key = monitoringEntryKey(report, item);
+                            const reading = readingKey(item);
+                            const hint = `${ticker} · ${localize(item.metric) || item.id || "—"} · ${readings[reading]}`;
+                            return `<button type="button" class="evidence-pip${terms.length ? " is-match" : ""}" tabindex="-1" data-monitor-item="${escapeHtml(key)}" aria-haspopup="dialog" aria-label="${escapeHtml(hint)}" title="${escapeHtml(hint)}">
+                                <span class="rv-pip rv-pip-${reading}" aria-hidden="true"></span>
+                            </button>`;
+                        }).join("");
+                        return `<td>${pips ? `<span class="rv-pips">${pips}</span>` : ""}</td>`;
+                    }).join("");
+                    return `<tr id="evidence-report-${escapeHtml(report.id)}">
+                        <th class="evidence-company" scope="row">
+                            <a class="evidence-ticker" href="${escapeHtml(reportUrl(report))}" title="${escapeHtml(name)}" aria-label="${escapeHtml(`${ticker} · ${name}`)}">${escapeHtml(ticker)}</a>
+                            ${stanceChipHtml(report.stance, null, currentLang, { short: true })}
+                        </th>
+                        ${cells}
+                    </tr>`;
+                }).join("");
+                return `<tbody><tr><th class="evidence-group" scope="rowgroup" colspan="${themes.length + 1}">${escapeHtml(stanceLabel(stance, currentLang))} · ${group.length}</th></tr>${rows}</tbody>`;
             }).join("");
-            const todayX = scaledX(today, start, end, width, padding);
-            const dots = points.map(({ report, date, x, stackRow }) => {
-                const y = plotBottom - 16 - stackRow * 14;
-                const title = `${reportCompanyName(report)} · ${report.ticker || ""} · ${report.priceAsOf}`;
-                return `
-                    <a class="viz-dot-link" href="#verdict-${escapeHtml(report.id)}">
-                        <title>${escapeHtml(title)}</title>
-                        <circle class="viz-dot" cx="${x.toFixed(1)}" cy="${y}" r="5.5" />
-                    </a>
-                `;
-            }).join("");
-
             root.innerHTML = `
-                <div class="viz-module-header">
-                    <p class="viz-caption">${escapeHtml(labels.freshnessCaption)}</p>
-                    <span class="chip">${escapeHtml(labels.reportsCount(points.length))}</span>
-                </div>
-                <div class="viz-scroll">
-                    <svg class="viz-svg" viewBox="0 0 ${width} ${height}" role="img" aria-label="${escapeHtml(labels.verdictHeading)}">
-                        ${monthLines}
-                        <line class="viz-axis" x1="${padding}" y1="${plotBottom}" x2="${width - padding}" y2="${plotBottom}" />
-                        <line class="viz-marker" x1="${todayX.toFixed(1)}" y1="14" x2="${todayX.toFixed(1)}" y2="${plotBottom}" />
-                        <text class="viz-label" x="${Math.min(width - 34, todayX + 8).toFixed(1)}" y="26">${escapeHtml(labels.todayLabel)}</text>
-                        ${dots}
-                    </svg>
-                </div>
-            `;
+                <table class="evidence-table">
+                    <thead><tr>
+                        <th class="evidence-company" scope="col">${escapeHtml(labels.evidenceReport)}</th>
+                        ${themes.map((theme) => `<th scope="col">${escapeHtml(labels.themes[theme] || labels.evidenceOther)}</th>`).join("")}
+                    </tr></thead>
+                    ${groupRows}
+                </table>`;
+            const pips = [...root.querySelectorAll(".evidence-pip")];
+            const active = pips.find((pip) => pip.dataset.monitorItem === state.evidenceFocus) || pips[0];
+            if (active) setEvidenceFocus(active);
+        }
+
+        function renderEvidenceDetail(entry) {
+            if (!entry) return;
+            const { report, item } = entry;
+            const labels = getLabels();
+            const reading = readingKey(item);
+            const readingLabel = vt(currentLang, "reading")[reading];
+            const next = [localize(item.nextCheck), item.nextCheckDate].filter(Boolean).join(" · ");
+            const fields = [
+                [labels.thesisLabel, labels.theses[item.thesis] || item.thesis],
+                [labels.evidenceTheme, labels.themes[item.theme] || item.theme],
+                [labels.colTrigger, localize(item.trigger)],
+                [labels.colLatest, localize(item.latest)],
+                [labels.evidenceDate, item.readingAsOf],
+                [labels.colNext, next]
+            ];
+            document.getElementById("evidenceDetailContent").innerHTML = `
+                <a href="${escapeHtml(reportUrl(report))}">${escapeHtml(reportCompanyName(report))}</a>
+                <h3 id="evidenceDetailHeading">${escapeHtml(localize(item.metric) || item.id || "—")}</h3>
+                <span class="rv-reading-tag rv-reading-${reading}"><span class="rv-pip rv-pip-${reading}" aria-hidden="true"></span> ${escapeHtml(readingLabel)}</span>
+                <dl>${fields.map(([label, value]) => `<dt>${escapeHtml(label)}</dt><dd>${escapeHtml(value || "—")}</dd>`).join("")}</dl>
+                ${lastReadChip(report, item)}`;
         }
 
         function renderNextCheckTimeline() {
@@ -1882,7 +1787,7 @@
             const labels = getLabels();
             if (!root) return;
 
-            const entries = collectMonitoringItems();
+            const entries = Array.from(state.evidenceItems.values()).filter(({ item }) => matchesThesis(item));
             const dated = entries
                 .map((entry) => ({ ...entry, date: dateFromYm(entry.item.nextCheckDate) }))
                 .filter(({ date }) => date);
@@ -1932,7 +1837,7 @@
                         const y = plotBottom - 16 - (index % maxDotsPerColumn) * 14;
                         const title = `${reportCompanyName(entry.report)} · ${localize(entry.item.metric)}`;
                         return `
-                            <a class="viz-dot-link" href="#crit-${escapeHtml(entry.report.id)}-${escapeHtml(entry.item.id)}">
+                            <a class="viz-dot-link" href="#evidenceHeading" data-monitor-item="${escapeHtml(monitoringEntryKey(entry.report, entry.item))}">
                                 <title>${escapeHtml(title)}</title>
                                 <circle class="viz-dot" cx="${dotX.toFixed(1)}" cy="${y}" r="5.5" />
                             </a>
@@ -1940,9 +1845,7 @@
                     }).join("");
             }).join("");
             const currentX = xByMonth.get(currentKey) || width / 2;
-            const eventChip = undated.length
-                ? `<a class="chip" href="#criteriaHeading">${escapeHtml(labels.eventDrivenLabel(undated.length))}</a>`
-                : `<span class="chip">${escapeHtml(labels.eventDrivenLabel(0))}</span>`;
+            const eventChip = `<span class="chip">${escapeHtml(labels.eventDrivenLabel(undated.length))}</span>`;
 
             root.innerHTML = `
                 <div class="viz-module-header">
@@ -1962,120 +1865,18 @@
             `;
         }
 
-        /* ---------- view 1: verdict board ---------- */
-
-        // Stance v2 board order (bullish -> avoid); the legacy value stays readable
-        // until the backfill retires it from top-level stances.
-        const STANCE_BOARD_ORDER = [
-            "bullish",
-            "constructive",
-            "neutral-watch",
-            "cautious",
-            "high-risk-watch",
-            "bearish-avoid"
-        ];
-
-        function renderVerdictBoard() {
-            const root = document.getElementById("verdictStack");
-            const labels = getLabels();
-            if (!root) return;
-
-            const byStance = new Map();
-            state.chainReports.forEach((report) => {
-                const stance = report.stance || "none";
-                if (!byStance.has(stance)) byStance.set(stance, []);
-                byStance.get(stance).push(report);
-            });
-
-            const orderedStances = STANCE_BOARD_ORDER.filter((stance) => byStance.has(stance));
-            byStance.forEach((_, stance) => {
-                if (!orderedStances.includes(stance)) orderedStances.push(stance);
-            });
-
-            const html = orderedStances.map((stance) => {
-                const stanceTitle = stance === "none"
-                    ? labels.noStanceLabel
-                    : labels.stances[stance] || stance;
-                const rows = byStance.get(stance)
-                    .slice()
-                    .sort((a, b) => (a.company || "").localeCompare(b.company || ""))
-                    .map(renderVerdictRow)
-                    .join("");
-                return `
-                    <article class="verdict-layer">
-                        <div class="verdict-layer-header">
-                            <h3 class="verdict-layer-title">${escapeHtml(stanceTitle)}</h3>
-                            <span class="chip">${escapeHtml(labels.reportsCount(byStance.get(stance).length))}</span>
-                        </div>
-                        <div class="verdict-rows">${rows}</div>
-                    </article>
-                `;
-            }).join("");
-
-            root.innerHTML = html || `<div class="empty-state">${escapeHtml(labels.emptyBoard)}</div>`;
-            renderVerdictDistribution(byStance);
-        }
-
-        function renderVerdictDistribution(byStance) {
-            const root = document.getElementById("verdictDistribution");
-            const labels = getLabels();
-            if (!root) return;
-            if (!state.chainReports.length) {
-                root.hidden = true;
-                root.textContent = "";
-                return;
-            }
-            // Plain counts, zeros included for the v2 enum: the imbalance is the point.
-            const parts = STANCE_BOARD_ORDER
-                .filter((stance) => stance !== "high-risk-watch" || byStance.has(stance))
-                .map((stance) => `${labels.stances[stance] || stance} ${(byStance.get(stance) || []).length}`);
-            if (byStance.has("none")) {
-                parts.push(`${labels.noStanceLabel} ${byStance.get("none").length}`);
-            }
-            root.hidden = false;
-            root.textContent = `${labels.distributionLabel}: ${parts.join(" · ")}`;
-        }
-
-        function renderVerdictRow(report) {
-            const labels = getLabels();
-            return `
-                <div class="verdict-row" id="verdict-${escapeHtml(report.id)}">
-                    <div class="verdict-name">
-                        <a href="${escapeHtml(reportUrl(report))}">${escapeHtml(reportCompanyName(report))}</a>
-                        <span class="verdict-ticker">${escapeHtml(report.ticker || "")}</span>
-                    </div>
-                    <div>
-                        <span class="verdict-cell-label">${escapeHtml(labels.stanceLabel)}</span>
-                        ${stanceChip(report)}
-                    </div>
-                    <div>
-                        <span class="verdict-cell-label">${escapeHtml(labels.priceAsOf)}</span>
-                        <span>${freshnessInfo(report)}</span>
-                    </div>
-                    <div>
-                        <span class="verdict-cell-label">${escapeHtml(labels.reportedPeriod)}</span>
-                        <span>${escapeHtml(displayPlainText(report.reportedPeriod) || "—")}</span>
-                    </div>
-                    <div>
-                        <span class="verdict-cell-label">${escapeHtml(labels.priceFact)}</span>
-                        ${priceFact(report)}
-                    </div>
-                    <a class="verdict-link" href="${escapeHtml(reportUrl(report))}">${escapeHtml(labels.readReport)} →</a>
-                </div>
-            `;
-        }
-
         function renderStanceLedger() {
             const root = document.getElementById("stanceLedger");
             const labels = getLabels();
             if (!root) return;
 
-            if (!state.chainReports.length) {
+            const reports = scopedReports();
+            if (!reports.length) {
                 root.innerHTML = `<div class="empty-state">${escapeHtml(labels.emptyBoard)}</div>`;
                 return;
             }
 
-            const rows = state.chainReports
+            const rows = reports
                 .slice()
                 .sort((a, b) => {
                     const priceDiff = priceSortValue(b) - priceSortValue(a);
@@ -2092,6 +1893,7 @@
                             <th>${escapeHtml(labels.colCompany)}</th>
                             <th>${escapeHtml(labels.stanceLabel)}</th>
                             <th>${escapeHtml(labels.colReportDate)}</th>
+                            <th>${escapeHtml(labels.reportedPeriod)}</th>
                             <th>${escapeHtml(labels.colBaseDate)}</th>
                             <th>${escapeHtml(labels.colChangeSinceReport)}</th>
                             <th>${escapeHtml(labels.colPriceAsOf)}</th>
@@ -2118,6 +1920,7 @@
                     </td>
                     <td>${stanceChip(report)}</td>
                     <td>${escapeHtml(report.date || "—")}</td>
+                    <td>${escapeHtml(localize(report.reportedPeriod) || "—")}</td>
                     <td>${escapeHtml(hasPrice ? entry.baseDate || "—" : "—")}</td>
                     <td>${hasPrice ? `<span class="price-fact">${escapeHtml(formatPercent(entry.changePct))}</span>` : `<span class="price-fact-muted">${escapeHtml(labels.priceUnavailable)}</span>`}</td>
                     <td>
@@ -2142,7 +1945,7 @@
             const labels = getLabels();
             if (!root) return;
 
-            const items = state.currentReports
+            const items = scopedReports()
                 .map(rerunItem)
                 .filter((item) => item && item.shouldList)
                 .sort((a, b) => {
@@ -2358,19 +2161,16 @@
                 return retiredDelta || latestSignalTime(b.signals) - latestSignalTime(a.signals);
             });
             const anchoredSignals = new Set();
+            const expandedRows = new Set([...root.querySelectorAll("details[open]")].map((row) => row.id));
 
             root.innerHTML = cards.map(({ check, signals }) => {
-                const signalRows = signals.map((signal) => `
-                    <div class="radar-signal"${signalAnchorAttribute(signal, anchoredSignals)}>
-                        <div class="radar-signal-head">
-                            <span class="chip">${escapeHtml(signal.date || "")}</span>
-                            <span>${escapeHtml(localize(signal.title))}</span>
-                            ${(Array.isArray(signal.tickers) ? signal.tickers : [])
-                                .map(renderSignalTicker).join("")}
-                        </div>
-                        <p>${escapeHtml(localize(signal.detail))}</p>
-                    </div>
-                `).join("");
+                const historyId = `radar-history-${check.id}`;
+                const signalRows = renderRecentSignals(signals, (signal) => {
+                    const canonical = signalAnchor(signal);
+                    const anchor = anchoredSignals.has(canonical) ? `rule-${check.id}-${canonical}` : canonical;
+                    anchoredSignals.add(canonical);
+                    return renderSignalDisclosure(signal, anchor, expandedRows.has(anchor));
+                }, historyId, expandedRows.has(historyId));
                 return `
                     <article class="radar-card${check.status === "retired" ? " is-retired" : ""}" id="radar-${escapeHtml(check.id || "")}">
                         <div class="radar-rule">
@@ -2398,7 +2198,7 @@
             }).join("");
         }
 
-        // Signals with no crossChecks never reach a radar card, so this is their only rendered target.
+        // Signals without a cross-check have their own list and deep links.
         function renderMonitoringEvents() {
             const root = document.getElementById("monitoringEvents");
             if (!root) return;
@@ -2410,33 +2210,40 @@
                 root.innerHTML = "";
                 return;
             }
+            const historyId = "monitoring-event-history";
+            const rows = renderRecentSignals(events, (signal) => {
+                const anchor = signalAnchor(signal);
+                return renderSignalDisclosure(signal, anchor, expanded.has(anchor), " monitoring-event");
+            }, historyId, expanded.has(historyId));
             root.innerHTML = `
                 <h3>${escapeHtml(labels.monitoringEventsHeading(events.length))}</h3>
                 <p>${escapeHtml(labels.monitoringEventsIntro)}</p>
-                <div class="radar-card">
-                    ${events.map((signal) => {
-                        const anchor = signalAnchor(signal);
-                        return `
-                            <details class="radar-signal monitoring-event" id="${escapeHtml(anchor)}"${expanded.has(anchor) || window.location.hash === `#${anchor}` ? " open" : ""}>
-                                <summary class="radar-signal-head">
-                                    <span class="chip">${escapeHtml(signal.date || "")}</span>
-                                    <span>${escapeHtml(localize(signal.title))}</span>
-                                    ${(Array.isArray(signal.tickers) ? signal.tickers : [])
-                                        .map(renderSignalTicker).join("")}
-                                </summary>
-                                <p>${escapeHtml(localize(signal.detail))}</p>
-                            </details>
-                        `;
-                    }).join("")}
-                </div>
+                <div class="radar-card">${rows}</div>
             `;
         }
 
-        function signalAnchorAttribute(signal, anchoredSignals) {
-            const id = signal?.id;
-            if (!id || anchoredSignals.has(id)) return "";
-            anchoredSignals.add(id);
-            return ` id="${escapeHtml(signalAnchor(signal))}"`;
+        function renderRecentSignals(signals, renderRow, id, expanded) {
+            const recent = signals.slice(0, 3).map(renderRow).join("");
+            if (signals.length <= 3) return recent;
+            const labels = getLabels();
+            const older = signals.slice(3).map(renderRow).join("");
+            return `${recent}<details class="signal-history" id="${escapeHtml(id)}"${expanded ? " open" : ""}>
+                <summary><span class="signal-expand">${escapeHtml(labels.showAllSignals(signals.length))}</span><span class="signal-collapse">${escapeHtml(labels.showFewerSignals)}</span></summary>
+                ${older}
+            </details>`;
+        }
+
+        function renderSignalDisclosure(signal, anchor, expanded, extraClass = "") {
+            return `
+                <details class="radar-signal${extraClass}" id="${escapeHtml(anchor)}"${expanded ? " open" : ""}>
+                    <summary class="radar-signal-head">
+                        <span class="chip">${escapeHtml(signal.date || "")}</span>
+                        <span>${escapeHtml(localize(signal.title))}</span>
+                        ${(Array.isArray(signal.tickers) ? signal.tickers : []).map(renderSignalTicker).join("")}
+                    </summary>
+                    <p>${escapeHtml(localize(signal.detail))}</p>
+                </details>
+            `;
         }
 
         function renderSignalTicker(ticker) {
@@ -2449,136 +2256,12 @@
             return signals.reduce((latest, signal) => Math.max(latest, parseReportDate(signal.date)), 0);
         }
 
-        /* ---------- view 2: kill-criteria board ---------- */
-
-        function bindBoardControls() {
-            document.querySelectorAll("#groupControls button").forEach((btn) => {
-                btn.addEventListener("click", () => {
-                    setGroupMode(btn.dataset.group);
-                    renderCriteriaBoard();
-                });
-            });
-            document.querySelectorAll("#thesisControls button").forEach((btn) => {
-                btn.addEventListener("click", () => {
-                    state.thesisFilter = btn.dataset.thesis;
-                    document.querySelectorAll("#thesisControls button").forEach((b) => b.classList.toggle("active", b === btn));
-                    renderNextCheckTimeline();
-                    renderCriteriaBoard();
-                    renderThemeLayerMatrix();
-                });
-            });
+        function scopedReports() {
+            return state.monitoringScope === "chain" ? state.chainReports : state.currentReports;
         }
 
-        function setGroupMode(mode) {
-            state.groupMode = mode === "theme" ? "theme" : "report";
-            document.querySelectorAll("#groupControls button").forEach((btn) => {
-                btn.classList.toggle("active", btn.dataset.group === state.groupMode);
-            });
-        }
-
-        function collectMonitoringItems() {
-            const items = [];
-            state.chainReports.forEach((report) => {
-                (Array.isArray(report.monitoring) ? report.monitoring : []).forEach((item) => {
-                    items.push({ report, item });
-                });
-            });
-            return items.filter(({ item }) => state.thesisFilter === "all" || item.thesis === state.thesisFilter);
-        }
-
-        function renderCriteriaBoard() {
-            const root = document.getElementById("criteriaStack");
-            const labels = getLabels();
-            if (!root) return;
-
-            const entries = collectMonitoringItems();
-            if (!entries.length) {
-                root.innerHTML = `<div class="empty-state">${escapeHtml(labels.emptyBoard)}</div>`;
-                return;
-            }
-
-            const groups = new Map();
-            entries.forEach((entry) => {
-                let key;
-                let title;
-                let anchor;
-                if (state.groupMode === "theme") {
-                    // theme is the ONLY grouping key; untagged items fall back to their report group.
-                    if (entry.item.theme) {
-                        key = `theme:${entry.item.theme}`;
-                        title = labels.themes[entry.item.theme] || entry.item.theme;
-                        anchor = `crit-group-theme-${entry.item.theme}`;
-                    } else {
-                        key = `report:${entry.report.id}`;
-                        title = `${labels.ungroupedTheme} · ${reportCompanyName(entry.report)}`;
-                        anchor = `crit-group-report-${entry.report.id}`;
-                    }
-                } else {
-                    key = `report:${entry.report.id}`;
-                    title = `${reportCompanyName(entry.report)} (${entry.report.ticker || entry.report.id})`;
-                    anchor = `crit-group-report-${entry.report.id}`;
-                }
-                if (!groups.has(key)) groups.set(key, { title, anchor, entries: [] });
-                groups.get(key).entries.push(entry);
-            });
-
-            root.innerHTML = Array.from(groups.values()).map((group) => `
-                <article class="criteria-group" id="${escapeHtml(group.anchor)}">
-                    <div class="criteria-group-header">
-                        <h3 class="criteria-group-title">${escapeHtml(group.title)}</h3>
-                        <span class="chip">${escapeHtml(labels.itemsCount(group.entries.length))}</span>
-                    </div>
-                    <table class="criteria-table">
-                        <thead>
-                            <tr>
-                                <th>${escapeHtml(labels.colMetric)}</th>
-                                <th>${escapeHtml(labels.colThesis)}</th>
-                                <th>${escapeHtml(labels.colTrigger)}</th>
-                                <th>${escapeHtml(labels.colLatest)}</th>
-                                <th>${escapeHtml(labels.colNext)}</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            ${group.entries.map(renderCriteriaRow).join("")}
-                        </tbody>
-                    </table>
-                </article>
-            `).join("");
-        }
-
-        function renderCriteriaRow({ report, item }) {
-            const labels = getLabels();
-            const themeChip = item.theme
-                ? `<span class="chip">${escapeHtml(labels.themes[item.theme] || item.theme)}</span>`
-                : "";
-            const readChip = lastReadChip(report, item);
-            return `
-                <tr id="crit-${escapeHtml(report.id)}-${escapeHtml(item.id)}">
-                    <td>
-                        <span class="criteria-metric">${escapeHtml(localize(item.metric))}</span>
-                        <a class="criteria-report-link" href="${escapeHtml(reportUrl(report))}">${escapeHtml(reportCompanyName(report))} · ${escapeHtml(report.ticker || report.id)}</a>
-                    </td>
-                    <td><span class="chip">${escapeHtml(labels.theses[item.thesis] || item.thesis)}</span> ${themeChip} ${readChip}</td>
-                    <td>${escapeHtml(localize(item.trigger))}</td>
-                    <td>
-                        ${escapeHtml(localize(item.latest))}
-                        <div class="reading-grade">${readingGradeChip(item)}</div>
-                    </td>
-                    <td class="criteria-next">${escapeHtml(displayPlainText(item.nextCheck) || "—")}</td>
-                </tr>
-            `;
-        }
-
-        // v6 trigger loop (spec §3.1): author-graded reading of latest vs trigger.
-        // Absence of reading is a first-class state — "not yet graded", never a color.
-        function readingGradeChip(item) {
-            const labels = getLabels();
-            if (!item.reading) {
-                return `<span class="reading-ungraded">${escapeHtml(labels.readingUngraded)}</span>`;
-            }
-            const text = labels.readings[item.reading] || item.reading;
-            const dated = item.readingAsOf ? labels.readingGraded(text, item.readingAsOf) : text;
-            return `<span class="chip">${escapeHtml(dated)}</span>`;
+        function matchesThesis(item) {
+            return state.thesisFilter === "all" || item.thesis === state.thesisFilter;
         }
 
         function renderThemeLayerMatrix() {
@@ -2586,7 +2269,8 @@
             const labels = getLabels();
             if (!root) return;
 
-            const entries = collectMonitoringItems();
+            const entries = state.chainReports.flatMap((report) => monitoringItemsFor(report)
+                .filter(matchesThesis).map((item) => ({ report, item })));
             if (!entries.length) {
                 root.innerHTML = `<div class="empty-state">${escapeHtml(labels.matrixEmpty)}</div>`;
                 return;
@@ -2620,9 +2304,7 @@
                     if (!count) return `<td class="matrix-cell matrix-cell-empty">—</td>`;
                     const bucket = count >= 4 ? 4 : count >= 2 ? 2 : 1;
                     return `
-                        <td class="matrix-cell">
-                            <button class="matrix-cell-button matrix-density-${bucket}" type="button" data-matrix-theme="${escapeHtml(theme)}" title="${escapeHtml(themeTitle)} · ${escapeHtml(layerTitles.get(layerId) || layerId)}">${count}</button>
-                        </td>
+                        <td class="matrix-cell matrix-density-${bucket}">${count}</td>
                     `;
                 }).join("");
                 return `
@@ -2634,7 +2316,6 @@
             }).join("");
 
             root.innerHTML = `
-                <p class="viz-caption">${escapeHtml(labels.matrixCaption)}</p>
                 <div class="matrix-scroll">
                     <table class="matrix-table">
                         <thead>
@@ -2647,22 +2328,6 @@
                     </table>
                 </div>
             `;
-            bindMatrixCells();
-        }
-
-        function bindMatrixCells() {
-            document.querySelectorAll("[data-matrix-theme]").forEach((button) => {
-                button.addEventListener("click", () => {
-                    const theme = button.dataset.matrixTheme;
-                    setGroupMode("theme");
-                    renderCriteriaBoard();
-                    requestAnimationFrame(() => {
-                        const id = theme === "untagged" ? null : `crit-group-theme-${theme}`;
-                        const target = id ? document.getElementById(id) : document.getElementById("criteriaHeading");
-                        if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
-                    });
-                });
-            });
         }
 
         /* ---------- view 3: risk-anchor spotlight ---------- */
@@ -2672,6 +2337,7 @@
             const labels = getLabels();
             if (!root) return;
 
+            const layerTitles = new Map(state.layers.map((layer) => [layer.id, localize(layer.title)]));
             const spotlightReports = state.chainReports.filter((r) => SPOTLIGHT_ROLES.includes(r.chainRole));
             const byLayer = new Map();
             spotlightReports.forEach((report) => {
@@ -2703,11 +2369,9 @@
                         <div class="spotlight-meta">
                             <span class="chip">${escapeHtml(roleLabel(report.chainRole))}</span>
                             ${stanceChip(report)}
-                            <span class="chip">${escapeHtml(labels.priceAsOf)} ${freshnessInfo(report)}</span>
+                            <span class="chip">${escapeHtml(layerTitles.get(report.chainLayer) || report.chainLayer)}</span>
+                            <a href="#evidence-report-${escapeHtml(report.id)}" data-evidence-report="${escapeHtml(report.id)}">${escapeHtml(labels.evidenceHeading)} →</a>
                         </div>
-                    </div>
-                    <div class="spotlight-items">
-                        ${(report.monitoring || []).map((item) => renderSpotlightItem(item)).join("")}
                     </div>
                 </article>
             `).join("");
@@ -2718,25 +2382,6 @@
                 return roleId === "risk-anchor" ? "风险锚" : "架构校验";
             }
             return roleId === "risk-anchor" ? "Risk anchor" : "Architecture check";
-        }
-
-        function renderSpotlightItem(item) {
-            const labels = getLabels();
-            const themeChip = item.theme
-                ? `<span class="chip">${escapeHtml(labels.themes[item.theme] || item.theme)}</span>`
-                : "";
-            return `
-                <div class="spotlight-item">
-                    <div class="spotlight-item-title">
-                        ${escapeHtml(localize(item.metric))}
-                        <span class="chip">${escapeHtml(labels.theses[item.thesis] || item.thesis)}</span>
-                        ${themeChip}
-                    </div>
-                    <p><strong>${escapeHtml(labels.colTrigger)}:</strong> ${escapeHtml(localize(item.trigger))}</p>
-                    <p><strong>${escapeHtml(labels.colLatest)}:</strong> ${escapeHtml(localize(item.latest))}</p>
-                    <p><strong>${escapeHtml(labels.colNext)}:</strong> ${escapeHtml(displayPlainText(item.nextCheck) || "—")}</p>
-                </div>
-            `;
         }
 
         /* ---------- shared helpers (mirrors coverage-map.html) ---------- */
@@ -2764,11 +2409,6 @@
             if (!containsCjk(text)) return text;
             const englishPart = text.split("/").map((part) => part.trim()).reverse().find((part) => part && !containsCjk(part) && /[A-Za-z]/.test(part));
             return englishPart || "";
-        }
-
-        function displayPlainText(value) {
-            if (currentLang === "en") return englishFromMixedString(value);
-            return value || "";
         }
 
         function getLabels() {

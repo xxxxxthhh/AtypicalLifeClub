@@ -8,6 +8,17 @@
     <link rel="stylesheet" href="/invest/theme-adapter.css">
     <link rel="stylesheet" href="/invest/styles.css">
     <link rel="stylesheet" href="/invest/research/styles.css">
+    <link rel="stylesheet" href="research-viz.css">
+    <script>
+        function coverageTheme() {
+            try {
+                const theme = localStorage.getItem('pref-theme');
+                if (theme === 'light' || theme === 'dark') return theme;
+            } catch { /* unavailable */ }
+            return 'light';
+        }
+        document.documentElement.dataset.theme = coverageTheme();
+    </script>
     <style>
         body.coverage-map-page {
             --coverage-bg: #f5f6f9;
@@ -20,6 +31,7 @@
             --coverage-line: #e7e9ee;
             --coverage-line-2: #d5d9e0;
             --coverage-grid: rgba(20, 24, 32, 0.045);
+            --coverage-backdrop: var(--coverage-ink);
             --coverage-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
 
             --theme: var(--coverage-bg);
@@ -49,6 +61,7 @@
             --coverage-line: #272c34;
             --coverage-line-2: #363c45;
             --coverage-grid: rgba(255, 255, 255, 0.04);
+            --coverage-backdrop: var(--coverage-bg);
 
             --accent: #6f9dff;
             --accent-soft: rgba(111, 157, 255, 0.14);
@@ -57,1095 +70,771 @@
             --surface-3: rgba(79, 199, 182, 0.15);
         }
 
-        .coverage-hero {
-            margin-top: 1.6rem;
-            border-radius: 16px;
-            padding: 2rem 1.8rem 1.6rem;
+        .coverage-map-page :is(a, button, summary, [tabindex]):focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 2px;
+        }
+
+        .coverage-map-page .shell-nav { flex-wrap: wrap; }
+        [data-theme="dark"] .coverage-map-page .research-theme-mark::before { content: "☀"; }
+        .coverage-map-page .lang-opt.active { color: var(--coverage-panel); background: var(--rv-accent-text); }
+        .coverage-map-page .shell { min-width: 0; }
+        .coverage-map-page .shell a:hover { text-decoration: underline; }
+        .cm-hero, .cm-board, .cm-layers, .cm-off-chain, .cm-rules {
+            border: 1px solid var(--coverage-line);
+            border-radius: 12px;
+            background: var(--coverage-panel);
+        }
+        .cm-hero {
+            margin-top: 1.4rem;
+            padding: clamp(1rem, 2.5vw, 1.8rem);
             background:
                 linear-gradient(var(--coverage-grid) 1px, transparent 1px),
                 linear-gradient(90deg, var(--coverage-grid) 1px, transparent 1px),
-                linear-gradient(155deg, var(--coverage-panel), var(--coverage-panel-2));
+                linear-gradient(145deg, var(--coverage-panel), var(--coverage-panel-2));
             background-size: 26px 26px, 26px 26px, auto;
         }
-
-        .coverage-hero-top {
-            display: flex;
-            align-items: flex-start;
-            justify-content: space-between;
-            gap: 1rem;
+        .cm-hero h1 {
+            margin: 0;
+            font-size: clamp(1.65rem, 4vw, 2.55rem);
+            letter-spacing: -0.035em;
+            line-height: 1.14;
         }
-
-        .coverage-hero-copy {
-            min-width: 0;
-        }
-
-        .coverage-actions {
-            flex: 0 0 auto;
-        }
-
-        .coverage-map-page .research-hero-kicker {
-            font-family: var(--coverage-mono);
-            font-size: 0.72rem;
-            font-weight: 700;
-            letter-spacing: 0.18em;
-            text-transform: uppercase;
-        }
-
-        .coverage-map-page .research-command-hero .hero-title {
-            margin-top: 0.7rem;
-            max-width: 22ch;
-            font-size: clamp(1.7rem, 3.4vw, 2.5rem);
-            line-height: 1.1;
-            letter-spacing: 0;
-            font-weight: 750;
-        }
-
-        .coverage-map-page .research-command-hero .hero-subtitle {
-            margin-top: 0.7rem;
-            max-width: 60ch;
-            font-size: 1rem;
-        }
-
-        .coverage-map-page .research-hero-stat-grid {
-            margin-top: 1.5rem;
-            gap: 0.9rem;
-            max-width: 760px;
-        }
-
-        .coverage-map-page .research-stat-card {
-            border-radius: 12px;
-            background: color-mix(in srgb, var(--coverage-panel) 70%, transparent);
-            padding: 0.85rem 0.95rem;
-        }
-
-        .coverage-map-page .research-stat-value {
-            font-size: 1.9rem;
-            letter-spacing: 0;
-        }
-
-        .coverage-map-page .research-stat-label {
-            font-family: var(--coverage-mono);
-            font-size: 0.68rem;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-        }
-
-        .coverage-map-page .section {
-            margin-top: 2.4rem;
-            padding: 0;
-            border: 0;
-            border-radius: 0;
-            background: transparent;
-        }
-
-        .coverage-map-page .research-section-header p {
-            max-width: 780px;
-        }
-
-        .chain-board-shell {
-            margin-top: 1rem;
-            border: 1px solid var(--coverage-line);
-            border-radius: 14px;
-            background: var(--coverage-panel);
-            overflow-x: auto;
-            scrollbar-width: thin;
-        }
-
-        .chain-board {
-            display: flex;
-            align-items: stretch;
-            min-width: max-content;
-            padding: 0.2rem;
-        }
-
-        .chain-lane {
-            flex: 0 0 180px;
-            width: 180px;
-            padding: 0.9rem 0.85rem;
-            border-right: 1px solid var(--coverage-line);
-        }
-
-        .chain-lane:last-child {
-            border-right: 0;
-        }
-
-        .chain-lane-kicker {
-            display: flex;
-            align-items: center;
-            gap: 0.4rem;
-        }
-
-        .chain-lane-index {
-            color: var(--coverage-faint);
-            font-family: var(--coverage-mono);
-            font-size: 0.64rem;
-            font-weight: 700;
-        }
-
-        .chain-lane-dot {
-            width: 5px;
-            height: 5px;
-            border-radius: 50%;
-            background: var(--accent);
-        }
-
-        .chain-lane-title {
-            min-height: 2.1em;
-            margin-top: 0.3rem;
-            color: var(--coverage-ink);
-            font-size: 0.82rem;
-            font-weight: 700;
-            line-height: 1.25;
-        }
-
-        .chain-lane-count {
-            margin-top: 0.15rem;
-            color: var(--coverage-muted);
-            font-family: var(--coverage-mono);
-            font-size: 0.62rem;
-            letter-spacing: 0.06em;
-        }
-
-        .chain-lane-nodes {
-            margin-top: 0.7rem;
-            display: grid;
-            gap: 0.35rem;
-        }
-
-        .chain-node-card {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 0.4rem;
-            min-height: 2rem;
-            border: 1px solid var(--coverage-line);
-            border-radius: 8px;
-            padding: 0.35rem 0.5rem;
-            background: var(--coverage-panel-2);
-            color: inherit;
-            transition: opacity 0.18s ease, border-color 0.18s ease, background 0.18s ease, transform 0.18s ease;
-        }
-
-        .chain-node-card:hover,
-        .chain-node-card:focus-visible {
-            border-color: var(--role-color, var(--accent));
-            background: color-mix(in srgb, var(--role-color, var(--accent)) 9%, var(--coverage-panel-2));
-            outline: none;
-            transform: translateY(-1px);
-        }
-
-        .chain-node-card.role-common-constraint,
-        .chain-node-card.role-risk-anchor,
-        .chain-node-card.role-architecture-check {
-            border-color: color-mix(in srgb, var(--role-color) 52%, var(--coverage-line));
-            background: color-mix(in srgb, var(--role-color) 4%, var(--coverage-panel-2));
-        }
-
-        .chain-node-ticker {
-            font-family: var(--coverage-mono);
-            font-size: 0.74rem;
-            font-weight: 700;
-            letter-spacing: 0.01em;
-        }
-
-        .chain-node-role {
-            color: var(--role-color, var(--coverage-faint));
-            font-family: var(--coverage-mono);
-            font-size: 0.58rem;
-            font-weight: 700;
-            letter-spacing: 0.04em;
-            text-transform: uppercase;
-            text-align: right;
-        }
-
-        .chain-node-muted {
-            opacity: 0.28;
-        }
-
-        .chain-node-planned {
-            border-style: dashed;
-            color: var(--coverage-muted);
-        }
-
-        .role-common-constraint {
-            --role-color: var(--accent);
-        }
-
-        .role-risk-anchor {
-            --role-color: var(--accent-alt);
-        }
-
-        .role-architecture-check {
-            --role-color: color-mix(in srgb, var(--accent-alt) 65%, var(--accent));
-        }
-
-        .role-dashboard {
-            --role-color: var(--coverage-muted);
-        }
-
-        .chain-board-legend {
-            margin-top: 0.7rem;
+        .cm-conclusion { margin: 0.6rem 0 0; max-width: 86ch; font-size: 0.96rem; }
+        .cm-conclusion strong { color: var(--rv-accent-text); }
+        .cm-unfiltered { margin: 0.3rem 0 0; color: var(--rv-muted); font-size: 0.78rem; }
+        .cm-stance-key, .cm-map-key, .cm-filter, .cm-footer-links {
             display: flex;
             flex-wrap: wrap;
-            gap: 0.7rem;
             align-items: center;
+            gap: 0.35rem 0.55rem;
         }
-
-        .chain-board-legend-item {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.35rem;
-            color: var(--coverage-muted);
-            font-size: 0.74rem;
+        .cm-stance-key { margin: 0.7rem 0 0; }
+        .cm-stance-key > span { display: inline-flex; align-items: center; gap: 0.3rem; }
+        .cm-stance-key b, .cm-layer-index b, .cm-number, .cm-node-top, .cm-rule-date {
+            font-family: var(--coverage-mono);
+            font-variant-numeric: tabular-nums;
         }
-
-        .chain-board-legend-dot {
-            width: 8px;
-            height: 8px;
-            border-radius: 2px;
-            background: var(--role-color, var(--accent));
-        }
-
-        .chain-graph-caption {
-            display: none;
-        }
-
-        .layer-stack {
-            margin-top: 1rem;
+        .cm-stance-key b { font-size: 0.82rem; }
+        .cm-layer-index {
             display: grid;
-            gap: 0.9rem;
+            grid-template-columns: repeat(7, minmax(0, 1fr));
+            gap: 0.4rem 0.85rem;
+            margin: 0.9rem 0 0;
+            padding: 0.72rem 0 0;
+            border-top: 1px solid var(--coverage-line);
+            list-style: none;
         }
+        .cm-layer-index li { display: flex; justify-content: space-between; align-items: baseline; gap: 0.32rem; }
+        .cm-layer-index span { color: var(--rv-muted); overflow-wrap: anywhere; font-size: 0.73rem; line-height: 1.3; }
+        .cm-layer-index b { font-size: 0.78rem; }
 
-        .layer-panel {
-            border: 1px solid var(--coverage-line);
-            border-radius: 14px;
+        .cm-section { margin-top: 1.8rem; }
+        .cm-section h2, .cm-off-chain h3 { margin: 0; line-height: 1.3; letter-spacing: -0.015em; }
+        .cm-section h2 { font-size: 1.28rem; }
+        .cm-section-intro, .cm-map-key, .cm-filter, .cm-footer, .cm-skip {
+            color: var(--rv-muted);
+            font-size: 0.82rem;
+        }
+        .cm-section-intro { margin: 0.25rem 0 0.65rem; }
+        .cm-filter { margin: 0.65rem 0; }
+        .cm-skip { display: inline-block; margin-bottom: 0.45rem; color: var(--rv-accent-text); text-decoration: underline; }
+        #mapHeading { scroll-margin-top: 4.5rem; }
+        .cm-filter button, .cm-close {
+            min-height: 2rem;
+            border: 1px solid var(--coverage-line-2);
+            border-radius: 999px;
+            padding: 0.18rem 0.7rem;
             background: var(--coverage-panel);
-            overflow: hidden;
-        }
-
-        .layer-header {
-            appearance: none;
-            -webkit-appearance: none;
-            width: 100%;
-            border: 0;
-            padding: 0.9rem;
-            display: flex;
-            align-items: flex-start;
-            justify-content: space-between;
-            gap: 1rem;
-            background: transparent;
-            color: inherit;
+            color: var(--rv-muted);
             font: inherit;
-            text-align: left;
+            font-weight: 650;
             cursor: pointer;
         }
-
-        .layer-header:hover,
-        .layer-header:focus-visible {
-            background: color-mix(in srgb, var(--accent-soft) 34%, transparent);
-            outline: none;
-        }
-
-        .layer-heading-line {
-            display: flex;
-            align-items: center;
-            gap: 0.55rem;
-        }
-
-        .layer-code {
-            color: var(--accent);
-            font-family: var(--coverage-mono);
-            font-size: 0.68rem;
-            font-weight: 700;
-            letter-spacing: 0.04em;
-        }
-
-        .layer-dot {
-            width: 6px;
-            height: 6px;
-            border-radius: 50%;
-            background: var(--accent);
-        }
-
-        .layer-title-group {
-            min-width: 0;
-        }
-
-        .layer-title {
-            margin: 0;
-            font-size: 1rem;
-            line-height: 1.35;
-        }
-
-        .layer-description {
-            margin: 0.35rem 0 0;
-            color: var(--secondary);
-            font-size: 0.88rem;
-        }
-
-        .layer-count {
-            flex: 0 0 auto;
-            border: 1px solid var(--border);
-            border-radius: 999px;
-            padding: 0.16rem 0.52rem;
-            color: var(--secondary);
-            background: color-mix(in srgb, var(--entry) 90%, var(--surface-3));
-            font-size: 0.74rem;
-            font-weight: 650;
-        }
-
-        .layer-header-actions {
-            flex: 0 0 auto;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.45rem;
-        }
-
-        .layer-chevron {
-            color: var(--coverage-faint);
-            font-family: var(--coverage-mono);
-            font-size: 0.9rem;
-            line-height: 1;
-            transition: transform 0.18s ease;
-        }
-
-        .layer-panel:not(.is-open) .layer-chevron {
-            transform: rotate(-90deg);
-        }
-
-        .coverage-card-grid {
-            padding: 0 0.9rem 0.9rem;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 0.8rem;
-        }
-
-        .coverage-report-card {
-            display: flex;
-            flex-direction: column;
-            min-height: 176px;
-            border: 1px solid var(--coverage-line);
-            border-radius: 11px;
-            background: var(--coverage-panel-2);
-            color: inherit;
-            transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
-        }
-
-        .coverage-report-card:hover,
-        .coverage-report-card:focus-visible {
-            transform: translateY(-1.5px);
-            border-color: color-mix(in srgb, var(--accent) 42%, var(--border));
-            box-shadow: 0 12px 24px color-mix(in srgb, #000 12%, transparent);
-            outline: none;
-        }
-
-        .coverage-report-main {
-            padding: 0.85rem;
-            display: grid;
-            gap: 0.58rem;
-        }
-
-        .coverage-report-meta {
-            display: flex;
-            align-items: flex-start;
-            justify-content: space-between;
-            gap: 0.5rem;
-        }
-
-        .coverage-report-name {
-            min-width: 0;
-            display: grid;
-            gap: 0.1rem;
-        }
-
-        .coverage-report-ticker {
-            color: var(--coverage-ink);
-            font-family: var(--coverage-mono);
-            font-size: 1.2rem;
-            font-weight: 750;
-            line-height: 1;
-            letter-spacing: 0.01em;
-        }
-
-        .coverage-company {
-            color: var(--secondary);
-            font-size: 0.76rem;
-            font-weight: 600;
-            line-height: 1.35;
-        }
-
-        .role-badge {
-            border: 1px solid var(--role-color, color-mix(in srgb, var(--accent) 42%, var(--border)));
-            border-radius: 999px;
-            padding: 0.13rem 0.5rem;
-            color: var(--role-color, var(--accent));
-            background: transparent;
-            font-family: var(--coverage-mono);
-            font-size: 0.66rem;
-            font-weight: 700;
-            letter-spacing: 0.02em;
-            white-space: nowrap;
-        }
-
-        .cross-check-grid {
-            margin-top: 1.2rem;
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
-            gap: 0.85rem;
-        }
-
-        .cross-check-card {
-            border: 1px solid var(--coverage-line);
-            border-radius: 12px;
-            background: var(--coverage-panel);
-            overflow: hidden;
-        }
-
-        .cross-check-inner {
-            padding: 0.9rem 1rem;
-            display: grid;
-            gap: 0.7rem;
-        }
-
-        .cross-check-label {
-            color: var(--accent-alt);
-            font-family: var(--coverage-mono);
-            font-size: 0.64rem;
-            font-weight: 700;
-            letter-spacing: 0.12em;
-            text-transform: uppercase;
-        }
-
-        .cross-check-label.then {
-            color: var(--accent);
-        }
-
-        .cross-check-card p {
-            margin: 0.2rem 0 0;
-            color: var(--coverage-ink);
-            font-size: 0.88rem;
-            line-height: 1.5;
-        }
-
-        .cross-check-card .then-copy {
-            color: var(--coverage-ink-2);
-        }
-
-        .cross-check-rule {
-            height: 1px;
-            background: var(--coverage-line);
-        }
-
-        .coverage-report-summary {
-            margin: 0.08rem 0 0;
-            color: var(--secondary);
-            font-size: 0.84rem;
-            display: -webkit-box;
-            -webkit-line-clamp: 4;
-            -webkit-box-orient: vertical;
-            overflow: hidden;
-        }
-
-        .coverage-report-footer {
-            margin-top: auto;
-            border-top: 1px solid var(--border);
-            padding: 0.72rem 0.85rem;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 0.75rem;
-        }
-
-        .coverage-stance {
-            color: var(--accent);
-            font-family: var(--coverage-mono);
-            font-size: 0.72rem;
-            font-weight: 750;
-            letter-spacing: 0.03em;
-        }
-
-        .coverage-stance.high-risk-watch {
-            color: var(--accent-alt);
-        }
-
-        .coverage-stance.bearish-avoid {
-            color: color-mix(in srgb, var(--accent-alt) 56%, var(--accent));
-        }
-
-        .coverage-report-date {
-            color: var(--coverage-muted);
-            font-family: var(--coverage-mono);
-            font-size: 0.72rem;
-            font-weight: 650;
-            white-space: nowrap;
-        }
-
-        .other-list {
-            margin: 1rem 0 0;
-            padding: 0;
-            list-style: none;
-            display: grid;
-            gap: 0.75rem;
-        }
-
-        .other-item {
-            border: 1px solid var(--border);
-            border-radius: 10px;
-            background: color-mix(in srgb, var(--entry) 94%, var(--surface-2));
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 0.85rem;
-            padding: 0.78rem 0.85rem;
-        }
-
-        .other-title {
-            margin: 0;
-            font-size: 0.9rem;
-            line-height: 1.35;
-        }
-
-        .other-meta {
-            display: block;
-            margin-top: 0.18rem;
-            color: var(--secondary);
-            font-size: 0.76rem;
-        }
-
-        .coverage-footer {
-            margin-top: 1.3rem;
-            color: var(--secondary);
-            font-size: 0.84rem;
-        }
-
-        .footer-actions {
-            margin-top: 0.7rem;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.55rem;
-        }
-
-        .footer-link {
-            border: 1px solid var(--border);
-            border-radius: 999px;
-            padding: 0.36rem 0.68rem;
-            color: var(--accent);
-            background: var(--entry);
-            font-weight: 650;
-        }
-
-        .footer-link:hover,
-        .footer-link:focus-visible {
+        .cm-filter button[aria-pressed="true"], .cm-close:hover {
             border-color: var(--accent);
             background: var(--accent-soft);
-            outline: none;
+            color: var(--rv-accent-text);
         }
-
-        .loading-state {
-            margin-top: 1rem;
-            border: 1px dashed var(--tertiary);
-            border-radius: 10px;
-            padding: 0.95rem;
-            color: var(--secondary);
-            background: color-mix(in srgb, var(--entry) 90%, var(--surface-2));
+        .cm-board { overflow-x: auto; scrollbar-width: thin; }
+        .cm-lanes { display: flex; align-items: stretch; margin: 0; padding: 0; list-style: none; }
+        .cm-lane { flex: 1 0 156px; min-width: 0; padding: 0.55rem; border-inline-end: 1px solid var(--coverage-line); }
+        .cm-lane:last-child { border-inline-end: 0; }
+        .cm-lane h3 { margin: 0; min-height: 3.3em; font-size: 0.76rem; line-height: 1.35; }
+        .cm-lane-count { margin: 0.08rem 0 0.38rem; color: var(--rv-muted); font-size: 0.72rem; }
+        .cm-lane ul, .cm-tiles { margin: 0; padding: 0; list-style: none; }
+        .cm-lane ul { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.25rem; }
+        .cm-node, .cm-tile {
+            display: grid;
+            min-width: 0;
+            border: 1px solid color-mix(in srgb, var(--tone, var(--coverage-line)) 56%, var(--coverage-line));
+            border-radius: 7px;
+            background: color-mix(in srgb, var(--tone, var(--coverage-line)) 10%, var(--coverage-panel));
+            color: var(--coverage-ink);
         }
+        .coverage-map-page .shell :is(.cm-node, .cm-tile):hover {
+            border-color: var(--accent);
+            text-decoration: none;
+        }
+        .cm-node { grid-template-columns: minmax(0, 1fr); gap: 0.08rem; padding: 0.18rem 0.34rem; line-height: 1.25; }
+        .cm-node-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.08rem 0.3rem; font-size: 0.72rem; }
+        .cm-node-meta { display: flex; align-items: center; justify-content: space-between; gap: 0.12rem 0.28rem; }
+        .cm-node-role { color: var(--rv-muted); font-size: 0.72rem; text-align: right; }
+        .cm-node .rv-stance-chip { font-size: 0.72rem; padding: 0.04rem 0.24rem; gap: 0.18rem; }
+        .cm-node .rv-chip-dot { width: 0.33rem; height: 0.33rem; }
+        .cm-node-muted { opacity: 0.34; }
+        .cm-node-muted:is(:hover, :focus-visible) { opacity: 1; }
+        .cm-planned { border-color: var(--coverage-line-2); border-style: dashed; background: var(--coverage-panel-2); color: var(--rv-muted); }
+        .cm-planned .cm-company { white-space: normal; }
 
+        .cm-map-key { margin-bottom: 0.65rem; gap: 0.16rem 0.82rem; }
+        .cm-breach, .cm-direction-miss { color: var(--rv-alert-text); }
+        .cm-direction-miss { font-weight: 700; }
+        .cm-change { color: var(--rv-accent-text); }
+        .cm-layer {
+            display: grid;
+            grid-template-columns: minmax(11rem, 15rem) minmax(0, 1fr);
+            align-items: center;
+            gap: 0.55rem 0.85rem;
+            padding: 0.65rem 0.75rem;
+            border-top: 1px solid var(--coverage-line);
+        }
+        .cm-layer:first-child { border-top: 0; }
+        .cm-layer-heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 0.5rem; margin: 0; font-size: 0.91rem; line-height: 1.35; }
+        .cm-layer-heading span { color: var(--rv-muted); font-size: 0.73rem; font-weight: 500; }
+        .cm-layer > div, .cm-tile, .cm-rule, .cm-rule-head > span { min-width: 0; }
+        .cm-layer-description { margin-top: 0.22rem; font-size: 0.74rem; color: var(--rv-muted); }
+        .cm-layer-description summary { display: flex; align-items: baseline; gap: 0.28rem; list-style: none; cursor: pointer; }
+        .cm-layer-description summary::-webkit-details-marker, .cm-rule summary::-webkit-details-marker { display: none; }
+        .cm-layer-description summary::before { content: "▸"; color: var(--rv-accent-text); }
+        .cm-layer-description[open] summary::before { content: "▾"; }
+        .cm-layer-description summary span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .cm-layer-description[open] summary span { white-space: normal; overflow-wrap: anywhere; }
+        .cm-layer-description p { margin: 0.3rem 0 0; }
+        .cm-layer-stats { display: flex; align-items: center; flex-wrap: wrap; gap: 0.22rem 0.52rem; margin-top: 0.3rem; color: var(--rv-muted); font-size: 0.72rem; }
+        .cm-layer-stats strong { color: var(--coverage-ink); white-space: nowrap; }
+        .cm-distribution { display: flex; gap: 1px; width: 4.8rem; height: 0.38rem; border-radius: 999px; overflow: hidden; background: var(--coverage-line); }
+        .cm-distribution span { background: var(--tone); }
+        .cm-tiles { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+        .cm-tiles > li { flex: 0 0 7.5rem; min-width: 0; }
+        .cm-tile { height: 100%; gap: 0.12rem; padding: 0.27rem 0.38rem; line-height: 1.3; }
+        a.cm-tile { border-left: 4px solid var(--tone); }
+        a.cm-tile.cm-low { border-left-style: dashed; }
+        .coverage-map-page .shell a.cm-tile:hover { border-left-color: var(--tone); }
+        .cm-tile-top { display: flex; justify-content: space-between; align-items: baseline; gap: 0.15rem; }
+        .cm-tile-top .cm-number { font-size: 0.8rem; }
+        .cm-tile-badges { display: inline-flex; gap: 0.14rem; font-size: 0.72rem; }
+        .cm-company { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--rv-muted); font-size: 0.72rem; }
+        .cm-tile-foot { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.05rem 0.14rem; }
+        .cm-tile-foot .cm-number { font-size: 0.72rem; font-weight: 650; white-space: nowrap; }
+        .cm-tile-foot .cm-direction-miss { font-weight: 700; }
+        .cm-tile .rv-stance-chip { font-size: 0.72rem; padding: 0.05rem 0.23rem; gap: 0.14rem; }
+        .cm-tile.cm-planned .cm-number { font-size: 0.8rem; }
+        .cm-tile .rv-chip-dot { width: 0.35rem; height: 0.35rem; }
+        .cm-off-chain { margin-top: 0.65rem; padding: 0.7rem 0.75rem; }
+        .cm-off-chain h3 { font-size: 0.96rem; }
+        .cm-off-chain .cm-section-intro { margin-bottom: 0.55rem; }
+        .cm-off-chain a.cm-tile { background: var(--coverage-panel-2); border-block-style: dashed; border-right-style: dashed; }
+        .cm-empty { color: var(--rv-muted); margin: 0; padding: 0.65rem 0.75rem; font-size: 0.82rem; }
+        .cm-off-chain .cm-empty { padding: 0; }
+
+        .cm-rule { border-top: 1px solid var(--coverage-line); }
+        .cm-rule:first-child { border-top: 0; }
+        .cm-rule-head {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 8rem 1rem;
+            align-items: start;
+            gap: 0.45rem 0.7rem;
+            padding: 0.62rem 0.75rem;
+            list-style: none;
+            cursor: pointer;
+            font-size: 0.78rem;
+            line-height: 1.4;
+        }
+        .cm-rule-head:hover, .cm-rule[open] .cm-rule-head { background: var(--coverage-panel-2); }
+        .cm-rule-head::after { content: "▸"; color: var(--rv-accent-text); justify-self: center; }
+        .cm-rule[open] .cm-rule-head::after { content: "▾"; }
+        .cm-rule-label { display: block; color: var(--rv-accent-text); font-size: 0.72rem; font-weight: 700; }
+        .cm-rule-copy { display: block; overflow-wrap: anywhere; }
+        .cm-rule:not([open]) .cm-rule-copy { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+        .cm-rule-meta { display: grid; gap: 0.15rem; }
+        .cm-rule-date { color: var(--rv-muted); font-size: 0.72rem; }
+        .cm-rule-date time { white-space: nowrap; }
+        .cm-rule-signals { margin: 0; padding: 0.55rem 0.75rem 0.75rem; list-style: none; background: var(--coverage-panel-2); font-size: 0.78rem; }
+        .cm-rule-signals li { display: flex; align-items: baseline; gap: 0.5rem; margin-top: 0.28rem; }
+        .cm-rule-signals time { flex: none; }
+        .cm-rule-signals a { overflow-wrap: anywhere; }
+        .cm-rule-signals a, .cm-footer a { color: var(--rv-accent-text); }
+        .cm-rule-note { margin: 0; padding: 0.35rem 0.75rem 0; background: var(--coverage-panel-2); font-size: 0.77rem; color: var(--rv-muted); }
+        .cm-footer { margin-top: 1.35rem; }
+        .cm-footer p { margin-bottom: 0.25rem; }
+
+        .cm-dialog {
+            width: min(50rem, calc(100% - 1rem));
+            max-height: calc(100dvh - 1rem);
+            padding: 0.8rem;
+            border: 1px solid var(--coverage-line-2);
+            border-radius: 14px;
+            background: var(--coverage-panel);
+            color: var(--coverage-ink);
+            overflow-wrap: anywhere;
+        }
+        .cm-dialog::backdrop { background: var(--coverage-backdrop); opacity: 0.65; }
+        .cm-dialog-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.7rem; margin: 0 0 0.65rem; }
+        .cm-dialog-head h2 { margin: 0; font-size: 1.14rem; line-height: 1.4; }
+        .cm-dialog-head .cm-number { color: var(--rv-muted); font-size: 0.8rem; }
+        .cm-close { flex: none; font-size: 0.78rem; }
+        .cm-dialog .rv-vc-metrics { grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr)); }
+        .cm-dialog .rv-trigger-items li { flex-wrap: wrap; }
+        .cm-dialog-status { margin: 0 0 0.65rem; padding-inline-start: 1.35rem; font-size: 0.82rem; }
+        .cm-dialog-status small { display: block; color: var(--rv-muted); font-size: 0.72rem; }
+
+        @media (max-width: 1000px) {
+            .cm-layer-index { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+        }
         @media (max-width: 760px) {
-            .coverage-hero-top,
-            .layer-header,
-            .other-item {
-                flex-direction: column;
-                align-items: flex-start;
-            }
-
-            .coverage-map-page .shell-header-inner {
-                align-items: flex-start;
-                flex-direction: column;
-            }
-
-            .coverage-map-page .shell-nav {
-                width: 100%;
-                justify-content: space-between;
-            }
-
-            .coverage-map-page .shell,
-            .coverage-map-page .shell-header-inner {
-                padding-left: 1rem;
-                padding-right: 1rem;
-            }
-
-            .coverage-map-page .research-command-hero .hero-title {
-                font-size: clamp(1.55rem, 9vw, 2.1rem);
-            }
-
-            .chain-board-shell {
-                margin-left: -1rem;
-                margin-right: -1rem;
-                border-left: 0;
-                border-right: 0;
-                border-radius: 0;
-            }
-
-            .coverage-card-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .cross-check-grid {
-                grid-template-columns: 1fr;
-            }
+            .coverage-map-page :is(.shell, .shell-header-inner) { padding-inline: 0.85rem; }
+            .coverage-map-page .shell-header-inner { flex-direction: row; align-items: center; gap: 0.5rem; }
+            .coverage-map-page .shell-nav { flex: none; width: auto; }
+        }
+        @media (max-width: 640px) {
+            .coverage-map-page .shell-brand-title { gap: 0.28rem; font-size: 0.72rem; }
+            .coverage-map-page .lang-opt { min-width: 2.1rem; padding-inline: 0.4rem; }
+            .cm-layer-index { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .cm-section { margin-top: 1.4rem; }
+            .cm-layer { grid-template-columns: minmax(0, 1fr); }
+            .cm-tiles > li { flex-basis: calc((100% - 0.7rem) / 3); }
+            .cm-tile-foot { flex-direction: column; align-items: flex-start; }
+            .cm-rule-head { grid-template-columns: minmax(0, 1fr) 1rem; gap: 0.3rem 0.5rem; }
+            .cm-rule-head > span { grid-column: 1; }
+            .cm-rule-head::after { grid-column: 2; grid-row: 1; }
+            .cm-rule-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 0.4rem; }
+        }
+        @media (max-width: 360px) {
+            .cm-tiles > li { flex-basis: calc((100% - 0.35rem) / 2); }
         }
     </style>
 </head>
 <body class="coverage-map-page research-reference-page">
     <header class="shell-header">
         <div class="shell-header-inner">
-            <div class="shell-brand">
-                <div class="shell-brand-title shell-breadcrumb" aria-label="Breadcrumb">
-                    <a class="shell-breadcrumb-link" href="/invest/research/">Research</a>
-                    <span class="shell-breadcrumb-separator">/</span>
-                    <span class="shell-breadcrumb-current" aria-current="page">Coverage Map</span>
-                </div>
-                <span class="shell-brand-subtitle">AI Infrastructure Research Logic</span>
-            </div>
-            <nav class="shell-nav" aria-label="Page controls">
-                <div class="lang-switch" id="languageSwitch" role="group" aria-label="Language switch">
-                    <button class="lang-opt" type="button" data-lang="zh" aria-pressed="false">中文</button>
-                    <span class="divider">/</span>
+            <nav class="shell-brand-title shell-breadcrumb" id="breadcrumb" aria-label="Breadcrumb">
+                <a class="shell-breadcrumb-link" href="./" id="brandLink">Research</a>
+                <span class="shell-breadcrumb-separator" aria-hidden="true">/</span>
+                <span class="shell-breadcrumb-current" aria-current="page" id="brandCurrent">Coverage map</span>
+            </nav>
+            <div class="shell-nav">
+                <div class="lang-switch" id="languageSwitch" role="group" aria-label="Language">
+                    <button class="lang-opt" type="button" data-lang="zh" lang="zh" aria-pressed="false">中文</button>
+                    <span class="divider" aria-hidden="true">/</span>
                     <button class="lang-opt active" type="button" data-lang="en" aria-pressed="true">EN</button>
                 </div>
-                <button class="research-theme-toggle" id="researchThemeToggle" type="button" aria-label="Toggle theme">
+                <button class="research-theme-toggle" id="researchThemeToggle" type="button" aria-label="Dark theme" aria-pressed="false">
                     <span class="research-theme-mark" aria-hidden="true"></span>
                 </button>
-            </nav>
+            </div>
         </div>
     </header>
 
     <main class="shell">
-        <section class="hero research-command-hero coverage-hero">
-            <div class="research-hero-top coverage-hero-top">
-                <div class="research-hero-copy coverage-hero-copy">
-                    <div class="research-hero-kicker" id="pageKicker">AI INFRASTRUCTURE / COVERAGE</div>
-                    <h1 class="hero-title" id="pageTitle">AI Infrastructure Coverage Map</h1>
-                    <p class="hero-subtitle" id="pageSubtitle">This map breaks AI infrastructure into a researchable value chain.</p>
-                    <div class="research-hero-stat-grid" id="coverageStats" aria-label="Coverage map statistics">
-                        <div class="research-stat-card">
-                            <div class="research-stat-value">--</div>
-                            <div class="research-stat-label">Loading</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <section class="cm-hero" aria-labelledby="pageTitle">
+            <h1 id="pageTitle">AI Infrastructure Coverage Map</h1>
+            <div id="coverageSummary" aria-live="polite"></div>
         </section>
 
-        <section class="section chain-section" aria-labelledby="chainGraphHeading">
-            <div class="research-section-header">
-                <div class="research-section-titlebar">
-                    <span class="research-section-number">01</span>
-                    <h2 id="chainGraphHeading">Chain Graph</h2>
-                    <span class="research-section-rule" aria-hidden="true"></span>
-                </div>
-                <p id="chainGraphIntro">The chain graph shows current AI-infra validation reports and planned coverage gaps.</p>
-            </div>
-            <div class="research-toolbar" id="roleFilterBar" aria-label="Research role filter"></div>
-            <div class="chain-board-shell" id="chainGraph">
-                <div class="loading-state">Loading chain graph...</div>
-            </div>
-            <p class="chain-graph-caption" id="chainGraphCaption"></p>
+        <section class="cm-section" aria-labelledby="chainHeading">
+            <h2 id="chainHeading"></h2>
+            <p class="cm-section-intro" id="chainIntro"></p>
+            <div class="cm-filter" id="roleFilterBar" role="group"></div>
+            <a class="cm-skip" href="#mapHeading" id="skipBoard"></a>
+            <div class="cm-board" id="chainGraph" role="region" aria-labelledby="chainHeading" tabindex="0"></div>
         </section>
 
-        <section class="section">
-            <div class="research-section-header">
-                <div class="research-section-titlebar">
-                    <span class="research-section-number">02</span>
-                    <h2 id="mapHeading">AI Infrastructure Coverage Map</h2>
-                    <span class="research-section-rule" aria-hidden="true"></span>
-                </div>
-                <p id="mapIntro">每个层级回答一个不同的问题：需求在哪里出现、瓶颈在哪里形成、哪篇报告负责验证或证伪这条链。</p>
-            </div>
-            <div class="layer-stack" id="layerStack">
-                <div class="loading-state">Loading coverage map...</div>
-            </div>
+        <section class="cm-section" aria-labelledby="mapHeading">
+            <h2 id="mapHeading" tabindex="-1"></h2>
+            <p class="cm-section-intro" id="mapIntro"></p>
+            <div class="cm-map-key" id="mapKey"></div>
+            <div class="cm-layers" id="layerStack"></div>
+            <section class="cm-off-chain" aria-labelledby="otherHeading">
+                <h3 id="otherHeading"></h3>
+                <p class="cm-section-intro" id="otherIntro"></p>
+                <div id="otherCoverageList"></div>
+            </section>
         </section>
 
-        <section class="section" aria-labelledby="checkHeading">
-            <div class="research-section-header">
-                <div class="research-section-titlebar">
-                    <span class="research-section-number alt">03</span>
-                    <h2 id="checkHeading">Cross-Check Logic</h2>
-                    <span class="research-section-rule" aria-hidden="true"></span>
-                </div>
-                <p id="checkIntro">Chain-level if / then rules tie readings across layers together.</p>
-            </div>
-            <div class="cross-check-grid" id="crossCheckGrid"></div>
+        <section class="cm-section" aria-labelledby="checkHeading">
+            <h2 id="checkHeading"></h2>
+            <p class="cm-section-intro" id="checkIntro"></p>
+            <div class="cm-rules" id="crossCheckGrid"></div>
         </section>
 
-        <section class="section">
-            <div class="research-section-header">
-                <div class="research-section-titlebar">
-                    <span class="research-section-number">04</span>
-                    <h2 id="otherHeading">Other Coverage</h2>
-                    <span class="research-section-rule" aria-hidden="true"></span>
-                </div>
-                <p id="otherIntro">这些报告暂不承担 AI 基建链条验证角色，保留在完整研究覆盖中。</p>
-            </div>
-            <ul class="other-list" id="otherCoverageList"></ul>
-        </section>
-
-        <footer class="coverage-footer">
-            <p id="disclaimerText">免责声明：本页仅用于研究框架展示和信息交流，不构成任何投资建议，请自行完成尽职调查。</p>
-            <div class="footer-actions">
-                <a class="footer-link" href="/invest/research/" id="backToResearch">返回完整报告列表</a>
-                <a class="footer-link" href="/invest/research/monitoring-dashboard.html" id="toMonitoring">查看全书监控仪表盘</a>
+        <footer class="cm-footer">
+            <p id="disclaimerText"></p>
+            <div class="cm-footer-links">
+                <a href="./" id="backToResearch"></a>
+                <a href="monitoring-dashboard.html" id="toMonitoring"></a>
             </div>
         </footer>
     </main>
 
-    <script src="/shared/theme-switcher.js"></script>
-    <script src="/shared/report-utils.js"></script>
+    <dialog class="cm-dialog" id="verdictDialog" aria-labelledby="verdictDialogTitle"></dialog>
     <script src="/shared/lang-switch.js"></script>
-    <script>
-        const COVERAGE_MAP_URL = "/invest/research/data/coverage-map.json";
-        const REPORTS_DATA_URL = "/invest/research/data/reports.json";
+    <script src="tracking-rules.js"></script>
+    <script type="module">
+        import {
+            anchorReturn, buildModel, directionOutcome, esc, isRecentChange, lastStanceChange, loadResearchData, loc, median,
+            shortTicker, signedPct, STANCE_ORDER, STANCE_TONE, stanceChipHtml, stanceLabel,
+            verdictCardHtml, watchQueue
+        } from './research-viz.mjs';
 
-        const PAGE_LABELS = {
+        const labels = {
             zh: {
-                documentTitle: "AI 基建覆盖地图 | Atypical Life Club",
-                pageKicker: "AI 基础设施 · 研究覆盖",
-                chainGraphHeading: "链条图谱",
-                heroSubtitle: "把 AI 基建拆成一条有分工的价值链，追踪每一层的验证与证伪。",
-                chainGraphIntro: "我们不是选股，而是把 AI 基建拆成一条有分工的价值链——每一列是一个层级，每个节点是负责验证或证伪该层的报告。",
-                chainGraphCaption: "横向链条按研究层级排列；筛选角色时，非匹配节点会降低透明度，但仍保留链条位置，便于看缺口。",
-                plannedBadge: "计划中",
-                mapHeading: "AI 基建覆盖地图",
-                otherHeading: "Other Coverage",
-                checkHeading: "交叉校验逻辑",
-                checkIntro: "链级 if / then 规则，把不同层级的读数绑在一起，防止单点叙事被过度解读。",
-                ifLabel: "IF",
-                thenLabel: "THEN",
-                layerStat: "链条层级",
-                reportStat: "覆盖报告",
-                roleStat: "链条角色",
-                checkStat: "交叉校验",
-                roleFilterLabel: "按角色",
-                allRoles: "全部",
-                reportCount: "篇报告",
-                readReport: "阅读报告",
-                updated: "更新",
-                emptyLayers: "暂无可展示的 AI 基建链条报告。",
-                emptyOther: "暂无其他覆盖。",
-                loadError: "Coverage Map 数据加载失败，请稍后重试。",
-                backToResearch: "返回完整报告列表",
-                toMonitoring: "查看全书监控仪表盘"
+                brandLink: '研究中心', brandCurrent: '覆盖地图', breadcrumb: '当前位置', language: '语言', theme: '暗色主题',
+                pageTitle: 'AI 基建覆盖地图', loading: '正在加载覆盖地图…', chainHeading: '产业链泳道',
+                chainIntro: '横向浏览各层。节点显示立场和相对基准收益，筛选角色时其他节点淡出。',
+                roleFilter: '按角色', all: '全部', coverage: '覆盖', planned: '计划覆盖',
+                reports: (n) => n + ' 篇报告', selected: (n, total) => n + ' / ' + total + ' 篇',
+                mapHeading: '各层立场与表现', mapIntro: '格内是相对各报告基准的收益。点击格子查看判断卡。',
+                relative: '相对基准收益', median: '相对收益中位数',
+                conclusion: (n, layers) => '覆盖 ' + layers + ' 层，共 ' + n + ' 篇链上报告。',
+                layerCounts: '各层覆盖数', stanceCounts: '立场分布', skipBoard: '跳过泳道',
+                best: '最高', worst: '最低', noMedian: '暂无至少有 2 个收益样本的层。',
+                comparison: '相对收益中位数（n ≥ 2）', unfiltered: '页首汇总未筛选。',
+                plannedOnly: '无匹配报告，仅显示计划覆盖。', directionWrong: '方向判错',
+                description: '展开层级描述', noMatch: '当前角色筛选无匹配报告。', noLayers: '暂无可展示的链上报告。',
+                otherHeading: '链外报告 · 自锚点涨跌', absolute: '自锚点涨跌',
+                otherIntro: (n) => '共 ' + n + ' 篇，按设计不纳入判断台账。', offFilter: '链外报告没有产业链角色。切回「全部」可查看。',
+                checkHeading: '交叉校验 · 规则与信号', checkIntro: '现行规则按关联信号数排序。展开规则可查看最近 5 条信号。',
+                ifLabel: '如果', thenLabel: '则', signalCount: (n) => n + ' 条信号', latest: '最近命中',
+                noSignals: '暂无关联信号', missingSignals: '信号数据暂不可用。', noChecks: '暂无交叉校验规则。', retired: '已退役',
+                pending: '待重新裁定', adjudicated: '已重新裁定', inferred: '按规则推断',
+                pendingReports: (n) => n + ' 份报告待重新裁定',
+                breach: '越界', pendingBreach: '待重新裁定的越界', unlinked: '未关联立场触发条件', recent: '45 天内改过判', noStance: '暂无立场',
+                backToResearch: '返回研究中心', toMonitoring: '查看监控仪表盘', close: '关闭',
+                loadError: '覆盖地图数据加载失败，请稍后重试。'
             },
             en: {
-                documentTitle: "AI Infrastructure Coverage Map | Atypical Life Club",
-                pageKicker: "AI Infrastructure · Coverage",
-                chainGraphHeading: "Chain Graph",
-                heroSubtitle: "Decompose AI infrastructure into a value chain with distinct jobs, and track validation and falsification at every layer.",
-                chainGraphIntro: "We are not picking stocks; we decompose AI infrastructure into a value chain with distinct jobs — each column is a layer, each node a report that validates or falsifies it.",
-                chainGraphCaption: "The horizontal chain preserves layer position. When a role is selected, non-matching nodes dim but remain visible so gaps are still legible.",
-                plannedBadge: "Planned",
-                mapHeading: "AI Infrastructure Coverage Map",
-                otherHeading: "Other Coverage",
-                checkHeading: "Cross-Check Logic",
-                checkIntro: "Chain-level if / then rules tie readings across layers together, so no single-point narrative gets over-read.",
-                ifLabel: "IF",
-                thenLabel: "THEN",
-                layerStat: "Chain layers",
-                reportStat: "Reports",
-                roleStat: "Chain roles",
-                checkStat: "Cross-checks",
-                roleFilterLabel: "By role",
-                allRoles: "All",
-                reportCount: "reports",
-                readReport: "Read report",
-                updated: "Updated",
-                emptyLayers: "No AI infrastructure chain reports to display yet.",
-                emptyOther: "No other coverage.",
-                loadError: "Coverage Map data failed to load. Please try again later.",
-                backToResearch: "Back to full report list",
-                toMonitoring: "View monitoring dashboard"
+                brandLink: 'Research', brandCurrent: 'Coverage map', breadcrumb: 'Breadcrumb', language: 'Language', theme: 'Dark theme',
+                pageTitle: 'AI Infrastructure Coverage Map', loading: 'Loading coverage map…', chainHeading: 'Value-chain lanes',
+                chainIntro: 'Scroll across layers. Each node shows its stance and benchmark-relative return. Filtering dims other roles.',
+                roleFilter: 'By role', all: 'All', coverage: 'Coverage', planned: 'Planned coverage',
+                shortRoles: { 'architecture-check': 'Arch. check', dashboard: 'Dash.' },
+                reports: (n) => n + (n === 1 ? ' report' : ' reports'), selected: (n, total) => n + ' of ' + total + ' reports',
+                mapHeading: 'Stance and performance by layer', mapIntro: 'Tiles show returns relative to each report’s benchmark. Select a tile to open its verdict card.',
+                relative: 'Return vs benchmark', median: 'Median relative return',
+                conclusion: (n, layers) => 'Coverage spans ' + layers + ' layers and ' + n + ' chain reports.',
+                layerCounts: 'Coverage counts by layer', stanceCounts: 'Stance distribution', skipBoard: 'Skip value-chain lanes',
+                best: 'Highest', worst: 'Lowest', noMedian: 'No layer has at least two relative returns.',
+                comparison: 'Median relative return (n ≥ 2)', unfiltered: 'Overview shows all reports.',
+                plannedOnly: 'No matching reports. Showing planned coverage.', directionWrong: 'Direction wrong',
+                description: 'Expand layer description', noMatch: 'No reports match this role.', noLayers: 'No chain reports available.',
+                otherHeading: 'Off-chain reports · Price change since anchor', absolute: 'Price change since anchor',
+                otherIntro: (n) => n + ' reports outside the verdict ledger by design.', offFilter: 'Off-chain reports have no chain role. Select “All” to view them.',
+                checkHeading: 'Cross-checks · Rules and signals', checkIntro: 'Active rules are sorted by linked signal count. Open a rule to see its five most recent signals.',
+                ifLabel: 'If', thenLabel: 'Then', signalCount: (n) => n + (n === 1 ? ' signal' : ' signals'), latest: 'Latest match',
+                noSignals: 'No linked signals', missingSignals: 'Signal data unavailable.', noChecks: 'No cross-check rules available.', retired: 'Retired',
+                pending: 'Pending reassessment', adjudicated: 'Reassessed', inferred: 'Inferred by rule',
+                pendingReports: (n) => n + (n === 1 ? ' report' : ' reports') + ' with a breach pending reassessment',
+                breach: 'Breach', pendingBreach: 'Breach pending reassessment', unlinked: 'No linked stance trigger', recent: 'Stance changed in the last 45 days', noStance: 'No stance',
+                backToResearch: 'Back to research', toMonitoring: 'View monitoring dashboard', close: 'Close',
+                loadError: 'Coverage map data could not load. Please try again later.'
             }
         };
 
-        const state = {
-            coverage: null,
-            reports: [],
-            roleFilter: "all",
-            openLayers: {}
-        };
+        const $ = (id) => document.getElementById(id);
+        let lang = chooseInitialLanguage();
+        const text = () => labels[lang];
+        const localize = (value) => loc(value, lang);
+        const tone = (stance) => 'rv-tone-' + (STANCE_TONE[stance] || 'neutral');
+        const ticker = (report) => shortTicker(report.priceSymbol || report.ticker || report.id);
+        const formatDate = (date) => date ? '<time datetime="' + esc(date) + '">' + esc(date) + '</time>' : '—';
+        const descriptionStarts = { zh: { if: /^如果\s*/, then: /^则\s*/ }, en: { if: /^if\s+/i, then: /^then\s+/i } };
+        const empty = (message) => '<p class="cm-empty">' + esc(message) + '</p>';
+        const localizedHref = (path, hash = '') => path + '?lang=' + lang + hash;
+        const chip = (report) => stanceChipHtml(report.stance, null, lang, { short: true });
 
-        let currentLang = chooseInitialLanguage();
+        let model;
+        let coverage;
+        let selectedRole = 'all';
+        let allLayers = [];
+        let offChainReports = [];
+        const breachesByReport = new Map();
+        const signalsByRule = new Map();
+        const openDescriptions = new Set();
+        const openRules = new Set();
 
-        document.addEventListener("DOMContentLoaded", async () => {
-            bindLanguageSwitch();
-            bindThemeToggle();
-            await loadData();
-            renderPage();
-        });
+        const relativeReturn = (report) => model.verdictById.get(report.id)?.relativePct;
+        const roleMatches = (report) => selectedRole === 'all' || report.chainRole === selectedRole;
 
-        async function loadData() {
-            try {
-                const [coverageResponse, reportsResponse] = await Promise.all([
-                    fetch(COVERAGE_MAP_URL, { cache: "no-store" }),
-                    fetch(REPORTS_DATA_URL, { cache: "no-store" })
-                ]);
-
-                if (!coverageResponse.ok) throw new Error(`coverage HTTP ${coverageResponse.status}`);
-                if (!reportsResponse.ok) throw new Error(`reports HTTP ${reportsResponse.status}`);
-
-                const coverage = await coverageResponse.json();
-                const reports = await reportsResponse.json();
-
-                state.coverage = coverage;
-                state.reports = Array.isArray(reports)
-                    ? sortReportsByLatestUpdate(reports.filter(isCurrentReport))
-                    : [];
-            } catch (error) {
-                console.error("Failed to load coverage map:", error);
-                state.coverage = null;
-                state.reports = [];
-            }
+        function layerReturnStats(reports) {
+            const values = reports.map(relativeReturn).filter(Number.isFinite);
+            return { sample: values.length, value: median(values) };
         }
 
-        function renderPage() {
-            const labels = getLabels();
-            document.documentElement.lang = currentLang === "zh" ? "zh-CN" : "en";
-            document.title = labels.documentTitle;
-            renderLanguageSwitchUI(currentLang);
-            syncThemeButton();
-            syncLanguageQuery(currentLang);
-
-            if (!state.coverage) {
-                renderLoadError(labels.loadError);
-                return;
-            }
-
-            const page = state.coverage.page || {};
-            setText("pageKicker", labels.pageKicker);
-            setText("pageTitle", localize(page.title));
-            setText("pageSubtitle", labels.heroSubtitle || localize(page.subtitle));
-            setText("chainGraphHeading", labels.chainGraphHeading);
-            setText("chainGraphIntro", labels.chainGraphIntro);
-            setText("chainGraphCaption", labels.chainGraphCaption);
-            setText("mapHeading", labels.mapHeading);
-            setText("mapIntro", localize(page.mapIntro));
-            setText("checkHeading", labels.checkHeading);
-            setText("checkIntro", labels.checkIntro);
-            setText("otherHeading", labels.otherHeading);
-            setText("otherIntro", localize(page.otherIntro));
-            setText("disclaimerText", localize(page.disclaimer));
-            setText("backToResearch", labels.backToResearch);
-            setText("toMonitoring", labels.toMonitoring);
-
-            renderCoverageStats();
-            renderRoleFilters();
-            renderChainGraph();
-            renderLayers();
-            renderCrossChecks();
-            renderOtherCoverage();
+        function returnLabel(value, directionWrong, className = '') {
+            const classes = [className, directionWrong && 'cm-direction-miss'].filter(Boolean).join(' ');
+            return '<span class="' + classes + '">' + signedPct(value) + (directionWrong ? ' <span aria-hidden="true">×</span>' : '') + '</span>';
         }
 
-        function chainReports() {
-            return state.reports.filter((report) => report.chainLayer);
+        function stanceCounts(reports) {
+            return STANCE_ORDER.map((stance) => ({
+                stance, count: reports.filter((report) => report.stance === stance).length
+            })).filter(({ count }) => count > 0);
         }
 
-        function roleFilterOptions() {
-            const labels = getLabels();
-            const roles = Array.isArray(state.coverage?.roles) ? state.coverage.roles : [];
-            const orderedRoleIds = ["common-constraint", "risk-anchor", "architecture-check", "dashboard"];
-            const orderedRoles = [
-                ...orderedRoleIds.map((roleId) => roles.find((role) => role.id === roleId)).filter(Boolean),
-                ...roles.filter((role) => !orderedRoleIds.includes(role.id))
-            ];
-            return [
-                { id: "all", label: labels.allRoles },
-                ...orderedRoles.map((role) => ({ id: role.id, label: localize(role.label) }))
-            ];
+        function reportUrl(report) {
+            const url = new URL(report.file || 'reports/view.html?id=' + encodeURIComponent(report.id), location.href);
+            url.searchParams.set('lang', lang);
+            return url.href;
         }
 
-        function roleMatches(report) {
-            return state.roleFilter === "all" || report.chainRole === state.roleFilter;
+        function companyName(report) {
+            const company = report.company || ticker(report);
+            if (lang !== 'en' || !/[\u3400-\u9fff]/u.test(company)) return company;
+            return report.titleEn?.split(' Deep Research Report')[0].trim() || ticker(report);
         }
 
-        function renderCoverageStats() {
-            const root = document.getElementById("coverageStats");
-            if (!root || !state.coverage) return;
-            const labels = getLabels();
-            const reports = chainReports();
-            const roleCount = new Set(reports.map((report) => report.chainRole).filter(Boolean)).size;
-            const stats = [
-                { value: String((Array.isArray(state.coverage.layers) ? state.coverage.layers : []).length), label: labels.layerStat },
-                { value: String(reports.length), label: labels.reportStat },
-                { value: String(roleCount), label: labels.roleStat },
-                { value: String((Array.isArray(state.coverage.crossChecks) ? state.coverage.crossChecks : []).filter((check) => check.status !== "retired").length), label: labels.checkStat }
-            ];
+        function distributionBar(groups) {
+            if (!groups.length) return '';
+            const distribution = groups.map(({ stance, count }) => stanceLabel(stance, lang) + ' ' + count).join(' · ');
+            const label = text().stanceCounts + ' · ' + distribution;
+            return '<span class="cm-distribution" role="img" aria-label="' + esc(label) + '" title="' + esc(label) + '">' +
+                groups.map(({ stance, count }) => '<span class="' + tone(stance) + '" style="flex:' + count + '"></span>').join('') + '</span>';
+        }
 
-            root.innerHTML = stats.map((stat) => `
-                <div class="research-stat-card">
-                    <div class="research-stat-value">${escapeHtml(stat.value)}</div>
-                    <div class="research-stat-label">${escapeHtml(stat.label)}</div>
-                </div>
-            `).join("");
+        function renderCoverageSummary() {
+            const t = text();
+            const reports = allLayers.flatMap((entry) => entry.reports);
+            const medians = allLayers.map(({ layer, reports }) => ({ layer, ...layerReturnStats(reports) }))
+                .filter(({ sample }) => sample >= 2).sort((a, b) => b.value - a.value);
+            const edge = (value) => medians.filter((entry) => entry.value === value)
+                .map(({ layer, sample }) => esc(localize(layer.title)) + ' <strong>' + signedPct(value) + '</strong> (n=' + sample + ')')
+                .join(lang === 'zh' ? '、' : ', ');
+            const performance = medians.length
+                ? esc(t.comparison) + ' · ' + esc(t.best) + ' ' + edge(medians[0].value) + ' · ' + esc(t.worst) + ' ' + edge(medians.at(-1).value)
+                : esc(t.noMedian);
+            $('coverageSummary').innerHTML =
+                '<p class="cm-conclusion">' + esc(t.conclusion(reports.length, allLayers.length)) + ' ' + performance + '</p>' +
+                (selectedRole !== 'all' ? '<p class="cm-unfiltered">' + esc(t.unfiltered) + '</p>' : '') +
+                '<div class="cm-stance-key" role="group" aria-label="' + esc(t.stanceCounts) + '">' +
+                stanceCounts(reports).map(({ stance, count }) => '<span>' + stanceChipHtml(stance, null, lang) + '<b>' + count + '</b></span>').join('') + '</div>' +
+                '<ul class="cm-layer-index" role="list" aria-label="' + esc(t.layerCounts) + '">' +
+                allLayers.map(({ layer, reports }) => '<li><span>' + esc(localize(layer.title)) + '</span><b>' + reports.length + '</b></li>').join('') + '</ul>';
         }
 
         function renderRoleFilters() {
-            const root = document.getElementById("roleFilterBar");
-            if (!root || !state.coverage) return;
-            const labels = getLabels();
-            root.innerHTML = `
-                <span class="research-toolbar-label">${escapeHtml(labels.roleFilterLabel)}</span>
-                ${roleFilterOptions().map((option) => `
-                    <button class="research-chip-btn${option.id === state.roleFilter ? " active" : ""}" type="button" data-role-filter="${escapeHtml(option.id)}" aria-pressed="${option.id === state.roleFilter ? "true" : "false"}">${escapeHtml(option.label)}</button>
-                `).join("")}
-            `;
-            root.querySelectorAll("[data-role-filter]").forEach((button) => {
-                button.addEventListener("click", () => {
-                    const role = button.getAttribute("data-role-filter") || "all";
-                    if (role === state.roleFilter) return;
-                    state.roleFilter = role;
-                    renderRoleFilters();
-                    renderChainGraph();
-                    renderLayers();
-                });
-            });
+            const t = text();
+            const order = ['common-constraint', 'risk-anchor', 'architecture-check', 'dashboard'];
+            const options = [{ id: 'all', label: t.all }, ...(coverage.roles || []).slice().sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id))];
+            const root = $('roleFilterBar');
+            root.setAttribute('aria-label', t.roleFilter);
+            root.innerHTML = '<span aria-hidden="true">' + esc(t.roleFilter) + '</span>' + options.map(({ id, label }) =>
+                '<button type="button" data-role-filter="' + esc(id) + '" aria-controls="coverageSummary chainGraph layerStack otherCoverageList" aria-pressed="' + (id === selectedRole) + '">' +
+                esc(localize(label)) + '</button>').join('');
         }
 
         function renderChainGraph() {
-            const root = document.getElementById("chainGraph");
-            if (!root) return;
-
-            const layers = Array.isArray(state.coverage.layers) ? state.coverage.layers : [];
-            const planned = Array.isArray(state.coverage.planned) ? state.coverage.planned : [];
-            const chainReports = sortGraphReports(state.reports.filter((report) => report.chainLayer));
-            const entries = layers
-                .map((layer) => ({
-                    layer,
-                    reports: chainReports.filter((report) => report.chainLayer === layer.id),
-                    planned: planned.filter((item) => item.layer === layer.id)
-                }))
-                .filter((entry) => entry.reports.length || entry.planned.length);
-
-            if (!entries.length) {
-                root.innerHTML = `<div class="empty-state">${escapeHtml(getLabels().emptyLayers)}</div>`;
-                return;
-            }
-
-            root.innerHTML = `
-                <div class="chain-board" role="list" aria-label="${escapeHtml(getLabels().chainGraphHeading)}">
-                    ${entries.map(renderBoardLane).join("")}
-                </div>
-            `;
-            renderBoardLegend();
+            const t = text();
+            const root = $('chainGraph');
+            const scrollLeft = root.scrollLeft;
+            const lanes = allLayers.map(({ layer, reports, planned }) => {
+                const matched = reports.filter(roleMatches).length;
+                if (!matched && (selectedRole !== 'all' || !planned.length)) return '';
+                const count = selectedRole === 'all' ? t.reports(reports.length) : t.selected(matched, reports.length);
+                const nodes = matched ? reports.map(renderBoardNode).join('') : '';
+                return '<li class="cm-lane" data-layer="' + esc(layer.id) + '"><h3>' + esc(localize(layer.title)) + '</h3><p class="cm-lane-count">' +
+                    esc(matched ? count : t.plannedOnly) + '</p><ul role="list">' + nodes +
+                    planned.map((item) => renderPlanned(item, true)).join('') + '</ul></li>';
+            }).join('');
+            root.innerHTML = lanes ? '<ul class="cm-lanes" role="list">' + lanes + '</ul>' : empty(selectedRole === 'all' ? t.noLayers : t.noMatch);
+            root.scrollLeft = scrollLeft;
         }
 
-        function renderBoardLane(entry, laneIndex) {
-            const laneNodes = [
-                ...entry.reports.map((report) => renderBoardReportNode(report)),
-                ...entry.planned.map((item) => renderBoardPlannedNode(item))
-            ].join("");
-            const nodeCount = entry.reports.length + entry.planned.length;
-            const countText = `${layerCode(entry.layer.id)} · ${nodeCount}`;
-
-            return `
-                <div class="chain-lane" role="listitem" data-layer="${escapeHtml(entry.layer.id)}">
-                    <div class="chain-lane-kicker">
-                        <span class="chain-lane-index">${String(laneIndex + 1).padStart(2, "0")}</span>
-                        <span class="chain-lane-dot" aria-hidden="true"></span>
-                    </div>
-                    <div class="chain-lane-title">${escapeHtml(localize(entry.layer.title))}</div>
-                    <div class="chain-lane-count">${escapeHtml(countText)}</div>
-                    <div class="chain-lane-nodes">
-                        ${laneNodes}
-                    </div>
-                </div>
-            `;
+        function renderBoardNode(report) {
+            const role = (coverage.roles || []).find(({ id }) => id === report.chainRole);
+            const roleText = localize(role?.label) || text().coverage;
+            const nodeRole = text().shortRoles?.[report.chainRole] || roleText;
+            const value = relativeReturn(report);
+            const miss = directionOutcome(report.stance, value) === 'miss';
+            const label = [companyName(report), ticker(report), stanceLabel(report.stance, lang), roleText,
+                text().relative + ' ' + signedPct(value), miss && text().directionWrong].filter(Boolean).join(' · ');
+            return '<li><a class="cm-node ' + tone(report.stance) + (roleMatches(report) ? '' : ' cm-node-muted') +
+                '" href="' + esc(reportUrl(report)) + '" aria-label="' + esc(label) + '" title="' + esc(label) + '">' +
+                '<span class="cm-node-top"><strong>' + esc(ticker(report)) + '</strong>' + returnLabel(value, miss) + '</span>' +
+                '<span class="cm-node-meta">' + chip(report) + '<span class="cm-node-role">' + esc(nodeRole) + '</span></span></a></li>';
         }
 
-        function renderBoardReportNode(report) {
-            const role = findRole(report.chainRole);
-            const roleLabel = role ? localize(role.label) : (currentLang === "zh" ? "覆盖" : "Coverage");
-            const mutedClass = roleMatches(report) ? "" : " chain-node-muted";
-            const className = `chain-node-card ${roleClass(report.chainRole)}${mutedClass}`;
-            const title = `${reportCompanyName(report)} · ${shortTicker(report.ticker)}`;
-
-            return `
-                <a class="${className}" href="${escapeHtml(reportUrl(report))}" title="${escapeHtml(title)}">
-                    <span class="chain-node-ticker">${escapeHtml(shortTicker(report.ticker))}</span>
-                    <span class="chain-node-role">${escapeHtml(roleLabel)}</span>
-                </a>
-            `;
+        function renderPlanned(item, inBoard = false) {
+            const title = localize(item.label);
+            const label = item.ticker + ' · ' + text().planned + (title ? ' · ' + title : '');
+            return '<li><span class="' + (inBoard ? 'cm-node' : 'cm-tile') + ' cm-planned" role="img" aria-label="' + esc(label) + '" title="' + esc(label) + '">' +
+                '<strong class="' + (inBoard ? 'cm-node-top' : 'cm-tile-top cm-number') + '">' + esc(item.ticker) + '</strong>' +
+                '<span class="cm-company">' + esc(text().planned) + '</span></span></li>';
         }
 
-        function renderBoardPlannedNode(item) {
-            const ticker = item.ticker || "";
-            const label = localize(item.label) || ticker || getLabels().plannedBadge;
-
-            return `
-                <span class="chain-node-card chain-node-planned" title="${escapeHtml(label)}">
-                    <span class="chain-node-ticker">${escapeHtml(shortTicker(ticker))}</span>
-                    <span class="chain-node-role">${escapeHtml(getLabels().plannedBadge)}</span>
-                </span>
-            `;
+        function renderLayerDescription(layer) {
+            const description = localize(layer.description).trim();
+            if (!description) return '';
+            const first = typeof Intl.Segmenter === 'function'
+                ? new Intl.Segmenter(lang, { granularity: 'sentence' }).segment(description).containing(0)?.segment
+                : description.match(/^.*?(?:[。！？!?]|\.(?=\s|$))/u)?.[0];
+            const lead = first?.trim() || description;
+            return '<details class="cm-layer-description" data-description="' + esc(layer.id) + '"' + (openDescriptions.has(layer.id) ? ' open' : '') +
+                '><summary title="' + esc(text().description) + '"><span>' + esc(lead) + '</span></summary>' +
+                (lead !== description ? '<p>' + esc(description.slice(lead.length).trim()) + '</p>' : '') + '</details>';
         }
 
-        function renderBoardLegend() {
-            const caption = document.getElementById("chainGraphCaption");
-            if (!caption || !state.coverage || !Array.isArray(state.coverage.roles)) return;
-            const order = ["common-constraint", "risk-anchor", "architecture-check", "dashboard"];
-            const roles = order
-                .map((roleId) => state.coverage.roles.find((role) => role.id === roleId))
-                .filter(Boolean);
-            const legend = roles.map((role) => `
-                <span class="chain-board-legend-item ${roleClass(role.id)}">
-                    <span class="chain-board-legend-dot" aria-hidden="true"></span>
-                    ${escapeHtml(localize(role.label))}
-                </span>
-            `).join("");
-
-            caption.innerHTML = `
-                <span>${escapeHtml(getLabels().chainGraphCaption)}</span>
-                <span class="chain-board-legend">${legend}</span>
-            `;
+        function renderLayer({ layer, reports, planned }) {
+            const matches = reports.filter(roleMatches);
+            // Planned gaps only count while unfiltered; a role filter hides layers with no match.
+            const layerReports = selectedRole === 'all' ? [...matches, ...planned] : matches;
+            if (!layerReports.length) return "";
+            const t = text();
+            const { sample, value } = layerReturnStats(matches);
+            const size = selectedRole === 'all' ? '(n=' + sample + ')' : '(n=' + sample + ' / ' + reports.length + ')';
+            return '<article class="cm-layer" data-layer="' + esc(layer.id) + '"><div>' +
+                '<h3 class="cm-layer-heading">' + esc(localize(layer.title)) + ' <span>' + esc(t.reports(matches.length)) + '</span></h3>' +
+                renderLayerDescription(layer) + '<div class="cm-layer-stats">' + distributionBar(stanceCounts(matches)) +
+                '<span>' + esc(t.median) + ' <strong class="cm-number">' + signedPct(value) + '</strong> ' + size + '</span>' +
+                (matches.length ? '' : '<span>' + esc(t.plannedOnly) + '</span>') + '</div>' +
+                '</div><ul class="cm-tiles" role="list">' + matches.map(renderTile).join('') + planned.map((item) => renderPlanned(item)).join('') + '</ul></article>';
         }
 
-        function roleClass(roleId) {
-            if (roleId === "common-constraint") return "role-common-constraint";
-            if (roleId === "risk-anchor") return "role-risk-anchor";
-            if (roleId === "architecture-check") return "role-architecture-check";
-            if (roleId === "dashboard") return "role-dashboard";
-            return "role-coverage";
+        function renderTile(report) {
+            const t = text();
+            const company = companyName(report);
+            const value = report.chainLayer ? relativeReturn(report) : anchorReturn(report, model);
+            const miss = Boolean(report.chainLayer) && directionOutcome(report.stance, value) === 'miss';
+            const tileClass = tone(report.stance) + (report.conviction === 'low' ? ' cm-low' : '');
+            const breaches = breachesByReport.get(report.id) || [];
+            const pending = breaches.find((breach) => breach.pending);
+            const unlinked = breaches.find((breach) => breach.unlinked);
+            const recent = isRecentChange(lastStanceChange(report));
+            const breachLabel = pending ? t.pendingBreach + (pending.inferred ? ' · ' + t.inferred : '') :
+                unlinked ? t.breach + ' · ' + t.unlinked + ' · ' + t.inferred : '';
+            const accessible = [ticker(report), company, report.stance ? stanceLabel(report.stance, lang) : t.noStance,
+                (report.chainLayer ? t.relative : t.absolute) + ' ' + signedPct(value), miss && t.directionWrong, breachLabel, recent && t.recent].filter(Boolean).join(' · ');
+            return '<li><a class="cm-tile ' + tileClass + '" href="' + esc(reportUrl(report)) + '" title="' + esc(accessible) +
+                '" aria-label="' + esc(accessible) + '"' + (report.stance ? ' data-report-id="' + esc(report.id) + '" aria-haspopup="dialog"' : '') +
+                '><span class="cm-tile-top"><strong class="cm-number">' + esc(ticker(report)) + '</strong><span class="cm-tile-badges" aria-hidden="true">' +
+                (pending ? '<span class="cm-breach">▲</span>' : unlinked ? '<span class="cm-breach">△</span>' : '') + (recent ? '<span class="cm-change">◆</span>' : '') + '</span></span>' +
+                '<span class="cm-company">' + esc(company) + '</span><span class="cm-tile-foot">' +
+                (chip(report) || '<span class="cm-company">' + esc(t.noStance) + '</span>') + returnLabel(value, miss, 'cm-number') + '</span></a></li>';
         }
 
-        function layerCode(layerId) {
-            const codes = {
-                "semicap-equipment": "P2",
-                "eda-ip": "P2",
-                foundry: "P1",
-                "advanced-packaging": "P1",
-                compute: "P0",
-                "custom-merchant-silicon": "P0",
-                "memory-storage": "P1",
-                networking: "P1",
-                interconnect: "P1",
-                optical: "P1",
-                power: "P1",
-                "datacenter-facility": "P1",
-                resources: "P3",
-                "demand-risk": "P0"
-            };
-            return codes[layerId] || "AI";
-        }
-
-        function sortGraphReports(reports) {
-            return [...reports].sort((left, right) => {
-                const layerDiff = String(left.chainLayer || "").localeCompare(String(right.chainLayer || ""));
-                if (layerDiff) return layerDiff;
-                const rankDiff = reportLayerRank(left) - reportLayerRank(right);
-                if (rankDiff) return rankDiff;
-                return shortTicker(left.ticker).localeCompare(shortTicker(right.ticker), undefined, { numeric: true });
+        function rememberDetails(root, key, open) {
+            root.querySelectorAll('details[data-' + key + ']').forEach((details) => {
+                const id = details.dataset[key];
+                if (details.open) open.add(id);
+                else open.delete(id);
             });
         }
+
+        function renderMaps() {
+            const t = text();
+            rememberDetails($('layerStack'), 'description', openDescriptions);
+            $('layerStack').innerHTML = allLayers.map(renderLayer).join('') || empty(selectedRole === 'all' ? t.noLayers : t.noMatch);
+            $('otherIntro').textContent = t.otherIntro(offChainReports.length);
+            $('otherCoverageList').innerHTML = selectedRole === 'all'
+                ? '<ul class="cm-tiles" role="list">' + offChainReports.map(renderTile).join('') + '</ul>'
+                : empty(t.offFilter);
+            const breaches = [...breachesByReport.values()].flat().filter(({ report }) => roleMatches(report));
+            const pending = breaches.filter((breach) => breach.pending);
+            const reportCount = new Set(pending.map(({ report }) => report.id)).size;
+            $('mapKey').innerHTML = (reportCount ? '<span><span class="cm-breach" aria-hidden="true">▲</span> ' + esc(t.pendingReports(reportCount)) +
+                (pending.every((breach) => breach.inferred) ? ' · ' + esc(t.inferred) : '') + '</span>' : '') +
+                (breaches.some((breach) => breach.unlinked) ? '<span><span class="cm-breach" aria-hidden="true">△</span> ' +
+                    esc(t.breach) + ' · ' + esc(t.unlinked) + ' · ' + esc(t.inferred) + '</span>' : '') +
+                '<span><span class="cm-change" aria-hidden="true">◆</span> ' + esc(t.recent) + '</span>' +
+                '<span><span class="cm-direction-miss" aria-hidden="true">×</span> ' + esc(t.directionWrong) + '</span>';
+        }
+
+        function renderCrossChecks() {
+            const t = text();
+            const root = $('crossCheckGrid');
+            rememberDetails(root, 'rule', openRules);
+            const checks = (coverage.crossChecks || []).map((check) => ({ check, signals: signalsByRule.get(check.id) || [] }));
+            checks.sort((a, b) => Number(a.check.status === 'retired') - Number(b.check.status === 'retired') ||
+                b.signals.length - a.signals.length || String(b.signals[0]?.date || '').localeCompare(String(a.signals[0]?.date || '')));
+            root.innerHTML = checks.map(({ check, signals }) => {
+                const retired = check.status === 'retired';
+                const field = (key, label) => '<span><span class="cm-rule-label">' + esc(label) + '</span><span class="cm-rule-copy">' +
+                    esc(localize(check[key]).replace(descriptionStarts[lang][key], '')) + '</span></span>';
+                const recent = signals.slice(0, 5).map((signal) => {
+                    const hash = '#signal-' + String(signal.id).replace(/[^A-Za-z0-9_-]/g, '-');
+                    const url = localizedHref('monitoring-dashboard.html', hash);
+                    return '<li>' + formatDate(signal.date) + '<a href="' + esc(url) + '">' + esc(localize(signal.title) || signal.id) + '</a></li>';
+                });
+                const unavailable = !Array.isArray(model.data.signals);
+                return '<details class="cm-rule" data-rule="' + esc(check.id) + '"' + (openRules.has(check.id) ? ' open' : '') + '>' +
+                    '<summary class="cm-rule-head">' + field('if', t.ifLabel) + field('then', t.thenLabel) + '<span class="cm-rule-meta">' +
+                    '<strong>' + esc(unavailable ? '—' : t.signalCount(signals.length)) + '</strong>' +
+                    '<span class="cm-rule-date">' + esc(t.latest) + ' ' + formatDate(signals[0]?.date) + '</span>' +
+                    (retired ? '<span class="cm-rule-date">' + esc(t.retired) + '</span>' : '') + '</span></summary>' +
+                    (retired && check.retirementNote ? '<p class="cm-rule-note">' + esc(localize(check.retirementNote)) + '</p>' : '') +
+                    (recent.length ? '<ol class="cm-rule-signals">' + recent.join('') + '</ol>' : empty(unavailable ? t.missingSignals : t.noSignals)) + '</details>';
+            }).join('') || empty(t.noChecks);
+        }
+
+        function renderVerdict(report) {
+            const dialog = $('verdictDialog');
+            const breaches = breachesByReport.get(report.id) || [];
+            const t = text();
+            const status = breaches.map(({ item, duty, adjudicated, unlinked, pending, inferred }) => {
+                const dutyLabel = window.ResearchTracking.triggerDutyLabel(duty, lang);
+                const state = dutyLabel || (adjudicated ? t.adjudicated : unlinked ? t.unlinked : pending ? t.pending : '');
+                return '<li><strong class="cm-breach">' + esc(t.breach) + '</strong> · ' + esc(localize(item.metric) || item.id) +
+                    '<small>' + formatDate(item.readingAsOf) + (state ? ' · ' + esc(state) : '') +
+                    (inferred ? ' · ' + esc(t.inferred) : '') + '</small></li>';
+            }).join('');
+            dialog.innerHTML = '<header class="cm-dialog-head"><div><h2 id="verdictDialogTitle">' + esc(companyName(report)) + '</h2><span class="cm-number">' +
+                esc(ticker(report)) + '</span></div><form method="dialog"><button class="cm-close" autofocus aria-label="' + esc(t.close) + '">×</button></form></header>' +
+                (status ? '<ul class="cm-dialog-status">' + status + '</ul>' : '') +
+                verdictCardHtml(report, model, lang, { reportHref: reportUrl(report), enhanced: true });
+        }
+
+        function renderChrome() {
+            const t = text();
+            document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+            document.title = (localize(coverage?.page?.title) || t.pageTitle) + ' | Atypical Life Club';
+            syncLanguageQuery(lang);
+            renderLanguageSwitchUI(lang);
+            $('breadcrumb').setAttribute('aria-label', t.breadcrumb);
+            $('languageSwitch').setAttribute('aria-label', t.language);
+            syncTheme();
+            for (const id of ['brandLink', 'brandCurrent', 'chainHeading', 'chainIntro', 'skipBoard', 'mapHeading', 'mapIntro', 'otherHeading', 'checkHeading', 'checkIntro', 'backToResearch', 'toMonitoring']) {
+                $(id).textContent = t[id];
+            }
+            $('pageTitle').textContent = localize(coverage?.page?.title) || t.pageTitle;
+            $('disclaimerText').textContent = localize(coverage?.page?.disclaimer);
+            $('brandLink').href = localizedHref('./');
+            $('backToResearch').href = localizedHref('./');
+            $('toMonitoring').href = localizedHref('monitoring-dashboard.html');
+        }
+
+        function syncTheme() {
+            const dark = document.documentElement.dataset.theme === 'dark';
+            document.body.classList.toggle('dark', dark);
+            const button = $('researchThemeToggle');
+            button.setAttribute('aria-pressed', String(dark));
+            button.setAttribute('aria-label', text().theme);
+            button.title = text().theme;
+        }
+
+        function applyTheme(theme) {
+            document.documentElement.dataset.theme = theme;
+            syncTheme();
+        }
+
+        function renderPage() {
+            renderChrome();
+            if (!model) {
+                $('coverageSummary').textContent = text().loading;
+                return;
+            }
+            if (!coverage || !Array.isArray(model.data.reports)) {
+                $('coverageSummary').innerHTML = empty(text().loadError);
+                return;
+            }
+            renderCoverageSummary();
+            renderRoleFilters();
+            renderChainGraph();
+            renderMaps();
+            renderCrossChecks();
+        }
+
+        function prepareData(data) {
+            model = buildModel(data);
+            coverage = data.coverage;
+            allLayers = model.layers.map((layer) => ({
+                layer,
+                reports: sortLayerReports(model.current.filter((report) => report.chainLayer === layer.id)),
+                planned: model.planned.filter((item) => item.layer === layer.id)
+            }));
+            offChainReports = sortLayerReports(model.current.filter((report) => !report.chainLayer));
+
+            const tracking = window.ResearchTracking;
+            for (const breach of watchQueue(model, { limit: Infinity }).filter(({ kind }) => kind === 'breached')) {
+                const { report, item, adjudicated, sides } = breach;
+                // Scope the shared watch rule to one reading, even when a report has multiple breaches.
+                const [row] = adjudicated || !sides.length ? [] : tracking.buildTriggerWatchRows(
+                    [{ ...report, monitoring: [item] }], undefined, data.triggerDuties
+                );
+                const duty = row?.duty;
+                const pending = Boolean(row) && duty?.status !== 'owner_maintained';
+                const unlinked = !adjudicated && !sides.length;
+                if (!breachesByReport.has(report.id)) breachesByReport.set(report.id, []);
+                breachesByReport.get(report.id).push({ ...breach, duty, pending, unlinked, inferred: !duty });
+            }
+
+            const sortedSignals = model.signals.filter((signal) => signal?.id)
+                .sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
+            for (const signal of sortedSignals) {
+                for (const rule of new Set(signal.crossChecks || [])) {
+                    if (!signalsByRule.has(rule)) signalsByRule.set(rule, []);
+                    signalsByRule.get(rule).push(signal);
+                }
+            }
+        }
+
+        $('languageSwitch').addEventListener('click', (event) => {
+            const next = normalizeLanguage(event.target.closest('[data-lang]')?.dataset.lang);
+            if (!next || next === lang) return;
+            lang = next;
+            saveLanguage(lang);
+            renderPage();
+        });
+
+        $('researchThemeToggle').addEventListener('click', () => {
+            const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+            try { localStorage.setItem('pref-theme', next); } catch { /* unavailable */ }
+            applyTheme(next);
+        });
+        window.addEventListener('storage', (event) => {
+            if (event.key === 'pref-theme' || event.key === null) applyTheme(coverageTheme());
+        });
+
+        $('roleFilterBar').addEventListener('click', (event) => {
+            const button = event.target.closest('[data-role-filter]');
+            if (!button || selectedRole === button.dataset.roleFilter) return;
+            selectedRole = button.dataset.roleFilter;
+            $('roleFilterBar').querySelectorAll('[data-role-filter]').forEach((option) => {
+                option.setAttribute('aria-pressed', String(option === button));
+            });
+            renderCoverageSummary();
+            renderChainGraph();
+            renderMaps();
+        });
+
+        document.querySelector('main').addEventListener('click', (event) => {
+            const tile = event.target.closest('a[data-report-id]');
+            if (!tile || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+            const dialog = $('verdictDialog');
+            if (typeof dialog.showModal !== 'function') return;
+            renderVerdict(model.reportById.get(tile.dataset.reportId));
+            dialog.showModal();
+            event.preventDefault();
+        });
+
+        $('verdictDialog').addEventListener('click', (event) => {
+            if (event.target !== event.currentTarget) return;
+            const { left, right, top, bottom } = event.currentTarget.getBoundingClientRect();
+            if (event.clientX < left || event.clientX > right || event.clientY < top || event.clientY > bottom) {
+                event.currentTarget.close();
+            }
+        });
+
+        renderPage();
+        // Data wiring (checked by validate_coverage_map.py): the shared loader fetches
+        // these two required sources; without them the map cannot render.
+        const COVERAGE_DATA_URL = "/invest/research/data/coverage-map.json";
+        const REPORTS_DATA_URL = "/invest/research/data/reports.json";
+        const loadedData = await loadResearchData(['coverage', 'reports', 'verdicts', 'prices', 'earnings', 'signals', 'triggerDuties']);
+        if (!loadedData.coverage || !loadedData.reports) {
+            console.error('Coverage map data missing:', [COVERAGE_DATA_URL, REPORTS_DATA_URL].filter((url, i) => !(i ? loadedData.reports : loadedData.coverage)).join(', '));
+        }
+        prepareData(loadedData);
+        renderPage();
 
         function sortLayerReports(reports) {
             return [...reports].sort((left, right) => {
@@ -1180,289 +869,6 @@
                 "demand-risk": ["CRWV", "NBIS", "AMZN", "GOOG", "META", "MSFT", "ORCL"]
             };
             return orders[layerId] || [];
-        }
-
-        function reportUrl(report) {
-            const base = report.file || `/invest/research/reports/view.html?id=${report.id}`;
-            const joiner = base.includes("?") ? "&" : "?";
-            return `${base}${joiner}lang=${currentLang}`;
-        }
-
-        function shortTicker(value) {
-            const text = String(value || "").trim();
-            const withoutExchange = text.includes(":") ? text.split(":").slice(1).join(":").trim() : text;
-            return withoutExchange.replace(/\s*\/.*$/, "").trim() || text;
-        }
-
-        function stanceLabel(value) {
-            // Stance v2 labels (research-hub v5); legacy high-risk-watch stays readable
-            // until the backfill retires it from top-level stances.
-            const labels = {
-                zh: {
-                    "bullish": "看多",
-                    "constructive": "偏多",
-                    "neutral-watch": "中性观察",
-                    "cautious": "谨慎",
-                    "high-risk-watch": "高风险观察",
-                    "bearish-avoid": "回避"
-                },
-                en: {
-                    "bullish": "Bullish",
-                    "constructive": "Constructive",
-                    "neutral-watch": "Neutral",
-                    "cautious": "Cautious",
-                    "high-risk-watch": "High-Risk Watch",
-                    "bearish-avoid": "Avoid"
-                }
-            };
-            return labels[currentLang]?.[value] || labels.en[value] || value || "";
-        }
-
-        function compactDate(value) {
-            const text = String(value || "").trim();
-            return /^\d{4}-\d{2}/.test(text) ? text.slice(0, 7) : text;
-        }
-
-        function renderLayers() {
-            const root = document.getElementById("layerStack");
-            if (!root) return;
-
-            const layers = Array.isArray(state.coverage.layers) ? state.coverage.layers : [];
-            const html = layers.map(renderLayer).filter(Boolean).join("");
-            root.innerHTML = html || `<div class="empty-state">${escapeHtml(getLabels().emptyLayers)}</div>`;
-            root.querySelectorAll("[data-layer-toggle]").forEach((button) => {
-                button.addEventListener("click", () => {
-                    const layerId = button.dataset.layerToggle;
-                    if (!layerId) return;
-                    state.openLayers[layerId] = state.openLayers[layerId] === false;
-                    renderLayers();
-                });
-            });
-        }
-
-        function renderLayer(layer) {
-            const layerReports = sortLayerReports(state.reports.filter((report) => report.chainLayer === layer.id && roleMatches(report)));
-            if (!layerReports.length) return "";
-
-            const labels = getLabels();
-            const cards = layerReports.map(renderReportCard).join("");
-            const countText = `${layerReports.length} ${labels.reportCount}`;
-            const isOpen = state.openLayers[layer.id] !== false;
-
-            return `
-                <article class="layer-panel ${isOpen ? "is-open" : ""}" data-layer="${escapeHtml(layer.id)}">
-                    <button class="layer-header" type="button" data-layer-toggle="${escapeHtml(layer.id)}" aria-expanded="${isOpen ? "true" : "false"}">
-                        <div class="layer-title-group">
-                            <div class="layer-heading-line">
-                                <span class="layer-code">${escapeHtml(layerCode(layer.id))}</span>
-                                <span class="layer-dot" aria-hidden="true"></span>
-                                <h3 class="layer-title">${escapeHtml(localize(layer.title))}</h3>
-                            </div>
-                            <p class="layer-description">${escapeHtml(localize(layer.description))}</p>
-                        </div>
-                        <span class="layer-header-actions">
-                            <span class="layer-count">${escapeHtml(countText)}</span>
-                            <span class="layer-chevron" aria-hidden="true">⌄</span>
-                        </span>
-                    </button>
-                    ${isOpen ? `<div class="coverage-card-grid">${cards}</div>` : ""}
-                </article>
-            `;
-        }
-
-        function renderReportCard(report) {
-            const role = findRole(report.chainRole);
-            const roleBadge = role
-                ? `<span class="role-badge ${roleClass(report.chainRole)}" title="${escapeHtml(localize(role.description))}">${escapeHtml(localize(role.label))}</span>`
-                : "";
-            const summary = currentLang === "en"
-                ? report.summaryEn || report.summary || ""
-                : report.summary || report.summaryEn || "";
-            const href = reportUrl(report);
-            const stance = report.stance || "neutral-watch";
-            const date = compactDate(report.lastUpdate || report.date);
-
-            return `
-                <a class="coverage-report-card" href="${escapeHtml(href)}">
-                    <div class="coverage-report-main">
-                        <div class="coverage-report-meta">
-                            <span class="coverage-report-name">
-                                <span class="coverage-report-ticker">${escapeHtml(shortTicker(report.ticker || report.priceSymbol || report.id))}</span>
-                                <span class="coverage-company">${escapeHtml(reportCompanyName(report))}</span>
-                            </span>
-                            ${roleBadge}
-                        </div>
-                        <p class="coverage-report-summary">${escapeHtml(summary)}</p>
-                    </div>
-                    <div class="coverage-report-footer">
-                        <span class="coverage-stance ${escapeHtml(stance)}">${escapeHtml(stanceLabel(stance))}</span>
-                        <span class="coverage-report-date">${escapeHtml(date)}</span>
-                    </div>
-                </a>
-            `;
-        }
-
-        function renderCrossChecks() {
-            const root = document.getElementById("crossCheckGrid");
-            if (!root) return;
-
-            const checks = (Array.isArray(state.coverage?.crossChecks) ? state.coverage.crossChecks : [])
-                .filter((check) => check.status !== "retired");
-            if (!checks.length) {
-                root.innerHTML = `<div class="empty-state">${escapeHtml(getLabels().emptyLayers)}</div>`;
-                return;
-            }
-
-            const labels = getLabels();
-            root.innerHTML = checks.map((check) => `
-                <article class="cross-check-card">
-                    <div class="cross-check-inner">
-                        <div>
-                            <span class="cross-check-label">${escapeHtml(labels.ifLabel)}</span>
-                            <p>${escapeHtml(localize(check.if))}</p>
-                        </div>
-                        <div class="cross-check-rule" aria-hidden="true"></div>
-                        <div>
-                            <span class="cross-check-label then">${escapeHtml(labels.thenLabel)}</span>
-                            <p class="then-copy">${escapeHtml(localize(check.then))}</p>
-                        </div>
-                    </div>
-                </article>
-            `).join("");
-        }
-
-        function renderOtherCoverage() {
-            const root = document.getElementById("otherCoverageList");
-            if (!root) return;
-
-            const otherReports = state.reports.filter((report) => !report.chainLayer);
-            if (!otherReports.length) {
-                root.innerHTML = `<li class="empty-state">${escapeHtml(getLabels().emptyOther)}</li>`;
-                return;
-            }
-
-            root.innerHTML = otherReports.map((report) => {
-                const title = currentLang === "en"
-                    ? report.titleEn || report.title || reportCompanyName(report)
-                    : report.title || report.titleEn || reportCompanyName(report);
-                const meta = `${reportCompanyName(report)} (${report.ticker || ""}) · ${getLabels().updated} ${report.lastUpdate || report.date || ""}`;
-                return `
-                    <li class="other-item">
-                        <span>
-                            <h3 class="other-title">${escapeHtml(title)}</h3>
-                            <span class="other-meta">${escapeHtml(meta)}</span>
-                        </span>
-                        <a class="read-more" href="${escapeHtml(reportUrl(report))}">${escapeHtml(getLabels().readReport)}</a>
-                    </li>
-                `;
-            }).join("");
-        }
-
-        function renderLoadError(message) {
-            setText("pageTitle", getLabels().mapHeading);
-            setText("pageSubtitle", message);
-            const fallback = `<div class="empty-state">${escapeHtml(message)}</div>`;
-            setHtml("chainGraph", fallback);
-            setHtml("layerStack", fallback);
-            setHtml("crossCheckGrid", fallback);
-            setHtml("otherCoverageList", fallback);
-        }
-
-        function findRole(roleId) {
-            if (!roleId || !state.coverage || !Array.isArray(state.coverage.roles)) return null;
-            return state.coverage.roles.find((role) => role.id === roleId) || null;
-        }
-
-        function localize(value) {
-            if (!value) return "";
-            if (typeof value === "string") return currentLang === "en" ? englishFromMixedString(value) : value;
-            if (currentLang === "en") return value.en || "";
-            return value.zh || value.en || "";
-        }
-
-        function reportCompanyName(report) {
-            const company = report.company || report.id || "";
-            if (currentLang !== "en" || !containsCjk(company)) return company;
-            const derived = String(report.titleEn || "").split(" Deep Research Report")[0].trim();
-            return derived || shortTicker(report.ticker || report.priceSymbol || report.id) || company;
-        }
-
-        function containsCjk(value) {
-            return /[\u3400-\u9fff]/u.test(String(value || ""));
-        }
-
-        function englishFromMixedString(value) {
-            const text = String(value || "");
-            if (!containsCjk(text)) return text;
-            const englishPart = text.split("/").map((part) => part.trim()).reverse().find((part) => part && !containsCjk(part) && /[A-Za-z]/.test(part));
-            return englishPart || "";
-        }
-
-        function getLabels() {
-            return PAGE_LABELS[currentLang] || PAGE_LABELS.en;
-        }
-
-        function setText(id, value) {
-            const element = document.getElementById(id);
-            if (element) element.textContent = value || "";
-        }
-
-        function setHtml(id, value) {
-            const element = document.getElementById(id);
-            if (element) element.innerHTML = value;
-        }
-
-        function bindLanguageSwitch() {
-            const root = document.getElementById("languageSwitch");
-            if (!root) return;
-
-            root.querySelectorAll(".lang-opt").forEach((button) => {
-                button.addEventListener("click", () => {
-                    const nextLang = normalizeLanguage(button.dataset.lang);
-                    if (!nextLang || nextLang === currentLang) return;
-                    currentLang = nextLang;
-                    saveLanguage(currentLang);
-                    renderPage();
-                });
-            });
-        }
-
-        function bindThemeToggle() {
-            const button = document.getElementById("researchThemeToggle");
-            if (!button) return;
-            button.addEventListener("click", () => {
-                const nextTheme = getCurrentTheme() === "dark" ? "light" : "dark";
-                setTheme(nextTheme);
-                syncThemeButton();
-            });
-            syncThemeButton();
-        }
-
-        function getCurrentTheme() {
-            try {
-                return window.localStorage.getItem("pref-theme") === "dark" ? "dark" : "light";
-            } catch (error) {
-                return document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
-            }
-        }
-
-        function setTheme(theme) {
-            const normalized = theme === "dark" ? "dark" : "light";
-            document.documentElement.setAttribute("data-theme", normalized);
-            document.body.classList.toggle("dark", normalized === "dark");
-            try {
-                window.localStorage.setItem("pref-theme", normalized);
-            } catch (error) {
-                void error;
-            }
-        }
-
-        function syncThemeButton() {
-            const button = document.getElementById("researchThemeToggle");
-            if (!button) return;
-            const dark = document.documentElement.getAttribute("data-theme") === "dark" || document.body.classList.contains("dark");
-            button.setAttribute("aria-pressed", dark ? "true" : "false");
-            button.setAttribute("aria-label", currentLang === "zh" ? "切换主题" : "Toggle theme");
         }
     </script>
 </body>

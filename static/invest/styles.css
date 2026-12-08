@@ -120,6 +120,7 @@ body.research-reference-page {
     --research-line-2: #d5d9e0;
     --research-grid: rgba(20, 24, 32, 0.045);
     --research-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+    --research-accent-text: color-mix(in srgb, var(--accent) 68%, var(--research-ink));
 
     --theme: var(--research-bg);
     --entry: var(--research-panel);
@@ -192,7 +193,7 @@ body.research-reference-page.dark {
 }
 
 .research-reference-page .shell-breadcrumb-current {
-    color: var(--accent);
+    color: var(--research-accent-text);
 }
 
 .research-reference-page .shell-nav {
@@ -225,13 +226,12 @@ body.research-reference-page.dark {
     box-shadow: none;
 }
 
-.research-reference-page .lang-opt,
-.research-reference-page .lang-btn {
+.research-reference-page .lang-switch :is(.lang-opt, .lang-btn) {
     appearance: none;
     -webkit-appearance: none;
     min-height: 1.74rem;
     min-width: 2.7rem;
-    border: 0;
+    border: 1px solid transparent;
     border-radius: 999px;
     padding: 0.18rem 0.68rem;
     background: transparent;
@@ -249,12 +249,17 @@ body.research-reference-page.dark {
     font-size: 0.7rem;
 }
 
-.research-reference-page .lang-opt.active,
-.research-reference-page .lang-btn.active {
-    color: #fff;
-    background: var(--accent);
+.research-reference-page .lang-switch :is(.lang-opt, .lang-btn).active {
+    color: var(--research-accent-text);
+    background: var(--accent-soft);
+    border-color: color-mix(in srgb, var(--accent) 48%, var(--research-line));
     box-shadow: none;
     transform: none;
+}
+
+.research-reference-page .lang-switch :is(.lang-opt, .lang-btn):focus-visible {
+    outline: 2px solid var(--research-accent-text);
+    outline-offset: 2px;
 }
 
 .research-theme-toggle {
@@ -291,6 +296,10 @@ body.research-reference-page.dark {
     content: "☾";
 }
 
+.research-theme-toggle[aria-pressed="true"] .research-theme-mark::before {
+    content: "☀";
+}
+
 .research-section-titlebar {
     display: flex;
     align-items: baseline;
@@ -306,6 +315,11 @@ body.research-reference-page.dark {
 
 .research-section-number.alt {
     color: var(--accent-alt);
+}
+
+[data-theme="dark"] .research-section-number,
+.dark .research-section-number {
+    color: color-mix(in srgb, var(--accent) 70%, #fff);
 }
 
 .research-section-titlebar h2 {
@@ -350,6 +364,13 @@ body.research-reference-page.dark {
     background: var(--accent-alt);
 }
 
+.research-compact-header .shell-related-link {
+    margin-inline-start: auto;
+    color: var(--research-accent-text);
+    font-size: 0.82rem;
+    white-space: nowrap;
+}
+
 @media (max-width: 760px) {
     .research-reference-page .shell-header-inner {
         align-items: flex-start;
@@ -359,6 +380,41 @@ body.research-reference-page.dark {
     .research-reference-page .shell-nav {
         width: 100%;
         justify-content: space-between;
+    }
+
+    .research-reference-page .research-compact-header .shell-header-inner {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: center;
+        gap: 0.22rem 0.55rem;
+    }
+
+    .research-compact-header .shell-brand { grid-column: 1; grid-row: 1; }
+    .research-reference-page .research-compact-header .shell-nav {
+        grid-column: 2;
+        grid-row: 1;
+        width: auto;
+        flex-wrap: nowrap;
+        justify-content: flex-end;
+        gap: 0.4rem;
+    }
+    .research-reference-page .research-compact-header .shell-breadcrumb {
+        flex-wrap: nowrap;
+        gap: 0.32rem;
+        font-size: 0.72rem;
+        letter-spacing: 0.02em;
+        white-space: nowrap;
+    }
+    .research-compact-header .shell-breadcrumb-current {
+        min-width: 0;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+    .research-compact-header .shell-related-link {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        justify-self: start;
+        margin: 0;
     }
 
     .research-reference-page .shell,
@@ -429,7 +485,7 @@ body.research-reference-page.dark {
 }
 
 .research-hero-kicker {
-    color: var(--accent);
+    color: var(--research-accent-text, var(--accent));
     font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
     font-size: 0.72rem;
     font-weight: 750;
