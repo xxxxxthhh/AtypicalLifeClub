@@ -10175,8 +10175,8 @@
     "priceSymbol": "0100.HK",
     "title": "MiniMax Group 深度研究报告 - 应用层需求验证与高估值压力测试",
     "titleEn": "MiniMax Group Deep Research Report - Application-Layer Demand Validation and Valuation Stress Test",
-    "summary": "2026-08-26 港交所 H1 业绩：收入 US$116.573M、+283.1%，AI-native 产品 US$42.644M、+100.9%、占比 36.6%，Open Platform 与其他 AI 企业服务 US$73.929M、+703.1%、占比 63.4%；毛利率 17.9%，期内亏损 US$358.0M，调整后净亏损 US$293.0M。公告不含现金流量表，也未披露 MAU、付费用户或 ARPU。2026-08-17 价格与 FY2025 分母形成的旧估值快照已被 H1 实际数取代；谨慎 / 低确信仅暂时保留，并未重新验证，须待当前价格、股本、EV、前瞻分母、现金流与完整论文复核。",
-    "summaryEn": "MiniMax's 2026-08-26 HKEX H1 results reported revenue of US$116.573M, up 283.1%; AI-native products of US$42.644M, up 100.9% and 36.6% of revenue; and Open Platform and other AI-based enterprise services of US$73.929M, up 703.1% and 63.4% of revenue. Gross margin was 17.9%, loss for the period US$358.0M, and adjusted net loss US$293.0M. The announcement carries no cash-flow statement and discloses no MAU, paying-user count, or ARPU. The old valuation snapshot based on the 2026-08-17 price and FY2025 denominator is superseded by H1 actuals; cautious / low conviction is retained provisionally, not revalidated, pending a complete current price, share-count, EV, forward-denominator, cash-flow and thesis review.",
+    "summary": "截至 2026 年 11 月，MiniMax 已发行 352,480,183 股，包含 9 月股份激励实际增发的 3,244,875 股。11 月未因可转债转股增发。2026-08-26 港交所 H1 业绩：收入 US$116.573M、+283.1%，AI-native 产品 US$42.644M、+100.9%、占比 36.6%，Open Platform 与其他 AI 企业服务 US$73.929M、+703.1%、占比 63.4%；毛利率 17.9%，期内亏损 US$358.0M，调整后净亏损 US$293.0M。公告不含现金流量表，也未披露 MAU、付费用户或 ARPU。2026-08-17 价格与 FY2025 分母形成的旧估值快照已被 H1 实际数取代；谨慎 / 低确信仅暂时保留，并未重新验证，须待当前价格、股本、EV、前瞻分母、现金流与完整论文复核。",
+    "summaryEn": "MiniMax had 352,480,183 issued shares at the end of November 2026, including 3,244,875 shares issued under its incentive plan in September. No shares were issued on bond conversion in November. MiniMax's 2026-08-26 HKEX H1 results reported revenue of US$116.573M, up 283.1%; AI-native products of US$42.644M, up 100.9% and 36.6% of revenue; and Open Platform and other AI-based enterprise services of US$73.929M, up 703.1% and 63.4% of revenue. Gross margin was 17.9%, loss for the period US$358.0M, and adjusted net loss US$293.0M. The announcement carries no cash-flow statement and discloses no MAU, paying-user count, or ARPU. The old valuation snapshot based on the 2026-08-17 price and FY2025 denominator is superseded by H1 actuals; cautious / low conviction is retained provisionally, not revalidated, pending a complete current price, share-count, EV, forward-denominator, cash-flow and thesis review.",
     "tags": [
       "基础模型",
       "生成式AI",
@@ -10185,7 +10185,7 @@
     ],
     "category": "tech",
     "date": "2026-07-15",
-    "lastUpdate": "2026-09-16",
+    "lastUpdate": "2026-12-08",
     "file": "/invest/research/reports/view.html?id=minimax-2026",
     "markdownFiles": {
       "zh": "/invest/research/MiniMax_深度研究报告_2026-07.md",
@@ -10340,12 +10340,13 @@
           "en": "large equity financing continues before unit economics improve, or the bond and awards create material additional dilution"
         },
         "latest": {
-          "zh": "2026-08-26 港交所公告确认 35.6M 股配售与 2027 年可转债均已于 2026-07 完成；配售后总股本 349.235M，可转债全额转股约新增 19.403M 股。截至 2026-06-30 发行人口径现金余额 US$1,322.8M、资产负债率 21.5%。同日提出刷新 20% 一般性授权，仍须独立股东批准且没有具体融资计划，不计为已执行稀释。",
-          "en": "The 2026-08-26 HKEX announcements confirm that the 35.6M-share placement and 2027 convertible bonds both completed in July 2026; post-placement shares are 349.235M and full bond conversion would add about 19.403M. At 2026-06-30, the issuer-defined cash balance was US$1,322.8M and gearing 21.5%. The same-day proposed refresh of a 20% general mandate remains subject to independent-shareholder approval and has no concrete financing plan, so it is not counted as executed dilution."
+          "zh": "9 月 15 日股东特别大会通过刷新 20% 一般性发行授权。9 月月报显示，上市后股份激励计划实际增发 3,244,875 股 A 类股，约为增发前总股本的 0.93%。9 月 29 日另披露授予 2,092,198 份以 A 类股结算的奖励，按授予和归属安排跟踪。11 月末已发行 352,480,183 股，与 10 月末相同。65 亿港元可转债当月无转股增发，按披露条款仍可能发行 19,402,985 股 A 类股。",
+          "en": "The September 15 EGM approved the refreshed 20% general issuance mandate. The September return shows 3,244,875 Class A shares issued under the post-IPO incentive plan, about 0.93% of pre-issuance shares. The September 29 announcement separately disclosed 2,092,198 Class A share awards subject to grant and vesting terms. November closed with 352,480,183 shares outstanding, unchanged from October. No shares were issued on conversion of the HK$6.5B bond in November. The disclosed terms still allow for 19,402,985 potential Class A shares."
         },
         "nextCheck": "bond conversion, general-mandate approval, and financing updates",
         "reading": "unclear",
-        "readingAsOf": "2026-08-26"
+        "readingAsOf": "2026-11-30",
+        "readingNote": "已量化实际奖励增发和潜在转股。仍待核实后续大额融资、同期单位经济和累计实际稀释是否重大。 / Issued incentive shares and potential bond conversion are quantified. Follow-up is needed on new large financings, comparable unit economics and the materiality of cumulative realized dilution."
       },
       {
         "id": "ip-regulatory-exposure",
