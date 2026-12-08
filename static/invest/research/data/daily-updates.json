@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "minimax-2026",
+      "signalId": "minimax-issued-shares-and-bond-20261203",
+      "type": "facts",
+      "evidenceDate": "2026-12-03",
+      "title": {
+        "en": "MiniMax updates issued shares and bond conversion",
+        "zh": "MiniMax 更新股本与转股情况"
+      },
+      "change": {
+        "en": "The incentive plan issued 3,244,875 shares in September. November closed with 352,480,183 issued shares and no conversion shares issued during the month.",
+        "zh": "9 月股份激励计划实际增发 3,244,875 股，11 月末已发行 352,480,183 股，当月无转股增发。"
+      },
+      "meaning": {
+        "en": "September issuance was about 0.93% of prior issued shares. The outstanding bond still represented 19,402,985 potential conversion shares.",
+        "zh": "9 月实际发行约占增发前股本的 0.93%。可转债期末仍对应 19,402,985 股潜在转股股份。"
+      },
+      "next": {
+        "en": "Check subsequent conversions, award vesting and financing execution, then assess cumulative dilution alongside unit economics.",
+        "zh": "核对后续转股、奖励归属和融资执行，结合单位经济判断累计稀释。"
+      },
+      "id": "research-df0fce2a5cb3850f67eb3b0d2d656b6735c7408a34b7e0db10cb27de53d7d495",
+      "publishedDate": "2026-12-08",
+      "company": "MiniMax Group",
+      "ticker": "0100.HK"
+    },
+    {
       "reportId": "axti-2026",
       "signalId": "axti-q3-export-permits-geography-20261112",
       "type": "facts",
