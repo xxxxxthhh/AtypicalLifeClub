@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "axti-2026",
+      "signalId": "axti-q3-export-permits-geography-20261112",
+      "type": "facts",
+      "evidenceDate": "2026-11-12",
+      "title": {
+        "en": "AXT reports additional European export approvals and lower Japan revenue",
+        "zh": "AXT 披露欧洲新增出口许可及日本收入下滑"
+      },
+      "change": {
+        "en": "AXT’s Q3 10-Q reports $14.823M in European revenue and $0.535M in Japan. AXT mainly attributed European growth to additional InP and GaAs export approvals and the decline in Japan to InP export restrictions and lower GaAs demand.",
+        "zh": "AXT 的 Q3 10-Q 披露欧洲收入 $14.823M、日本收入 $0.535M。公司将欧洲增长主要归因于新增 InP 和 GaAs 出口许可，将日本下滑主要归因于 InP 出口限制及 GaAs 需求下降。"
+      },
+      "meaning": {
+        "en": "The filing confirms additional European approvals. Regional totals span multiple products, and individual permit documentation is still needed to determine whether permits for Japan were lost.",
+        "zh": "披露证实欧洲获得新增许可。地区营收覆盖多种产品，仍需逐案许可文件才能判断日本方向许可是否丢失。"
+      },
+      "next": {
+        "en": "Check the status of individual permits, the next period’s consolidated revenue and any InP-specific MOFCOM measures.",
+        "zh": "核对逐案许可状态及下一期合并收入，追踪商务部是否出台 InP 专项措施。"
+      },
+      "id": "research-b52eac381b89b9912244fda05678042b857b9c5742730190d52271bbb7ecc09c",
+      "publishedDate": "2026-12-08",
+      "company": "AXT Inc",
+      "ticker": "AXTI"
+    },
+    {
       "reportId": "kioxia-2026",
       "signalId": "kioxia-buyback-and-ads-draft-20261204",
       "type": "facts",
