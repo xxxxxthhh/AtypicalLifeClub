@@ -12847,14 +12847,14 @@
           "en": "Revenue declining sequentially for two quarters with the decline attributed to export permits, or a new InP-specific MOFCOM measure, or loss of permits for Europe or Japan"
         },
         "latest": {
-          "zh": "Q3 收入 $73.4M（Q2 $47.6M），高于 $60M 且环比上升；Q4 约 $90M 按已获许可或无需许可表述，中国境内出货不需出口许可（电话会）。2026-11-02 核查商务部 2026 年公告列表（发布至 10-19）：无 InP 专项新措施；第 48 号（人工智能、生物医药、光伏技术目录）、第 50 号（盾构机等）不涉及 InP；第 52 号（两用物项海关质疑与鉴别程序）是全部两用物项的一般程序。对美、欧洲、日本许可电话会未提，Q3 分地区待 10-Q。",
-          "en": "Q3 revenue $73.4M (Q2 $47.6M), above $60M and up sequentially; about $90M for Q4 is phrased as permitted or permit-exempt, and shipments within China need no export license (call). MOFCOM's 2026 announcement list, checked 2026-11-02 (published through 10-19), shows no new InP-specific measure: No. 48 (AI, biopharma and photovoltaic technology catalog) and No. 50 (tunnel-boring machines and others) do not cover InP, and No. 52 (customs query and identification procedure) is a general procedure for all dual-use items. US, European and Japanese permits were not addressed on the call, and Q3 geography awaits the 10-Q."
+          "zh": "2026-11-12 提交的 Q3 10-Q：Q3 总收入 $73.410M，较 Q2 10-Q 的 $47.589M 环比增长 54.3%（自算）。欧洲收入 $14.823M（上年同期 $3.424M），公司主要归因于新增 InP 与 GaAs 出口许可。日本收入 $0.535M（上年同期 $1.854M），公司主要归因于 InP 出口限制与 GaAs 需求下降。地区收入覆盖多项产品，申报未列明日本具体许可是否被撤销或失效。",
+          "en": "The Q3 10-Q filed November 12, 2026 reports total revenue of $73.410M, up 54.3% sequentially from $47.589M in the Q2 10-Q (calculated). Europe revenue was $14.823M versus $3.424M a year earlier, mainly attributed by AXT to additional InP and GaAs export approvals. Japan revenue was $0.535M versus $1.854M, mainly attributed to InP export restrictions and lower GaAs demand. Geographic revenue covers multiple products, and the filing does not specify whether any particular Japanese permit was revoked or lapsed."
         },
         "reading": "unclear",
-        "readingAsOf": "2026-11-02",
+        "readingAsOf": "2026-11-12",
         "nextCheck": "Q3 2026 10-Q（预计 2026-11-09 前后）/ the Q3 2026 10-Q (about 2026-11-09)",
         "nextCheckDate": "2026-11",
-        "readingNote": "收入腿已证伪（两季环比上升）；公开公告无 InP 专项新措施（发布至 10-19）；欧洲、日本许可丢失一腿未观测：电话会未提，分地区待 10-Q，公告看不到逐案审批。析取触发有未观察分句，故 unclear。 / The revenue leg is falsified (two sequential increases); public announcements show no new InP-specific measure (through 10-19); the leg on lost European or Japanese permits is unobserved: the call was silent, geography awaits the 10-Q, and announcements cannot show case-by-case approvals. A disjunctive trigger with an unobserved clause stays unclear."
+        "readingNote": "Q3 环比上升，排除截至 Q3 的连续两季环比下滑。欧洲获批和日本收入下降均有披露，尚无逐案许可状态；监管公告检索亦不足以确认存在或排除新 InP 专项措施。 / Q3 sequential growth rules out two consecutive declines through Q3. The filing documents European approvals and Japan's revenue decline, while individual permit status remains open. The regulatory notices reviewed do not resolve the InP-specific measure leg."
       },
       {
         "id": "gross-margin",
