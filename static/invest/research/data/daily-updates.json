@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "kioxia-2026",
+      "signalId": "kioxia-buyback-and-ads-draft-20261204",
+      "type": "facts",
+      "evidenceDate": "2026-12-04",
+      "title": {
+        "en": "Kioxia sets a ¥2.2 trillion buyback ceiling and discloses a draft ADS filing",
+        "zh": "铠侠设立上限 2.2 万亿日元的回购并披露 ADS 注册草案"
+      },
+      "change": {
+        "en": "On December 4, Kioxia authorized up to 400 million common shares and ¥2.2 trillion in repurchases and disclosed a confidential draft Form F-1 for a proposed U.S. ADS listing and offering.",
+        "zh": "12 月 4 日，铠侠批准最多 4 亿股、金额上限 2.2 万亿日元的回购，并披露已为拟议赴美上市及发行 ADS 保密提交 Form F-1 草案。"
+      },
+      "meaning": {
+        "en": "Kioxia intends to link some treasury shares and future offering proceeds to repurchases. The eventual effects on net cash and shares outstanding depend on execution and offering terms.",
+        "zh": "公司拟将部分库存股及未来发行募集资金与回购安排配合。两项交易对净现金及流通股数的净影响取决于实际执行和发行条款。"
+      },
+      "next": {
+        "en": "Check execution after the December 21 start and verify any published ADS size, price and share source.",
+        "zh": "核对 12 月 21 日窗口开启后的实际回购，以及后续 ADS 披露的规模、价格和股份来源。"
+      },
+      "id": "research-4e3da9992a65a5dd57f325c513f92fd7b49dade9d47f5d205e73ccfd07d09c4e",
+      "publishedDate": "2026-12-08",
+      "company": "Kioxia Holdings",
+      "ticker": "285A.T"
+    },
+    {
       "reportId": "axti-2026",
       "signalId": "axti-tongmei-share-transfer-and-redemption-20261112",
       "type": "facts",
