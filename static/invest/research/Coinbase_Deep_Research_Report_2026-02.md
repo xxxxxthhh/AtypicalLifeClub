@@ -3,7 +3,7 @@
 > **2026-10-31 review of monitoring**: subscription-services-guide and trading-market-share are within; adj-ebitda-expense and market-structure-regulation are unclear. Issuer regulatory disclosure and the historical 49–50 vote were verified, without certifying all current legal status. btc-cycle-volume and valuation-hurdle-price are unchanged.
 
 Coverage date: 2026-02-11
-Last updated: 2026-10-31
+Last updated: 2026-12-08
 Ticker: NASDAQ: COIN
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
@@ -13,7 +13,11 @@ Disclaimer: This report is for informational and research purposes only. It does
 
 > **2026-10-31 factual update**: Q3 2026 (quarter ended 2026-09-30; earnings presentation furnished as Exhibit 99.1 to Form 8-K, and Form 10-Q, both 2026-10-29) total revenue was **$1,215.6M** (flat Q/Q and -35% Y/Y per the company) and net revenue $1,160.5M. Transaction revenue was $590.2M (-1% Q/Q; consumer $450M, institutional $92M, other $48M). Subscription and services revenue was **$570.2M** (+3% Q/Q, 49% of net revenue), inside the $500-580M outlook; within it, stablecoin revenue was $307M (+5% Q/Q), blockchain rewards $86M, interest and finance fee income $69M and other $109M. GAAP net income was $718.7M (diluted EPS $2.51), which includes $715.0M of gains on crypto assets held for investment; adjusted net income was $77.7M. Adjusted EBITDA was **$332.9M** (+60% Q/Q), the company's 15th consecutive positive quarter. Adjusted expenses were $975.0M against the $980-1,080M outlook; transaction expense was 16.8% of net revenue (outlook: mid-teens) and stock-based compensation $233M (outlook: ~$245M); FTEs were 4,204. Company-defined crypto trading volume market share was **10.7%** (Q2: 10.3%), which the company describes as a fourth consecutive quarter of growth; the deck notes that the definition and figures were adjusted for Stablecoin Conversion activity. Average USDC held in Coinbase products was $22B and average USDC market capitalization $73B; Assets on Platform were $377B, 12.5% of total crypto market capitalization. Prediction markets passed $200M of annualized revenue (company measure). Q4 2026 outlook: transaction revenue of about $165M quarter-to-date through October 25 (the company cautions against extrapolating), subscription and services revenue of $550-630M, transaction expense in the mid-teens as a % of net revenue, adjusted expenses of $1,007-1,157M and stock-based compensation of ~$240M; FY2026 adjusted expense guidance was lowered to $4,150-4,300M (from $4,200-4,450M). The 10-Q states that on 2026-10-29 the New Jersey securities regulator informed the company that it intends to rescind its summary penalty and cease and desist order. The prepared-remarks transcript was read; the X Spaces Q&A session was not. Valuation remains anchored to the historical 2026-10-01 basis; new actuals/guidance await Mode B. Price, valuation numbers, stance and conviction are unchanged.
 
+**2026-12-08 update**. At the 2026-12-07 ET regular-session close of $98.55 and using 2026-09-30 capital inputs, market cap is $26.092B, net cash approximately $2.604B and EV approximately $23.488B, or 4.17× TTM revenue and 16.66× TTM adjusted EBITDA. With the 30/40/30 weights, the published scenarios annualize to +40.7% at the same close and the recalculated scenarios weigh to $201.14 per share, +41.3% annualized. The $98.55 close is below $168. Q3 subscription and services revenue of $570.238M was below the $580M upgrade threshold, and H.R. 3633 has not been signed into law. The stance remains cautious with low conviction. The dated October 31 factual review and earlier valuation tables below preserve the historical record. [Nasdaq close](https://api.nasdaq.com/api/quote/COIN/historical?assetclass=stocks&fromdate=2026-12-04&todate=2026-12-07) · [10-Q](https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm) · [GovInfo](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3633.xml)
+
 This report is the full rerun successor to `coinbase-2026-pre-rerun`; the archived baseline is available at `/invest/research/reports/view.html?id=coinbase-2026-pre-rerun`.
+
+Historical update record (2026-10-31): Last updated: 2026-10-31
 
 **One-line thesis:** Coinbase is the monopolistic gateway to U.S. compliant crypto infrastructure, transitioning from a cyclical exchange to a diversified financial platform, but its fundamental dependence on crypto market sentiment is unchanged. The 2026H1 framework is no longer just a trading-volume recovery call — it depends on trading, stablecoins, Base, custody, derivatives, and regulatory normalization together.
 
@@ -22,6 +26,8 @@ This report is the full rerun successor to `coinbase-2026-pre-rerun`; the archiv
 Historical valuation basis: **Current view:** **cautious, conviction low.** At $189.29 (market cap $49.94B on the 263.837M shares on the 10-Q cover as of 2026-07-23; enterprise value $47.33B), COIN trades at 7.53x EV/TTM revenue, 9.70x EV/Q2-annualized revenue and 25.2x EV/TTM adjusted EBITDA. The shares are up 29.4% from the 2026-07-31 close of $146.26, broadly in step with BTC, but the fundamentals that drive revenue have not yet moved: the Q3 2026 average BTC price ($70,904) was 1.2% below Q2's and aggregate BTC spot volume fell 15.9% quarter over quarter (CoinGecko, third-party proxy). The rebuilt 30/40/30 scenario grid in §8 weights to **$199.46 per share, +2.4% annualized** over 2.248 years, 5.6 points below the 8% hurdle, and the base case only breaks even. At a 7x exit, merely holding today's price requires FY2028 revenue to return to FY2025's $7.18B.
 
 **Investment view:**
+
+**2026-12-08 update**. The published and recalculated grids annualize to +40.7% and +41.3% at the $98.55 close. The cautious view reflects the $77.10 bear case (21.8% downside) and exposure to a prolonged contraction in trading. Conviction is low because cash conversion and the extent of a revenue recovery remain uncertain. The dated October investment view follows.
 
 - Historical valuation basis: **Stance:** cautious
 - Historical valuation basis: **Conviction:** low. The weighted return is well below the hurdle at central assumptions, but the call is fragile in the favorable direction: one more turn on every exit multiple lands exactly at the hurdle (+8.0%), faster growth gives +8.6%, and a 40/40/20 weighting +8.1%. The crypto price path that drives most of the outcome cannot be forecast.
@@ -34,6 +40,8 @@ Historical valuation basis: **Current view:** **cautious, conviction low.** At $
 - Historical valuation basis: **This is a valuation-and-skew judgment, not a verdict that the structural story failed.** Market share, subscription mix and USDC balances all set records in Q2. The cautious call rests on the price having already moved to discount a full revenue recovery before any reported revenue has moved.
 
 **Changes vs the February report, the June rerun and the 2026-07-31 update:**
+
+Historical snapshot through 2026-10-31.
 
 | Item | February baseline | June rerun (old anchor) | 2026-07-31 update (historical intraday anchor) | This update (2026-10-01 close) |
 |------|-------------------|-------------------------|------------------------------------------------|--------------------------------|
@@ -48,6 +56,8 @@ Historical valuation basis: **Current view:** **cautious, conviction low.** At $
 Historical valuation basis: **Data framing:** Figures labeled Q1'26 / Q2'26 / H1 2026 come from the SEC 10-Q and the company's earnings deck; figures labeled FY2025 / Q4 2025 are the previously disclosed baseline, retained for year-over-year and trend comparison. The price, market-cap and multiple anchor is the 2026-10-01 close. FY2026E and every scenario figure are this report's estimates, labeled as such.
 
 **Quick Stats:**
+
+Historical snapshot through 2026-10-31. Current capital and multiples are in §8.
 
 | Metric | Value |
 |--------|-------|
@@ -244,6 +254,62 @@ Historical valuation basis: **Downside scenario:** if BTC stays in the $50-60K a
 
 ## 8. Valuation
 
+**2026-12-08 update | Capital, valuation and scenarios at the 2026-12-07 regular-session close**
+
+The price anchor is the **$98.55 USD** December 7 regular-session close from Nasdaq historical trading data. Both Close and Adjusted Close in Stock Analysis agree. The December 4 close was $91.32. From the October 1 valuation anchor of $189.29, the closing price fell 47.9%. [Nasdaq historical trading data](https://api.nasdaq.com/api/quote/COIN/historical?assetclass=stocks&fromdate=2026-12-04&todate=2026-12-07) · [Stock Analysis](https://stockanalysis.com/stocks/coin/history/)
+
+The capital inputs use a common **2026-09-30** balance-sheet date. The filing cover provides a 2026-10-22 cross-check. December valuation multiples combine this last disclosed balance sheet with the new closing price.
+
+| Capital and valuation bridge | Value at the December 7 close | Basis |
+|---|---:|---|
+| Basic shares and market cap | 264.756M shares × $98.55 = **$26.092B** | 223.722M Class A + 41.034M Class B. October 22 cover: 223,729,527 + 41,033,891 = 264,763,418 shares, equivalent to $26.092B on rounded display. |
+| Option dilution | 13.375M incremental shares, **278.131M** diluted, $27.410B equity value | Treasury-stock calculation using 18.264M outstanding options, $26.38 weighted-average strike and $98.55 close. |
+| Award sensitivity | 282.790M shares, $27.869B | Gross addition of 4.233M RSUs and 0.426M performance RSUs. Actual vesting and settlement may differ. Debt is retained as debt. Q3 EPS includes 10.892M weighted-average if-converted note shares, a distinct EPS measure. |
+| Net cash and enterprise value | **≈$2.604B** net cash and **≈$23.488B EV** | $8.603791B cash and equivalents less ≈$6.0B note principal (2028–2032 maturities). At $5.947844B book debt, EV is $23.436B. Adding $0.748778B of short-term borrowings without crediting lending assets gives $24.185B EV on that book-debt basis ($24.237B from the ≈$23.488B note-principal EV). |
+| Assets outside the cash bridge | $2.225B investment crypto, $0.872B strategic investments, $0.217B marketable investments | Excluded along with restricted cash, customer assets and corresponding obligations, and both sides of the lending book, including $1.976B of loan receivables. |
+| Revenue multiples | **4.17× EV/TTM**, 4.63× equity/TTM, 4.83× EV/Q3 annualized | TTM $5,629.761M = $1,781.129M + $1,412.982M + $1,220.068M + $1,215.582M. Q3 annualized is $4,862.328M. |
+| Adjusted EBITDA multiples | **16.66× EV/TTM**, 8.36× EV/FY2025 | TTM $1,409.9M = $565.9M + $303.3M + $207.8M + $332.9M. FY2025 $2,808.488M per the FY2025 shareholder letter. |
+| GAAP earnings and cash flow | TTM net loss **$701.6M**, P/E inapplicable | $1,260.327M FY2025 less $1,927.060M for 9M 2025 plus −$34.888M for 9M 2026, using the as-filed 10-K and comparable 10-Q. Q3 net income includes $715.0M from investment crypto marks. 9M 2026 operating cash flow was $785.515M. |
+
+At September 30, settlement-date buybacks had used about $2.0B for 10.170M Class A shares, with about $2.0B available under the then-current authorization. The possibility of future repurchases enters the scenarios through the cash-flow rule below. [Q3 10-Q including Notes 11, 15, 16 and 19](https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm) · [Q3 8-K earnings exhibit](https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm) · [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1679788/000167978826000015/coin-20251231.htm) · [Q1 10-Q](https://www.sec.gov/Archives/edgar/data/1679788/000167978826000054/coin-20260331.htm) · [Q2 10-Q](https://www.sec.gov/Archives/edgar/data/1679788/000167978826000088/coin-20260630.htm) · [FY2025 shareholder letter](https://www.sec.gov/Archives/edgar/data/1679788/000167978826000011/q425shareholderletter.htm)
+
+**Scenario assumptions.** Keep the published 30/40/30 weights, absolute FY2027–28 revenue paths, 9×/7×/4× exits, buyback prices and share issuance. Bring FY2026E to $5,095.632M from $3,848.632M of nine-month actuals plus the inherited $1,247M Q4 research assumption. The Q4 company outlook gave $550–630M for subscription and services and about $165M of transaction revenue through October 25, with a warning against extrapolation. There is still no issuer full-quarter total revenue number. Dollar amounts in the grid are in millions except per-share values.
+
+For each of FY2027 and FY2028, adjusted EBITDA equals 68.4% × revenue less $2,500M. Model free cash flow at 65% of adjusted EBITDA. Allocate half of cumulative positive model FCF to buybacks and carry the balance to exit cash. Exit shares equal 278.131M plus twice the annual net issuance less the buyback amount divided by the assumed buyback price. Ending equity value is FY2028 revenue × exit multiple plus ending net cash. Divide by ending shares and annualize from the December 8 research date to December 31, 2028 (754 days, 2.0643 years on ACT/365.25). The 65% bridge is a research assumption and cash conversion remains a key uncertainty.
+
+| Scenario | FY27 / FY28 revenue (FY26E–28 CAGR) | FY28 adjusted EBITDA / margin | Exit EV/revenue (EV/EBITDA) | Buyback price / annual net issuance | Exit shares / net cash | Per share | Total / annualized | Weight |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Bull | $7,071 / $10,000 (40.1%) | $4,340.0 / 43.4% | 9× (20.74×) | $280 / 5M | 280.381M / $4,773.674M | $338.02 | +243.0% / +81.7% | 30% |
+| Base | $6,000 / $7,200 (18.9%) | $2,424.8 / 33.7% | 7× (20.79×) | $200 / 6M | 283.584M / $3,913.151M | $191.52 | +94.3% / +38.0% | 40% |
+| Bear | $4,899 / $4,800 (−2.9%) | $783.2 / 16.3% | 4× (24.51×) | $120 / 8M | 289.705M / $3,134.879M | $77.10 | −21.8% / −11.2% | 30% |
+| Weighted | — | — | — | — | — | **$201.14** | **+104.1% / +41.3%** | 100% |
+
+The old published values $335.08 / $189.91 / $76.56 weight to $199.456 and give **+40.7%** annualized at the same new close. A reconstruction from the published rounded October inputs and stated model yields $335.98 / $190.40 / $76.67 (weighted $199.95, +40.9% annualized). The disclosed October assumptions do not fully reconcile to the historical table's exit cash and share figures. The $199.456 figure is the fixed published comparator. The current grid has different capital inputs and values even with the same scenario weights and absolute revenue paths.
+
+| Current sensitivity | Weighted value | Annualized |
+|---|---:|---:|
+| Every exit multiple −1× / +1× | $175.32 / $226.97 | +32.2% / +49.8% |
+| Slower / faster growth | $172.28 / $229.99 | +31.1% / +50.8% |
+| Slower growth and every exit multiple −1× | $150.21 | +22.7% |
+| 20/40/40 / 40/40/20 weighting | $175.05 / $227.24 | +32.1% / +49.9% |
+| Add all outstanding RSUs and performance RSUs gross | $197.88 | +40.2% |
+
+Growth stresses use FY2028 revenue of $8.5B/$6.2B/$4.2B and $11.5B/$8.2B/$5.3B, respectively, with geometric midpoint FY2027 revenue. The 8% terminal value requirement is $115.52 at $98.55. Discounting the weighted values gives theoretical maximum entry prices of $170.16 for the published grid or $171.60 for the recalculated grid at the current horizon.
+
+| Exit EV/revenue | FY28 revenue for 0% / FY26E–28 CAGR | FY28 revenue for 8% / CAGR | FY28 revenue for 10% / CAGR |
+|---|---:|---:|---:|
+| 5× | $5.015B / −0.8% | $5.897B / +7.6% | $6.128B / +9.7% |
+| 7× | $3.679B / −15.0% | $4.330B / −7.8% | $4.500B / −6.0% |
+| 9× | $2.914B / −24.4% | $3.423B / −18.0% | $3.558B / −16.4% |
+
+The reverse model uses the base-case buyback price and issuance with constant revenue growth from FY2026E, and zero buybacks when aggregate model FCF turns negative. High multiples on sharply shrinking revenue are mathematical sensitivities. The $77.10 bear case still implies a 21.8% loss at the closing anchor.
+
+**Historical valuation (2026-10-02, anchored to the 2026-10-01 close)**
+
+**Historical stance rationale (2026-10-02)**
+
+> At the 2026-10-01 close of $189.29 on 263.837M shares (10-Q cover, 2026-07-23), market capitalization is $49.94B; net cash is $2,614M (cash and equivalents of $8,614M less about $6.0B of note principal, excluding the $1,468M crypto investment portfolio and $840M of strategic investments), for an enterprise value of $47.33B - 7.53x TTM revenue, 9.70x Q2-annualized revenue, 25.2x TTM adjusted EBITDA ($1,878M) and 16.8x FY2025 adjusted EBITDA; TTM GAAP earnings are negative, so P/E does not apply. Weighting 30% bull / 40% base / 30% bear (FY2028 revenue of $10,000M / $7,200M / $4,800M from this report's FY2026E estimate of $5.0B; adjusted EBITDA margins of 43.4% / 33.7% / 16.3%; exit EV/revenue of 9x / 7x / 4x; exit shares of 283.1M / 286.4M / 292.8M; exit net cash of $4,858M / $3,997M / $3,219M) gives values of $335.08 / $189.91 / $76.56 per share and a weighted $199.46, +5.4% against $189.29, or +2.4% annualized over 2.248 years (2026-10-02 to 2028-12-31, 821 days) - 5.6 points below the 8% hurdle. Working backwards at a 7x exit, merely holding value requires FY2028 revenue of $7,177M (about FY2025's $7.18B), and earning 8% requires $8,514M, above any full year in the company's history. Sensitivity: cutting every exit multiple by one turn takes the weighted return to -3.7% and slower growth to -4.5%; but adding one turn lands exactly at the hurdle (+8.0%, $0.05 short), faster growth gives +8.6% and a 40/40/20 weighting +8.1%. The stance is cautious rather than neutral-watch because the base case only breaks even, the weighted return is 5.6 points short of the hurdle, and the -59.6% bear case sits against a +77.0% bull case ahead of an unreported Q3; conviction is low rather than medium because any single favorable notch brings the weighted return to about the hurdle, and the crypto price path itself cannot be forecast. This is a skew judgment at $189.29 - the shares are up 29.4% since the 2026-07-31 close, mostly tracking the BTC rebound, while Q3 average prices and volumes did not improve - not a denial of Coinbase's structural gains (10.3% market share, 48% subscription mix).
+
 Historical valuation basis: **Choice of method.** Coinbase's GAAP earnings swing with crypto marks (TTM GAAP net loss of $987.8M) and its adjusted EBITDA swings with volumes (from $801M in Q3 2025 to $208M in Q2 2026), so the exit basis is **EV/revenue on FY2028**, with the implied EV/adjusted EBITDA shown as a cross-check. This report gives no price target; what follows are assumption ranges, not forecasts.
 
 Historical valuation basis: **Current multiples (anchor: 2026-10-01 close of $189.29):**
@@ -326,6 +392,8 @@ Historical valuation basis: **Key observations:** Coinbase is neither a simply c
 
 ## 9. Catalysts & Monitoring
 
+**2026-12-08 update**. Q3 was reported on October 29 with 10.7% trading share and $570.238M in subscription and services revenue. Next observations are actual Q4 trading and subscription revenue, full-year adjusted expenses, complete BTC monthly averages, and changes in H.R. 3633 or issuer enforcement disclosures. The catalyst schedule below is a historical snapshot. [Earnings exhibit](https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/q326earningsdeck_vsec.htm) · [Bill status](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3633.xml)
+
 **Near-term (0-3 months):**
 
 - The Q3 2026 print (estimated late October to early November; not announced as of 2026-10-02; Q3 2025 was reported on 2025-10-30): subscription and services against $500-580M, adjusted expenses against $980-1,080M, SBC against about $245M. The company disclosed transaction revenue of roughly $130M quarter-to-date through July 26 and cautioned against extrapolating it.
@@ -350,6 +418,7 @@ Historical valuation basis: **Key observations:** Coinbase is neither a simply c
 1. **BTC price and industry spot volume (`btc-cycle-volume`).**
    - Trigger: BTC monthly average price below $60,000 for two consecutive months.
    - Latest reading: CoinGecko daily data put BTC at about $84,842 at 2026-10-02 00:00 UTC (+35.2% from about $62,764 on 2026-07-31) and ETH at about $2,705. Monthly averages were $63,731 in July, $68,980 in August and $80,306 in September. The Q3 average of $70,904 was 1.2% below Q2's $71,731. Aggregate BTC daily spot volume (third-party proxy) fell 15.9% quarter over quarter, and ETH 18.9%. The price rebound came in late August and September, so the Q3 averages and volumes did not improve.
+   - **2026-12-08 update**. CoinGecko arithmetic means of daily UTC observations: $82,343.20 in October 2026 (31 points) and $68,017.29 in November (30 points). Kraken BTC/USD daily closes cross-check at $82,128.82 and $67,399.06. December is still in progress. Both complete months were above $60,000. `reading: within` [CoinGecko](https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=90&interval=daily) · [Kraken](https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440)
    - Next check: monthly.
 2. **Subscription and services revenue versus guidance (`subscription-services-guide`).**
    - Trigger: Q3 2026 subscription and services revenue below the $500M low end of guidance, or a Q4 2026 subscription and services guide midpoint below the Q3 actual (negative); Q3 2026 subscription and services revenue at or above the $580M top of guidance (positive).
@@ -366,13 +435,17 @@ Historical valuation basis: **Key observations:** Coinbase is neither a simply c
 5. **U.S. market-structure legislation and enforcement (`market-structure-regulation`).**
    - Trigger: the CLARITY Act (H.R. 3633) is signed into law (positive), or a federal or state enforcement action the company describes as material (negative).
    - Latest reading: The 2026-10-29 10-Q says New Jersey informed the company that it intends to rescind its summary penalty and cease-and-desist order; this is not a completed rescission. An adverse outcome in existing state staking matters could still be material. The Senate Democratic Caucus official 2026-09-15 record says cloture on the motion to proceed to H.R.3633 was not invoked, 49 for and 50 against. This historical vote does not certify all current legislative/enforcement status; unclear.
+   - **2026-12-08 update**. GovInfo status for H.R. 3633 in the 119th Congress still lists Senate procedural action on 2026-09-15 and carries no public law. The 2026-10-29 10-Q describes the intended New Jersey rescission and existing matters. The 2026-11-30 8-K covers the accounting officer appointment and compensation. The enactment leg has not fired. The enforcement leg remains uncertain. `reading: unclear` [GovInfo](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3633.xml) · [10-Q](https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm) · [8-K](https://www.sec.gov/Archives/edgar/data/1679788/000167978826000125/coin-20261130.htm)
    - Next check: the post-midterm congressional session (November 2026) and company 8-Ks.
 6. **Share price versus the grid's 8% hurdle price (`valuation-hurdle-price`).**
    - Trigger: COIN closes at or below $168 with scenario values unchanged (the $199.46 weighted value would then clear the 8% hurdle).
    - Historical valuation basis: Latest reading: 2026-10-01 close of $189.29; the 30/40/30 grid weights to $199.46 per share, +2.4% annualized over 2.248 years, 5.6 points below the 8% hurdle.
+   - **2026-12-08 update**. The 2026-12-07 ET regular-session close was $98.55, below $168. The published $199.46 weighted value annualizes to +40.7% at that close. The recalculated $201.14 annualizes to +41.3%. `reading: unclear` [Nasdaq](https://api.nasdaq.com/api/quote/COIN/historical?assetclass=stocks&fromdate=2026-12-04&todate=2026-12-07)
    - Next check: the daily price ledger.
 
 ## 10. Conclusion & Review
+
+**2026-12-08 update**. The published and recalculated grids annualize to +40.7% and +41.3% at the $98.55 close. The cautious view reflects the $77.10 bear case (21.8% downside) and exposure to a prolonged contraction in trading. Conviction is low because cash conversion and the extent of a revenue recovery remain uncertain. Q4 results are pending. Watch trading revenue, subscription and services, and operating cash conversion. The following Q2 and prior valuation judgments are dated historical reviews.
 
 Q2 2026 is a report where **the cyclical engine stalled while the structural engine kept running**. Cyclical side: revenue down 18.5% YoY, three consecutive GAAP loss quarters, subscription revenue below the company's own guidance, and Q3 guidance stepping down further. Structural side: 10.3% market share, 48% subscription share, $20B USDC balances, and 88% de-BTC-ification are all records, with cost discipline proactively executed (14% layoffs, full-year expense guidance cut).
 

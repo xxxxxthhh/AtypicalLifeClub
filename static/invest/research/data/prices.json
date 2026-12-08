@@ -335,13 +335,13 @@
     {
       "reportId": "coinbase-2026",
       "symbol": "COIN",
-      "status": "carried-forward",
+      "status": "ok",
       "attemptedAt": "2026-12-07",
-      "baseDate": "2026-10-01",
-      "basePrice": 189.29,
-      "lastDate": "2026-12-04",
-      "lastClose": 91.32,
-      "changePct": -51.8,
+      "baseDate": "2026-12-07",
+      "basePrice": 98.55,
+      "lastDate": "2026-12-07",
+      "lastClose": 98.55,
+      "changePct": 0,
       "currency": "USD"
     },
     {
