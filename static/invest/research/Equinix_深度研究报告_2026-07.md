@@ -3,7 +3,7 @@
 > **2026-10-30 监测复核**: 互联收入与净增量支持密度方向，不能独立认证 proximity moat；interconnection-revenue-density 为 unclear。
 
 标的收录日期：2026-07-05
-最近更新日期：2026-11-29
+最近更新日期：2026-12-09
 代码：NASDAQ: EQIX
 免责声明：本报告仅用于信息与研究交流，不构成任何投资建议，请自行完成尽职调查。
 
@@ -12,6 +12,8 @@
 ---
 
 ## 执行摘要
+
+> **2026-12-08 · Equinix 子公司为 7.5 亿美元优先票据定价** 12 月 8 日招股补充文件载明，Equinix Europe 2 Financing Corporation LLC 于 12 月 7 日为本金 7.5 亿美元的优先票据定价，票息 6.300%，2034 年 2 月 15 日到期。发行价为本金的 99.865%，复算费用前发行款为 7.489875 亿美元，预计净款约 7.42 亿美元。预计约在 12 月 14 日交券付款。 文件明确了融资定价，披露用途包括开发及再融资。交割、资金投向以及对产能、电力和项目回报的实际影响仍待核实。 核对交割，并从后续申报跟踪实际资金用途、项目交付与回报。 估值沿用已发布的历史口径，已发布立场与确信度保持原样。 [原始文件 1](https://www.sec.gov/Archives/edgar/data/1101239/000110465926135586/tm2630906-2_424b2.htm) · [原始文件 2](https://www.sec.gov/Archives/edgar/data/1101239/000110465926135311/tm2630906d3_fwp.htm)
 
 > **2026-10-30 事实更新**: Q3 2026（季度截至 2026-09-30；8-K Ex 99.1 与 10-Q 于 2026-10-28 提交）收入 $2.571B（同比 +11% reported、+12% normalized and constant currency），recurring revenue $2.442B（据 10-Q 同比 +10%，reported 与 constant currency 一致），营业利润 $600M（+27%），调整后 EBITDA $1.321B（+15% reported、+14% normalized and constant currency）。全球 interconnection revenue $465M（Q3 2025 为 $422M；据新闻稿 reported 与 normalized constant currency 均 +10%），Fabric revenue 增长 24%，本季净增 interconnections 6,900 个（Q2 2026 为 9,700 个）。Annualized gross bookings 创纪录 $533M（同比 +35%；前九个月 $1.3B、+23%）；据 10-Q，该指标只计入预计 90 天内开始产生收入的合同，且不含合资企业的 recurring revenue。2026-09-30 cabinet utilization 约 78%，与 2025-09-30 持平。Q3 资本开支 $1,558M（Q3 2025 为 $1,136M）；新闻稿称 2026 年计划交付的 cabinets 比最初预期多近 40%。FY2026 指引（新闻稿称为连续第三个季度上调）：收入 $10.325–10.365B（约 +12%）、调整后 EBITDA $5.290–5.330B（利润率约 51%）、总 capex $5–6B；仅作为指引事实记录，不作为新的估值分母。 所读文件未给出 AI 相关交易占比、presales 金额、计费 cabinet 增量或 xScale 产能数据，因此 AI bookings、MRR/cabinet yield、xScale 与 power/capex 读数仍为 unclear；电话会与投资者演示本轮未读。 估值仍按 2026-07-30 历史基础；新实绩／指引待 Mode B，价格、估值数字、立场和确信度未更新。
 

@@ -3,7 +3,7 @@
 > **2026-10-30 review of monitoring**: Interconnection revenue and net additions support density but do not independently validate the proximity moat; interconnection-revenue-density is unclear.
 
 Coverage date: 2026-07-05
-Last updated: 2026-11-29
+Last updated: 2026-12-09
 Ticker: NASDAQ: EQIX
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
@@ -12,6 +12,8 @@ Disclaimer: This report is for informational and research purposes only. It does
 ---
 
 ## Executive Summary
+
+> **2026-12-08 · Equinix subsidiary prices $750M of senior notes** The December 8 prospectus supplement records December 7 pricing of $750M of 6.300% senior notes due February 15, 2034 through Equinix Europe 2 Financing Corporation LLC. The offering price was 99.865% of principal, implying $748.9875M before expenses. Estimated net proceeds were about $742M. Delivery against payment was expected on or about December 14. The documents price financing whose permitted uses include development and refinancing. They leave settlement, project allocation and actual effects on capacity, power or returns open. Verify settlement and follow subsequent filings for actual use of proceeds, project delivery and return effects. The report retains its published historical valuation basis. The published stance and conviction are unchanged. [Primary filing 1](https://www.sec.gov/Archives/edgar/data/1101239/000110465926135586/tm2630906-2_424b2.htm) · [Primary filing 2](https://www.sec.gov/Archives/edgar/data/1101239/000110465926135311/tm2630906d3_fwp.htm)
 
 > **2026-10-30 factual update**: Q3 2026 (quarter ended 2026-09-30; 8-K Ex 99.1 and 10-Q filed 2026-10-28) revenue was $2.571B (+11% YoY as reported, +12% normalized and constant currency), recurring revenue $2.442B (+10% YoY as reported and in constant currency per the 10-Q), income from operations $600M (+27%) and adjusted EBITDA $1.321B (+15% as reported, +14% normalized and constant currency). Worldwide interconnection revenue was $465M (Q3 2025: $422M; +10% on both as-reported and normalized constant-currency bases per the release), Fabric revenue grew 24%, and the quarter added 6,900 net interconnections (Q2 2026: 9,700). Annualized gross bookings were a record $533M (+35% YoY; nine months $1.3B, +23%); per the 10-Q this measure only includes contracts expected to start generating revenue within 90 days and excludes joint-venture recurring revenue. Cabinet utilization was approximately 78% at 2026-09-30, the same as at 2025-09-30. Q3 capital expenditures were $1,558M (Q3 2025: $1,136M), and the release says nearly 40% more cabinets are planned for delivery in 2026 than initially anticipated. FY2026 guidance (raised for the third consecutive quarter per the release): revenue $10.325–10.365B (~12%), adjusted EBITDA $5.290–5.330B (~51% margin), total capex $5–6B; recorded as guidance, not as a new valuation denominator. The documents read give no AI-related share of deals, no presales figure, no billed-cabinet additions and no xScale capacity figures, so the AI-bookings, MRR/cabinet-yield, xScale and power/capex readings remain unclear; the earnings call and investor presentation were not read. Valuation remains anchored to the historical 2026-07-30 basis; new actuals/guidance await Mode B. Price, valuation numbers, stance and conviction are unchanged.
 
