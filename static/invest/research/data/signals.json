@@ -8166,5 +8166,29 @@
       "synopsys-2026:design-ip-pullthrough",
       "synopsys-2026:fcf-conversion"
     ]
+  },
+  {
+    "id": "coreweave-december-preliminary-equity-and-ddtl-20261207",
+    "date": "2026-12-07",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "CoreWeave 提交初步股权融资条款并披露定期贷款计划",
+      "en": "CoreWeave files preliminary equity terms and discloses a planned term loan"
+    },
+    "detail": {
+      "zh": "12 月 7 日初步招股补充文件披露，拟发售 700 万股 A 类普通股和 4,300 万份预付认股权证，每份配一份可分离认股权证。以 5,000 万份组合、每份 60 美元复算，毛募资约 30 亿美元，发行人预计净筹资约 29.604 亿美元，未计行权款。文件还披露拟议延迟提款定期贷款金额最高约 43 亿美元，仍取决于正式文件。公司称 9 月末后签订的短期算力合同约为三至六个月，单位功率年化收入约每兆瓦 4,000 万美元。 文件明确了潜在融资来源和部分合同条款，交割、可立即动用资金、托管释放及贷款定价仍待核实。按兆瓦计算的年化收入无法确定可比 GPU 租金或利用率，现有融资条款也不足以完成 24 个月偿付压力检验。 核对正式招股补充文件、股权融资交割、贷款承诺条款和可用资金，以及同口径 GPU 租金和利用率。 https://www.sec.gov/Archives/edgar/data/1769628/000162828026077540/coreweave-prelimprosupp.htm",
+      "en": "The December 7 preliminary prospectus supplement describes an offering of 7M Class A shares and 43M pre-funded warrants, each paired with a detachable warrant. The 50M packages at $60 imply about $3.0B gross, with about $2.9604B of expected net proceeds before any exercise proceeds. It also describes a proposed delayed-draw term loan of up to approximately $4.3B, subject to definitive documentation. The filing discloses post-September short-duration capacity contracts of roughly three to six months at about $40M per MW of annualized revenue. The filing identifies potential funding and contract terms. It leaves settlement, immediately available cash, escrow release and loan pricing open. Annualized revenue per MW does not establish comparable GPU rental prices or utilization, and the financing terms cannot settle the 24-month stress test. Check the definitive prospectus, equity settlement, committed loan terms and availability, and comparable GPU pricing and utilization. https://www.sec.gov/Archives/edgar/data/1769628/000162828026077540/coreweave-prelimprosupp.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "CRWV"
+    ],
+    "reportIds": [
+      "coreweave-2026"
+    ],
+    "monitoringRefs": [
+      "coreweave-2026:solvency-gpu-life-stress",
+      "coreweave-2026:self-build-pricing-crack"
+    ]
   }
 ]
