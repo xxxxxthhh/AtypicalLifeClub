@@ -1,7 +1,7 @@
 # CoreWeave (CRWV) Deep Research Report
 
 Coverage date: 2026-06-30
-Last updated: 2026-11-28
+Last updated: 2026-12-09
 Ticker: NASDAQ: CRWV
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence. All prices and market caps are point-in-time snapshots; financial figures are per company disclosure unless noted otherwise.
 
@@ -10,6 +10,8 @@ Disclaimer: This report is for informational and research purposes only. It does
 ---
 
 ## Executive Summary
+
+> **2026-12-07 · CoreWeave files preliminary equity terms and discloses a planned term loan** The December 7 preliminary prospectus supplement describes an offering of 7M Class A shares and 43M pre-funded warrants, each paired with a detachable warrant. The 50M packages at $60 imply about $3.0B gross, with about $2.9604B of expected net proceeds before any exercise proceeds. It also describes a proposed delayed-draw term loan of up to approximately $4.3B, subject to definitive documentation. The filing discloses post-September short-duration capacity contracts of roughly three to six months at about $40M per MW of annualized revenue. The filing identifies potential funding and contract terms. It leaves settlement, immediately available cash, escrow release and loan pricing open. Annualized revenue per MW does not establish comparable GPU rental prices or utilization, and the financing terms cannot settle the 24-month stress test. Check the definitive prospectus, equity settlement, committed loan terms and availability, and comparable GPU pricing and utilization. The report retains its published historical valuation basis. The published stance and conviction are unchanged. [Primary filing 1](https://www.sec.gov/Archives/edgar/data/1769628/000162828026077540/coreweave-prelimprosupp.htm)
 
 **One-line thesis (the falsification question):** CoreWeave is the cleanest test of whether the AI buildout is real economic demand or financed momentum — it pairs a colossal **$99.4B company-defined revenue backlog** and 56%-margin adjusted EBITDA with a **widening GAAP net loss (−$740M in Q1 2026)**, ~**$24.9B of debt** plus ~**$10.1B of operating lease liabilities**, **$31-35B of 2026 capex**, customer concentration (Microsoft historically >60% of revenue; CNBC cited 62% for 2024), and a supplier, **NVIDIA**, that is simultaneously its chip vendor, a shareholder, and a **$6.3B "buyer of last resort."** If that combination is durable demand, it removes a bear overhang for the whole AI chain; if it is circular and leverage-driven, CoreWeave cracks first.
 
