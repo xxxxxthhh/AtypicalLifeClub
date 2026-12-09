@@ -3,6 +3,84 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "coreweave-2026",
+      "signalId": "coreweave-december-preliminary-equity-and-ddtl-20261207",
+      "type": "facts",
+      "evidenceDate": "2026-12-07",
+      "title": {
+        "en": "CoreWeave files preliminary equity terms and discloses a planned term loan",
+        "zh": "CoreWeave 提交初步股权融资条款并披露定期贷款计划"
+      },
+      "change": {
+        "en": "The December 7 preliminary prospectus supplement describes an offering of 7M Class A shares and 43M pre-funded warrants, each paired with a detachable warrant. The 50M packages at $60 imply about $3.0B gross, with about $2.9604B of expected net proceeds before any exercise proceeds. It also describes a proposed delayed-draw term loan of up to approximately $4.3B, subject to definitive documentation. The filing discloses post-September short-duration capacity contracts of roughly three to six months at about $40M per MW of annualized revenue.",
+        "zh": "12 月 7 日初步招股补充文件披露，拟发售 700 万股 A 类普通股和 4,300 万份预付认股权证，每份配一份可分离认股权证。以 5,000 万份组合、每份 60 美元复算，毛募资约 30 亿美元，发行人预计净筹资约 29.604 亿美元，未计行权款。文件还披露拟议延迟提款定期贷款金额最高约 43 亿美元，仍取决于正式文件。公司称 9 月末后签订的短期算力合同约为三至六个月，单位功率年化收入约每兆瓦 4,000 万美元。"
+      },
+      "meaning": {
+        "en": "The filing identifies potential funding and contract terms. It leaves settlement, immediately available cash, escrow release and loan pricing open. Annualized revenue per MW does not establish comparable GPU rental prices or utilization, and the financing terms cannot settle the 24-month stress test.",
+        "zh": "文件明确了潜在融资来源和部分合同条款，交割、可立即动用资金、托管释放及贷款定价仍待核实。按兆瓦计算的年化收入无法确定可比 GPU 租金或利用率，现有融资条款也不足以完成 24 个月偿付压力检验。"
+      },
+      "next": {
+        "en": "Check the definitive prospectus, equity settlement, committed loan terms and availability, and comparable GPU pricing and utilization.",
+        "zh": "核对正式招股补充文件、股权融资交割、贷款承诺条款和可用资金，以及同口径 GPU 租金和利用率。"
+      },
+      "id": "research-33b3f4a3aaee4542fc1c907272652b60df126080f0ad13345e017a07bc459683",
+      "publishedDate": "2026-12-09",
+      "company": "CoreWeave",
+      "ticker": "CRWV"
+    },
+    {
+      "reportId": "eqix-2026",
+      "signalId": "equinix-750m-senior-notes-pricing-20261208",
+      "type": "facts",
+      "evidenceDate": "2026-12-08",
+      "title": {
+        "en": "Equinix subsidiary prices $750M of senior notes",
+        "zh": "Equinix 子公司为 7.5 亿美元优先票据定价"
+      },
+      "change": {
+        "en": "The December 8 prospectus supplement records December 7 pricing of $750M of 6.300% senior notes due February 15, 2034 through Equinix Europe 2 Financing Corporation LLC. The offering price was 99.865% of principal, implying $748.9875M before expenses. Estimated net proceeds were about $742M. Delivery against payment was expected on or about December 14.",
+        "zh": "12 月 8 日招股补充文件载明，Equinix Europe 2 Financing Corporation LLC 于 12 月 7 日为本金 7.5 亿美元的优先票据定价，票息 6.300%，2034 年 2 月 15 日到期。发行价为本金的 99.865%，复算费用前发行款为 7.489875 亿美元，预计净款约 7.42 亿美元。预计约在 12 月 14 日交券付款。"
+      },
+      "meaning": {
+        "en": "The documents price financing whose permitted uses include development and refinancing. They leave settlement, project allocation and actual effects on capacity, power or returns open.",
+        "zh": "文件明确了融资定价，披露用途包括开发及再融资。交割、资金投向以及对产能、电力和项目回报的实际影响仍待核实。"
+      },
+      "next": {
+        "en": "Verify settlement and follow subsequent filings for actual use of proceeds, project delivery and return effects.",
+        "zh": "核对交割，并从后续申报跟踪实际资金用途、项目交付与回报。"
+      },
+      "id": "research-8692e0f7ffb19f27018026e0316c0b4768d6fe45fdb7362a3b993bf8b7194932",
+      "publishedDate": "2026-12-09",
+      "company": "Equinix",
+      "ticker": "EQIX"
+    },
+    {
+      "reportId": "synopsys-2026",
+      "signalId": "synopsys-fy2026-fcf-and-segment-disclosure-20261208",
+      "type": "facts",
+      "evidenceDate": "2026-12-08",
+      "title": {
+        "en": "Synopsys FY2026 free cash flow exceeds guidance",
+        "zh": "新思科技 FY2026 自由现金流超出指引"
+      },
+      "change": {
+        "en": "The December 8 release reports fiscal 2026 revenue of $9.774B, including $3.030B from Ansys. Operating cash flow of $3.294B less capital expenditure of $258M gives $3.036B of free cash flow, $436M above the prior approximately $2.6B guide. Fourth-quarter Design Automation revenue was $2.089B (+13.1% year over year), and Design IP revenue was $523.4M (+28.5% year over year). Reported full-year Design IP revenue rose 6.1% to $1.8584B. Year-end backlog was approximately $14B, versus $10.9B at the end of Q3.",
+        "zh": "12 月 8 日业绩稿披露，FY2026 营收 97.74 亿美元，其中 Ansys 贡献 30.30 亿美元。经营现金流 32.94 亿美元减资本开支 2.58 亿美元，得自由现金流 30.36 亿美元，高出此前约 26 亿美元指引 4.36 亿美元。第四季度 Design Automation 营收 20.89 亿美元，同比增 13.1%。Design IP 营收 5.234 亿美元，同比增 28.5%，全年按披露口径增 6.1% 至 18.584 亿美元。年末订单积压约 140 亿美元，第三季末为 109 亿美元。"
+      },
+      "meaning": {
+        "en": "The fixed full-year cash-flow hurdle was met. The release does not isolate sales from joint Ansys products, demand by Design Automation workflow, or like-for-like Design IP growth after the Processor IP sale. The FY2027 outlook assumes no further changes to export controls or the Entity List.",
+        "zh": "全年自由现金流已达到既定门槛。业绩稿未拆分 Ansys 联合产品销售额、Design Automation 各工作流需求或出售 Processor IP 后的可比增速。FY2027 指引以出口管制和实体清单限制不再变化为前提。"
+      },
+      "next": {
+        "en": "Use the FY2026 annual filing and subsequent disclosures to reconcile the backlog mix, post-sale IP comparables and demand by product.",
+        "zh": "后续用 FY2026 年度申报和发行人披露核对积压构成、出售后 IP 可比口径及各产品需求。"
+      },
+      "id": "research-9ec4a2862b3f58e1b83910b59824b0b61e4d00741615ed36ef06105665a8a7b9",
+      "publishedDate": "2026-12-09",
+      "company": "Synopsys",
+      "ticker": "SNPS"
+    },
+    {
       "reportId": "minimax-2026",
       "signalId": "minimax-issued-shares-and-bond-20261203",
       "type": "facts",
