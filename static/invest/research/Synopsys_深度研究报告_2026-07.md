@@ -1,7 +1,7 @@
 # Synopsys 深度研究报告 - AI 芯片设计的 EDA/IP 与仿真约束
 
 标的收录日期：2026-07-05
-最近更新日期：2026-12-05
+最近更新日期：2026-12-09
 代码：NASDAQ: SNPS
 免责声明：本报告仅用于信息与研究交流，不构成任何投资建议，请自行完成尽职调查。
 
@@ -9,11 +9,13 @@
 
 ## 执行摘要
 
+> **2026-12-08 · 新思科技 FY2026 自由现金流超出指引** 12 月 8 日业绩稿披露，FY2026 营收 97.74 亿美元，其中 Ansys 贡献 30.30 亿美元。经营现金流 32.94 亿美元减资本开支 2.58 亿美元，得自由现金流 30.36 亿美元，高出此前约 26 亿美元指引 4.36 亿美元。第四季度 Design Automation 营收 20.89 亿美元，同比增 13.1%。Design IP 营收 5.234 亿美元，同比增 28.5%，全年按披露口径增 6.1% 至 18.584 亿美元。年末订单积压约 140 亿美元，第三季末为 109 亿美元。 全年自由现金流已达到既定门槛。业绩稿未拆分 Ansys 联合产品销售额、Design Automation 各工作流需求或出售 Processor IP 后的可比增速。FY2027 指引以出口管制和实体清单限制不再变化为前提。 后续用 FY2026 年度申报和发行人披露核对积压构成、出售后 IP 可比口径及各产品需求。 估值沿用已发布的历史口径，已发布立场与确信度保持原样。 [原始文件 1](https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275dex991.htm) · [原始文件 2](https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/snps-20260731.htm)
+
 > **2026-09-23 台积电合作设计与 IP 进展。** Synopsys 于 2026-09-23 公布与台积电的设计合作进展，包括 A14 数字及模拟 EDA 流程认证、多芯粒设计工作流和多物理场签核。 公告还列出 HBM4 等接口 IP 的设计套件与流片里程碑，以及硅验证的基础和存储器 IP 组合扩展。FY2026 前九个月 Design IP 收入为 13.350 亿美元，同比下降约 0.72%。 这些进展为先进制程设计、验证和存储接口提供了工程层面的证据。公告未量化验证、制造软件或系统集成需求，也未交代触发条件所列嵌入式存储器、安全 IP 与处理器在客户定制芯片的采用程度，或出售处理器 IP 后的可比收入。 核对 FY2026 年报中的分部需求、按 IP 类别披露的客户采用情况及出售处理器 IP 前后的可比口径。 估值沿用 2026-07-30 历史快照。已发布的立场与确信度保持原样。 [Synopsys 公告](https://news.synopsys.com/2026-09-23-Synopsys-and-TSMC-Partner-to-Accelerate-AI-Systems-Innovation-with-Agentic-AI-and-Advanced-Design) [FY2026 Q3 申报](https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/snps-20260731.htm)
 
 > **框架角色：** Synopsys 是 AI 基建 EDA/IP 层的公共约束。本报告的任务是验证链条信号，而不是把单一公司数据直接变成投资建议。
 
-**一句话论点：** AI 基础设施 eda-ip 层的公共约束：SNPS 验证 AI silicon 需求是否穿透到 design automation、verification、simulation、IP blocks 和 system-level complexity。FY2026 Q3 revenue $2.4768B，Design Automation 同比 +53%，Design IP 单季 +11% 但前九个月仍 -1%，backlog $10.9B；FY2026 指引现为 revenue $9.690-9.740B、non-GAAP EPS $15.04-15.10、FCF 约 $2.6B，含约 $2.98B Ansys revenue。$372.33 收盘价及其倍数是明确标注日期的 2026-07-30 历史估值快照，不是当前估值。偏多 / 中确信不变：EDA 与 Ansys 证据增强，但出售 Processor IP 后的 Design IP、整合、出口和客户周期性仍限制确信度。
+**一句话论点：** AI 基础设施 eda-ip 层的公共约束：SNPS 验证 AI silicon 需求是否穿透到 design automation、verification、simulation、IP blocks 和 system-level complexity。FY2026 Q3 revenue $2.4768B，Design Automation 同比 +53%，Design IP 单季 +11% 但前九个月仍 -1%，backlog $10.9B；当时的 FY2026 指引为 revenue $9.690-9.740B、non-GAAP EPS $15.04-15.10、FCF 约 $2.6B，含约 $2.98B Ansys revenue。$372.33 收盘价及其倍数是明确标注日期的 2026-07-30 历史估值快照，不是当前估值。偏多 / 中确信不变：EDA 与 Ansys 证据增强，但出售 Processor IP 后的 Design IP、整合、出口和客户周期性仍限制确信度。
 
 **当前判断：** **偏多 / 中确信。** v5 情景网格把旧的中性观察重新拆开：SNPS 的估值没有 CDNS 那么拥挤，Ansys 把 simulation 与 EDA/IP durability 合并到同一个平台，30% 牛市 / 50% 基准 / 20% 熊市的权重给出温和正偏斜；但 FY2026 指引里的 Ansys 整合、export-control 假设和客户设计周期仍需要验证。
 
