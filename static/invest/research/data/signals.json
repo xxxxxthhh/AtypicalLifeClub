@@ -8190,5 +8190,28 @@
       "coreweave-2026:solvency-gpu-life-stress",
       "coreweave-2026:self-build-pricing-crack"
     ]
+  },
+  {
+    "id": "equinix-750m-senior-notes-pricing-20261208",
+    "date": "2026-12-08",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Equinix 子公司为 7.5 亿美元优先票据定价",
+      "en": "Equinix subsidiary prices $750M of senior notes"
+    },
+    "detail": {
+      "zh": "12 月 8 日招股补充文件载明，Equinix Europe 2 Financing Corporation LLC 于 12 月 7 日为本金 7.5 亿美元的优先票据定价，票息 6.300%，2034 年 2 月 15 日到期。发行价为本金的 99.865%，复算费用前发行款为 7.489875 亿美元，预计净款约 7.42 亿美元。预计约在 12 月 14 日交券付款。 文件明确了融资定价，披露用途包括开发及再融资。交割、资金投向以及对产能、电力和项目回报的实际影响仍待核实。 核对交割，并从后续申报跟踪实际资金用途、项目交付与回报。 https://www.sec.gov/Archives/edgar/data/1101239/000110465926135586/tm2630906-2_424b2.htm · https://www.sec.gov/Archives/edgar/data/1101239/000110465926135311/tm2630906d3_fwp.htm",
+      "en": "The December 8 prospectus supplement records December 7 pricing of $750M of 6.300% senior notes due February 15, 2034 through Equinix Europe 2 Financing Corporation LLC. The offering price was 99.865% of principal, implying $748.9875M before expenses. Estimated net proceeds were about $742M. Delivery against payment was expected on or about December 14. The documents price financing whose permitted uses include development and refinancing. They leave settlement, project allocation and actual effects on capacity, power or returns open. Verify settlement and follow subsequent filings for actual use of proceeds, project delivery and return effects. https://www.sec.gov/Archives/edgar/data/1101239/000110465926135586/tm2630906-2_424b2.htm · https://www.sec.gov/Archives/edgar/data/1101239/000110465926135311/tm2630906d3_fwp.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:power-capex-availability"
+    ]
   }
 ]
