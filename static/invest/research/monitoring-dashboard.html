@@ -945,7 +945,7 @@
     <script src="/invest/research/tracking-rules.js"></script>
     <script type="module">
         import {
-            STANCE_ORDER, buildModel, freshness, loadResearchData, monitoringItemsFor,
+            STANCE_ORDER, buildModel, dueMs, freshness, loadResearchData, monitoringItemsFor,
             readingKey, shortTicker, stanceChipHtml, stanceLabel, triggerIds, vt
         } from "/invest/research/research-viz.mjs";
 
@@ -1012,7 +1012,7 @@
                 readingScope: "监控范围",
                 monitorAll: "全部当前",
                 monitorChain: "AI 链",
-                overdueHeading: "报告内检查日早于今天。后续检查不会更新此日期。",
+                overdueHeading: "待确认（预期事件日或窗口已过，仍在核实读数）。价格与研究数据照常更新。",
                 evidenceHeading: "论据矩阵",
                 evidenceHint: "用方向键在方块间移动，按 Enter 查看触发条件、最新读数和下次检查。",
                 evidenceSearch: "搜索",
@@ -1153,7 +1153,7 @@
                 readingScope: "Monitoring scope",
                 monitorAll: "All current",
                 monitorChain: "AI chain",
-                overdueHeading: "Report check dates before today. Later checks leave these dates unchanged.",
+                overdueHeading: "Awaiting confirmation (the expected event date or window has passed and readings are still being verified). Price and research data continue to update.",
                 evidenceHeading: "Evidence Matrix",
                 evidenceHint: "Use the arrow keys to move between squares. Press Enter to inspect a reading.",
                 evidenceSearch: "Search",
@@ -1518,12 +1518,6 @@
         }
 
 
-        function dateFromYm(value) {
-            const match = String(value || "").match(/^(\d{4})-(0[1-9]|1[0-2])$/);
-            if (!match) return null;
-            return new Date(Date.UTC(Number(match[1]), Number(match[2]) - 1, 1));
-        }
-
         function monthKey(date) {
             const month = String(date.getUTCMonth() + 1).padStart(2, "0");
             return `${date.getUTCFullYear()}-${month}`;
@@ -1788,19 +1782,18 @@
             if (!root) return;
 
             const entries = Array.from(state.evidenceItems.values()).filter(({ item }) => matchesThesis(item));
-            const dated = entries
-                .map((entry) => ({ ...entry, date: dateFromYm(entry.item.nextCheckDate) }))
-                .filter(({ date }) => date);
-            const undated = entries.filter(({ item }) => !dateFromYm(item.nextCheckDate));
-            if (!dated.length && !undated.length) {
+            if (!entries.length) {
                 root.innerHTML = `<div class="empty-state">${escapeHtml(labels.emptyBoard)}</div>`;
                 return;
             }
 
-            const currentMonth = new Date(Date.UTC(currentUtcDay().getUTCFullYear(), currentUtcDay().getUTCMonth(), 1));
-            const monthTimes = dated.map(({ date }) => date.getTime());
-            const startDate = new Date(Math.min(currentMonth.getTime(), ...(monthTimes.length ? monthTimes : [currentMonth.getTime()])));
-            const endDate = new Date(Math.max(currentMonth.getTime(), ...(monthTimes.length ? monthTimes : [currentMonth.getTime()])));
+            const dated = entries
+                .map((entry) => ({ ...entry, periodEnd: dueMs(entry.item.nextCheckDate) }))
+                .filter(({ periodEnd }) => Number.isFinite(periodEnd));
+            const currentMonth = addMonths(currentUtcDay(), 0);
+            const periodEnds = dated.map(({ periodEnd }) => periodEnd);
+            const startDate = new Date(Math.min(currentMonth.getTime(), ...periodEnds));
+            const endDate = new Date(Math.max(currentMonth.getTime(), ...periodEnds));
             const months = monthRange(startDate, endDate);
             const width = Math.max(760, 128 + months.length * 86);
             const padding = 62;
@@ -1808,7 +1801,7 @@
             const xByMonth = new Map(months.map((key, index) => [key, months.length > 1 ? padding + index * monthStep : width / 2]));
             const byMonth = new Map();
             dated.forEach((entry) => {
-                const key = monthKey(entry.date);
+                const key = monthKey(new Date(entry.periodEnd));
                 if (!byMonth.has(key)) byMonth.set(key, []);
                 byMonth.get(key).push(entry);
             });
@@ -1845,7 +1838,7 @@
                     }).join("");
             }).join("");
             const currentX = xByMonth.get(currentKey) || width / 2;
-            const eventChip = `<span class="chip">${escapeHtml(labels.eventDrivenLabel(undated.length))}</span>`;
+            const eventChip = `<span class="chip">${escapeHtml(labels.eventDrivenLabel(entries.length - dated.length))}</span>`;
 
             root.innerHTML = `
                 <div class="viz-module-header">

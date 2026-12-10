@@ -13,6 +13,8 @@ import sys
 from datetime import datetime
 from pathlib import Path
 
+from monitoring_dates import monitoring_period_end
+
 ROOT = Path(__file__).resolve().parent
 REPORTS_JSON = ROOT / "data" / "reports.json"
 REQUIRED_FIELDS = [
@@ -67,7 +69,6 @@ THEME_VALUES = {
     "valuation",
 }
 MONITORING_ITEM_ID_RE = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
-NEXT_CHECK_DATE_RE = re.compile(r"\d{4}-(0[1-9]|1[0-2])")
 PRICE_SYMBOL_RE = re.compile(r"[A-Z0-9.\-=]+")
 ENGLISH_MARKDOWN_CJK_RE = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]")
 REPORT_MODULE_CONTRACT = "heading-comment-v1"
@@ -276,8 +277,8 @@ def validate_monitoring(report, report_idx):
         next_check_date = item.get("nextCheckDate")
         if next_check_date is not None:
             ensure_non_empty_string(next_check_date, f"{item_prefix}.nextCheckDate")
-            if not NEXT_CHECK_DATE_RE.fullmatch(next_check_date):
-                fail(f"{item_prefix}.nextCheckDate must be YYYY-MM: {next_check_date}")
+            if monitoring_period_end(next_check_date) is None:
+                fail(f"{item_prefix}.nextCheckDate must be a valid YYYY-MM or YYYY-MM-DD: {next_check_date}")
 
         theme = item.get("theme")
         if theme is not None and theme not in THEME_VALUES:

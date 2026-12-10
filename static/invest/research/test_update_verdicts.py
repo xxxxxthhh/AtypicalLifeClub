@@ -164,6 +164,36 @@ class MonitoringOverdueTests(unittest.TestCase):
         self.assertFalse(entry["monitoringOverdue"])
         self.assertFalse(entry["stale"])
 
+    def test_period_end_and_reading_boundaries(self):
+        cases = [
+            # A future or same-day window remains open.
+            ("2026-07", None, False),
+            ("2026-07-09", None, False),
+            ("2026-07-08", None, False),
+            # A window that has closed needs a strictly later reading.
+            ("2026-06", None, True),
+            ("2026-06", "2026-06-30", True),
+            ("2026-06", "2026-07-01", False),
+            ("2026-07-07", None, True),
+            ("2026-07-07", "2026-07-06", True),
+            ("2026-07-07", "2026-07-07", True),
+            ("2026-07-07", "2026-07-08", False),
+            (None, None, False),
+        ]
+        for next_check, reading_date, overdue in cases:
+            with self.subTest(next_check=next_check, reading_date=reading_date):
+                report = self.report("2026-01-02", [next_check])
+                if reading_date is not None:
+                    report["monitoring"][0]["readingAsOf"] = reading_date
+                entry = uv.open_call_entry(report, self.price_entry, self.benchmarks, "SMH", date(2026, 7, 8))
+                self.assertIs(entry["monitoringOverdue"], overdue)
+                self.assertIs(entry["stale"], overdue)  # Held for more than 120 days.
+
+    def test_leap_month_closes_after_february_29(self):
+        report = self.report("2024-01-02", ["2024-02"])
+        self.assertFalse(uv.monitoring_overdue(report, date(2024, 2, 29)))
+        self.assertTrue(uv.monitoring_overdue(report, date(2024, 3, 1)))
+
     def test_flag_present_on_no_price_and_pending_entries(self):
         report = self.report("2026-06-01", ["2026-05-20"])
         no_price = uv.open_call_entry(report, None, self.benchmarks, "SMH", date(2026, 7, 8))

@@ -236,7 +236,8 @@ export function freshness(model, now = todayMs()) {
             const dueEnd = dueMs(item.nextCheckDate);
             if (Number.isFinite(dueEnd)) {
                 dated += 1;
-                if (dueEnd < now) overdue += 1;
+                const readingDate = isoDayMs(item.readingAsOf);
+                if (dueEnd < now && (!Number.isFinite(readingDate) || readingDate <= dueEnd)) overdue += 1;
             }
         }
     }
@@ -274,15 +275,17 @@ export function triggerIds(report) {
     return ids;
 }
 
+function isoDayMs(value) {
+    if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value) || value.startsWith('0000-')) return NaN;
+    const ms = Date.parse(value);
+    return Number.isFinite(ms) && new Date(ms).toISOString().slice(0, 10) === value ? ms : NaN;
+}
+
 // Month-precision dates ("2026-12") resolve to the last day of that month.
 export function dueMs(value) {
-    const ms = ymdMs(value);
-    if (!Number.isFinite(ms)) return NaN;
-    if (/^\d{4}-\d{2}$/.test(String(value))) {
-        const d = new Date(ms);
-        return Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 0);
-    }
-    return ms;
+    if (typeof value !== 'string' || value.length !== 7) return isoDayMs(value);
+    const first = new Date(isoDayMs(value + '-01'));
+    return first.setUTCMonth(first.getUTCMonth() + 1, 0);
 }
 
 export const RECENT_CHANGE_DAYS = 45;

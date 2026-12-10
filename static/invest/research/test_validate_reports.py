@@ -165,6 +165,16 @@ class MonitoringReadingTests(unittest.TestCase):
     def test_ungraded_item_passes(self):
         vr.validate_monitoring(self.make_report(), 0)  # no raise
 
+    def test_next_check_date_accepts_month_or_day(self):
+        for value in ("2026-07", "2024-02-29"):
+            with self.subTest(value=value):
+                vr.validate_monitoring(self.make_report(nextCheckDate=value), 0)
+
+    def test_next_check_date_rejects_invalid_calendar_dates(self):
+        for value in ("2026-13", "2026-02-29", "2026-07-1"):
+            with self.subTest(value=value):
+                expect_fail(self, lambda: vr.validate_monitoring(self.make_report(nextCheckDate=value), 0))
+
     def test_invalid_reading_enum_fails(self):
         report = self.make_report(reading="fine", readingAsOf="2026-07-30")
         expect_fail(self, lambda: vr.validate_monitoring(report, 0))

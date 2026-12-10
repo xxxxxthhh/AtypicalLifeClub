@@ -27,6 +27,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Final, Union
 
+from monitoring_dates import monitoring_day, monitoring_period_end
 from price_basis import split_adjusted_price, stance_price_date
 
 from update_prices import (
@@ -166,12 +167,15 @@ def is_migration(from_entry: dict[str, Json]) -> bool:
 
 
 def monitoring_overdue(report: Report, today: date) -> bool:
-    current_month = today.strftime("%Y-%m")
+    """Whether any past monitoring window still awaits a post-window reading."""
     for item in report.get("monitoring") or []:
         if not isinstance(item, dict):
             continue
-        next_check = item.get("nextCheckDate")
-        if isinstance(next_check, str) and next_check[:7] < current_month:
+        period_end = monitoring_period_end(item.get("nextCheckDate"))
+        if period_end is None or period_end >= today:
+            continue
+        reading_date = monitoring_day(item.get("readingAsOf"))
+        if reading_date is None or reading_date <= period_end:
             return True
     return False
 
@@ -189,6 +193,7 @@ def open_call_entry(
     last = history[-1]
     stance_date = parse_day(last.get("date"), f"{report['id']}.stanceHistory[-1].date")
     price_at_stance = float(last["price"])
+    overdue = monitoring_overdue(report, today)
     entry: dict[str, Json] = {
         "reportId": report["id"],
         "stance": report.get("stance"),
@@ -196,10 +201,8 @@ def open_call_entry(
         "stanceDate": iso_day(stance_date),
         "priceAtStance": round(price_at_stance, 4),
         "benchmarkSymbol": benchmark_symbol,
-        # v7 §3.1: standalone diagnostic, present on every open entry regardless
-        # of price status. Independent of `stale`, whose v5 formula below
-        # (days_held > STALE_DAYS and monitoring_overdue) stays unchanged.
-        "monitoringOverdue": monitoring_overdue(report, today),
+        # A monitoring window can still await a reading regardless of price status.
+        "monitoringOverdue": overdue,
     }
 
     priced = (
@@ -244,7 +247,7 @@ def open_call_entry(
             "bookBenchmarkChangePct": book_benchmark_change,
             "bookRelativePct": round(change_pct - book_benchmark_change, 1),
             "daysHeld": days_held,
-            "stale": days_held > STALE_DAYS and monitoring_overdue(report, today),
+            "stale": days_held > STALE_DAYS and overdue,
         }
     )
     return entry

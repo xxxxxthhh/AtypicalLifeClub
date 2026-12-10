@@ -235,12 +235,12 @@ def validate_benchmark_symbol(
 
 
 def validate_monitoring_overdue(entry: dict[str, Json], label: str) -> None:
-    """v7 §3.1: every open entry carries a boolean monitoringOverdue. The v5
-    `stale` formula is `daysHeld > 120 and monitoring_overdue`, so a stale entry
-    must also be monitoringOverdue; the converse need not hold. The value is not
-    recomputed from reports.json here, because nextCheckDate can move on a
-    report branch before the daily update_verdicts.py run regenerates the ledger
-    (the same reason `stale` is only type-checked)."""
+    """Check the stored monitoring flags for internal consistency.
+
+    The generator evaluates the event window and readingAsOf at snapshot time.
+    Report evidence can advance independently of the price workflow, so validate
+    these flags against each other within the stored snapshot.
+    """
     overdue = require_bool(entry.get("monitoringOverdue"), f"{label}.monitoringOverdue")
     if entry.get("stale") is True and not overdue:
         fail(f"{label}.stale is true but monitoringOverdue is false")
