@@ -6184,7 +6184,7 @@
     "ticker": "NYSE: SPOT",
     "title": "Spotify 深度研究报告 - 全球音频科技平台的盈利转型与估值再评估",
     "titleEn": "Spotify Deep Research Report - The Global Audio Tech Platform's Profitability Transformation and Valuation Reassessment",
-    "summary": "Q3 2026 监控更新：广告支持收入恒定汇率增 9%，LTM 自由现金流 €3.190B，Q4 营业利润指引 €820M。2026-10-02 立场补录与重锚（Q2 2026 证据层）：Q2 营收€4.777B（+14%，恒定汇率+15%）、毛利率33.4%、营业利润€655M、FCF€797M、Premium 3.00亿、MAU 7.77亿。按2026-10-01收盘$491.40及ECB EUR/USD 1.1298，市值$101,024.1M、企业价值€80,495.7M，对应TTM营业利润30.3倍、TTM报告净利26.8倍（正常化约41.0倍）、FY2026一致预期EPS 35.5倍（第三方）、FCF收益率3.65%。30/40/30情景网格加权每股$643.53、至2028年底年化+12.7%，高于8%门槛；但退出倍数下调4倍即降至+5.1%，重算DCF基准$431.92低于股价。立场 constructive / 确信度 low。",
+    "summary": "Spotify 在 6-K 披露拟裁减约 400 人（约 5%），预计 Q4 营业利润减少 4,000 万至 4,500 万欧元。此前 8.20 亿欧元指引未纳入该项。部分地区拟于 2027 年另调整最多约 250 个岗位，仍须与员工委员会磋商。 仅扣已披露费用的简算区间为 7.75 亿至 7.80 亿欧元，仍高于 7.50 亿欧元监控线。该计算只衡量此次披露的费用影响。 Q3 2026 监控更新：广告支持收入恒定汇率增 9%，LTM 自由现金流 €3.190B，Q4 营业利润指引 €820M。2026-10-02 立场补录与重锚（Q2 2026 证据层）：Q2 营收€4.777B（+14%，恒定汇率+15%）、毛利率33.4%、营业利润€655M、FCF€797M、Premium 3.00亿、MAU 7.77亿。按2026-10-01收盘$491.40及ECB EUR/USD 1.1298，市值$101,024.1M、企业价值€80,495.7M，对应TTM营业利润30.3倍、TTM报告净利26.8倍（正常化约41.0倍）、FY2026一致预期EPS 35.5倍（第三方）、FCF收益率3.65%。30/40/30情景网格加权每股$643.53、至2028年底年化+12.7%，高于8%门槛；但退出倍数下调4倍即降至+5.1%，重算DCF基准$431.92低于股价。立场 constructive / 确信度 low。",
     "tags": [
       "流媒体",
       "音频平台",
@@ -6193,7 +6193,7 @@
     ],
     "category": "tech",
     "date": "2026-02-10",
-    "lastUpdate": "2026-11-27",
+    "lastUpdate": "2026-12-09",
     "coverageTier": "full",
     "file": "/invest/research/reports/view.html?id=spotify-2026",
     "markdownFiles": {
@@ -6201,13 +6201,14 @@
       "en": "/invest/research/Spotify_Deep_Research_Report_2026-02.md"
     },
     "highlights": [
+      "Spotify 预计组织调整将减少 Q4 营业利润。",
       "立场补录：constructive / low（2026-10-02，锚定2026-10-01收盘$491.40、ECB 1.1298）",
       "市值$101,024.1M、EV €80,495.7M；TTM营业利润30.3倍、报告P/E 26.8倍（正常化约41.0倍）、FCF收益率3.65%",
       "30/40/30网格：牛市$903.68 / 基准$663.00 / 熊市$357.42，加权$643.53、年化+12.7%；退出倍数-4倍降至+5.1%",
       "Q2 2026：营收€4.777B、毛利率33.4%、营业利润€655M、FCF€797M；Q3指引MAU 7.88亿、Premium 3.05亿、营收€5.0B、营业利润€670M",
       "Q3 2026业绩定于2026-10-22盘前；2026-08-20回购授权增额15亿美元，总授权约22.23亿美元"
     ],
-    "summaryEn": "Q3 2026 monitoring update: Ad-Supported revenue grew 9% at constant currency, LTM free cash flow was €3.190B and Q4 operating-income guidance was €820M. Stance backfill and re-anchor on 2026-10-02 (Q2 2026 evidence layer): Q2 revenue €4.777B (+14%, +15% FX-neutral), gross margin 33.4%, operating income €655M, FCF €797M, Premium 300M, MAUs 777M. At the 2026-10-01 close of $491.40 and ECB EUR/USD 1.1298, market cap is $101,024.1M and enterprise value €80,495.7M: 30.3x TTM operating income, 26.8x TTM reported net income (about 41.0x normalized), 35.5x third-party FY2026 consensus EPS, and a 3.65% FCF yield. A 30/40/30 scenario grid weights to $643.53 per share, +12.7% annualized to end-2028, above the 8% hurdle; but four turns of exit-multiple compression take it to +5.1%, and the rebuilt DCF base of $431.92 sits below the price. Stance constructive / conviction low.",
+    "summaryEn": "Spotify furnished a Form 6-K describing a workforce reduction of about 400 people (about 5%) and an estimated €40M–€45M reduction to Q4 operating income. The earlier €820M outlook excluded these charges. A proposal affecting up to about 250 additional roles in 2027 is subject to works council consultations. Subtracting the disclosed charges alone gives €775M–€780M, above the €750M monitor level. The range isolates the effect of these announced charges. Q3 2026 monitoring update: Ad-Supported revenue grew 9% at constant currency, LTM free cash flow was €3.190B and Q4 operating-income guidance was €820M. Stance backfill and re-anchor on 2026-10-02 (Q2 2026 evidence layer): Q2 revenue €4.777B (+14%, +15% FX-neutral), gross margin 33.4%, operating income €655M, FCF €797M, Premium 300M, MAUs 777M. At the 2026-10-01 close of $491.40 and ECB EUR/USD 1.1298, market cap is $101,024.1M and enterprise value €80,495.7M: 30.3x TTM operating income, 26.8x TTM reported net income (about 41.0x normalized), 35.5x third-party FY2026 consensus EPS, and a 3.65% FCF yield. A 30/40/30 scenario grid weights to $643.53 per share, +12.7% annualized to end-2028, above the 8% hurdle; but four turns of exit-multiple compression take it to +5.1%, and the rebuilt DCF base of $431.92 sits below the price. Stance constructive / conviction low.",
     "period": "2026H1",
     "versionType": "incremental",
     "versionLabel": "2026H1 Q2 Incremental Update",
@@ -6292,13 +6293,13 @@
           "en": "Q4 2026 operating-income guidance below €750M (the grid assumes about €820M)"
         },
         "latest": {
-          "zh": "Spotify 于 2026-10-22 发布 Q4 2026 营业利润指引 €820M，含 €6M 社保费用，较 €750M 触发线高 €70M。",
-          "en": "On 2026-10-22 Spotify guided to €820M of Q4 2026 operating income, including €6M of social charges. The guide was €70M above the €750M trigger."
+          "zh": "2026-12-09 12 月 9 日 6-K 估计组织调整令 Q4 营业利润减少 4,000 万至 4,500 万欧元，10 月的 8.20 亿欧元指引未计该项。仅扣这笔费用得到约 7.75 亿至 7.80 亿欧元，仍高于监控所列 7.50 亿欧元。该区间为简算，实际营业利润待财报。 https://www.sec.gov/Archives/edgar/data/1639920/000114036126047437/ef20087389_6k.htm\n\nSpotify 于 2026-10-22 发布 Q4 2026 营业利润指引 €820M，含 €6M 社保费用，较 €750M 触发线高 €70M。",
+          "en": "2026-12-09 The December 9 Form 6-K estimates a €40M–€45M Q4 operating-income impact omitted from the October €820M outlook. Subtracting only these costs yields €775M–€780M, above the €750M monitor level. This is a sensitivity calculation. Actual operating income remains to be reported. https://www.sec.gov/Archives/edgar/data/1639920/000114036126047437/ef20087389_6k.htm\n\nOn 2026-10-22 Spotify guided to €820M of Q4 2026 operating income, including €6M of social charges. The guide was €70M above the €750M trigger."
         },
         "nextCheck": "Q3 2026 财报及 Q4 展望（2026-10-22 盘前） / Q3 2026 results and Q4 outlook (2026-10-22 before market open)",
         "nextCheckDate": "2026-10",
         "reading": "within",
-        "readingAsOf": "2026-10-22"
+        "readingAsOf": "2026-12-09"
       },
       {
         "id": "premium-pricing-churn",
