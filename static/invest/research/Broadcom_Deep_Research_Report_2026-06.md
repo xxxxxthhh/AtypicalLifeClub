@@ -1,7 +1,7 @@
 # Broadcom (AVGO) Deep Research Report
 
 Coverage date: 2026-06-26
-Last updated: 2026-10-28
+Last updated: 2026-12-09
 Ticker: NASDAQ: AVGO
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
@@ -10,6 +10,8 @@ Disclaimer: This report is for informational and research purposes only. It does
 ---
 
 ## Executive Summary
+
+> **2026-12-09 · Broadcom Q4 FY2026 AI semiconductor revenue exceeds guidance** In Q4 FY2026 ended November 1, revenue reached $35.442B (+97% YoY). Semiconductor Solutions and Infrastructure Software contributed $26.534B and $8.908B. The CEO reported $22.3B of AI semiconductor revenue (+245% YoY), above the $21.7B guide. Operating cash flow of $14.289B less $0.945B in capex gives $13.344B of FCF. FY2026 revenue was $106.531B, with $45.281B in FCF. Q1 FY2027 guidance is about $38.7B of revenue, including $26.0B in AI semiconductors, and about 66% non-GAAP operating margin. Net debt at quarter-end was $28.599B, $6.845B lower sequentially. The release supports a near-term AI ramp and lower quarter-end net debt. Full-year order conversion, customer concentration and VMware retention remain unverified. The report retains its historical valuation basis. The published stance and conviction are unchanged. [SEC filing](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm)
 
 **One-line thesis:** Broadcom is the biggest pick-and-shovel of the "custom AI silicon" counter-movement to NVIDIA's general-purpose GPUs — it designs the custom accelerators (XPUs) for hyperscalers, i.e. the very "deepest structural threat" named in the NVIDIA report — while also owning an underappreciated VMware software cash machine. Q3 FY2026 AI semiconductor revenue was **$16.7B** (+221%; ~~Q2: $10.8B / +143%~~, updated 2026-09-04), and management has set an **FY2027 AI revenue target above $100B**. But that target is highly dependent on a handful of hyperscaler customers and is clearly back-end-loaded to FY2027, and the valuation already pays a non-trivial price for the dream.
 

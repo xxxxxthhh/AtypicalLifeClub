@@ -7554,8 +7554,8 @@
     "priceSymbol": "AVGO",
     "title": "Broadcom 深度研究报告 - 自定义 AI 硅的卖铲人与 VMware 现金机器",
     "titleEn": "Broadcom Deep Research Report - The Pick-and-Shovel of Custom AI Silicon, Plus a VMware Cash Machine",
-    "summary": "2026-10-28更新（Mode A事实增量，无估值重锚）：Broadcom 2026-10-26 发行人稿确认 Anthropic 项目——新设 SPV 获美银、黑石、花旗、摩根士丹利 $630 亿承诺融资，用于购买 Broadcom XPU 加速器与网络方案并租给 Anthropic，预计 2027 日历年起交付；2026-10-27 的 8-K（Item 2.03）披露 Broadcom 向 SPV 提供残值支持（或有负债），潜在责任＝租赁未付额 72.5% 与机架处置价值之差，部署完成后最高未折现约 $430 亿。$630 亿为融资承诺而非订单／收入，$430 亿为最高未折现或有敞口而非已付现金。Anthropic 项目获发行人确认，其余客户归属与集中度仍未知。估值仍按2026-09-03历史基础，或有敞口的估值处理待Mode B；既有观望中性／中确信立场未重新裁定。",
-    "summaryEn": "Updated 2026-10-28 (Mode A): Broadcom confirms an Anthropic SPV backed by $63B in financing commitments, with deliveries expected from calendar 2027. The October 27 8-K describes residual support equal to a shortfall below 72.5% of outstanding lease obligations, with a maximum potential undiscounted liability of about $43B on deployment. Financing is not orders or revenue, and the maximum contingent exposure is not cash paid. Other customer attribution remains unclear. Valuation retains the historical 2026-09-03 basis; treatment of the exposure awaits Mode B. The existing neutral-watch / medium stance was not re-adjudicated.",
+    "summary": "截至 11 月 1 日的 FY2026 Q4 营收 354.42 亿美元，同比增 97%。半导体和基础设施软件营收分别为 265.34 亿和 89.08 亿美元。CEO 披露 AI 半导体营收 223 亿美元，同比增 245%，高于 217 亿美元指引。经营现金流 142.89 亿扣除资本开支 9.45 亿，得到自由现金流 133.44 亿美元。FY2026 营收 1,065.31 亿美元，自由现金流 452.81 亿美元。公司预计 Q1 FY2027 营收约 387 亿美元，其中 AI 半导体 260 亿美元，非 GAAP 营业利润率约 66%。 期末净债务为 285.99 亿美元，较上季减少 68.45 亿美元。业绩稿支持近期 AI 放量和期末净债务下降。全年订单转化、客户集中度及 VMware 留存尚缺证据。 2026-10-28更新（Mode A事实增量，无估值重锚）：Broadcom 2026-10-26 发行人稿确认 Anthropic 项目——新设 SPV 获美银、黑石、花旗、摩根士丹利 $630 亿承诺融资，用于购买 Broadcom XPU 加速器与网络方案并租给 Anthropic，预计 2027 日历年起交付；2026-10-27 的 8-K（Item 2.03）披露 Broadcom 向 SPV 提供残值支持（或有负债），潜在责任＝租赁未付额 72.5% 与机架处置价值之差，部署完成后最高未折现约 $430 亿。$630 亿为融资承诺而非订单／收入，$430 亿为最高未折现或有敞口而非已付现金。Anthropic 项目获发行人确认，其余客户归属与集中度仍未知。估值仍按2026-09-03历史基础，或有敞口的估值处理待Mode B；既有观望中性／中确信立场未重新裁定。",
+    "summaryEn": "In Q4 FY2026 ended November 1, revenue reached $35.442B (+97% YoY). Semiconductor Solutions and Infrastructure Software contributed $26.534B and $8.908B. The CEO reported $22.3B of AI semiconductor revenue (+245% YoY), above the $21.7B guide. Operating cash flow of $14.289B less $0.945B in capex gives $13.344B of FCF. FY2026 revenue was $106.531B, with $45.281B in FCF. Q1 FY2027 guidance is about $38.7B of revenue, including $26.0B in AI semiconductors, and about 66% non-GAAP operating margin. Net debt at quarter-end was $28.599B, $6.845B lower sequentially. The release supports a near-term AI ramp and lower quarter-end net debt. Full-year order conversion, customer concentration and VMware retention remain unverified. Updated 2026-10-28 (Mode A): Broadcom confirms an Anthropic SPV backed by $63B in financing commitments, with deliveries expected from calendar 2027. The October 27 8-K describes residual support equal to a shortfall below 72.5% of outstanding lease obligations, with a maximum potential undiscounted liability of about $43B on deployment. Financing is not orders or revenue, and the maximum contingent exposure is not cash paid. Other customer attribution remains unclear. Valuation retains the historical 2026-09-03 basis; treatment of the exposure awaits Mode B. The existing neutral-watch / medium stance was not re-adjudicated.",
     "tags": [
       "AI计算",
       "自定义ASIC",
@@ -7564,7 +7564,7 @@
     ],
     "category": "tech",
     "date": "2026-06-26",
-    "lastUpdate": "2026-10-28",
+    "lastUpdate": "2026-12-09",
     "file": "/invest/research/reports/view.html?id=broadcom-2026",
     "markdownFiles": {
       "zh": "/invest/research/Broadcom_深度研究报告_2026-06.md",
@@ -7574,6 +7574,7 @@
     "versionType": "initial",
     "versionLabel": "2026H1 Initial Coverage",
     "highlights": [
+      "Broadcom FY2026 Q4 AI 半导体收入高于指引。",
       "2026-10-28更新（Mode A事实增量，无估值重锚）：Broadcom 2026-10-26 发行人稿确认 Anthropic 项目——新设 SPV 获美银、黑石、花旗、摩根士丹利 $630 亿承诺融资，用于购买 Broadcom XPU 加速器与网络方案并租给 Anthropic，预计 2027 日历年起交付；2026-10-27 的 8-K（Item 2.03）披露 Broadcom 向 SPV 提供残值支持（或有负债），潜在责任＝租赁未付额 72.5% 与机架处置价值之差，部署完成后最高未折现约 $430 亿。$630 亿为融资承诺而非订单／收入，$430 亿为最高未折现或有敞口而非已付现金。Anthropic 项目获发行人确认，其余客户归属与集中度仍未知。"
     ],
     "chainLayer": "custom-merchant-silicon",
@@ -7581,7 +7582,7 @@
     "chainRole": "architecture-check",
     "stance": "neutral-watch",
     "priceAsOf": "2026-09-03",
-    "reportedPeriod": "Q3 FY2026",
+    "reportedPeriod": "FY2026 Q4 and full-year factual update",
     "related": [
       "nvidia-2026",
       "arista-2026",
@@ -7602,12 +7603,12 @@
           "en": "the back-loaded >$100B FY2027 AI target develops delivery gaps"
         },
         "latest": {
-          "zh": "Q3 FY2026（截至 2026-08-02，8-K 于 2026-09-02 发布）AI 半导体收入 $16.7B（同比 +221%、环比 +54%），高于公司自身 $16.0B 的 Q3 指引；Q4 指引 AI 半导体 $21.7B（同比 +236%）。证据边界：AI 收入来自 CEO 在业绩公告中的引述，不是分部报表科目，发行人未披露 AI 与非 AI 半导体的对账。",
-          "en": "Q3 FY2026 (quarter ended 2026-08-02, 8-K furnished 2026-09-02) AI semiconductor revenue was $16.7B (+221% YoY, +54% QoQ), above the company's own $16.0B Q3 guide; Q4 guidance is $21.7B (+236% YoY). Evidence limit: the AI figures come from the CEO's quote in the earnings release rather than segment reporting, and the issuer discloses no AI / non-AI reconciliation."
+          "zh": "2026-12-09 Q4 FY2026 AI 半导体收入为 223 亿美元（同比 +245%），比上一季给出的 217 亿美元指引高 6 亿美元。CEO 预计 Q1 FY2027 达 260 亿美元。季度读数支持近期爬坡，未来全年转化与按客户拆分的订单积压仍待核。AI 口径来自 CEO 引述，未在分部表中单列。 https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm\n\nQ3 FY2026（截至 2026-08-02，8-K 于 2026-09-02 发布）AI 半导体收入 $16.7B（同比 +221%、环比 +54%），高于公司自身 $16.0B 的 Q3 指引；Q4 指引 AI 半导体 $21.7B（同比 +236%）。证据边界：AI 收入来自 CEO 在业绩公告中的引述，不是分部报表科目，发行人未披露 AI 与非 AI 半导体的对账。",
+          "en": "2026-12-09 Q4 FY2026 AI semiconductor revenue was $22.3B (+245% YoY), $0.6B above the prior $21.7B guide. The CEO expects $26.0B in Q1 FY2027. These figures track the near-term ramp. Full-year conversion and the backlog breakdown by customer remain open. The AI figure is a CEO-reported metric outside the segment table. https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm\n\nQ3 FY2026 (quarter ended 2026-08-02, 8-K furnished 2026-09-02) AI semiconductor revenue was $16.7B (+221% YoY, +54% QoQ), above the company's own $16.0B Q3 guide; Q4 guidance is $21.7B (+236% YoY). Evidence limit: the AI figures come from the CEO's quote in the earnings release rather than segment reporting, and the issuer discloses no AI / non-AI reconciliation."
         },
         "nextCheck": "季报 AI 收入 / quarterly AI revenue",
         "reading": "within",
-        "readingAsOf": "2026-09-02"
+        "readingAsOf": "2026-12-09"
       },
       {
         "id": "xpu-customer-concentration",
@@ -7643,8 +7644,8 @@
           "en": "a visible wave of customer churn follows the price increases, weakening software growth and cash quality"
         },
         "latest": {
-          "zh": "FY2026 Q3 基础设施软件收入 $8,752M（同比 +29%，Q2 为 +9%），合并 FCF $13,665M（占合并收入 46%）。9 月 10 日提交的 10-Q 将软件分部收入和营业利润增长主要归因于 VMware Cloud Foundation 的强劲需求，包括从客户无权终止的合同中确认的额外许可收入。截至该季度末，多数新软件合同已不含便利终止条款。合同条款与收入确认口径解释了部分增长，但所核披露未单列 VMware 续约率、流失率、客户数或软件分部现金流，仍无法判断涨价后是否出现客户流失潮及软件现金质量是否走弱。来源：https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm",
-          "en": "FY2026 Q3 Infrastructure Software revenue was $8,752M (+29% YoY, up from +9% in Q2), and consolidated FCF was $13,665M (46% of consolidated revenue). The Form 10-Q filed September 10 mainly attributes the segment's revenue and operating income growth to strong VMware Cloud Foundation demand, including additional license revenue recognized on contracts customers had no right to terminate. By quarter-end, most new software contracts no longer had termination-for-convenience provisions. The contract terms and revenue recognition explain part of the reported growth. The reviewed disclosures do not isolate VMware renewal rates, churn, customer counts or segment cash flow, leaving post-price-increase churn and software cash quality unclear. Source: https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
+          "zh": "2026-12-09 Q4 基础设施软件营收 89.08 亿美元（同比 +28%），合并自由现金流为 133.44 亿美元。业绩稿未拆分 VMware 续约率、流失率或软件分部现金流，留存监控仍待核。 https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm\n\nFY2026 Q3 基础设施软件收入 $8,752M（同比 +29%，Q2 为 +9%），合并 FCF $13,665M（占合并收入 46%）。9 月 10 日提交的 10-Q 将软件分部收入和营业利润增长主要归因于 VMware Cloud Foundation 的强劲需求，包括从客户无权终止的合同中确认的额外许可收入。截至该季度末，多数新软件合同已不含便利终止条款。合同条款与收入确认口径解释了部分增长，但所核披露未单列 VMware 续约率、流失率、客户数或软件分部现金流，仍无法判断涨价后是否出现客户流失潮及软件现金质量是否走弱。来源：https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm",
+          "en": "2026-12-09 Q4 Infrastructure Software revenue was $8.908B (+28% YoY); consolidated FCF was $13.344B. The release gives no VMware renewal rate, churn rate, or segment cash flow. The retention monitor remains unresolved. https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm\n\nFY2026 Q3 Infrastructure Software revenue was $8,752M (+29% YoY, up from +9% in Q2), and consolidated FCF was $13,665M (46% of consolidated revenue). The Form 10-Q filed September 10 mainly attributes the segment's revenue and operating income growth to strong VMware Cloud Foundation demand, including additional license revenue recognized on contracts customers had no right to terminate. By quarter-end, most new software contracts no longer had termination-for-convenience provisions. The contract terms and revenue recognition explain part of the reported growth. The reviewed disclosures do not isolate VMware renewal rates, churn, customer counts or segment cash flow, leaving post-price-increase churn and software cash quality unclear. Source: https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
         },
         "nextCheck": "季报基础设施软件收入与续约/流失口径 / quarterly Infrastructure Software revenue and renewal/churn commentary",
         "reading": "unclear",
@@ -7663,12 +7664,12 @@
           "en": "deleveraging stalls under rate or cash-flow pressure"
         },
         "latest": {
-          "zh": "Q3 FY2026 期末（2026-08-02）总债务 $59,419M（短期 $2,252M ＋ 长期 $57,167M），较 Q2 减少约 $5,480M；现金及等价物 $23,975M，较 Q2 增加约 $4,345M；净债务约 $35,444M，较 Q2 下降约 $9,825M。季度利息费用 $778M，季度 FCF $13,665M。这些读数证明去杠杆未停滞，但不单独推断其环比节奏已加速。",
-          "en": "At Q3 FY2026 quarter-end (2026-08-02) total debt was $59,419M (short-term $2,252M + long-term $57,167M), down about $5,480M from Q2; cash and equivalents were $23,975M, up about $4,345M from Q2; net debt was about $35,444M, down about $9,825M from Q2. Quarterly interest expense was $778M against $13,665M of quarterly FCF. These readings show deleveraging did not stall, without separately claiming that its sequential pace accelerated."
+          "zh": "2026-12-09 11 月 1 日期末短期债务为零、长期债务为 572.23 亿美元，现金及等价物为 286.24 亿美元。复算净债务 285.99 亿美元，较 Q3 的 354.44 亿减少 68.45 亿美元。本项是期末资产负债表读数。 https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm\n\nQ3 FY2026 期末（2026-08-02）总债务 $59,419M（短期 $2,252M ＋ 长期 $57,167M），较 Q2 减少约 $5,480M；现金及等价物 $23,975M，较 Q2 增加约 $4,345M；净债务约 $35,444M，较 Q2 下降约 $9,825M。季度利息费用 $778M，季度 FCF $13,665M。这些读数证明去杠杆未停滞，但不单独推断其环比节奏已加速。",
+          "en": "2026-12-09 At November 1, short-term debt was zero, long-term debt was $57.223B, and cash and equivalents were $28.624B. Calculated net debt of $28.599B fell $6.845B from $35.444B at Q3. This is a balance sheet observation. https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm\n\nAt Q3 FY2026 quarter-end (2026-08-02) total debt was $59,419M (short-term $2,252M + long-term $57,167M), down about $5,480M from Q2; cash and equivalents were $23,975M, up about $4,345M from Q2; net debt was about $35,444M, down about $9,825M from Q2. Quarterly interest expense was $778M against $13,665M of quarterly FCF. These readings show deleveraging did not stall, without separately claiming that its sequential pace accelerated."
         },
         "nextCheck": "季报资产负债表 / quarterly balance sheet",
         "reading": "within",
-        "readingAsOf": "2026-09-02"
+        "readingAsOf": "2026-12-09"
       },
       {
         "id": "valuation-denominator",
