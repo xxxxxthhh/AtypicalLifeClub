@@ -8238,5 +8238,28 @@
       "broadcom-2026:vmware-retention",
       "broadcom-2026:debt-load"
     ]
+  },
+  {
+    "id": "spotify-q4-operating-income-restructuring-charge-20261209",
+    "date": "2026-12-09",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Spotify 预计组织调整将减少 Q4 营业利润",
+      "en": "Spotify estimates a Q4 operating-income hit from restructuring"
+    },
+    "detail": {
+      "zh": "Spotify 在 6-K 披露拟裁减约 400 人（约 5%），预计 Q4 营业利润减少 4,000 万至 4,500 万欧元。此前 8.20 亿欧元指引未纳入该项。部分地区拟于 2027 年另调整最多约 250 个岗位，仍须与员工委员会磋商。 仅扣已披露费用的简算区间为 7.75 亿至 7.80 亿欧元，仍高于 7.50 亿欧元监控线。该计算只衡量此次披露的费用影响。 用 Q4 实际营业利润及费用对账核实影响，并跟踪 2027 年磋商结果和净节支。 https://www.sec.gov/Archives/edgar/data/1639920/000114036126047437/ef20087389_6k.htm",
+      "en": "Spotify furnished a Form 6-K describing a workforce reduction of about 400 people (about 5%) and an estimated €40M–€45M reduction to Q4 operating income. The earlier €820M outlook excluded these charges. A proposal affecting up to about 250 additional roles in 2027 is subject to works council consultations. Subtracting the disclosed charges alone gives €775M–€780M, above the €750M monitor level. The range isolates the effect of these announced charges. Use Q4 reported operating income and the charge reconciliation to assess the impact, then track the 2027 consultation and realized net savings. https://www.sec.gov/Archives/edgar/data/1639920/000114036126047437/ef20087389_6k.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "SPOT"
+    ],
+    "reportIds": [
+      "spotify-2026"
+    ],
+    "monitoringRefs": [
+      "spotify-2026:q4-operating-income-guide"
+    ]
   }
 ]
