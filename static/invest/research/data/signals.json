@@ -8307,5 +8307,28 @@
     "monitoringRefs": [
       "digital-realty-2026:leverage-valuation-risk"
     ]
+  },
+  {
+    "id": "ondas-aran-acquisition-share-issuance-20261209",
+    "date": "2026-12-09",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Ondas 完成 Aran Defense 收购并披露发股数量",
+      "en": "Ondas completes Aran Defense acquisition and discloses equity issued"
+    },
+    "detail": {
+      "zh": "12 月 9 日 8-K 披露，Ondas 以现金和股票完成 Aran Defense 收购，为此发行 5,019,533 股普通股，并提交覆盖其潜在转售的招股补充文件。收购对价仍须按营运资金、现金、负债及交易费用等项目作交割后调整。 申报确认交易发股。分母仍需以同一时点的在外股数和 DZYNE 递延股份口径核对，之后才能更新十二个月股本增长。 对照下一份股本表、交易对价调整及并表披露，复核实际稀释和收购贡献。 https://www.sec.gov/Archives/edgar/data/1646188/000121390026127885/ea0314774-8k_ondas.htm",
+      "en": "The December 9 Form 8-K reports completion of the cash-and-stock acquisition of Aran Defense and issuance of 5,019,533 Ondas common shares covered by a resale prospectus supplement. The consideration remains subject to post-closing adjustment for working capital, cash, indebtedness and transaction expenses. The filing establishes transaction issuance. A consistent outstanding-share denominator and the treatment of deferred DZYNE shares are still needed for an updated twelve-month dilution comparison. Check the next share-count table, adjustments to consideration and consolidation disclosures for dilution and acquisition contribution. https://www.sec.gov/Archives/edgar/data/1646188/000121390026127885/ea0314774-8k_ondas.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "ONDS"
+    ],
+    "reportIds": [
+      "onds-2026"
+    ],
+    "monitoringRefs": [
+      "onds-2026:share-dilution"
+    ]
   }
 ]
