@@ -8261,5 +8261,28 @@
     "monitoringRefs": [
       "spotify-2026:q4-operating-income-guide"
     ]
+  },
+  {
+    "id": "ase-november-2026-atm-revenue-20261209",
+    "date": "2026-12-09",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "日月光投控 11 月 ATM 营收同比增 66.1%",
+      "en": "ASE November ATM revenue rises 66.1% year over year"
+    },
+    "detail": {
+      "zh": "日月光投控 6-K 披露，11 月未经审计合并营收为新台币 950.30 亿元，环比增 7.2%、同比增 61.6%。封装、测试与材料业务（ATM）营收为新台币 599.14 亿元，分别增 5.4% 和 66.1%。 月报补充 ATM 营收增速。计算业务占比、利润率和台积电体系外独立先进封装项目仍须单独核实。 等下一份季度披露核对计算占比、ATM 利润率和具名项目。 https://www.sec.gov/Archives/edgar/data/1122411/000095010326019019/dp258329_6k.htm",
+      "en": "ASE Technology Holding’s Form 6-K reports unaudited November consolidated revenue of NT$95.030B (+7.2% MoM, +61.6% YoY). Assembly, testing and materials (ATM) revenue was NT$59.914B (+5.4% MoM, +66.1% YoY). The filing adds a monthly ATM revenue reading. Computing mix, margins and independent advanced-package programs outside TSMC still require separate evidence. Use the next quarterly disclosure to check computing mix, ATM margins, and named projects. https://www.sec.gov/Archives/edgar/data/1122411/000095010326019019/dp258329_6k.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "ASX"
+    ],
+    "reportIds": [
+      "ase-technology-2026"
+    ],
+    "monitoringRefs": [
+      "ase-technology-2026:computing-mix-and-atm-margin"
+    ]
   }
 ]
