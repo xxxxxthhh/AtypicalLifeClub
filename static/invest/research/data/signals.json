@@ -8330,5 +8330,28 @@
     "monitoringRefs": [
       "onds-2026:share-dilution"
     ]
+  },
+  {
+    "id": "cameco-november-uranium-term-spot-20261130",
+    "date": "2026-11-30",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Cameco 汇编的 11 月长期铀价较现货溢价扩大",
+      "en": "Cameco’s November uranium term premium widens"
+    },
+    "detail": {
+      "zh": "Cameco 汇编的 11 月 30 日 UxC 与 TradeTech 均值为长期 98.50 美元/磅、现货 89.78 美元/磅。10 月末分别为 98.00 与 91.55 美元/磅。复算长期溢价由 6.45 升至 8.72 美元/磅。 长期报价指标上升，现货回落。公司实际实现价格和合同定价仍须查看同期申报。 跟踪下一期长期价与现货指标，并用季度披露核对实现价格、交付期及合同条款。 https://www.cameco.com/invest/markets/uranium-price",
+      "en": "Cameco’s November 30 averages of UxC and TradeTech data were US$98.50/lb long-term and US$89.78/lb spot, versus US$98.00 and US$91.55 at October month-end. The calculated term premium widened from US$6.45 to US$8.72/lb. The long-term benchmark rose while spot declined. Cameco’s realized price and contract terms require separate filings. Check the next term and spot indicators and use quarterly disclosures for realized pricing, delivery years and contract terms. https://www.cameco.com/invest/markets/uranium-price"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "CCJ"
+    ],
+    "reportIds": [
+      "cameco-2026"
+    ],
+    "monitoringRefs": [
+      "cameco-2026:term-vs-spot-spread"
+    ]
   }
 ]
