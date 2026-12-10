@@ -1,25 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T23:11:22Z",
+  "generatedAt": "2026-12-10T10:16:01Z",
   "reference": {
     "mode": "instant",
-    "value": "2026-12-09T23:11:22Z"
+    "value": "2026-12-10T10:16:01Z"
   },
   "tasks": [
     {
-      "id": "earnings:broadcom-2026:2026-12-09:T",
+      "id": "earnings:broadcom-2026:2026-12-09:T+1",
       "reportId": "broadcom-2026",
       "type": "research-update",
-      "window": "T",
-      "expectedDate": "2026-12-09",
-      "reason": "Issuer-confirmed earnings window; verify release and update the research package."
-    },
-    {
-      "id": "earnings:synopsys-2026:2026-12-08:T+1",
-      "reportId": "synopsys-2026",
-      "type": "research-update",
       "window": "T+1",
-      "expectedDate": "2026-12-08",
+      "expectedDate": "2026-12-09",
       "reason": "Issuer-confirmed earnings window; verify release and update the research package."
     }
   ]
