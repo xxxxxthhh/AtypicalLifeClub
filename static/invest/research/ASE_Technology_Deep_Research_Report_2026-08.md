@@ -3,13 +3,15 @@
 > **2026-10-31 review of monitoring**: From the issuer Q3 release, capex-and-free-cash-flow is within because the growth-shortfall leg of the conjunction is false. Computing mix, independent programs and customer identity remain unverified, so the other three updated items are unclear; capacity-milestones is unchanged.
 
 Coverage date: 2026-08-07
-Last updated: 2026-10-31
+Last updated: 2026-12-09
 Ticker: NYSE: ASX / TWSE: 3711
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive Summary <!-- report-module:overview -->
+
+> **2026-12-09 · ASE November ATM revenue rises 66.1% year over year** ASE Technology Holding’s Form 6-K reports unaudited November consolidated revenue of NT$95.030B (+7.2% MoM, +61.6% YoY). Assembly, testing and materials (ATM) revenue was NT$59.914B (+5.4% MoM, +66.1% YoY). The filing adds a monthly ATM revenue reading. Computing mix, margins and independent advanced-package programs outside TSMC still require separate evidence. The report retains its historical valuation basis. The published stance and conviction are unchanged. [SEC filing](https://www.sec.gov/Archives/edgar/data/1122411/000095010326019019/dp258329_6k.htm)
 
 > **2026-10-31 factual update**: Factual update on 2026-10-31: the issuer-distributed, unaudited Q3 release dated 2026-10-29 reports consolidated revenue NT$244,161M (+44.8% YoY, +27.8% QoQ), gross margin 22.1%, operating margin 13.6% and parent net income NT$26,996M. ATM revenue was NT$151,485M (+51.0% YoY, +20.1% QoQ), gross margin 30.6% and operating margin 20.0%. Equipment capex was US$2,104M; EBITDA was NT$57,963M, without comparison through an unverified exchange rate. Simple FCF was NT$50,462M minus NT$125,852M = -NT$75,390M in Q3, and NT$133,863M minus NT$249,792M = -NT$115,929M for nine months. ATM top-five customers were about 46%, top-ten 63%, and one exceeded 10%, without comparable customer identities. The deck and call were inaccessible in this review; computing mix, the US-dollar EBITDA chart and Q4 deck forecasts were excluded. Valuation remains anchored to the historical 2026-08-07 basis; new actuals await Mode B. Price, valuation numbers, stance and conviction are unchanged.
 

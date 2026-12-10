@@ -11662,8 +11662,8 @@
     "priceSymbol": "ASX",
     "title": "ASE Technology Holding 深度研究报告 - 第三方 OSAT 能否拥有独立先进封装份额的架构校验",
     "titleEn": "ASE Technology Holding Deep Research Report - Architecture Check on Whether a Merchant OSAT Can Own Independent Advanced-Packaging Share",
-    "summary": "2026-10-31 事实更新：发行人 2026-10-29 委托 PRNewswire 发布的未经审计 Q3 业绩：合并营收 NT$244,161 百万（同比 +44.8%、环比 +27.8%），毛利率 22.1%、经营利润率 13.6%，归母净利 NT$26,996 百万；ATM 营收 NT$151,485 百万（同比 +51.0%、环比 +20.1%），毛利率 30.6%、经营利润率 20.0%。设备资本开支 US$2,104 百万；EBITDA NT$57,963 百万，未以未经核实汇率相互比较。Q3 简单自由现金流为 NT$50,462−125,852=−75,390 百万，九个月为 NT$133,863−249,792=−115,929 百万。ATM 前五客户约 46%、前十 63%，一家超过 10%，客户身份不可比。简报和电话会本轮不可读，计算占比、美元 EBITDA 图表和 Q4 简报预测未采用。估值仍按 2026-08-07 历史基础；新实绩待 Mode B，价格、估值数字、立场和确信度未更新。",
-    "summaryEn": "Factual update on 2026-10-31: the issuer-distributed, unaudited Q3 release dated 2026-10-29 reports consolidated revenue NT$244,161M (+44.8% YoY, +27.8% QoQ), gross margin 22.1%, operating margin 13.6% and parent net income NT$26,996M. ATM revenue was NT$151,485M (+51.0% YoY, +20.1% QoQ), gross margin 30.6% and operating margin 20.0%. Equipment capex was US$2,104M; EBITDA was NT$57,963M, without comparison through an unverified exchange rate. Simple FCF was NT$50,462M minus NT$125,852M = -NT$75,390M in Q3, and NT$133,863M minus NT$249,792M = -NT$115,929M for nine months. ATM top-five customers were about 46%, top-ten 63%, and one exceeded 10%, without comparable customer identities. The deck and call were inaccessible in this review; computing mix, the US-dollar EBITDA chart and Q4 deck forecasts were excluded. Valuation remains anchored to the historical 2026-08-07 basis; new actuals await Mode B. Price, valuation numbers, stance and conviction are unchanged.",
+    "summary": "日月光投控 6-K 披露，11 月未经审计合并营收为新台币 950.30 亿元，环比增 7.2%、同比增 61.6%。封装、测试与材料业务（ATM）营收为新台币 599.14 亿元，分别增 5.4% 和 66.1%。 月报补充 ATM 营收增速。计算业务占比、利润率和台积电体系外独立先进封装项目仍须单独核实。 2026-10-31 事实更新：发行人 2026-10-29 委托 PRNewswire 发布的未经审计 Q3 业绩：合并营收 NT$244,161 百万（同比 +44.8%、环比 +27.8%），毛利率 22.1%、经营利润率 13.6%，归母净利 NT$26,996 百万；ATM 营收 NT$151,485 百万（同比 +51.0%、环比 +20.1%），毛利率 30.6%、经营利润率 20.0%。设备资本开支 US$2,104 百万；EBITDA NT$57,963 百万，未以未经核实汇率相互比较。Q3 简单自由现金流为 NT$50,462−125,852=−75,390 百万，九个月为 NT$133,863−249,792=−115,929 百万。ATM 前五客户约 46%、前十 63%，一家超过 10%，客户身份不可比。简报和电话会本轮不可读，计算占比、美元 EBITDA 图表和 Q4 简报预测未采用。估值仍按 2026-08-07 历史基础；新实绩待 Mode B，价格、估值数字、立场和确信度未更新。",
+    "summaryEn": "ASE Technology Holding’s Form 6-K reports unaudited November consolidated revenue of NT$95.030B (+7.2% MoM, +61.6% YoY). Assembly, testing and materials (ATM) revenue was NT$59.914B (+5.4% MoM, +66.1% YoY). The filing adds a monthly ATM revenue reading. Computing mix, margins and independent advanced-package programs outside TSMC still require separate evidence. Factual update on 2026-10-31: the issuer-distributed, unaudited Q3 release dated 2026-10-29 reports consolidated revenue NT$244,161M (+44.8% YoY, +27.8% QoQ), gross margin 22.1%, operating margin 13.6% and parent net income NT$26,996M. ATM revenue was NT$151,485M (+51.0% YoY, +20.1% QoQ), gross margin 30.6% and operating margin 20.0%. Equipment capex was US$2,104M; EBITDA was NT$57,963M, without comparison through an unverified exchange rate. Simple FCF was NT$50,462M minus NT$125,852M = -NT$75,390M in Q3, and NT$133,863M minus NT$249,792M = -NT$115,929M for nine months. ATM top-five customers were about 46%, top-ten 63%, and one exceeded 10%, without comparable customer identities. The deck and call were inaccessible in this review; computing mix, the US-dollar EBITDA chart and Q4 deck forecasts were excluded. Valuation remains anchored to the historical 2026-08-07 basis; new actuals await Mode B. Price, valuation numbers, stance and conviction are unchanged.",
     "tags": [
       "AI基础设施",
       "先进封装",
@@ -11672,7 +11672,7 @@
     ],
     "category": "tech",
     "date": "2026-08-07",
-    "lastUpdate": "2026-10-31",
+    "lastUpdate": "2026-12-09",
     "file": "/invest/research/reports/view.html?id=ase-technology-2026",
     "markdownFiles": {
       "zh": "/invest/research/ASE_Technology_深度研究报告_2026-08.md",
@@ -11683,6 +11683,7 @@
     "versionType": "initial",
     "versionLabel": "2026H2 Initial Coverage",
     "highlights": [
+      "日月光投控 11 月 ATM 营收同比增 66.1%。",
       "2026-10-31 事实更新：发行人 2026-10-29 委托 PRNewswire 发布的未经审计 Q3 业绩：合并营收 NT$244,161 百万（同比 +44.8%、环比 +27.8%），毛利率 22.1%、经营利润率 13.6%，归母净利 NT$26,996 百万；ATM 营收 NT$151,485 百万（同比 +51.0%、环比 +20.1%），毛利率 30.6%、经营利润率 20.0%。设备资本开支 US$2,104 百万；EBITDA NT$57,963 百万，未以未经核实汇率相互比较。Q3 简单自由现金流为 NT$50,462−125,852=−75,390 百万，九个月为 NT$133,863−249,792=−115,929 百万。ATM 前五客户约 46%、前十 63%，一家超过 10%，客户身份不可比。简报和电话会本轮不可读，计算占比、美元 EBITDA 图表和 Q4 简报预测未采用。估值仍按 2026-08-07 历史基础；新实绩待 Mode B，价格、估值数字、立场和确信度未更新。"
     ],
     "chainLayer": "advanced-packaging",
@@ -11713,8 +11714,8 @@
           "en": "Computing progresses toward 35% while ATM operating margin holds above 17% for two quarters (upgrade evidence), or computing falls while ATM gross margin breaks below 24% (downgrade evidence)"
         },
         "latest": {
-          "zh": "2026-10-29 Form 6-K 业绩稿：Q3 ATM 计算业务占比 34%，Q2 为 30%，上年同期为 25%。Q3 ATM 毛利率 30.6%，经营利润率 20.0%，Q2 经营利润率 15.7%。",
-          "en": "October 29, 2026 Form 6-K earnings release: computing represented 34% of Q3 ATM revenue, versus 30% in Q2 and 25% a year earlier. Q3 ATM gross margin was 30.6% and operating margin was 20.0%, versus 15.7% operating margin in Q2."
+          "zh": "2026-12-09 12 月 9 日 6-K 披露，11 月未经审计的 ATM 营收为新台币 599.14 亿元，环比增 5.4%、同比增 66.1%。月报未披露计算业务占比、ATM 利润率或客户清单，季度监控评级沿用已有依据。 https://www.sec.gov/Archives/edgar/data/1122411/000095010326019019/dp258329_6k.htm\n\n2026-10-29 Form 6-K 业绩稿：Q3 ATM 计算业务占比 34%，Q2 为 30%，上年同期为 25%。Q3 ATM 毛利率 30.6%，经营利润率 20.0%，Q2 经营利润率 15.7%。",
+          "en": "2026-12-09 The December 9 Form 6-K reports unaudited November ATM revenue of NT$59.914B (+5.4% MoM, +66.1% YoY). The release gives no computing mix, ATM operating margin, or customer list. The quarterly reading retains its existing basis. https://www.sec.gov/Archives/edgar/data/1122411/000095010326019019/dp258329_6k.htm\n\nOctober 29, 2026 Form 6-K earnings release: computing represented 34% of Q3 ATM revenue, versus 30% in Q2 and 25% a year earlier. Q3 ATM gross margin was 30.6% and operating margin was 20.0%, versus 15.7% operating margin in Q2."
         },
         "nextCheck": "2026 Q3 业绩与应用组合 / Q3 2026 results and application mix",
         "nextCheckDate": "2026-11",
