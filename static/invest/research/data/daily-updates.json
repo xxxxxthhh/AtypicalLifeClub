@@ -3,6 +3,162 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "ase-technology-2026",
+      "signalId": "ase-november-2026-atm-revenue-20261209",
+      "type": "facts",
+      "evidenceDate": "2026-12-09",
+      "title": {
+        "en": "ASE November ATM revenue rises 66.1% year over year",
+        "zh": "日月光投控 11 月 ATM 营收同比增 66.1%"
+      },
+      "change": {
+        "en": "ASE Technology Holding’s Form 6-K reports unaudited November consolidated revenue of NT$95.030B (+7.2% MoM, +61.6% YoY). Assembly, testing and materials (ATM) revenue was NT$59.914B (+5.4% MoM, +66.1% YoY).",
+        "zh": "日月光投控 6-K 披露，11 月未经审计合并营收为新台币 950.30 亿元，环比增 7.2%、同比增 61.6%。封装、测试与材料业务（ATM）营收为新台币 599.14 亿元，分别增 5.4% 和 66.1%。"
+      },
+      "meaning": {
+        "en": "The filing adds a monthly ATM revenue reading. Computing mix, margins and independent advanced-package programs outside TSMC still require separate evidence.",
+        "zh": "月报补充 ATM 营收增速。计算业务占比、利润率和台积电体系外独立先进封装项目仍须单独核实。"
+      },
+      "next": {
+        "en": "Use the next quarterly disclosure to check computing mix, ATM margins, and named projects.",
+        "zh": "等下一份季度披露核对计算占比、ATM 利润率和具名项目。"
+      },
+      "id": "research-a7c9c8c8c706ee9da436a0657c7594a9202c5814e804881ac0c5837df71ada95",
+      "publishedDate": "2026-12-10",
+      "company": "ASE Technology Holding",
+      "ticker": "ASX"
+    },
+    {
+      "reportId": "broadcom-2026",
+      "signalId": "broadcom-fy2026-q4-ai-cash-flow-20261209",
+      "type": "facts",
+      "evidenceDate": "2026-12-09",
+      "title": {
+        "en": "Broadcom Q4 FY2026 AI semiconductor revenue exceeds guidance",
+        "zh": "Broadcom FY2026 Q4 AI 半导体收入高于指引"
+      },
+      "change": {
+        "en": "In Q4 FY2026 ended November 1, revenue reached $35.442B (+97% YoY). Semiconductor Solutions and Infrastructure Software contributed $26.534B and $8.908B. The CEO reported $22.3B of AI semiconductor revenue (+245% YoY), above the $21.7B guide. Operating cash flow of $14.289B less $0.945B in capex gives $13.344B of FCF. FY2026 revenue was $106.531B, with $45.281B in FCF. Q1 FY2027 guidance is about $38.7B of revenue, including $26.0B in AI semiconductors, and about 66% non-GAAP operating margin.",
+        "zh": "截至 11 月 1 日的 FY2026 Q4 营收 354.42 亿美元，同比增 97%。半导体和基础设施软件营收分别为 265.34 亿和 89.08 亿美元。CEO 披露 AI 半导体营收 223 亿美元，同比增 245%，高于 217 亿美元指引。经营现金流 142.89 亿扣除资本开支 9.45 亿，得到自由现金流 133.44 亿美元。FY2026 营收 1,065.31 亿美元，自由现金流 452.81 亿美元。公司预计 Q1 FY2027 营收约 387 亿美元，其中 AI 半导体 260 亿美元，非 GAAP 营业利润率约 66%。"
+      },
+      "meaning": {
+        "en": "Net debt at quarter-end was $28.599B, $6.845B lower sequentially. The release supports a near-term AI ramp and lower quarter-end net debt. Full-year order conversion, customer concentration and VMware retention remain unverified.",
+        "zh": "期末净债务为 285.99 亿美元，较上季减少 68.45 亿美元。业绩稿支持近期 AI 放量和期末净债务下降。全年订单转化、客户集中度及 VMware 留存尚缺证据。"
+      },
+      "next": {
+        "en": "Check the next filing for customer and backlog disclosures, software retention data, and actual Q1 FY2027 revenue.",
+        "zh": "复核下一份申报中的客户与积压披露、软件留存数据及 Q1 FY2027 实际营收。"
+      },
+      "id": "research-a3ad12b9d6612e98dda12c6d208b669a793a7e3e0aae1889baa0a190c1af66f8",
+      "publishedDate": "2026-12-10",
+      "company": "Broadcom",
+      "ticker": "AVGO"
+    },
+    {
+      "reportId": "cameco-2026",
+      "signalId": "cameco-november-uranium-term-spot-20261130",
+      "type": "facts",
+      "evidenceDate": "2026-11-30",
+      "title": {
+        "en": "Cameco’s November uranium term premium widens",
+        "zh": "Cameco 汇编的 11 月长期铀价较现货溢价扩大"
+      },
+      "change": {
+        "en": "Cameco’s November 30 averages of UxC and TradeTech data were US$98.50/lb long-term and US$89.78/lb spot, versus US$98.00 and US$91.55 at October month-end. The calculated term premium widened from US$6.45 to US$8.72/lb.",
+        "zh": "Cameco 汇编的 11 月 30 日 UxC 与 TradeTech 均值为长期 98.50 美元/磅、现货 89.78 美元/磅。10 月末分别为 98.00 与 91.55 美元/磅。复算长期溢价由 6.45 升至 8.72 美元/磅。"
+      },
+      "meaning": {
+        "en": "The long-term benchmark rose while spot declined. Cameco’s realized price and contract terms require separate filings.",
+        "zh": "长期报价指标上升，现货回落。公司实际实现价格和合同定价仍须查看同期申报。"
+      },
+      "next": {
+        "en": "Check the next term and spot indicators and use quarterly disclosures for realized pricing, delivery years and contract terms.",
+        "zh": "跟踪下一期长期价与现货指标，并用季度披露核对实现价格、交付期及合同条款。"
+      },
+      "id": "research-9a98fc2a87a0c8a744bafc69c495e9aa675102d6289ffab39813b01aa879b163",
+      "publishedDate": "2026-12-10",
+      "company": "Cameco Corporation",
+      "ticker": "CCJ"
+    },
+    {
+      "reportId": "digital-realty-2026",
+      "signalId": "digital-realty-teraco-credit-guaranty-20261209",
+      "type": "facts",
+      "evidenceDate": "2026-12-09",
+      "title": {
+        "en": "Digital Realty operating partnership guarantees Teraco credit obligations",
+        "zh": "Digital Realty 运营合伙企业为 Teraco 信贷义务提供担保"
+      },
+      "change": {
+        "en": "A December 9 Form 8-K states that Teraco’s amended ZAR-denominated senior secured credit arrangements took effect on December 3, with aggregate commitments of ZAR19.506B. Digital Realty Trust, L.P. gave an irrevocable, unconditional payment and performance guaranty on the same day, including certain hedging obligations.",
+        "zh": "12 月 9 日 8-K 披露，Teraco 重订的兰特计价优先担保信贷自 12 月 3 日生效，合计承诺额 195.06 亿南非兰特。Digital Realty Trust, L.P. 同日提供不可撤销、无条件的付款与履约担保，涵盖部分套保义务。"
+      },
+      "meaning": {
+        "en": "The guaranty establishes the operating partnership’s obligations. Aggregate commitments describe facility capacity. Draws and the consolidated interest and cash-flow impact remain open.",
+        "zh": "担保明确了运营合伙企业的责任范围。承诺额度只说明融资上限，提款以及合并利息和现金流影响仍须核实。"
+      },
+      "next": {
+        "en": "Check subsequent filings and debt schedules for facility draws, interest spreads and Core FFO per share.",
+        "zh": "核对后续申报及债务表的实际提取额、利差和每股 Core FFO。"
+      },
+      "id": "research-1872c84522c20214fd1cad0601941ff0d09eb391e92c013ddade717fc3ed2901",
+      "publishedDate": "2026-12-10",
+      "company": "Digital Realty",
+      "ticker": "DLR"
+    },
+    {
+      "reportId": "onds-2026",
+      "signalId": "ondas-aran-acquisition-share-issuance-20261209",
+      "type": "facts",
+      "evidenceDate": "2026-12-09",
+      "title": {
+        "en": "Ondas completes Aran Defense acquisition and discloses equity issued",
+        "zh": "Ondas 完成 Aran Defense 收购并披露发股数量"
+      },
+      "change": {
+        "en": "The December 9 Form 8-K reports completion of the cash-and-stock acquisition of Aran Defense and issuance of 5,019,533 Ondas common shares covered by a resale prospectus supplement. The consideration remains subject to post-closing adjustment for working capital, cash, indebtedness and transaction expenses.",
+        "zh": "12 月 9 日 8-K 披露，Ondas 以现金和股票完成 Aran Defense 收购，为此发行 5,019,533 股普通股，并提交覆盖其潜在转售的招股补充文件。收购对价仍须按营运资金、现金、负债及交易费用等项目作交割后调整。"
+      },
+      "meaning": {
+        "en": "The filing establishes transaction issuance. A consistent outstanding-share denominator and the treatment of deferred DZYNE shares are still needed for an updated twelve-month dilution comparison.",
+        "zh": "申报确认交易发股。分母仍需以同一时点的在外股数和 DZYNE 递延股份口径核对，之后才能更新十二个月股本增长。"
+      },
+      "next": {
+        "en": "Check the next share-count table, adjustments to consideration and consolidation disclosures for dilution and acquisition contribution.",
+        "zh": "对照下一份股本表、交易对价调整及并表披露，复核实际稀释和收购贡献。"
+      },
+      "id": "research-d7990beceec2d5f7e09c712b063df9096da55990380b32e41afb0d4e29dc59e1",
+      "publishedDate": "2026-12-10",
+      "company": "Ondas Inc.",
+      "ticker": "ONDS"
+    },
+    {
+      "reportId": "spotify-2026",
+      "signalId": "spotify-q4-operating-income-restructuring-charge-20261209",
+      "type": "facts",
+      "evidenceDate": "2026-12-09",
+      "title": {
+        "en": "Spotify estimates a Q4 operating-income hit from restructuring",
+        "zh": "Spotify 预计组织调整将减少 Q4 营业利润"
+      },
+      "change": {
+        "en": "Spotify furnished a Form 6-K describing a workforce reduction of about 400 people (about 5%) and an estimated €40M–€45M reduction to Q4 operating income. The earlier €820M outlook excluded these charges. A proposal affecting up to about 250 additional roles in 2027 is subject to works council consultations.",
+        "zh": "Spotify 在 6-K 披露拟裁减约 400 人（约 5%），预计 Q4 营业利润减少 4,000 万至 4,500 万欧元。此前 8.20 亿欧元指引未纳入该项。部分地区拟于 2027 年另调整最多约 250 个岗位，仍须与员工委员会磋商。"
+      },
+      "meaning": {
+        "en": "Subtracting the disclosed charges alone gives €775M–€780M, above the €750M monitor level. The range isolates the effect of these announced charges.",
+        "zh": "仅扣已披露费用的简算区间为 7.75 亿至 7.80 亿欧元，仍高于 7.50 亿欧元监控线。该计算只衡量此次披露的费用影响。"
+      },
+      "next": {
+        "en": "Use Q4 reported operating income and the charge reconciliation to assess the impact, then track the 2027 consultation and realized net savings.",
+        "zh": "用 Q4 实际营业利润及费用对账核实影响，并跟踪 2027 年磋商结果和净节支。"
+      },
+      "id": "research-ef4eeb1f146f6e00936df35a9dcf4ce46871e9402566e5e244affb7b0e164c87",
+      "publishedDate": "2026-12-10",
+      "company": "Spotify",
+      "ticker": "SPOT"
+    },
+    {
       "reportId": "coreweave-2026",
       "signalId": "coreweave-december-preliminary-equity-and-ddtl-20261207",
       "type": "facts",
