@@ -3,7 +3,7 @@
 > **2026-10-31 监测复核**: Q3 2026 0-1MW + interconnection bookings 增至创纪录的 $152M（interconnection-0-1mw 为 within）；开发容量的电力与许可两腿仍无披露（development-power-capacity 为 unclear）；backlog-commencement-lag 与 ai-lease-bookings 读数未更新，待复核人裁定。
 
 标的收录日期：2026-07-04
-最近更新日期：2026-12-05
+最近更新日期：2026-12-09
 代码：NYSE: DLR
 免责声明：本报告仅用于信息与研究交流，不构成任何投资建议，请自行完成尽职调查。
 
@@ -18,6 +18,8 @@
 ---
 
 ## 执行摘要
+
+> **2026-12-09 · Digital Realty 运营合伙企业为 Teraco 信贷义务提供担保** 12 月 9 日 8-K 披露，Teraco 重订的兰特计价优先担保信贷自 12 月 3 日生效，合计承诺额 195.06 亿南非兰特。Digital Realty Trust, L.P. 同日提供不可撤销、无条件的付款与履约担保，涵盖部分套保义务。 担保明确了运营合伙企业的责任范围。承诺额度只说明融资上限，提款以及合并利息和现金流影响仍须核实。 本次更新沿用报告原有的历史估值口径，维持已发布判断与确信度。 [SEC 申报原文](https://www.sec.gov/Archives/edgar/data/1297996/000119312526492021/d158533d8k.htm)
 
 > **2026-10-31 事实更新**: Q3 2026（季度截至 2026-09-30；8-K Ex 99.1/99.2 于 2026-10-29 发布，10-Q 于 2026-10-30 提交）总营业收入 $1.902B（据新闻稿同比 +21%，剔除 Q2 $201M promote income 后环比 +10%），Adjusted EBITDA $978M（同比 +13%，环比持平），Core FFO/share（ex net promote）$2.10（Q2 2026 为 $2.13，Q3 2025 为 $1.89）。总 bookings 创纪录：年化 GAAP base rent $855M（100% share）/ $627M（DLR share）（Q2 2026 为 $307M / $208M），其中 >1MW 创纪录 $474M、0-1MW $129.6M、interconnection $22.2M；0-1MW + interconnection 合计创纪录 $152M，占 DLR-share bookings 的 24%（Q2 2026 为 52%），演示材料称新增 155 个客户 logo。续约租约对应年化 cash rent $261M，续约租金 cash 口径 +11.8%、GAAP 口径 +17.0%（Q2 2026 cash 口径为 +25.4%）。本季新签租约至合同开租日的加权平均滞后为 17 个月（Q2 2026 为 9 个月）。Signed-but-not-commenced backlog 创纪录：$2.5B（100% share）/ $1,846M（DLR share）（Q2 末 $1,427M 加本季签约 $627M、减本季开租 $207M），其中计划 2026 年开租 $371M、2027 年 $831M、2028 年及以后 $643M（按签约时预计开租日）。Interconnection and other 收入 $131.4M（Q2 2026 为 $130.4M，Q3 2025 为 $120.4M）。截至 2026-09-30，演示材料显示 in-place IT capacity 约 3GW、future development 约 10GW（合计约 13GW，100% share），在建约 1.5GW；Q3 土地收购合计 $742M。FY2026 指引上修：收入（不含 promote income）$7.050–7.125B、Adjusted EBITDA $3.800–3.850B、cash renewal spread 10.0–12.0%、Core FFO/share（ex net promote）$8.30–8.35；仅作为指引事实记录，不作为新的估值分母。不以本季 bookings 证明 AI 因果关系；本轮 10-Q 不可读，项目级供电与许可仍未核实；电话会本轮未读。估值仍按 2026-07-30 历史基础；新实绩／指引待 Mode B，价格、估值数字、立场和确信度未更新。
 
