@@ -1,13 +1,15 @@
 # Spotify (NYSE: SPOT) Deep Research Report
 
 Coverage date: 2026-02-10
-Last updated: 2026-11-27
+Last updated: 2026-12-09
 Ticker: NYSE: SPOT
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive Summary
+
+> **2026-12-09 · Spotify estimates a Q4 operating-income hit from restructuring** Spotify furnished a Form 6-K describing a workforce reduction of about 400 people (about 5%) and an estimated €40M–€45M reduction to Q4 operating income. The earlier €820M outlook excluded these charges. A proposal affecting up to about 250 additional roles in 2027 is subject to works council consultations. Subtracting the disclosed charges alone gives €775M–€780M, above the €750M monitor level. The range isolates the effect of these announced charges. The report retains its historical valuation basis. The published stance and conviction are unchanged. [SEC filing](https://www.sec.gov/Archives/edgar/data/1639920/000114036126047437/ef20087389_6k.htm)
 
 > **2026-10-22 Factual update · Spotify reached 788M listeners and 306M subscribers, while quarterly free cash flow fell** Q3 MAUs were 788M, Premium subscribers 306M and revenue €4.969B (+16% YoY). Spotify marked revenue in line at the rounded €5.0B guidance precision. Gross margin was 33.0%, operating income €672M and free cash flow €735M (−9% YoY). Ad-Supported revenue was €482M (+10%, or +9% currency-neutral). The Q4 operating-income guide was €820M. Premium subscribers and profitability exceeded guidance. Exact reported revenue is €31M below €5.0B, while the issuer reports in-line at rounded precision. Quarterly free cash flow and ad segment margin were below Q2. The published stance and conviction are unchanged. The report retains its historical valuation basis. [Source 1](https://www.sec.gov/Archives/edgar/data/1639920/000114036126040435/ef20084028_ex99-1.htm)
 
