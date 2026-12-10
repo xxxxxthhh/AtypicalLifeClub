@@ -8284,5 +8284,28 @@
     "monitoringRefs": [
       "ase-technology-2026:computing-mix-and-atm-margin"
     ]
+  },
+  {
+    "id": "digital-realty-teraco-credit-guaranty-20261209",
+    "date": "2026-12-09",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Digital Realty 运营合伙企业为 Teraco 信贷义务提供担保",
+      "en": "Digital Realty operating partnership guarantees Teraco credit obligations"
+    },
+    "detail": {
+      "zh": "12 月 9 日 8-K 披露，Teraco 重订的兰特计价优先担保信贷自 12 月 3 日生效，合计承诺额 195.06 亿南非兰特。Digital Realty Trust, L.P. 同日提供不可撤销、无条件的付款与履约担保，涵盖部分套保义务。 担保明确了运营合伙企业的责任范围。承诺额度只说明融资上限，提款以及合并利息和现金流影响仍须核实。 核对后续申报及债务表的实际提取额、利差和每股 Core FFO。 https://www.sec.gov/Archives/edgar/data/1297996/000119312526492021/d158533d8k.htm",
+      "en": "A December 9 Form 8-K states that Teraco’s amended ZAR-denominated senior secured credit arrangements took effect on December 3, with aggregate commitments of ZAR19.506B. Digital Realty Trust, L.P. gave an irrevocable, unconditional payment and performance guaranty on the same day, including certain hedging obligations. The guaranty establishes the operating partnership’s obligations. Aggregate commitments describe facility capacity. Draws and the consolidated interest and cash-flow impact remain open. Check subsequent filings and debt schedules for facility draws, interest spreads and Core FFO per share. https://www.sec.gov/Archives/edgar/data/1297996/000119312526492021/d158533d8k.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "DLR"
+    ],
+    "reportIds": [
+      "digital-realty-2026"
+    ],
+    "monitoringRefs": [
+      "digital-realty-2026:leverage-valuation-risk"
+    ]
   }
 ]
