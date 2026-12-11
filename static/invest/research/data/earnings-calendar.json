@@ -76,7 +76,7 @@
       "company": "Synopsys",
       "expectedDate": "2026-12-08",
       "precision": "day",
-      "status": "issuer-confirmed",
+      "status": "stale",
       "session": "after-close",
       "sourceUrl": "https://news.synopsys.com/2026-11-05-Synopsys-Announces-Earnings-Release-Date-For-Fourth-Quarter-and-Fiscal-Year-2026",
       "sourceType": "issuer-ir",
