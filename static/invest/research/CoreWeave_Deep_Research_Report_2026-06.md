@@ -1,7 +1,7 @@
 # CoreWeave (CRWV) Deep Research Report
 
 Coverage date: 2026-06-30
-Last updated: 2026-12-09
+Last updated: 2026-12-11
 Ticker: NASDAQ: CRWV
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence. All prices and market caps are point-in-time snapshots; financial figures are per company disclosure unless noted otherwise.
 
@@ -10,6 +10,8 @@ Disclaimer: This report is for informational and research purposes only. It does
 ---
 
 ## Executive Summary
+
+> **2026-12-09 · CoreWeave closed its equity and warrant offering** CoreWeave’s December 9 Form 8-K confirms the offering closed on December 9 with about US$2.9604 billion in net proceeds after underwriting discounts and estimated expenses. The offering comprised 7 million Class A shares, 43 million pre-funded warrants and 50 million detachable warrants. Each share or pre-funded warrant was sold with a detachable warrant at US$60 per package. The detachable warrants carry a US$95 exercise price. The filing confirms a financing inflow. Future warrant exercise proceeds and the terms, availability and escrow release of the separate proposed delayed-draw facility of up to about US$4.3 billion remain unverified. The 24-month stress reading stays unclear. Verify loan closing and unrestricted cash, and reconcile debt service, leases and purchase commitments against contracted cash receipts on the original stress basis. The report retains its published historical valuation basis. The published stance and conviction are unchanged. [Primary filing](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm) · [Second filing](https://www.sec.gov/Archives/edgar/data/1769628/000162828026077540/coreweave-prelimprosupp.htm)
 
 > **2026-12-07 · CoreWeave files preliminary equity terms and discloses a planned term loan** The December 7 preliminary prospectus supplement describes an offering of 7M Class A shares and 43M pre-funded warrants, each paired with a detachable warrant. The 50M packages at $60 imply about $3.0B gross, with about $2.9604B of expected net proceeds before any exercise proceeds. It also describes a proposed delayed-draw term loan of up to approximately $4.3B, subject to definitive documentation. The filing discloses post-September short-duration capacity contracts of roughly three to six months at about $40M per MW of annualized revenue. The filing identifies potential funding and contract terms. It leaves settlement, immediately available cash, escrow release and loan pricing open. Annualized revenue per MW does not establish comparable GPU rental prices or utilization, and the financing terms cannot settle the 24-month stress test. Check the definitive prospectus, equity settlement, committed loan terms and availability, and comparable GPU pricing and utilization. The report retains its published historical valuation basis. The published stance and conviction are unchanged. [Primary filing 1](https://www.sec.gov/Archives/edgar/data/1769628/000162828026077540/coreweave-prelimprosupp.htm)
 
