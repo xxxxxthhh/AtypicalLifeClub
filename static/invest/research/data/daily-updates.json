@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "coreweave-2026",
+      "signalId": "coreweave-equity-offering-closed-20261209",
+      "type": "facts",
+      "evidenceDate": "2026-12-09",
+      "title": {
+        "en": "CoreWeave closed its equity and warrant offering",
+        "zh": "CoreWeave 完成股权及认股权证发行"
+      },
+      "change": {
+        "en": "CoreWeave’s December 9 Form 8-K confirms the offering closed on December 9 with about US$2.9604 billion in net proceeds after underwriting discounts and estimated expenses. The offering comprised 7 million Class A shares, 43 million pre-funded warrants and 50 million detachable warrants. Each share or pre-funded warrant was sold with a detachable warrant at US$60 per package. The detachable warrants carry a US$95 exercise price.",
+        "zh": "CoreWeave 的 12 月 9 日 Form 8-K 确认发行当日交割，扣除承销折让和预计发行费用后，净款约 29.604 亿美元。发行包括 700 万股 A 类普通股、4,300 万份预付认股权证及 5,000 万份可分离认股权证。每股或每份预付认股权证与一份可分离认股权证组成一个 60 美元的发行组合。可分离认股权证行权价为 95 美元。"
+      },
+      "meaning": {
+        "en": "The filing confirms a financing inflow. Future warrant exercise proceeds and the terms, availability and escrow release of the separate proposed delayed-draw facility of up to about US$4.3 billion remain unverified. The 24-month stress reading stays unclear.",
+        "zh": "申报确认了本次融资流入。未来行权款，以及另行拟议、最高约 43 亿美元的延迟提款贷款条款、可用额度和托管款释放仍待核实。24 个月压力测试读数维持待核实。"
+      },
+      "next": {
+        "en": "Verify loan closing and unrestricted cash, and reconcile debt service, leases and purchase commitments against contracted cash receipts on the original stress basis.",
+        "zh": "核对贷款交割和不受限现金，并按原压力测试口径将债务偿付、租赁和采购付款与合约现金流对照。"
+      },
+      "id": "research-75b641c5cc420400ed5dc83c038107ce78c59d7b0e2edc58c9b23ea52f5a7672",
+      "publishedDate": "2026-12-11",
+      "company": "CoreWeave",
+      "ticker": "CRWV"
+    },
+    {
       "reportId": "ase-technology-2026",
       "signalId": "ase-november-2026-atm-revenue-20261209",
       "type": "facts",
