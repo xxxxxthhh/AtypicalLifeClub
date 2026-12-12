@@ -52,13 +52,13 @@
     {
       "reportId": "lam-research-2026",
       "symbol": "LRCX",
-      "status": "carried-forward",
+      "status": "ok",
       "attemptedAt": "2026-12-11",
-      "baseDate": "2026-07-30",
-      "basePrice": 297.72,
-      "lastDate": "2026-12-10",
-      "lastClose": 177.87,
-      "changePct": -40.3,
+      "baseDate": "2026-12-11",
+      "basePrice": 182.15,
+      "lastDate": "2026-12-11",
+      "lastClose": 182.15,
+      "changePct": 0.0,
       "currency": "USD"
     },
     {

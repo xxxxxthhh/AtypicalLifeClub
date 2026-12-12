@@ -1,7 +1,7 @@
 # Lam Research Deep Research Report - Etch And Deposition Check On AI Memory And Advanced Logic
 
 Coverage date: 2026-07-05
-Last updated: 2026-12-05
+Last updated: 2026-12-12
 Ticker: NASDAQ: LRCX
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
@@ -9,9 +9,17 @@ Disclaimer: This report is for informational and research purposes only. It does
 
 ## Executive Summary
 
+**December 12, 2026 update.** LRCX closed the December 11 regular session at **$182.15**. Applying the 1.249145 billion shares outstanding at September 27 gives a **$227.53B** market cap and **$223.83B** enterprise value, or **6.81x** annualized September-quarter revenue. September-quarter revenue was $8.22B, including $5.73B from Systems. The December guide midpoint is $8.60B. The revised valuation leaves more room for execution risk than in July. December actuals, China shipment visibility and Japan customer acceptance remain the next tests. The stance remains **neutral watch / medium conviction**. [Nasdaq close](https://api.nasdaq.com/api/quote/LRCX/historical?assetclass=stocks&fromdate=2026-12-10&todate=2026-12-11&limit=4) · [September Form 10-Q](https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm) · [Earnings exhibit](https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm)
+
+### Prior updates
+
+> Last updated: 2026-12-05 (prior update)
+
 > **Framework role:** Lam Research is the dashboard for the AI-infrastructure semiconductor equipment layer. The report's job is to test the chain signal, not to turn one company print into a recommendation.
 
 > **2026-07-30 factual update (Q4 fiscal 2026, June quarter ended June 28, 2026):** Lam reported revenue of **$6.72B (+15% sequentially, +30% YoY)**, non-GAAP gross margin **52.0%** (GAAP 51.7%), non-GAAP operating margin **38.4%** (GAAP 37.4%), and non-GAAP diluted EPS **$1.82** (GAAP $1.81; net income $2.28B). **Systems revenue was $4.250B** (+24% YoY, +14% sequentially) and **customer support-related and other revenue was $2.472B** (+42.6% YoY); **deferred revenue rose to $2.43B** (from $2.22B in the March quarter), with Japan future-revenue shipments of about $490.2M. June-quarter revenue mix was Taiwan 27%, China 26%, Korea 20%. Management guided the **September quarter (fiscal Q1 2027)** to revenue of **$8.10B +/- $400M**, gross margin **52.0% +/- 1%**, and non-GAAP diluted EPS of **$2.15 +/- $0.15**. CEO Tim Archer said Lam set records for revenue, operating margin, and EPS in the June quarter as "AI-driven demand continues to reshape the semiconductor industry." The $351.41 price and ~16.6x EV/annualized sales below are the **frozen July 2, 2026 valuation snapshot**; this monitoring pass adds operating evidence but does **not** refresh the share price, annual EPS estimate, valuation multiple, stance, or conviction. Stance stays **neutral watch / medium conviction**.
+
+**July 2, 2026 thesis snapshot**
 
 **One-line thesis:** Etch/deposition dashboard for the AI-infrastructure semicap-equipment layer. LRCX tests whether HBM, advanced DRAM, 3D structures, and leading-edge logic are raising process-tool intensity. March 2026 quarter revenue was $5.841B, GAAP gross margin was 49.8%, and non-GAAP EPS was $1.47; Systems revenue was $3.731B and customer-support-related and other revenue was $2.111B. June-quarter guidance is $6.60B revenue +/- $400M, 50.5% gross margin, and 36.5% operating margin. At (old caliber) $351.41, about $439.5B market cap and $438.4B EV, LRCX trades around 16.6x EV/June-quarter annualized sales. Neutral watch / medium conviction: AI process intensity is strong, but China exposure at 34% of revenue and valuation keep the skew balanced.
 
@@ -24,6 +32,8 @@ Disclaimer: This report is for informational and research purposes only. It does
 > **2026-10-22 factual update (Mode A; Q1 fiscal 2027, September quarter ended September 27, 2026; released 2026-10-21):** revenue was **$8.22B** (+22% sequentially, +54% YoY from $5.32B), GAAP gross margin **52.3%** and operating margin **40.0%** (non-GAAP 52.4% / 40.2%), and diluted EPS **$2.19** GAAP / **$2.20** non-GAAP (net income $2.75B) — above the September-quarter guide midpoints of $8.10B revenue and $2.15 non-GAAP EPS. **Systems revenue was $5.733B** (+35% sequentially, +62% YoY) and **customer support-related and other revenue was $2.487B** (+0.6% sequentially, +40% YoY). **Deferred revenue rose to $2.66B** (June quarter $2.43B), while estimated future revenue from Japan shipments awaiting acceptance was about **$468.3M** (June quarter $490.2M). September-quarter revenue mix was **China 35%**, Korea 20%, Taiwan 18%, Japan 9%, US 8%, Southeast Asia 6%, Europe 4% (June quarter: Taiwan 27%, China 26%, Korea 20%). Cash, cash equivalents and restricted cash rose to $7.45B. Management guided the **December quarter** to revenue of **$8.60B +/- $400M**, gross margin 52.5% +/- 1%, operating margin 40.5% +/- 1%, and diluted EPS $2.33 +/- $0.15 on 1.253B diluted shares. The release does not attribute demand to HBM, DRAM, NAND or advanced logic and gives no bookings or backlog figure. **Valuation boundary: the valuation remains anchored to the 2026-07-30 basis ($297.72, about 13.8x EV/June-quarter-annualized sales); the annualized-sales denominator, current price, share count, cash and debt await Mode B recomputation, and stance and conviction were not re-adjudicated in this pass.** Sources: [issuer release](https://newsroom.lamresearch.com/2026-10-21-Lam-Research-Corporation-Reports-Financial-Results-for-the-Quarter-Ended-September-27,-2026); [8-K Exhibit 99.1](https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm).
 
 **Historical stance (2026-07-31; not re-adjudicated on 2026-10-22):** **neutral watch / medium conviction.** Lam has one of the cleaner AI-process-intensity stories in the group, but the dated price already assumes strong Systems conversion, resilient service revenue, and no break in China/Korea/Taiwan demand.
+
+**Historical table (July 2 to October 22, 2026 inputs)**
 
 | Metric | Current readout |
 | --- | --- |
@@ -40,6 +50,8 @@ Disclaimer: This report is for informational and research purposes only. It does
 The business question is where Lam Research sits in the AI infrastructure value chain. The original report already established the key point: this is a semiconductor equipment dashboard, so the company matters only insofar as its orders, revenue mix, balance sheet, and monitoring items confirm or falsify the wider chain.
 
 Etch/deposition dashboard fill-in: LRCX tests whether AI memory and advanced logic are raising process-tool intensity.
+
+**Historical table (July 2 to October 22, 2026 inputs)**
 
 | Chain variable | Evidence from current fact base | Research implication |
 | --- | --- | --- |
@@ -66,6 +78,8 @@ Competitive risk is also asymmetric. A company can be structurally high quality 
 
 The financial section converts the prose fact base into a repeatable scorecard. The grades are analytical shorthand, not credit ratings.
 
+**Historical table (July 2 to October 22, 2026 inputs)**
+
 | Area | Current evidence | Read-through | Grade |
 | --- | --- | --- | --- |
 | Revenue / demand | ~~March 2026 quarter revenue $5.841B, non-GAAP EPS $1.47; Systems revenue $3.731B~~ **September 2026 quarter revenue $8.22B, non-GAAP EPS $2.20; Systems revenue $5.733B (2026-10-22 update)** | Confirms whether the chain signal is visible in reported numbers | A-/B+ |
@@ -74,9 +88,13 @@ The financial section converts the prose fact base into a repeatable scorecard. 
 | Backlog / bookings / RPO | ~~June quarter guidance revenue $6.60B +/- $400M and operating margin 36.5%~~ **December-quarter guide: revenue $8.60B +/- $400M, operating margin 40.5% +/- 1%; deferred revenue $2.66B; no bookings or backlog figure disclosed (2026-10-22 update)** | Separates committed demand from narrative demand | B+ |
 | Valuation tolerance | Current price context: (old caliber) $351.41 | High expectation names need cleaner execution | Caution |
 
+**December 12, 2026 capital bridge.** The September 27 balance sheet shows $7.437384B of cash and equivalents and $0.013506B of restricted cash separately. Current debt and finance leases of $0.003486B plus long-term debt and finance leases of $3.731958B total $3.735444B, leaving $3.701940B of net cash. June-end shares of 1,251.278M plus 0.248M issued less 2.381M in treasury stock purchases give 1,249.145M at quarter-end. The October 20 cover shows 1,249.171M. The valuation uses the September count to match the cash and debt cutoff. Program repurchases for the September quarter were 2.344M shares at a cost of $1.010711B. The $1.00B accelerated share repurchase agreements delivered about 2.3M shares initially, with full settlement expected in the quarter ending December 27. The November 5 announcement added discretionary authorization of up to $25B and declared a $0.33 dividend scheduled for January 6, 2027. Both announcements are excluded from September cash and share counts. [September Form 10-Q](https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm) · [November 5 Form 8-K exhibit](https://www.sec.gov/Archives/edgar/data/707549/000070754926000057/lrcx_exx991xsharexrepurcha.htm)
+
 ## 4. Management And Caliber Check
 
 This module checks source caliber and management execution rather than adding a new forecast. The guiding rule is to keep company-disclosed figures separate from inferred valuation context.
+
+**Historical table (July 2 to October 22, 2026 inputs)**
 
 | Check | Current treatment | Why it matters |
 | --- | --- | --- |
@@ -91,6 +109,8 @@ Management gets credit when reported execution lines up with the chain role, and
 
 The bull case is the strongest version of why the report's chain signal could strengthen from here.
 
+**Historical table (July 2 to October 22, 2026 inputs)**
+
 | Bull driver | Evidence | What would make it stronger |
 | --- | --- | --- |
 | Demand pull-through | Etch/deposition dashboard fill-in: LRCX tests whether AI memory and advanced logic are raising process-tool intensity | Next reported period confirms the same direction |
@@ -100,9 +120,13 @@ The bull case is the strongest version of why the report's chain signal could st
 
 The constructive scenario is not simply that the stock rises. It is that the same data that supports this company also tightens the whole chain read-through.
 
+**December 12, 2026 scenario.** If etch and deposition intensity and service resilience support the $36.00B annualized high end of guidance at 10x EV/revenue, the implied scenario value is $291.16 per share.
+
 ## 6. Bear Case
 
 The bear case is the strongest version of why the report's chain signal could be misleading or already priced.
+
+**Historical table (July 2 to October 22, 2026 inputs)**
 
 | Bear driver | Risk evidence | Thesis-breaking signal |
 | --- | --- | --- |
@@ -113,7 +137,11 @@ The bear case is the strongest version of why the report's chain signal could be
 
 The bearish read should not ignore quality. It asks whether quality is already capitalized and whether the report is overclaiming what the current evidence can prove.
 
+**December 12, 2026 scenario.** If China demand and the equipment cycle weaken, annualizing the guide low end to $32.80B at 5x EV/revenue gives $134.25 per share, 26.3% below the close.
+
 ## 7. Key Uncertainties And Thesis Breakers
+
+**Historical table (July 2 to October 22, 2026 inputs)**
 
 | Uncertainty | Why it matters | When to revisit |
 | --- | --- | --- |
@@ -131,6 +159,8 @@ Thesis breakers:
 
 ## 8. Valuation Context
 
+### Historical valuation (through October 22, 2026)
+
 > **Valuation boundary (2026-10-22, Mode A):** Section 8 remains anchored to the 2026-07-30 basis ($297.72; about 13.8x EV/June-quarter-annualized sales). The September-quarter results change the annualized-sales denominator; current price, share count, cash and debt await Mode B recomputation. The old multiples are not a valuation at the current market price.
 
 *Old frame, superseded by the 2026-07-31 re-anchor — the price, market cap, enterprise value and every multiple in this paragraph are old-caliber levels:* Valuation is used as risk context, not as a recommendation. The v5 question is whether the $351.41 dated price already assumes too much etch/deposition intensity from HBM, advanced DRAM, 3D structures, and leading-edge logic.
@@ -145,7 +175,44 @@ Thesis breakers:
 
 **What's priced in & the expectation gap:** *Old frame, superseded by the 2026-07-31 re-anchor — the price, market cap, enterprise value and every multiple in this paragraph are old-caliber levels:* At $351.41, about $438.4B EV, and 16.6x EV/June-quarter annualized sales, the market is paying for process-tool intensity to stay elevated through the next WFE cycle. If Lam's through-cycle multiple normalizes toward roughly 10-12x sales and investors require about 8% annually, the current frame needs sustained mid-to-high-teens revenue growth or a durable mid-teens multiple. Our 30% bull / 40% base / 30% bear grid leaves the base case close to that implied expectation, so the skew is balanced. This is an expectations frame, not a target price. *(The 2026-07-30 monitoring pass adds June-quarter operating evidence — record revenue of $6.72B, Systems revenue of $4.250B, and a $8.10B September-quarter guide midpoint — but does not refresh the share price, annual EPS estimate, or resulting multiple; any post-earnings share-price move alone is not a loggable signal. The September guide is about +21% sequentially over the June actual, so moving the valuation frame forward would require a separate current-price valuation review.)*
 
+## December 12, 2026 valuation refresh
+
+| Measure | Calculation | Reading |
+| --- | --- | ---: |
+| Market cap | $182.15 × 1.249145B shares | $227.53B |
+| Enterprise value | Market cap + $3.735444B debt and finance leases − $7.437384B cash and equivalents | $223.83B |
+| TTM revenue | $23.232690B − $5.324173B + $8.219418B | $26.13B |
+| P/S and EV/revenue (TTM) | Market cap and EV divided by TTM revenue | 8.71x / 8.57x |
+| EV/annualized September revenue | $223.829822B ÷ ($8.219418B × 4) | 6.81x |
+| EV/annualized December guide midpoint | $223.829822B ÷ ($8.60B × 4) | 6.51x |
+| P/E (TTM GAAP, market-cap method) | Market cap ÷ ($7.265396B − $1.568660B + $2.753138B) | 26.93x |
+| P/E on annualized EPS | September GAAP $2.19 × 4 and December non-GAAP guide midpoint $2.33 × 4 | 20.79x / 19.54x |
+| TTM free cash flow and yield | Cash from operations less capex and intangibles, calculated as FY2026 less the prior September quarter plus the latest one, then divided by market cap for the yield | $6.54B / 2.87% |
+
+The $8.20B–$9.00B December quarter guidance range is multiplied by four for valuation sensitivity. Earnings and cash-flow inputs use the GAAP figures. December EPS guidance uses the issuer's non-GAAP convention. Annualized quarterly figures are arithmetic run rates. [FY2026 Form 10-K](https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm) · [September Form 10-Q](https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm) · [December-quarter guidance](https://www.sec.gov/Archives/edgar/data/707549/000070754926000052/lrcx_exhibitx991xq1x2027.htm)
+
+**Scenario refresh.** Both grids retain the prior weights of 30% bull / 40% base / 30% bear. The prior frame annualizes the high, midpoint, and low of the June guide. The 15x / 10x / 6x points quantify the old qualitative descriptions of a mid-teens, roughly low-teens, and ordinary tool-cycle regime. The current frame annualizes the high, midpoint, and low of the December guide. The 10x / 8x / 5x multiples are sensitivity assumptions for continued process-intensity and service execution, execution at a lower premium than the prior cycle, and weaker China demand and equipment spending, respectively. Both grids hold September-end net cash and shares constant. Each per-share value equals (sales × EV/revenue multiple + net cash) ÷ shares and is compared with $182.15.
+
+| Scenario | Prior sales / multiple | Prior value per share / difference | Current sales / multiple | Current value per share / difference | Weight |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Bull | $28.00B / 15x | $339.19 / +86.2% | $36.00B / 10x | $291.16 / +59.8% | 30% |
+| Base | $26.40B / 10x | $214.31 / +17.7% | $34.40B / 8x | $223.27 / +22.6% | 40% |
+| Bear | $24.80B / 6x | $122.09 / −33.0% | $32.80B / 5x | $134.25 / −26.3% | 30% |
+| Weighted | | $224.11 / +23.0% | | $216.93 / +19.1% | 100% |
+
+**Per-share sensitivity (USD)**
+
+| Annualized sales | 5x | 8x | 10x |
+| --- | ---: | ---: | ---: |
+| $32.80B | 134.25 | 213.03 | 265.54 |
+| $34.40B | 140.66 | 223.27 | 278.35 |
+| $36.00B | 147.06 | 233.52 | 291.16 |
+
+**Market-implied sales.** A $223.83B EV implies current sales of $44.77B / $37.30B / $27.98B / $22.38B at 5x / 6x / 8x / 10x, respectively. Taking the prior report's 8% annual hurdle and assuming a three-year exit at those same multiples, `(current EV × 1.08³ ÷ exit multiple ÷ annualized September revenue)^(1/3) − 1` implies required annual revenue growth of +19.7% / +12.6% / +2.3% / −5.0%. This test holds shares and net cash constant and omits interim distributions. Values are sensitive to the multiple. The current bear case still entails about 26% downside.
+
 ## 9. Catalysts And Monitoring
+
+**December 12, 2026 check.** The valuation figures in the updates below are dated historical observations. Section 8 provides the current valuation. December-quarter actual results are the next observation.
 
 > **2026-12-04 monitoring update on the September quarter (evidence dated 2026-10-21 and 2026-10-22).** The Form 10-Q reports Systems revenue of $5.733B, versus $4.250B in June and $3.548B a year earlier. Using the unrounded filing figures, growth was 34.9% sequentially and 61.6% year over year. The filing attributes the sequential gain primarily to foundry and memory equipment spending. At the October 21 call, management attributed about 80% of calendar-year-to-date Systems revenue growth to foundry/logic and DRAM combined and cited Aether ramping in HBM high-volume manufacturing and Syndion wins for advanced-logic and HBM TSV applications. The combination of actual Systems growth and reported adoption supports the process-intensity test for the September quarter. The sources do not quantify the separate HBM and advanced-logic revenue contributions. Check Systems growth and further production adoption in December-quarter results. The valuation retains its historical July 30, 2026 basis. The published stance and conviction are unchanged. [Form 10-Q](https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm) · [Issuer-hosted earnings call transcript](https://investor.lamresearch.com/content/dam/investor/image/LRCX-USQ_Transcript_2026-10-21.pdf)
 
@@ -174,7 +241,11 @@ Lam Research's chain-validation job is unchanged: it checks whether AI memory an
 
 *Old frame, superseded by the 2026-07-31 re-anchor — the price, market cap, enterprise value and every multiple in this paragraph are old-caliber levels:* The expectation gap is balanced: at $351.41 and about 16.6x EV/June-quarter annualized sales, the market is already paying for elevated process-tool intensity; our 30% bull / 40% base / 30% bear grid leaves the base case close to that implied expectation.
 
-The current stance is **neutral watch, medium conviction**. Neutral reflects a real view: Lam has strong AI/HBM process-intensity evidence, but China exposure, Japan acceptance timing, and a mid-teens sales multiple keep the risk/reward from becoming clearly positive. Medium conviction reflects the explicit June-quarter guide and visible service base, offset by export and WFE-cycle sensitivity.
+**July 2, 2026 historical judgment (superseded)**
+
+~~The current stance is **neutral watch, medium conviction**. Neutral reflects a real view: Lam has strong AI/HBM process-intensity evidence, but China exposure, Japan acceptance timing, and a mid-teens sales multiple keep the risk/reward from becoming clearly positive. Medium conviction reflects the explicit June-quarter guide and visible service base, offset by export and WFE-cycle sensitivity.~~
+
+**December 12, 2026 judgment.** Neutral watch, with medium conviction. The $182.15 close gives more room for operating execution. Both Systems and service revenues grew on reported figures. December guidance has yet to be realized, and the evidence on China shipment visibility and Japan acceptance timing remains incomplete. The regional continuity required by the upgrade trigger remains unresolved, and reported results have yet to establish the deterioration specified by the downgrade trigger. The existing triggers continue to apply.
 
 Upgrade trigger: move to constructive if June-quarter revenue reaches or exceeds the $6.60B midpoint, Systems revenue keeps expanding with operating margin near 36.5%, China/Korea/Taiwan mix shows no export-control or customer-timing break, and service revenue remains resilient without further multiple expansion. Downgrade trigger: move to cautious if Systems revenue or service revenue weakens, China revenue or export limits reduce shipment visibility, Japan deferred-revenue acceptance slips, or operating margin misses the 36.5% guide while the stock still trades at a mid-teens EV/sales frame.
 
