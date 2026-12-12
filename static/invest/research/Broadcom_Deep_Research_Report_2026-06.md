@@ -52,8 +52,10 @@ Historical valuation basis: **Current market read (2026-09-03 close, updated 202
 | Q4 FY2026 guidance | revenue about **$34.8B (+93% YoY)**; AI semis **$21.7B (+236% YoY)**; non-GAAP operating margin about 66%; ~~prior Q3 guide: about $29.4B / AI $16.0B (actual $29.59B / $16.7B, both ahead)~~ |
 | FY2026 AI semi guidance | ~$56B (~+180%) |
 | FY2027 AI semi target | >$100B |
-| Custom XPU customers / programs | Public reports include Google, Meta, ByteDance, Anthropic, OpenAI and Fujitsu; the $73B backlog is a market estimate, not all official confirmed orders |
+| Custom XPU customers / programs | Broadcom's April Form 8-K confirms agreements with Google for future custom TPUs and AI-rack components, and a collaboration giving Anthropic access to next-generation TPU compute. The program breakdown and $73B backlog remain market estimates. |
 | FY2025 revenue | $63.89B (+24% YoY) |
+
+**XPU customer disclosure check.** In its [April 6, 2026 Form 8-K, Item 8.01](https://www.sec.gov/Archives/edgar/data/1730168/000119312526144028/d87999d8k.htm), Broadcom disclosed a long-term agreement to develop and supply future custom TPUs for Google and a separate AI-rack component supply assurance agreement through up to 2031. Under the expanded three-party collaboration, Anthropic is expected to access approximately 3.5 GW of next-generation TPU compute through Broadcom starting in 2027. Anthropic's use of that capacity depends on its continued commercial success. The filing confirms the named agreements and the scope of the Anthropic disclosure. Customer-level deliveries, concentration and the comparable backlog figures remain unverified, so the monitor remains unclear. The report retains its historical valuation basis.
 
 > **Note on backlog figures:** Throughout this report, two different backlog numbers appear: **>$30B** is the company's own fiscal-quarter disclosure of AI semiconductor bookings backlog (as stated in the Q2 FY2026 earnings release); **~$73B** is a public-reporting / market-breakdown estimate that includes analyst-estimated forward pipeline and multi-year customer commitments, not all of which are official Broadcom-confirmed orders. The gap between them is material — readers should track which number is being referenced in each section.
 
