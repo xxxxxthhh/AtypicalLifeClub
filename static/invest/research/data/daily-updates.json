@@ -3,6 +3,110 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "almonty-2026",
+      "signalId": "almonty-sangdong-phase-ii-infrastructure-buildout-20261211",
+      "type": "facts",
+      "evidenceDate": "2026-12-11",
+      "title": {
+        "en": "Almonty starts Phase II infrastructure work at Sangdong",
+        "zh": "Almonty 启动 Sangdong 二期基础设施建设"
+      },
+      "change": {
+        "en": "Almonty reported that on-site work had started on the underground power network for Sangdong Phase II. It gives design ore throughput of up to 1.2 million tonnes per year, 87.5% above the approximately 640,000 tonnes per year Phase I design. The issuer targets completion in 2027, conditional on Phase I performance and market conditions.",
+        "zh": "Almonty 披露 Sangdong 二期地下供电工程已开始现场施工。二期设计矿石处理量最高为每年 120 万吨，较一期约 64 万吨的设计能力高 87.5%。公司目标为 2027 年完工，取决于一期运营表现和市场条件。"
+      },
+      "meaning": {
+        "en": "Construction is a verified expansion milestone. Design capacity and the completion target leave actual Phase I throughput, sustained operation and unit cash costs unconfirmed. The ramp trigger remains unclear.",
+        "zh": "开工是已披露的扩建节点。设计产能及完工目标仍无法核实一期实际处理量、持续运行和单位现金成本，放量监控读数维持待核实。"
+      },
+      "next": {
+        "en": "Check achieved Phase I throughput and unit cash costs against its operating plan and track Phase II commissioning separately.",
+        "zh": "按一期运营计划核对实际处理量和单位现金成本，并单独跟踪二期投运。"
+      },
+      "id": "research-6f824a8c1a5cfe6977bc5d1fddcf82b72ba3279f8b9beb7a8f9966081641a88f",
+      "publishedDate": "2026-12-12",
+      "company": "Almonty Industries",
+      "ticker": "ALM"
+    },
+    {
+      "reportId": "applied-materials-2026",
+      "signalId": "applied-materials-fy2026-10k-foundry-dram-demand-20261211",
+      "type": "facts",
+      "evidenceDate": "2026-12-11",
+      "title": {
+        "en": "Applied Materials details FY2026 foundry and DRAM demand drivers",
+        "zh": "应用材料年报披露 FY2026 代工及 DRAM 需求来源"
+      },
+      "change": {
+        "en": "In its FY2026 Form 10-K, Applied Materials attributed higher foundry and logic customer spending to stronger leading-edge demand, partly offset by lower trailing-edge logic systems demand. It attributed higher memory customer spending primarily to DRAM technology transitions. Semiconductor Systems revenue rose 21.9%, from US$21.441 billion to US$26.142 billion.",
+        "zh": "应用材料在 FY2026 年报中称，代工及逻辑客户支出增加主要由先进工艺需求推动，成熟工艺逻辑设备需求减弱抵消了部分增长。存储客户支出增加主要受 DRAM 工艺转换推动。半导体系统收入从 214.41 亿美元增至 261.42 亿美元，同比增长 21.9%。"
+      },
+      "meaning": {
+        "en": "The annual filing adds management attribution to the previously reported mix. HBM-specific revenue and orders remain unquantified, so the compound monitoring condition remains unclear.",
+        "zh": "年报为此前披露的产品结构补充了管理层归因。HBM 专项营收和订单仍未量化，复合监控条件继续待核实。"
+      },
+      "next": {
+        "en": "Look for direct evidence on HBM equipment orders and compare the next period’s foundry and DRAM mix on the same basis.",
+        "zh": "跟踪 HBM 设备订单的一手披露，并按相同口径核对下期代工及 DRAM 结构。"
+      },
+      "id": "research-64eed8c8ae7e8b1cd3556357641281c646d8b791a86a4608360a6b06a263f5b9",
+      "publishedDate": "2026-12-12",
+      "company": "Applied Materials",
+      "ticker": "AMAT"
+    },
+    {
+      "reportId": "nvidia-2026",
+      "signalId": "nvidia-q3-10q-control-and-china-disclosure-20261209",
+      "type": "facts",
+      "evidenceDate": "2026-12-09",
+      "title": {
+        "en": "NVIDIA discloses material control weaknesses and Q3 China revenue",
+        "zh": "英伟达披露重大内控缺陷及第三季中国收入"
+      },
+      "change": {
+        "en": "NVIDIA reported in its FY2027 Q3 Form 10-Q that disclosure controls were ineffective as of October 25 because of material weaknesses. The company said the weaknesses did not cause a misstatement in the financial statements it identified. The filing says the review of potential export-control violations is ongoing. Quarterly revenue from customers headquartered in China, including Hong Kong, was US$11.050 billion versus US$2.973 billion a year earlier, up 271.7%. A separate Form 8-K describes compensation changes approved December 7, including a US$1 annual base salary for the CEO and no cash incentive participation through fiscal 2028.",
+        "zh": "英伟达在 FY2027 第三季 10-Q 中称，因存在重大缺陷，截至 10 月 25 日的披露控制无效。公司称该缺陷未导致所列财务报表出现错报，潜在出口管制违规仍在调查。该季总部位于中国（含香港）的客户贡献营收 110.50 亿美元，上年同期为 29.73 亿美元，同比增长 271.7%。单独提交的 8-K 披露，薪酬委员会 12 月 7 日批准调整 CEO 薪酬，包括基本年薪 1 美元，至 FY2028 末不参与现金激励。"
+      },
+      "meaning": {
+        "en": "The geographic total covers several product categories and is based on direct-customer headquarters. Licensed data-center compute recovery and the impact of the investigation on shipments remain unverified. The monitor retains its unclear reading.",
+        "zh": "地域营收按直接客户总部分类，涵盖多类产品。获许可的数据中心计算业务恢复程度及调查对出货的影响仍待核实，监控读数维持待核实。"
+      },
+      "next": {
+        "en": "Check the next filing for remediation, any export-control finding or shipment action, and separately disclosed China data-center compute revenue.",
+        "zh": "跟踪后续申报中的内控整改、出口管制调查结论或出货措施，以及单列的中国数据中心计算营收。"
+      },
+      "id": "research-befb5d8e8cc7ec3931c59ed03617521fc9cadeb196b591124b55e3f735960edd",
+      "publishedDate": "2026-12-12",
+      "company": "NVIDIA",
+      "ticker": "NVDA"
+    },
+    {
+      "reportId": "tsmc-2026",
+      "signalId": "tsmc-november-2026-monthly-revenue-20261210",
+      "type": "facts",
+      "evidenceDate": "2026-12-10",
+      "title": {
+        "en": "TSMC November revenue rises 63.5% year over year",
+        "zh": "台积电 11 月营收同比增长 63.5%"
+      },
+      "change": {
+        "en": "TSMC reported November consolidated net revenue of NT$561.907 billion, down 4.3% from October and up 63.5% year over year. January–November revenue reached NT$5,047.524 billion, up 45.3%. November revenue was 12.8% above the Q3 monthly average on the same consolidation and currency basis.",
+        "zh": "台积电披露 11 月合并净营收为新台币 5,619.07 亿元，环比下降 4.3%，同比增长 63.5%。前 11 个月累计为新台币 50,475.24 亿元，同比增长 45.3%。按相同合并及币种口径，11 月营收较第三季月均值高 12.8%。"
+      },
+      "meaning": {
+        "en": "The monthly revenue comparison shows no shortfall against the Q3 average. The filing gives no November node mix, utilization or customer-level data, and the full-year comparison remains open. The monitor retains its unclear reading.",
+        "zh": "月营收高于第三季月均值。申报未披露 11 月制程占比、稼动率或客户数据，全年轨迹仍待核对，监控读数维持待核实。"
+      },
+      "next": {
+        "en": "Compare December revenue and the eventual Q4 node mix with the original trajectory condition, and check downstream orders separately.",
+        "zh": "核对 12 月营收及正式第四季制程占比，按原条件比较全年轨迹，并独立核查下游订单。"
+      },
+      "id": "research-437d987243ba9614587d087e084c949de14a5a0b357ff1916aedb4b2ee8c6448",
+      "publishedDate": "2026-12-12",
+      "company": "Taiwan Semiconductor Manufacturing Company",
+      "ticker": "TSM"
+    },
+    {
       "reportId": "coreweave-2026",
       "signalId": "coreweave-equity-offering-closed-20261209",
       "type": "facts",
