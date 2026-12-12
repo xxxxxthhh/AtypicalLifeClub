@@ -659,13 +659,13 @@
     {
       "reportId": "digital-realty-2026",
       "company": "Digital Realty",
-      "expectedDate": "2026-10-29",
-      "precision": "day",
-      "status": "stale",
-      "session": "after-close",
-      "sourceUrl": "https://digitalrealtytrust.gcs-web.com/news-releases/news-release-details/digital-realty-schedules-third-quarter-2026-earnings-release-and",
-      "sourceType": "issuer-ir",
-      "verifiedAt": "2026-11-03"
+      "expectedDate": "2027-02",
+      "precision": "month",
+      "status": "estimated",
+      "session": "not-applicable",
+      "sourceUrl": "https://www.gngresearch.com/stock/DLR/earnings/",
+      "sourceType": "monitoring",
+      "verifiedAt": "2026-12-12"
     },
     {
       "reportId": "minimax-2026",
