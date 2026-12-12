@@ -4239,7 +4239,7 @@
     ],
     "category": "energy",
     "date": "2026-02-19",
-    "lastUpdate": "2026-12-05",
+    "lastUpdate": "2026-12-12",
     "file": "/invest/research/reports/view.html?id=almonty-2026",
     "markdownFiles": {
       "zh": "/invest/research/Almonty_Industries_深度研究报告_2026-02.md",
@@ -4292,13 +4292,13 @@
           "en": "the mine misses its ramp plan — the first premise of the current valuation breaks"
         },
         "latest": {
-          "zh": "Almonty 首席执行官 Lewis Black 在 11 月 8 日公司通讯中称，Sangdong 于 11 月 1 日开始全天试运行，十小时后因设备故障停机，两小时后重启。11 月 22 日，他称水处理是瓶颈，替换压滤机已到场，预计 11 月 29 日前完成安装、月底实现全天运行。 通讯给出连续运行后的额定月处理量 5 万吨。已核披露尚未确认安装完成、持续全天运行或实际处理量，原放量触发条件维持 unclear。 来源：https://almonty.com/chinas-permit-trick-apples-reckoning-and-tungstenmaxxing/ · https://almonty.com/stockpiling-sector-wobbles-and-why-we-bought-a-gas-station/",
-          "en": "In Almonty’s November 8 newsletter, CEO Lewis Black said Sangdong began a 24-hour operating trial on November 1, stopped after ten hours when equipment broke, and reopened two hours later. On November 22 he identified water treatment as the bottleneck, said a replacement filter press was on site, and expected installation by November 29 and continuous operation by month-end. The newsletter gives a plant rating of 50,000 tonnes per month once running continuously. The disclosures reviewed leave installation, sustained 24-hour operation and achieved throughput unconfirmed. The original ramp-plan trigger remains unclear. Sources: https://almonty.com/chinas-permit-trick-apples-reckoning-and-tungstenmaxxing/ · https://almonty.com/stockpiling-sector-wobbles-and-why-we-bought-a-gas-station/"
+          "zh": "Almonty 首席执行官 Lewis Black 在 11 月 8 日公司通讯中称，Sangdong 于 11 月 1 日开始全天试运行，十小时后因设备故障停机，两小时后重启。11 月 22 日，他称水处理是瓶颈，替换压滤机已到场，预计 11 月 29 日前完成安装、月底实现全天运行。 通讯给出连续运行后的额定月处理量 5 万吨。已核披露尚未确认安装完成、持续全天运行或实际处理量，原放量触发条件维持 unclear。 来源：https://almonty.com/chinas-permit-trick-apples-reckoning-and-tungstenmaxxing/ · https://almonty.com/stockpiling-sector-wobbles-and-why-we-bought-a-gas-station/ Almonty 披露 Sangdong 二期地下供电工程已开始现场施工。二期设计矿石处理量最高为每年 120 万吨，较一期约 64 万吨的设计能力高 87.5%。公司目标为 2027 年完工，取决于一期运营表现和市场条件。 开工是已披露的扩建节点。设计产能及完工目标仍无法核实一期实际处理量、持续运行和单位现金成本，放量监控读数维持待核实。 https://www.sec.gov/Archives/edgar/data/1670061/000149315226056292/ex99-1.htm",
+          "en": "In Almonty’s November 8 newsletter, CEO Lewis Black said Sangdong began a 24-hour operating trial on November 1, stopped after ten hours when equipment broke, and reopened two hours later. On November 22 he identified water treatment as the bottleneck, said a replacement filter press was on site, and expected installation by November 29 and continuous operation by month-end. The newsletter gives a plant rating of 50,000 tonnes per month once running continuously. The disclosures reviewed leave installation, sustained 24-hour operation and achieved throughput unconfirmed. The original ramp-plan trigger remains unclear. Sources: https://almonty.com/chinas-permit-trick-apples-reckoning-and-tungstenmaxxing/ · https://almonty.com/stockpiling-sector-wobbles-and-why-we-bought-a-gas-station/ Almonty reported that on-site work had started on the underground power network for Sangdong Phase II. It gives design ore throughput of up to 1.2 million tonnes per year, 87.5% above the approximately 640,000 tonnes per year Phase I design. The issuer targets completion in 2027, conditional on Phase I performance and market conditions. Construction is a verified expansion milestone. Design capacity and the completion target leave actual Phase I throughput, sustained operation and unit cash costs unconfirmed. The ramp trigger remains unclear. https://www.sec.gov/Archives/edgar/data/1670061/000149315226056292/ex99-1.htm"
         },
         "nextCheck": "Sangdong 分部收入与绝对产量、单位现金成本、爬坡里程碑 / Sangdong segment revenue plus absolute output, unit cash cost and ramp milestones",
         "nextCheckDate": "2026-11",
         "reading": "unclear",
-        "readingAsOf": "2026-11-22"
+        "readingAsOf": "2026-12-11"
       },
       {
         "id": "tungsten-price",
