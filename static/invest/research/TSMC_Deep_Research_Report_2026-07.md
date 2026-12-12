@@ -1,11 +1,13 @@
 # TSMC (TSM) Deep Research Report
 
 Coverage date: 2026-07-04
-Last updated: 2026-12-06
+Last updated: 2026-12-12
 Ticker: NYSE: TSM / TWSE: 2330
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
+
+> **2026-12-12 · TSMC November revenue rises 63.5% year over year** TSMC reported November consolidated net revenue of NT$561.907 billion, down 4.3% from October and up 63.5% year over year. January–November revenue reached NT$5,047.524 billion, up 45.3%. November revenue was 12.8% above the Q3 monthly average on the same consolidation and currency basis. The monthly revenue comparison shows no shortfall against the Q3 average. The filing gives no November node mix, utilization or customer-level data, and the full-year comparison remains open. The monitor retains its unclear reading. The historical valuation basis and the published stance and conviction are unchanged. [1](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm) · [2](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm)
 
 > **2026-12-06 advanced-packaging monitoring.** TSMC’s board approved approximately US$40.9267 billion in capital appropriations on November 10. The listed purposes include installation and upgrade of advanced packaging, mature and/or specialty technology capacity, alongside advanced process capacity, fab construction and other investments. The filing gives a combined authorization and leaves the packaging allocation, spending timetable and CoWoS/3DFabric output unspecified. Without customer delivery schedules and comparable HBM, substrate and end-demand data, both parts of the delivery-bottleneck trigger remain unclear. The historical valuation basis dated 2026-07-30 and the published stance and conviction are unchanged. [November 10 Form 6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000797/tsm-boardx202611xx.htm)
 
