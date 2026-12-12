@@ -14207,8 +14207,8 @@
     "priceSymbol": "ANT",
     "title": "Anthropic 深度研究报告 - Claude 每多收一美元，能留下多少钱？",
     "titleEn": "Anthropic Deep Research Report - How Much of Each Extra Dollar Does Claude Keep?",
-    "summary": "谨慎 / 低确信。2026 Q3 每新增 $1 收入，算力与基础设施费用增加约 $0.80。前九月经营现金流 $6.569B，扣设备和预付后余 $3.689B。按 2026-12-11 收盘 $121.64、充分摊薄压力股数 18.304B 计，企业价值约 $1,983.62B，为 Q3 年化收入的 29.25x。若三年后按 8 倍收入退出，要年化 8% 需年化收入 $325.6B，基准为 $240B。",
-    "summaryEn": "Cautious / low conviction. Each extra dollar of sales in Q3 2026 absorbed about $0.80 of incremental compute and infrastructure expense. Nine-month operating cash flow of $6.569B left $3.689B after equipment and advances. At the 2026-12-11 close of $121.64 and a broad dilution stress count of 18.304B shares, enterprise value is about $1,983.62B, or 29.25x annualized Q3 sales. At an 8x exit in three years, an 8% annual hurdle requires $325.6B in annualized sales versus our $240B base case.",
+    "summary": "谨慎 / 低确信。2026 Q3 每新增 $1 收入，算力与基础设施费用增加约 $0.80。前九月经营现金流 $6.569B，扣设备购置、预付及融资租赁本金后余 $3.601B。按 2026-12-11 收盘 $121.64、充分摊薄压力股数 18.304B 计，企业价值约 $1,983.62B，为 Q3 年化收入的 29.25x。若三年后按 8 倍收入退出，要年化 8% 需年化收入 $325.6B，基准为 $240B。",
+    "summaryEn": "Cautious / low conviction. Each extra dollar of sales in Q3 2026 absorbed about $0.80 of incremental compute and infrastructure expense. Nine-month operating cash flow of $6.569B left $3.601B after equipment purchases, advances and finance lease principal payments. At the 2026-12-11 close of $121.64 and a broad dilution stress count of 18.304B shares, enterprise value is about $1,983.62B, or 29.25x annualized Q3 sales. At an 8x exit in three years, an 8% annual hurdle requires $325.6B in annualized sales versus our $240B base case.",
     "tags": [
       "基础模型",
       "生成式 AI",
@@ -14299,16 +14299,16 @@
         "thesis": "either",
         "theme": "leverage-solvency",
         "metric": {
-          "zh": "设备与预付后现金流",
-          "en": "Cash after equipment and advances"
+          "zh": "设备、预付与租赁本金后现金流",
+          "en": "Cash after equipment, advances and lease principal"
         },
         "trigger": {
-          "zh": "自 2026 Q4 起两季合计经营现金流减固定资产购置及租赁资产和设备预付，正为改善，负为恶化",
-          "en": "Two-quarter operating cash less PP&E and leased asset and equipment advances from Q4 2026, positive for improvement and negative for deterioration"
+          "zh": "从 2026 Q4 起，连续两季经营现金流合计减设备购置、租赁资产和设备预付及实付融资租赁本金。正值支持上调，负值结合费用率判断下调。缺项待核，零值不触发。",
+          "en": "From Q4 2026, take two consecutive quarters of operating cash flow less PP&E purchases, prepayments for leased assets and equipment, and finance lease principal paid. A positive sum supports an upgrade. A negative sum requires the expense test. Missing data are unresolved and zero is neutral."
         },
         "latest": {
-          "zh": "2026 前九月 $6.569B − $0.925B − $1.955B = $3.689B",
-          "en": "9M 2026 $6.569B − $0.925B − $1.955B = $3.689B"
+          "zh": "2026 前九月扣设备购置和预付后 $3.689B，再扣融资租赁本金 $0.088B，余 $3.601B。",
+          "en": "9M 2026 cash after equipment purchases and advances was $3.689B. Deducting $0.088B of finance lease principal leaves $3.601B."
         },
         "nextCheck": "2026 年报、2027 Q1 及后续季度 / FY2026, Q1 2027 and subsequent quarterly filings",
         "reading": "unclear",
@@ -14364,8 +14364,8 @@
     },
     "stanceTriggers": {
       "upgrade": {
-        "zh": "上调至中性观察。 自 2026 Q4 起，连续两季各季收入至少 $23B、算力及基础设施费用率不高于 50%，且两季扣除设备购置和租赁资产及设备预付后的现金流合计为正，同期未触发下调。",
-        "en": "Upgrade to neutral-watch. Starting in Q4 2026, require two consecutive quarters with revenue of at least $23B and compute and infrastructure expense at or below 50% of revenue in each, positive aggregate cash flow after equipment purchases and leased asset and equipment prepayments, and no downgrade trigger.",
+        "zh": "上调至中性观察。 自 2026 Q4 起，连续两季各季收入至少 $23B、算力及基础设施费用率不高于 50%，两季经营现金流合计扣除设备购置、租赁资产和设备预付及实付融资租赁本金后为正，且同期未触发下调。",
+        "en": "Upgrade to neutral-watch. From Q4 2026, require two consecutive quarters with at least $23B of revenue and compute and infrastructure expense at or below 50% of revenue in each. Combined operating cash flow must be positive after PP&E purchases, prepayments for leased assets and equipment, and finance lease principal paid. No downgrade condition may be met.",
         "monitoringIds": [
           "paid-revenue",
           "compute-burden",
@@ -14374,8 +14374,8 @@
         ]
       },
       "downgrade": {
-        "zh": "下调至回避。 自 2026 Q4 起，连续两季算力及基础设施费用率均超过 65%，且这两季扣除设备购置和租赁资产及设备预付后的现金流合计为负；或公司申报确认因无力付款而出现未获豁免的重大算力合同违约。",
-        "en": "Downgrade to bearish-avoid. Starting in Q4 2026, require two consecutive quarters above 65% compute and infrastructure expense to revenue with negative combined cash flow after equipment purchases and leased asset and equipment prepayments, or a filing confirming an unwaived material compute contract default due to inability to pay.",
+        "zh": "下调至回避。 自 2026 Q4 起，连续两季算力及基础设施费用率均超过 65%，且两季经营现金流合计扣除设备购置、租赁资产和设备预付及实付融资租赁本金后为负。若公司申报确认因无力付款出现未获豁免的重大算力合同违约，也单独触发下调。",
+        "en": "Downgrade to bearish-avoid. From Q4 2026, require two consecutive quarters with compute and infrastructure expense above 65% of revenue in each and negative combined operating cash flow after PP&E purchases, prepayments for leased assets and equipment, and finance lease principal paid. A filing confirming an unwaived material compute contract default due to inability to pay independently triggers a downgrade.",
         "monitoringIds": [
           "compute-burden",
           "cash-after-advances",
@@ -14507,8 +14507,8 @@
           "en": "At least one customer confirms Samsung HBM4 in volume production of a named accelerator by Q1 2027 results."
         },
         "latest": {
-          "zh": "10 月 29 日三星称 HBM4 销售显著扩大，这份材料未确认具名客户采购份额。",
-          "en": "Samsung reported materially higher HBM4 sales on October 29 without establishing a named buyer’s procurement share."
+          "zh": "AMD 3 月 18 日与三星就 MI455X 的 HBM4 供应签署谅解备忘录。三星 10 月 29 日披露销售增长，仍待客户确认量产装机。",
+          "en": "AMD and Samsung announced a March 18 MOU on HBM4 supply for MI455X. Samsung reported sales growth on October 29. Confirmation of volume use from the customer remains open."
         },
         "nextCheck": "客户发布会及 2027 Q1 财报 / Customer announcements and Q1 2027 results",
         "reading": "unclear",
@@ -14730,7 +14730,7 @@
         "nextCheck": "FY27 Q4 业绩与 FY27 年报 / FY27 Q4 release and annual filing",
         "reading": "within",
         "readingAsOf": "2026-12-08",
-        "readingNote": "单季低于 0.5%，仍需观察新放款的账龄。 / Below 0.5%. New vintages still need time to season."
+        "readingNote": "核销率低于 0.5%。九个月融资应收信贷损失拨备费用由 $45M 增至 $194M，需按放款年份复核。 / Charge-offs remain below 0.5%. The nine-month provision for financing receivable credit losses rose from $45M to $194M. Review each origination vintage."
       }
     ],
     "stanceRationale": {
@@ -14864,7 +14864,7 @@
         "nextCheck": "2026 年报附注及现金流量表 / FY2026 notes and cash flow statement",
         "reading": "unclear",
         "readingAsOf": "2026-12-13",
-        "readingNote": "全年与年末数待核。 / Full-year and closing balances are pending."
+        "readingNote": "即使两项刚好达标，按全年已售未收余额增量调整后仍为 −$240.8M，需另查经营自筹能力。 / At both cutoffs, deducting the annual increase in outstanding sold receivables still leaves −$240.8M. Check self-funding separately."
       },
       {
         "id": "outlook",
@@ -15055,8 +15055,8 @@
           "en": "A target floor ≥ 14% supports an upgrade, a cut below 13% triggers a downgrade"
         },
         "latest": {
-          "zh": "12 月材料列示目标区间 14–15%，实际值单独核实。",
-          "en": "The December deck targets 14–15%. Actual results require separate verification."
+          "zh": "12 月公司目标 14–15%。截至 9 月末过去十二个月，AEP 按标普口径测算 14.7%，穆迪委员会口径 14.8%，穆迪外部口径 14.3%。",
+          "en": "December target of 14–15%. For the 12 months to September, AEP estimated 14.7% on an S&P basis, 14.8% under the Moody’s committee view and 14.3% under its external view."
         },
         "nextCheck": "2026 全年业绩与下一版投资人材料 / FY2026 results and next investor presentation",
         "reading": "within",
