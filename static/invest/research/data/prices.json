@@ -842,6 +842,66 @@
       "lastClose": 44.78,
       "changePct": -26.4,
       "currency": "USD"
+    },
+    {
+      "reportId": "anthropic-2026",
+      "symbol": "ANT",
+      "status": "carried-forward",
+      "attemptedAt": "2026-12-12",
+      "baseDate": "2026-12-11",
+      "basePrice": 121.64,
+      "lastDate": "2026-12-11",
+      "lastClose": 121.64,
+      "changePct": 0.0,
+      "currency": "USD"
+    },
+    {
+      "reportId": "samsung-electronics-2026",
+      "symbol": "005930.KS",
+      "status": "carried-forward",
+      "attemptedAt": "2026-12-12",
+      "baseDate": "2026-12-11",
+      "basePrice": 175900.0,
+      "lastDate": "2026-12-11",
+      "lastClose": 175900.0,
+      "changePct": 0.0,
+      "currency": "KRW"
+    },
+    {
+      "reportId": "dell-2026",
+      "symbol": "DELL",
+      "status": "carried-forward",
+      "attemptedAt": "2026-12-12",
+      "baseDate": "2026-12-11",
+      "basePrice": 300.8,
+      "lastDate": "2026-12-11",
+      "lastClose": 300.8,
+      "changePct": 0.0,
+      "currency": "USD"
+    },
+    {
+      "reportId": "celestica-2026",
+      "symbol": "CLS",
+      "status": "carried-forward",
+      "attemptedAt": "2026-12-12",
+      "baseDate": "2026-12-11",
+      "basePrice": 202.33,
+      "lastDate": "2026-12-11",
+      "lastClose": 202.33,
+      "changePct": 0.0,
+      "currency": "USD"
+    },
+    {
+      "reportId": "aep-2026",
+      "symbol": "AEP",
+      "status": "carried-forward",
+      "attemptedAt": "2026-12-12",
+      "baseDate": "2026-12-11",
+      "basePrice": 121.17,
+      "lastDate": "2026-12-11",
+      "lastClose": 121.17,
+      "changePct": 0.0,
+      "currency": "USD"
     }
   ]
 }

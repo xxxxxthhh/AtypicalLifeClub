@@ -26,7 +26,7 @@ CHANNEL_LINK: Final = f"{SITE_URL}/invest/research/"
 CHANNEL_TITLE: Final = "Atypical Life Club · 研究报告 / Research Reports"
 # Leave deliberate headroom above the current book so a routine initiation does
 # not silently evict a live report before maintainers can raise the cap.
-FEED_ITEM_LIMIT: Final = 80
+FEED_ITEM_LIMIT: Final = 100
 
 
 def fail(message: str) -> None:

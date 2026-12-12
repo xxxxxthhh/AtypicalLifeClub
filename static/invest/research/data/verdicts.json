@@ -1051,6 +1051,66 @@
       "bookRelativePct": -21.8,
       "daysHeld": 36,
       "stale": false
+    },
+    {
+      "reportId": "anthropic-2026",
+      "stance": "cautious",
+      "conviction": "low",
+      "stanceDate": "2026-12-13",
+      "priceAtStance": 121.64,
+      "benchmarkSymbol": "QQQ",
+      "monitoringOverdue": false,
+      "status": "pending",
+      "daysHeld": 0,
+      "stale": false
+    },
+    {
+      "reportId": "samsung-electronics-2026",
+      "stance": "neutral-watch",
+      "conviction": "medium",
+      "stanceDate": "2026-12-13",
+      "priceAtStance": 175900.0,
+      "benchmarkSymbol": "SMH",
+      "monitoringOverdue": false,
+      "status": "pending",
+      "daysHeld": 0,
+      "stale": false
+    },
+    {
+      "reportId": "dell-2026",
+      "stance": "neutral-watch",
+      "conviction": "medium",
+      "stanceDate": "2026-12-13",
+      "priceAtStance": 300.8,
+      "benchmarkSymbol": "SMH",
+      "monitoringOverdue": false,
+      "status": "pending",
+      "daysHeld": 0,
+      "stale": false
+    },
+    {
+      "reportId": "celestica-2026",
+      "stance": "cautious",
+      "conviction": "medium",
+      "stanceDate": "2026-12-13",
+      "priceAtStance": 202.33,
+      "benchmarkSymbol": "SMH",
+      "monitoringOverdue": false,
+      "status": "pending",
+      "daysHeld": 0,
+      "stale": false
+    },
+    {
+      "reportId": "aep-2026",
+      "stance": "cautious",
+      "conviction": "medium",
+      "stanceDate": "2026-12-13",
+      "priceAtStance": 121.17,
+      "benchmarkSymbol": "XLU",
+      "monitoringOverdue": false,
+      "status": "pending",
+      "daysHeld": 0,
+      "stale": false
     }
   ],
   "closed": [

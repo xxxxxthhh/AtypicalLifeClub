@@ -45,6 +45,18 @@ def capture_fail(test, fn):
     return output.getvalue()
 
 
+class CoverageExitTests(unittest.TestCase):
+    def test_optional_exit_rule_requires_both_languages(self):
+        report = {"id": "legacy", "isCurrent": False}
+        vr.validate_enrichment_fields(report, 0, {}, TEST_BENCHMARKS)
+        report["coverageExit"] = BILINGUAL
+        vr.validate_enrichment_fields(report, 0, {}, TEST_BENCHMARKS)
+        for invalid in (None, "avoid", {"zh": "停产"}, {"zh": "停产", "en": " "}):
+            report["coverageExit"] = invalid
+            message = capture_fail(self, lambda: vr.validate_enrichment_fields(report, 0, {}, TEST_BENCHMARKS))
+            self.assertIn("coverageExit", message)
+
+
 class ModuleContractValidationTests(unittest.TestCase):
     def assert_contract_failure(self, heading, reason):
         with tempfile.TemporaryDirectory() as temp_dir:

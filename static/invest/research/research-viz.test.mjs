@@ -53,6 +53,18 @@ test('a legacy baseline and a review do not become a change in the watch list or
     assert.deepEqual(lastStanceChange(revised), {from:history.at(-1), to:change});
 });
 
+test('ending coverage is a separate bilingual decision, never an inferred downgrade', () => {
+    const report = { id: 'chip', stance: 'bearish-avoid' };
+    const model = buildModel({ reports: [report] });
+    assert.doesNotMatch(verdictCardHtml(report, model, 'zh'), /rv-coverage-exit/);
+    const withExit = { ...report, coverageExit: { zh: '产线关闭且有替代数据', en: 'Closure & <replacement>' } };
+    const zh = verdictCardHtml(withExit, model, 'zh', { enhanced: true });
+    assert.match(zh, /何时停止独立追踪.*产线关闭且有替代数据/);
+    assert.doesNotMatch(zh, /Closure|rv-trigger-downgrade/);
+    assert.match(verdictCardHtml(withExit, model, 'en'), /When to end standalone coverage.*Closure &amp; &lt;replacement&gt;/);
+    assert.doesNotMatch(verdictCardHtml(withExit, model, 'en', { compact: true }), /rv-coverage-exit/);
+});
+
 test('price changes and differences in returns have distinct units', () => {
     assert.equal(signedPct(-1.15), '−1.2%');
     assert.equal(signedPoints(-1.15, 'zh'), '−1.2 个百分点');

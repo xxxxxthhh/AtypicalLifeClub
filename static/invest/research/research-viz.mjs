@@ -37,6 +37,7 @@ const TEXT = {
         since: '自', days: '天',
         anchor: '锚点', last: '最新', vsBench: '相对', bench: '基准',
         upgrade: '上调条件', downgrade: '下调条件',
+        coverageExit: '何时停止独立追踪',
         history: '立场历史', rationale: '判断理由', more: '展开全文',
         monitoring: '监控项', nextEarnings: '下次财报', earningsLabel: '财报',
         noVerdict: '链上报告，尚未进入台账打分', offChainNoScore: '链外报告，按设计不参与台账打分', ledgerDown: '台账暂不可用', carried: '沿用报价',
@@ -56,6 +57,7 @@ const TEXT = {
         since: 'since', days: 'd',
         anchor: 'Anchor', last: 'Last', vsBench: 'vs', bench: 'Benchmark',
         upgrade: 'Upgrade if', downgrade: 'Downgrade if',
+        coverageExit: 'When to end standalone coverage',
         history: 'Stance history', rationale: 'Rationale', more: 'Read full rationale',
         monitoring: 'Monitoring', nextEarnings: 'Next earnings', earningsLabel: 'Earnings',
         noVerdict: 'Chain report not yet scored in the ledger', offChainNoScore: 'Off-chain report; not scored by design', ledgerDown: 'Ledger unavailable', carried: 'carried-forward quote',
@@ -675,6 +677,7 @@ export function verdictCardHtml(report, model, lang, { compact = false, reportHr
     };
 
     const rationale = loc(report.stanceRationale, lang);
+    const coverageExit = loc(report.coverageExit, lang);
     const earningsText = earningsLabel(earnings, lang);
 
     return '<section class="rv-verdict-card rv-tone-' + (STANCE_TONE[report.stance] || 'neutral') + (compact ? ' rv-compact' : '') + '" aria-label="' + esc(stanceLabel(report.stance, lang)) + '">' +
@@ -698,5 +701,7 @@ export function verdictCardHtml(report, model, lang, { compact = false, reportHr
         (compact ? '' : (rationale ? '<details class="rv-vc-rationale"><summary><span class="rv-vc-label">' + esc(T('rationale')) + '</span> ' + esc(firstSentence(rationale)) + '</summary><p>' + esc(rationale) + '</p></details>' : '')) +
         (report.stanceTriggers ? (enhanced ? enhancedTriggersHtml(report, linkedItems, lang)
             : '<div class="rv-vc-triggers">' + triggerCol('upgrade') + triggerCol('downgrade') + '</div>') : '') +
+        (!compact && coverageExit ? '<details class="rv-vc-rationale rv-coverage-exit"><summary><span class="rv-vc-label">' +
+            esc(T('coverageExit')) + '</span></summary><p>' + esc(coverageExit) + '</p></details>' : '') +
     '</section>';
 }

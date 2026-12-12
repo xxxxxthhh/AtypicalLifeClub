@@ -73,8 +73,8 @@
         "en": "Compute Platform"
       },
       "description": {
-        "zh": "GPU、加速卡和系统平台，是 AI 资本开支叙事的收入与利润核心。",
-        "en": "GPUs, accelerators, and system platforms - the revenue and profit core of the AI capex narrative."
+        "zh": "从 GPU 和加速卡到整机交付，核对芯片出货能否转成服务器收入、利润与回款。",
+        "en": "Follow GPUs and accelerators through system delivery to see whether chip shipments turn into server revenue, profit and cash collections."
       }
     },
     {
@@ -106,8 +106,8 @@
         "en": "Networking Architecture"
       },
       "description": {
-        "zh": "以太网、交换系统和网络软件，校验 AI 集群架构路线，而不只是算力芯片出货。",
-        "en": "Ethernet, switching systems, and network software validate AI cluster architecture, not just accelerator shipments."
+        "zh": "对照品牌交换机、白盒网络硬件与网络软件的交付，检验开放以太网的采用程度及利润分配。",
+        "en": "Compare branded switches, white-box hardware and network software to assess open Ethernet adoption and who captures the profit."
       }
     },
     {
@@ -139,8 +139,8 @@
         "en": "Power and Energy"
       },
       "description": {
-        "zh": "燃气轮机、电网、燃料电池、核能、电力设备和储能，是 AI 数据中心最硬的外部约束。",
-        "en": "Gas turbines, grid equipment, fuel cells, nuclear, electrical equipment, and storage are the hard external constraints for AI data centers."
+        "zh": "结合发电、储能、电网建设与公用事业公司的供电数据，核对签约负荷何时接电并形成实际用电量。",
+        "en": "Compare generation, storage and grid construction with utility data to see when contracted loads connect and begin drawing power."
       }
     },
     {

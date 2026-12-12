@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-13",
   "defaultTimezone": "America/New_York",
   "entries": [
     {
@@ -899,6 +899,63 @@
       "sourceType": "issuer-ir",
       "verifiedAt": "2026-11-25",
       "fiscalPeriod": "Q1 FY2027"
+    },
+    {
+      "reportId": "anthropic-2026",
+      "company": "Anthropic",
+      "expectedDate": null,
+      "precision": "unknown",
+      "status": "unknown",
+      "session": "not-applicable",
+      "sourceUrl": null,
+      "sourceType": "none",
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "reportId": "samsung-electronics-2026",
+      "company": "Samsung Electronics Co., Ltd.",
+      "expectedDate": "2027-01",
+      "precision": "month",
+      "status": "estimated",
+      "session": "not-applicable",
+      "sourceUrl": null,
+      "sourceType": "monitoring",
+      "verifiedAt": "2026-12-13",
+      "timezone": "Asia/Seoul"
+    },
+    {
+      "reportId": "dell-2026",
+      "company": "Dell Technologies",
+      "expectedDate": "2027-02",
+      "precision": "month",
+      "status": "estimated",
+      "session": "not-applicable",
+      "sourceUrl": null,
+      "sourceType": "monitoring",
+      "verifiedAt": "2026-12-13"
+    },
+    {
+      "reportId": "celestica-2026",
+      "company": "Celestica Inc.",
+      "expectedDate": "2027-01",
+      "precision": "month",
+      "status": "estimated",
+      "session": "not-applicable",
+      "sourceUrl": null,
+      "sourceType": "monitoring",
+      "verifiedAt": "2026-12-13",
+      "timezone": "America/Toronto"
+    },
+    {
+      "reportId": "aep-2026",
+      "company": "American Electric Power",
+      "expectedDate": "2027-02",
+      "precision": "month",
+      "status": "estimated",
+      "session": "not-applicable",
+      "sourceUrl": null,
+      "sourceType": "monitoring",
+      "verifiedAt": "2026-12-13"
     }
   ]
 }

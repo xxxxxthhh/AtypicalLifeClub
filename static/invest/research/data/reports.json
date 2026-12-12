@@ -14199,5 +14199,953 @@
         }
       }
     ]
+  },
+  {
+    "id": "anthropic-2026",
+    "company": "Anthropic",
+    "ticker": "NASDAQ: ANT",
+    "priceSymbol": "ANT",
+    "title": "Anthropic 深度研究报告 - Claude 每多收一美元，能留下多少钱？",
+    "titleEn": "Anthropic Deep Research Report - How Much of Each Extra Dollar Does Claude Keep?",
+    "summary": "谨慎 / 低确信。2026 Q3 每新增 $1 收入，算力与基础设施费用增加约 $0.80。前九月经营现金流 $6.569B，扣设备和预付后余 $3.689B。按 2026-12-11 收盘 $121.64、充分摊薄压力股数 18.304B 计，企业价值约 $1,983.62B，为 Q3 年化收入的 29.25x。若三年后按 8 倍收入退出，要年化 8% 需年化收入 $325.6B，基准为 $240B。",
+    "summaryEn": "Cautious / low conviction. Each extra dollar of sales in Q3 2026 absorbed about $0.80 of incremental compute and infrastructure expense. Nine-month operating cash flow of $6.569B left $3.689B after equipment and advances. At the 2026-12-11 close of $121.64 and a broad dilution stress count of 18.304B shares, enterprise value is about $1,983.62B, or 29.25x annualized Q3 sales. At an 8x exit in three years, an 8% annual hurdle requires $325.6B in annualized sales versus our $240B base case.",
+    "tags": [
+      "基础模型",
+      "生成式 AI",
+      "企业软件",
+      "算力采购",
+      "Claude"
+    ],
+    "category": "tech",
+    "date": "2026-12-13",
+    "lastUpdate": "2026-12-13",
+    "file": "/invest/research/reports/view.html?id=anthropic-2026",
+    "markdownFiles": {
+      "zh": "/invest/research/Anthropic_深度研究报告_2026-12.md",
+      "en": "/invest/research/Anthropic_Deep_Research_Report_2026-12.md"
+    },
+    "highlights": [
+      "谨慎 / 低确信。2026-12-11 收盘 $121.64，摊薄压力口径 EV 为 Q3 年化收入的 29.25x",
+      "Q3 收入 $16.956B，短期算力 $5B，算力及基础设施费用率从 Q2 的 48.1% 升至 58.2%",
+      "前九月按量付费贡献 79.1%，从 9 月末起一年内预计支付合同款 $70.7B",
+      "按 20/50/30 的牛市、基准、熊市权重，三年年化 −1.2%，关键在于长约替换和利用率"
+    ],
+    "period": "2026H2",
+    "versionType": "initial",
+    "versionLabel": "2026H2 Initial Full Coverage",
+    "moduleContract": "heading-comment-v1",
+    "isCurrent": true,
+    "chainLayer": "demand-risk",
+    "chainRole": "risk-anchor",
+    "coverageTier": "full",
+    "stance": "cautious",
+    "conviction": "low",
+    "priceAsOf": "2026-12-11",
+    "reportedPeriod": "Q3 2026",
+    "related": [
+      "amzn-2026",
+      "alphabet-2026",
+      "microsoft-2026",
+      "broadcom-2026",
+      "nvidia-2026",
+      "amd-2026",
+      "minimax-2026"
+    ],
+    "monitoring": [
+      {
+        "id": "paid-revenue",
+        "thesis": "bull",
+        "theme": "demand",
+        "metric": {
+          "zh": "季度确认收入",
+          "en": "Quarterly recognized sales"
+        },
+        "trigger": {
+          "zh": "自 2026 Q4 起连续两季各至少 $23B",
+          "en": "At least $23B each for two quarters from Q4 2026 onward"
+        },
+        "latest": {
+          "zh": "2026 Q3 收入 $16.956B，10 月运行收入约 $81B 是年化指标",
+          "en": "Q3 2026 sales $16.956B, October run rate of about $81B is annualized"
+        },
+        "nextCheck": "2026 年报、2027 Q1 及后续季度 / FY2026, Q1 2027 and subsequent quarterly filings",
+        "reading": "unclear",
+        "readingAsOf": "2026-12-13",
+        "readingNote": "尚无两个新季度读数。 / Two new quarters are still required."
+      },
+      {
+        "id": "compute-burden",
+        "thesis": "either",
+        "theme": "pricing",
+        "metric": {
+          "zh": "算力及基础设施费用率",
+          "en": "Compute and infrastructure / revenue"
+        },
+        "trigger": {
+          "zh": "自 2026 Q4 起连续两季均 ≤50% 为改善，均 >65% 为恶化",
+          "en": "Two consecutive quarters at ≤50% for improvement or >65% for deterioration from Q4 2026"
+        },
+        "latest": {
+          "zh": "2026 Q2 为 48.1%，Q3 为 58.2%，Q3 短期算力 $5B",
+          "en": "Q2 2026 at 48.1%, Q3 at 58.2%, including $5B in Q3 short-term compute"
+        },
+        "nextCheck": "2026 年报、2027 Q1 及后续季度 / FY2026, Q1 2027 and subsequent quarterly filings",
+        "reading": "unclear",
+        "readingAsOf": "2026-12-13",
+        "readingNote": "尚无两个新季度读数。 / Two new quarters are still required."
+      },
+      {
+        "id": "cash-after-advances",
+        "thesis": "either",
+        "theme": "leverage-solvency",
+        "metric": {
+          "zh": "设备与预付后现金流",
+          "en": "Cash after equipment and advances"
+        },
+        "trigger": {
+          "zh": "自 2026 Q4 起两季合计经营现金流减固定资产购置及租赁资产和设备预付，正为改善，负为恶化",
+          "en": "Two-quarter operating cash less PP&E and leased asset and equipment advances from Q4 2026, positive for improvement and negative for deterioration"
+        },
+        "latest": {
+          "zh": "2026 前九月 $6.569B − $0.925B − $1.955B = $3.689B",
+          "en": "9M 2026 $6.569B − $0.925B − $1.955B = $3.689B"
+        },
+        "nextCheck": "2026 年报、2027 Q1 及后续季度 / FY2026, Q1 2027 and subsequent quarterly filings",
+        "reading": "unclear",
+        "readingAsOf": "2026-12-13",
+        "readingNote": "尚无两个新季度读数。 / Two new quarters are still required."
+      },
+      {
+        "id": "compute-default",
+        "thesis": "bear",
+        "theme": "leverage-solvency",
+        "metric": {
+          "zh": "算力合同付款",
+          "en": "Compute contract payments"
+        },
+        "trigger": {
+          "zh": "自 2026 Q4 起公司申报确认因无力付款出现未获豁免的重大算力合同违约",
+          "en": "From Q4 2026, a filing confirms unwaived material compute contract default due to inability to pay"
+        },
+        "latest": {
+          "zh": "2026 年 11 月招股书估计从 9 月末起一年应付 $70.7B，未报告此类违约",
+          "en": "November 2026 prospectus estimated $70.7B due over 12 months from September and did not report such a default"
+        },
+        "nextCheck": "重大合同公告或 2026 年报 / Material contract filing or FY2026 results",
+        "reading": "within",
+        "readingAsOf": "2026-12-13",
+        "readingNote": "本次查阅的申报未见上述违约。 / No such default in the filings reviewed."
+      },
+      {
+        "id": "equity-overhang",
+        "thesis": "either",
+        "theme": "valuation",
+        "metric": {
+          "zh": "摊薄股数压力",
+          "en": "Dilution stress"
+        },
+        "trigger": {
+          "zh": "首份上市后报表及后续申报若显示同口径压力股数超过 20.135B，重算每股回报",
+          "en": "Recompute returns if comparable stress shares exceed 20.135B in the first post-listing statements or later filings"
+        },
+        "latest": {
+          "zh": "2026-12-11 估算 18.304B 股，包含转股、期权、公益股与潜在配捐",
+          "en": "2026-12-11 estimate of 18.304B includes conversion, options, public-benefit shares and potential matches"
+        },
+        "nextCheck": "2026 年报、2027 Q1 及后续季度 / FY2026, Q1 2027 and subsequent quarterly filings",
+        "reading": "unclear",
+        "readingAsOf": "2026-12-13",
+        "readingNote": "尚待首份上市后财报。 / First post-listing statements pending."
+      }
+    ],
+    "stanceRationale": {
+      "zh": "以 2026-12-11 收盘 $121.64 计，在 18.304B 股、三年后净现金 $200B 和 8 倍收入的假设下，8% 年化回报隐含季度收入年化增长 68.7% 至 $325.6B，高于基准增长 52.4% 至 $240B。",
+      "en": "At the 2026-12-11 close of $121.64, assuming 18.304B shares, $200B of net cash in three years and 8x sales, an 8% annual return implies 68.7% compound growth in annualized quarterly revenue to $325.6B versus our 52.4% base case to $240B."
+    },
+    "stanceTriggers": {
+      "upgrade": {
+        "zh": "上调至中性观察。 自 2026 Q4 起，连续两季各季收入至少 $23B、算力及基础设施费用率不高于 50%，且两季扣除设备购置和租赁资产及设备预付后的现金流合计为正，同期未触发下调。",
+        "en": "Upgrade to neutral-watch. Starting in Q4 2026, require two consecutive quarters with revenue of at least $23B and compute and infrastructure expense at or below 50% of revenue in each, positive aggregate cash flow after equipment purchases and leased asset and equipment prepayments, and no downgrade trigger.",
+        "monitoringIds": [
+          "paid-revenue",
+          "compute-burden",
+          "cash-after-advances",
+          "compute-default"
+        ]
+      },
+      "downgrade": {
+        "zh": "下调至回避。 自 2026 Q4 起，连续两季算力及基础设施费用率均超过 65%，且这两季扣除设备购置和租赁资产及设备预付后的现金流合计为负；或公司申报确认因无力付款而出现未获豁免的重大算力合同违约。",
+        "en": "Downgrade to bearish-avoid. Starting in Q4 2026, require two consecutive quarters above 65% compute and infrastructure expense to revenue with negative combined cash flow after equipment purchases and leased asset and equipment prepayments, or a filing confirming an unwaived material compute contract default due to inability to pay.",
+        "monitoringIds": [
+          "compute-burden",
+          "cash-after-advances",
+          "compute-default"
+        ]
+      }
+    },
+    "stanceHistory": [
+      {
+        "date": "2026-12-13",
+        "priceAsOf": "2026-12-11",
+        "stance": "cautious",
+        "conviction": "low",
+        "price": 121.64,
+        "note": {
+          "zh": "以 2026-12-11 收盘 $121.64 计，在 18.304B 股、三年后净现金 $200B 和 8 倍收入的假设下，8% 年化回报隐含季度收入年化增长 68.7% 至 $325.6B，高于基准增长 52.4% 至 $240B。",
+          "en": "At the 2026-12-11 close of $121.64, assuming 18.304B shares, $200B of net cash in three years and 8x sales, an 8% annual return implies 68.7% compound growth in annualized quarterly revenue to $325.6B versus our 52.4% base case to $240B."
+        }
+      }
+    ],
+    "coverageExit": {
+      "zh": "只有两件事同时得到证实才归档。其一，监管申报或已完成的交易确认 Anthropic 永久停止独立销售模型服务，或相关业务与定价权已整体转至收购方。其二，算力合同和融资风险均已结清或有可核查的承接方，其他报告已能完整接管对客户付款、成本和履约的检验。仍有大额未决承诺时保留风险追踪。若独立销售及可核对的经营数据恢复，或出现无法由承接方覆盖的新担保或追索权，再立项。",
+      "en": "Archive only after confirming both conditions. First, filings or a completed transaction establish that Anthropic has permanently ceased independent model sales or transferred the business and pricing rights in full to a buyer. Second, compute contracts and financing exposures are settled or transferred to a verified successor, and other coverage fully replaces the checks on payment, cost and performance. Keep risk monitoring while material obligations remain unresolved. Reopen on renewed independent sales with verifiable economics, or new guarantees or recourse outside the successor's coverage."
+    }
+  },
+  {
+    "id": "samsung-electronics-2026",
+    "company": "Samsung Electronics Co., Ltd.",
+    "ticker": "KRX: 005930",
+    "priceSymbol": "005930.KS",
+    "title": "三星电子（005930）深度研究报告 - 存储利润还能维持多久",
+    "titleEn": "Samsung Electronics (005930) Deep Research Report - How long can memory profits hold?",
+    "summary": "中性观察，确信度中。2026-12-11 普通股收盘 ₩175,900，优先股 ₩147,800，两类合计市值约 ₩1,122.90T，过去十二个月归母利润的 5.28x。Q3 存储产品销售增量超过集团收入增量，DS 营业利润率 72.4%。低倍数能否成立取决于价格回落后能保留多少利润。",
+    "summaryEn": "Neutral-watch with medium conviction. At the 2026-12-11 closes of ₩175,900 for ordinary and ₩147,800 for preferred shares, the two classes are worth approximately ₩1,122.90T, or 5.28x trailing profit attributable to owners. Incremental Q3 memory sales exceeded group sales growth in won. DS operating margin was 72.4%. The low multiple depends on earnings retained after prices normalize.",
+    "tags": [
+      "存储",
+      "HBM4",
+      "DRAM",
+      "NAND",
+      "先进制程"
+    ],
+    "category": "tech",
+    "date": "2026-12-13",
+    "lastUpdate": "2026-12-13",
+    "file": "/invest/research/reports/view.html?id=samsung-electronics-2026",
+    "markdownFiles": {
+      "zh": "/invest/research/Samsung_Electronics_深度研究报告_2026-12.md",
+      "en": "/invest/research/Samsung_Electronics_Deep_Research_Report_2026-12.md"
+    },
+    "highlights": [
+      "普通股 ₩175,900、优先股 ₩147,800，两类合计市值约 ₩1,122.90T，过去十二个月市盈率 5.28x。",
+      "Q3 存储产品收入 ₩140.69T，DS 营业利润率 72.4%。",
+      "多年期供应协议总金额和交付排期仍可变，买方份额待核。",
+      "2028 年基准归母净利率 25%，三种情景加权年化约 +3.5%。"
+    ],
+    "period": "2026H2",
+    "versionType": "initial",
+    "versionLabel": "2026H2 Initial Full Coverage",
+    "moduleContract": "heading-comment-v1",
+    "isCurrent": true,
+    "chainLayer": "memory-storage",
+    "chainRole": "common-constraint",
+    "coverageTier": "full",
+    "stance": "neutral-watch",
+    "conviction": "medium",
+    "priceAsOf": "2026-12-11",
+    "reportedPeriod": "Q3 2026",
+    "related": [
+      "sk-hynix-2026",
+      "micron-2026",
+      "kioxia-2026",
+      "sandisk-2026",
+      "tsmc-2026",
+      "vertiv-2026"
+    ],
+    "monitoring": [
+      {
+        "id": "ds-margin",
+        "thesis": "either",
+        "theme": "pricing",
+        "metric": {
+          "zh": "DS 营业利润率",
+          "en": "DS operating margin"
+        },
+        "trigger": {
+          "zh": "2026 Q4 及 2027 Q1 每季至少 60% 支持上调。自 Q4 起连续两季低于 45% 则下调。",
+          "en": "At least 60% in both Q4 2026 and Q1 2027 supports an upgrade. Two consecutive quarters below 45% from Q4 trigger a downgrade."
+        },
+        "latest": {
+          "zh": "2026 Q3 为 ₩106.536T ÷ ₩147.104T = 72.4%。",
+          "en": "Q3 2026 was ₩106.536T ÷ ₩147.104T = 72.4%."
+        },
+        "nextCheck": "2026 年报及 2027 Q1 季报 / FY2026 and Q1 2027 results",
+        "reading": "unclear",
+        "readingAsOf": "2026-12-13",
+        "readingNote": "尚未进入两季检验期。 / The two-quarter test has yet to start."
+      },
+      {
+        "id": "memory-sales",
+        "thesis": "either",
+        "theme": "demand",
+        "metric": {
+          "zh": "存储产品收入",
+          "en": "Memory sales"
+        },
+        "trigger": {
+          "zh": "2026 Q4 和 2027 Q1 每季至少 ₩125T 支持上调。自 Q4 起连续两季各环比下降至少 15% 联查存货。",
+          "en": "At least ₩125T in Q4 2026 and Q1 2027 supports an upgrade. Check inventory after two consecutive sequential declines of at least 15% from Q4."
+        },
+        "latest": {
+          "zh": "2026 Q3 ₩140.694T，上年同期 ₩26.690T。",
+          "en": "₩140.694T in Q3 2026 against ₩26.690T a year earlier."
+        },
+        "nextCheck": "2026 Q4 起的主要产品收入表 / Major product disclosures from Q4 2026",
+        "reading": "unclear",
+        "readingAsOf": "2026-12-13",
+        "readingNote": "等待连续两个期间数据。 / Two subsequent periods are needed."
+      },
+      {
+        "id": "hbm4-customer",
+        "thesis": "bull",
+        "theme": "execution",
+        "metric": {
+          "zh": "客户量产确认",
+          "en": "Customer confirmation"
+        },
+        "trigger": {
+          "zh": "2027 Q1 业绩披露前或当日，至少一家客户公开确认具名加速器量产使用三星 HBM4。",
+          "en": "At least one customer confirms Samsung HBM4 in volume production of a named accelerator by Q1 2027 results."
+        },
+        "latest": {
+          "zh": "10 月 29 日三星称 HBM4 销售显著扩大，这份材料未确认具名客户采购份额。",
+          "en": "Samsung reported materially higher HBM4 sales on October 29 without establishing a named buyer’s procurement share."
+        },
+        "nextCheck": "客户发布会及 2027 Q1 财报 / Customer announcements and Q1 2027 results",
+        "reading": "unclear",
+        "readingAsOf": "2026-12-13",
+        "readingNote": "供应商的放量声明不能替客户确认。 / The supplier statement leaves the buyer test open."
+      },
+      {
+        "id": "inventory",
+        "thesis": "bear",
+        "theme": "execution",
+        "metric": {
+          "zh": "集团存货",
+          "en": "Group inventories"
+        },
+        "trigger": {
+          "zh": "若存储收入连续两季各环比下滑至少 15%，第二季末集团存货同比增长超过 25% 则下调。",
+          "en": "After two consecutive sequential Memory sales declines of at least 15%, downgrade if group inventory rises more than 25% YoY at the second close."
+        },
+        "latest": {
+          "zh": "9 月末 ₩72.00T，2025 年末 ₩52.64T，后者为年初基数。",
+          "en": "September inventory of ₩72.00T versus ₩52.64T at the end of 2025, an opening balance comparison."
+        },
+        "nextCheck": "2026 Q4 起各资产负债表 / Quarterly balance sheets from Q4 2026",
+        "reading": "unclear",
+        "readingAsOf": "2026-12-13",
+        "readingNote": "期初比较不能代替同比。 / The opening balance cannot supply a YoY test."
+      },
+      {
+        "id": "customer-commitments",
+        "thesis": "either",
+        "theme": "demand",
+        "metric": {
+          "zh": "合同约束性",
+          "en": "Contract terms"
+        },
+        "trigger": {
+          "zh": "新增不可取消最低采购量或明确对应存储业务的预收款才提高需求确认强度。",
+          "en": "Raise demand confidence only on additional non-cancellable minimum volumes or disclosed deposits specific to memory."
+        },
+        "latest": {
+          "zh": "9 月末集团合同负债 ₩24.15T。附注 13 允许订单金额和排期变化。",
+          "en": "September group contract liabilities were ₩24.15T. Note 13 allows order values and schedules to change."
+        },
+        "nextCheck": "下次供应协议或年报附注 / Next supply agreement or annual notes",
+        "reading": "unclear",
+        "readingAsOf": "2026-12-13",
+        "readingNote": "尚无可独立验证的存储保底数量。 / A firm memory volume floor remains unverified."
+      }
+    ],
+    "stanceRationale": {
+      "zh": "2026-12-11 普通股 ₩175,900 和优先股 ₩147,800 对应总市值约 ₩1,122.90T。假设 2028 年收入 ₩620T、退出市盈率 8x、期间合计股息 ₩50T，年化 8% 需要归母净利率 25.5%，略高于基准 25%。牛、基准、熊按 20% / 50% / 30% 加权，两类股份合计年化约 +3.5%。",
+      "en": "The 2026-12-11 prices of ₩175,900 for ordinary and ₩147,800 for preferred imply about ₩1,122.90T of equity. At ₩620T of 2028 sales, an 8x exit P/E and ₩50T in cumulative dividends, an 8% annual return needs a 25.5% attributable net margin, slightly above our 25% base. At 20% bull, 50% base and 30% bear, the two classes together imply about +3.5% annualized."
+    },
+    "stanceTriggers": {
+      "upgrade": {
+        "zh": "若 2026 Q4 和 2027 Q1 每季 DS 营业利润率均不低于 60%，每季存储收入均不低于 ₩125T，并在 2027 Q1 业绩披露时已获至少一家客户公开确认将三星 HBM4 用于具名加速器量产，则上调至偏多。三项须同时成立。",
+        "en": "Upgrade to constructive if DS operating margin reaches at least 60% and Memory sales at least ₩125T in each of Q4 2026 and Q1 2027, and at least one customer has publicly confirmed volume use of Samsung HBM4 in a named accelerator by the Q1 2027 results. All three conditions must hold.",
+        "monitoringIds": [
+          "ds-margin",
+          "memory-sales",
+          "hbm4-customer"
+        ]
+      },
+      "downgrade": {
+        "zh": "自 2026 Q4 起，若连续两季 DS 营业利润率均低于 45%，或连续两季存储收入各自环比下降至少 15% 且第二季末集团存货同比增加超过 25%，则下调至谨慎。",
+        "en": "Downgrade to cautious if DS operating margin falls below 45% in two consecutive quarters starting no earlier than Q4 2026, or if Memory sales fall at least 15% sequentially in each of two consecutive quarters from then and group inventories rise more than 25% year over year at the second close.",
+        "monitoringIds": [
+          "ds-margin",
+          "memory-sales",
+          "inventory"
+        ]
+      }
+    },
+    "stanceHistory": [
+      {
+        "date": "2026-12-13",
+        "stance": "neutral-watch",
+        "conviction": "medium",
+        "price": 175900,
+        "note": {
+          "zh": "中性观察，确信度中。2026-12-11 普通股收盘 ₩175,900，优先股 ₩147,800，两类合计市值约 ₩1,122.90T，过去十二个月归母利润的 5.28x。Q3 存储产品销售增量超过集团收入增量，DS 营业利润率 72.4%。低倍数能否成立取决于价格回落后能保留多少利润。",
+          "en": "Neutral-watch with medium conviction. At the 2026-12-11 closes of ₩175,900 for ordinary and ₩147,800 for preferred shares, the two classes are worth approximately ₩1,122.90T, or 5.28x trailing profit attributable to owners. Incremental Q3 memory sales exceeded group sales growth in won. DS operating margin was 72.4%. The low multiple depends on earnings retained after prices normalize."
+        },
+        "priceAsOf": "2026-12-11"
+      }
+    ],
+    "coverageExit": {
+      "zh": "如果三星完成剥离存储业务，或连续四个季度无法再单独核实存储产品收入与半导体利润率，先检查继承实体和客户披露能否覆盖原有问题。只有替代证据完整，且代工、资本分配和冷却业务均已没有独立决策价值时，才结束追踪。周期亏损仍能检验供给纪律。若分拆披露恢复或具名客户确认新的量产安排足以改变同业判断，重新立项。",
+      "en": "If Samsung divests Memory or four consecutive quarters leave both Memory sales and semiconductor margins unobservable, first test whether successor and customer disclosures cover the original questions. End tracking only when replacement evidence is complete and foundry, capital allocation and cooling add no independent decision value. Even losses can test supply discipline. Reopen if separate disclosure returns or a customer confirms a new production arrangement material to peer assumptions."
+    }
+  },
+  {
+    "id": "dell-2026",
+    "company": "Dell Technologies",
+    "ticker": "NYSE: DELL",
+    "priceSymbol": "DELL",
+    "title": "Dell Technologies 深度研究报告 · 1,323 亿美元 AI 在手订单，多少能变成现金？",
+    "titleEn": "Dell Technologies Deep Research Report — How much of the $132.3B AI backlog will turn into cash?",
+    "summary": "中性观察 / 中确信。2026-12-11 收盘 $300.80，对应 FY27 公司 GAAP 摊薄 EPS 指引 10.65x。FY27 Q3 AI 服务器新单 $60.2B、收入 $22.031B、积压 $132.3B。ISG 的 17.0% 营业利润率包含传统服务器与存储。九个月自由现金流 $7.578B，仅为调整后口径的 49%。下一季同时核对 AI 收入、ISG 利润率与未剔除客户融资的现金回收。",
+    "summaryEn": "Neutral watch / medium conviction. The 2026-12-11 close of $300.80 is 10.65x Dell’s FY27 GAAP diluted EPS guidance. FY27 Q3 AI server orders were $60.2B, revenue $22.031B and backlog $132.3B. The 17.0% ISG operating margin includes traditional servers and storage. Nine-month free cash flow of $7.578B was only 49% of the adjusted measure. Watch AI revenue, ISG margin and cash conversion including customer financing together next quarter.",
+    "tags": [
+      "AI服务器",
+      "整机交付",
+      "客户融资",
+      "存储"
+    ],
+    "category": "tech",
+    "date": "2026-12-13",
+    "lastUpdate": "2026-12-13",
+    "file": "/invest/research/reports/view.html?id=dell-2026",
+    "markdownFiles": {
+      "zh": "/invest/research/Dell_Technologies_深度研究报告_2026-12.md",
+      "en": "/invest/research/Dell_Technologies_Deep_Research_Report_2026-12.md"
+    },
+    "highlights": [
+      "中性观察 / 中确信，2026-12-11 收盘 $300.80，FY27 GAAP 指引 10.65x。",
+      "Q3 AI 服务器订单是收入的 2.73 倍，但未披露同一批订单转为收入的比例。",
+      "FY27 前九个月自由现金流 $7.578B，调整后 $15.602B，差异来自客户融资和经营租赁。",
+      "20/50/30 加权年化资本回报约 4.84%。FY27 Q4 重点看 AI 收入 $23.5B、ISG 利润率 15% 及全年现金转化率 65%。"
+    ],
+    "period": "2026H2",
+    "versionType": "initial",
+    "versionLabel": "2026H2 Initial Full Coverage",
+    "moduleContract": "heading-comment-v1",
+    "isCurrent": true,
+    "chainLayer": "compute",
+    "chainRole": "dashboard",
+    "coverageTier": "full",
+    "stance": "neutral-watch",
+    "conviction": "medium",
+    "priceAsOf": "2026-12-11",
+    "reportedPeriod": "FY2027 Q3",
+    "related": [
+      "nvidia-2026",
+      "amd-2026",
+      "coreweave-2026",
+      "vertiv-2026"
+    ],
+    "monitoring": [
+      {
+        "id": "ai-delivery",
+        "thesis": "either",
+        "theme": "demand",
+        "metric": {
+          "zh": "AI 服务器交付",
+          "en": "AI server delivery"
+        },
+        "trigger": {
+          "zh": "FY27 Q4 收入 ≥ $23.5B 支持上调，< $21B 触发下调",
+          "en": "FY27 Q4 revenue ≥ $23.5B supports an upgrade, < $21B triggers a downgrade"
+        },
+        "latest": {
+          "zh": "FY27 Q3 新单 $60.2B，收入 $22.031B，在手 $132.3B。Q4 管理层预期约 $23.5B。",
+          "en": "FY27 Q3 orders $60.2B, revenue $22.031B and backlog $132.3B. Management expects about $23.5B in Q4."
+        },
+        "nextCheck": "FY27 Q4 业绩与 FY27 年报 / FY27 Q4 release and annual filing",
+        "reading": "unclear",
+        "readingAsOf": "2026-11-24",
+        "readingNote": "当前数字是比较基期，目标期尚未披露。 / The current figures are the comparison period. The test period is pending."
+      },
+      {
+        "id": "isg-margin",
+        "thesis": "either",
+        "theme": "pricing",
+        "metric": {
+          "zh": "ISG 分部营业利润率",
+          "en": "ISG segment operating margin"
+        },
+        "trigger": {
+          "zh": "FY27 Q4 ≥ 15% 支持上调，< 13% 触发下调",
+          "en": "FY27 Q4 ≥ 15% supports an upgrade, < 13% triggers a downgrade"
+        },
+        "latest": {
+          "zh": "FY27 Q3 分部利润 $7.118B / 收入 $41.974B，利润率 17.0%。",
+          "en": "FY27 Q3 segment income of $7.118B on $41.974B revenue gives 17.0%."
+        },
+        "nextCheck": "FY27 Q4 业绩与 FY27 年报 / FY27 Q4 release and annual filing",
+        "reading": "unclear",
+        "readingAsOf": "2026-11-24",
+        "readingNote": "当前数字是比较基期，目标期尚未披露。 / The current figures are the comparison period. The test period is pending."
+      },
+      {
+        "id": "cash-conversion",
+        "thesis": "either",
+        "theme": "leverage-solvency",
+        "metric": {
+          "zh": "未调整自由现金流 / 净利润",
+          "en": "Unadjusted FCF / net income"
+        },
+        "trigger": {
+          "zh": "FY27 全年 ≥ 65% 支持上调，< 45% 触发下调，净利润非正则另行复核",
+          "en": "FY27 ≥ 65% supports an upgrade, < 45% triggers a downgrade, review separately if net income is nonpositive"
+        },
+        "latest": {
+          "zh": "FY27 前九个月 $7.578B / $13.244B = 57.2%。",
+          "en": "FY27 nine months $7.578B / $13.244B = 57.2%."
+        },
+        "nextCheck": "FY27 Q4 业绩与 FY27 年报 / FY27 Q4 release and annual filing",
+        "reading": "unclear",
+        "readingAsOf": "2026-12-08",
+        "readingNote": "当前数字是比较基期，目标期尚未披露。 / The current figures are the comparison period. The test period is pending."
+      },
+      {
+        "id": "dfs-charge-offs",
+        "thesis": "bear",
+        "theme": "execution",
+        "metric": {
+          "zh": "融资应收本金核销率",
+          "en": "Financing receivables principal charge-off rate"
+        },
+        "trigger": {
+          "zh": "任何单季达到 0.5% 即复核信用风险，不单独改变立场",
+          "en": "Review credit risk at a quarterly rate of 0.5% or more, no automatic change to stance"
+        },
+        "latest": {
+          "zh": "FY27 Q3 单季 0.1%，去年同期 0.2%。",
+          "en": "FY27 Q3 0.1% versus 0.2% a year ago."
+        },
+        "nextCheck": "FY27 Q4 业绩与 FY27 年报 / FY27 Q4 release and annual filing",
+        "reading": "within",
+        "readingAsOf": "2026-12-08",
+        "readingNote": "单季低于 0.5%，仍需观察新放款的账龄。 / Below 0.5%. New vintages still need time to season."
+      }
+    ],
+    "stanceRationale": {
+      "zh": "以 2026-12-11 的 $300.80 计，假定 FY28 收入 $235B、6.35 亿摊薄股及 11x 市盈率，取得 8% 年化资本回报需净利率 8.07%，略高于基准 8.0%。牛、基准、熊按 20/50/30 加权，至 2028-01-31 的年化资本回报约 4.84%，低于门槛但仍为正，定为中性观察 / 中确信。",
+      "en": "At the 2026-12-11 close of $300.80, FY28 sales of $235B, 635M diluted shares and 11x earnings require an 8.07% net margin for 8% annual capital appreciation, just above our 8.0% base. The 20/50/30 bull/base/bear mix gives 4.84% annualized price appreciation to 2028-01-31, positive but below our hurdle. Neutral watch / medium conviction."
+    },
+    "stanceTriggers": {
+      "upgrade": {
+        "zh": "FY27 Q4 的 AI 服务器收入至少 $23.5B、ISG 营业利润率至少 15%，且 FY27 全年 GAAP 净利润为正、自由现金流至少达到其 65%，才上调至偏多。",
+        "en": "Upgrade to constructive only if FY27 Q4 AI server revenue reaches $23.5B, ISG operating margin reaches 15%, and full-year GAAP net income is positive with free cash flow at least 65% of that income.",
+        "monitoringIds": [
+          "ai-delivery",
+          "isg-margin",
+          "cash-conversion"
+        ]
+      },
+      "downgrade": {
+        "zh": "FY27 Q4 的 AI 服务器收入低于 $21B，或 ISG 营业利润率低于 13%，或 FY27 全年 GAAP 净利润为正且自由现金流不足其 45%，任一成立则下调至谨慎。若净利润为零或负数，单独复核现金表现。",
+        "en": "Downgrade to cautious if FY27 Q4 AI server revenue falls below $21B, ISG operating margin falls below 13%, or full-year free cash flow is below 45% of positive GAAP net income. Review cash performance separately if net income is zero or negative.",
+        "monitoringIds": [
+          "ai-delivery",
+          "isg-margin",
+          "cash-conversion"
+        ]
+      }
+    },
+    "stanceHistory": [
+      {
+        "date": "2026-12-13",
+        "priceAsOf": "2026-12-11",
+        "price": 300.8,
+        "stance": "neutral-watch",
+        "conviction": "medium",
+        "note": {
+          "zh": "以 2026-12-11 的 $300.80 计，假定 FY28 收入 $235B、6.35 亿摊薄股及 11x 市盈率，取得 8% 年化资本回报需净利率 8.07%，略高于基准 8.0%。牛、基准、熊按 20/50/30 加权，至 2028-01-31 的年化资本回报约 4.84%，低于门槛但仍为正，定为中性观察 / 中确信。",
+          "en": "At the 2026-12-11 close of $300.80, FY28 sales of $235B, 635M diluted shares and 11x earnings require an 8.07% net margin for 8% annual capital appreciation, just above our 8.0% base. The 20/50/30 bull/base/bear mix gives 4.84% annualized price appreciation to 2028-01-31, positive but below our hurdle. Neutral watch / medium conviction."
+        }
+      }
+    ],
+    "coverageExit": {
+      "zh": "若公司完成 AI 服务器集成业务出售并不再承担相应融资风险，或连续四季停止单列 AI 服务器收入、订单和在手订单，且两种情况下均能由其他厂商与客户披露接替交付及信用检验、戴尔也已没有独立投资问题，则记录结论后终止。判断前核对交易交割文件、年报及融资附注。若重新独立披露两季可比数据，或承担新的重大客户信用敞口，再立项。",
+      "en": "Review closure after a completed sale of AI server integration with no retained financing risk, or four straight quarters without separate AI server revenue, orders and backlog. In either case, require other vendor and customer disclosures to replace the delivery and credit checks and no remaining Dell-specific investment question. Document the conclusion against closing filings, annual reports and financing notes. Reopen on two comparable quarters of restored reporting or a material new customer credit exposure."
+    }
+  },
+  {
+    "id": "celestica-2026",
+    "company": "Celestica Inc.",
+    "ticker": "NYSE: CLS",
+    "priceSymbol": "CLS",
+    "title": "Celestica（CLS）深度研究报告 - 交换机交付与提前回笼的现金",
+    "titleEn": "Celestica (CLS) Deep Research Report - Switch deliveries and the timing of collections",
+    "summary": "谨慎，确信度中。2026-12-11 收盘 $202.33，市值 $25.52B，EV $22.37B，按 2027 年调整后 EPS 指引计 9.41x。Q3 网络收入同比增长 68%，当季已售未收应收款余额增加 $700.8M，超过自由现金流 $127.5M。增长能否产生现金，取决于回款和扩产节奏。",
+    "summaryEn": "Cautious with medium conviction. The 2026-12-11 close of $202.33 implies a $25.52B market cap, $22.37B EV and 9.41x guided 2027 adjusted EPS. Q3 Networking sales rose 68% year over year. The $700.8M increase in outstanding sold receivables exceeded $127.5M of free cash flow. Collection and expansion schedules will shape cash returns.",
+    "tags": [
+      "网络架构",
+      "以太网",
+      "白盒交换机",
+      "共封装光学"
+    ],
+    "category": "tech",
+    "date": "2026-12-13",
+    "lastUpdate": "2026-12-13",
+    "file": "/invest/research/reports/view.html?id=celestica-2026",
+    "markdownFiles": {
+      "zh": "/invest/research/Celestica_深度研究报告_2026-12.md",
+      "en": "/invest/research/Celestica_Deep_Research_Report_2026-12.md"
+    },
+    "highlights": [
+      "网络收入同比增长 68%，贡献约一半新增收入。",
+      "Q3 自由现金流 $127.5M，期末已售未收应收款增加 $700.8M。",
+      "2027 年收入基准 $37B，低于公司 $40B 展望。",
+      "按 20% / 50% / 30% 权重，加权年化约 −1.5%。"
+    ],
+    "period": "2026H2",
+    "versionType": "initial",
+    "versionLabel": "2026H2 Initial Full Coverage",
+    "moduleContract": "heading-comment-v1",
+    "isCurrent": true,
+    "chainLayer": "networking",
+    "chainRole": "architecture-check",
+    "coverageTier": "full",
+    "stance": "cautious",
+    "conviction": "medium",
+    "priceAsOf": "2026-12-11",
+    "reportedPeriod": "Q3 2026",
+    "related": [
+      "arista-2026",
+      "broadcom-2026",
+      "nvidia-2026",
+      "marvell-2026",
+      "crdo-2026"
+    ],
+    "monitoring": [
+      {
+        "id": "networking-growth",
+        "thesis": "either",
+        "theme": "demand",
+        "metric": {
+          "zh": "网络收入增速",
+          "en": "Networking growth"
+        },
+        "trigger": {
+          "zh": "Q4 同比至少 40% 计入上调测试。自 Q4 起连续两季低于 15% 计入下调测试。",
+          "en": "At least 40% YoY in Q4 supports an upgrade. Two consecutive quarters below 15% from Q4 count toward a downgrade."
+        },
+        "latest": {
+          "zh": "2026 Q3 收入 $3,263.2M，同比 +68%，环比 +23%。",
+          "en": "Q3 2026 sales of $3,263.2M rose 68% YoY and 23% sequentially."
+        },
+        "nextCheck": "2026 年报及随后季报 / FY2026 annual and subsequent quarterly reports",
+        "reading": "unclear",
+        "readingAsOf": "2026-12-13",
+        "readingNote": "后续季度待披露。 / Subsequent periods remain open."
+      },
+      {
+        "id": "cash-quality",
+        "thesis": "bull",
+        "theme": "execution",
+        "metric": {
+          "zh": "现金质量",
+          "en": "Cash quality"
+        },
+        "trigger": {
+          "zh": "2026 全年自由现金流至少 $460M 且年末已售未收应收款不超过 $700.8M。",
+          "en": "FY2026 FCF of at least $460M and outstanding sold receivables of no more than $700.8M at year-end."
+        },
+        "latest": {
+          "zh": "前三季自由现金流 $412.5M，9 月末已售未收 $700.8M。",
+          "en": "Nine-month FCF was $412.5M. Outstanding sold receivables were $700.8M at September-end."
+        },
+        "nextCheck": "2026 年报附注及现金流量表 / FY2026 notes and cash flow statement",
+        "reading": "unclear",
+        "readingAsOf": "2026-12-13",
+        "readingNote": "全年与年末数待核。 / Full-year and closing balances are pending."
+      },
+      {
+        "id": "outlook",
+        "thesis": "either",
+        "theme": "execution",
+        "metric": {
+          "zh": "年度展望",
+          "en": "Annual outlook"
+        },
+        "trigger": {
+          "zh": "2027 年收入至少 $40B 且调整后营业利润率至少 9% 支持上调。低于 $32B 或 8% 则下调。",
+          "en": "At least $40B in 2027 sales and 9% adjusted operating margin support an upgrade. Below $32B or 8% triggers a downgrade."
+        },
+        "latest": {
+          "zh": "10 月 26 日初始展望为 $40B、9%，调整后 EPS $21.50。",
+          "en": "Initial October 26 outlook was $40B, 9% and $21.50 adjusted EPS."
+        },
+        "nextCheck": "下次正式指引 / Next guidance update",
+        "reading": "within",
+        "readingAsOf": "2026-12-13",
+        "readingNote": "当前展望符合上调中的展望条件，仍需年报时复核。 / Outlook meets this part of the upgrade test. Recheck at year-end results."
+      },
+      {
+        "id": "concentration",
+        "thesis": "bear",
+        "theme": "concentration",
+        "metric": {
+          "zh": "最大客户收入占比",
+          "en": "Largest customer share"
+        },
+        "trigger": {
+          "zh": "自 Q4 起连续两季均超过 40%，并同时检验网络增速。",
+          "en": "Above 40% in both of two consecutive quarters starting no earlier than Q4, assessed with Networking growth."
+        },
+        "latest": {
+          "zh": "Q3 最大三家分别占 35%、17%、14%。",
+          "en": "The three largest accounted for 35%, 17% and 14% in Q3."
+        },
+        "nextCheck": "2026 Q4 起的客户披露 / Quarterly customer disclosures from Q4 2026",
+        "reading": "unclear",
+        "readingAsOf": "2026-12-13",
+        "readingNote": "Q3 未越线，未来合取测试待核。 / Q3 was below the line. The forward joint test is open."
+      }
+    ],
+    "stanceRationale": {
+      "zh": "按 2026-12-11 收盘 $202.33，在 8.5% 调整后营业利润率和 11x 调整后市盈率下，年化 8% 需要 2027 年收入 $38.62B，高于基准 $37B，低于公司展望 $40B。牛、基准、熊权重 20% / 50% / 30%，加权年化约 −1.5%。",
+      "en": "At the 2026-12-11 close of $202.33, an 8% annual return at an 8.5% adjusted operating margin and 11x adjusted earnings requires $38.62B of 2027 sales, above our $37B base and below management’s $40B outlook. The 20% bull, 50% base and 30% bear weights imply an annualized return near −1.5%."
+    },
+    "stanceTriggers": {
+      "upgrade": {
+        "zh": "2026 Q4 网络收入同比增长至少 40%、2026 全年自由现金流至少 $460M、年末已售未收应收款不超过 $700.8M，且 2027 年收入和调整后营业利润率展望分别维持在 $40B 和 9% 或以上，全部满足才上调至中性观察。",
+        "en": "Upgrade to neutral-watch if Q4 2026 Networking grows at least 40% year over year, FY2026 free cash flow reaches $460M, outstanding sold receivables end the year at or below $700.8M, and the 2027 sales and adjusted operating margin outlook stays at or above $40B and 9% respectively. All conditions must hold.",
+        "monitoringIds": [
+          "networking-growth",
+          "cash-quality",
+          "outlook"
+        ]
+      },
+      "downgrade": {
+        "zh": "若公司将 2027 年收入展望下调至 $32B 以下，或调整后营业利润率展望降至 8% 以下，或自 2026 Q4 起连续两季网络收入同比增长不足 15% 且同期各季最大客户占比均超过 40%，则下调至回避。",
+        "en": "Downgrade to bearish-avoid if 2027 revenue guidance falls below $32B or adjusted operating margin guidance below 8%, or if two consecutive quarters from Q4 2026 show both Networking growth below 15% year over year and the largest customer above 40% of revenue in each quarter.",
+        "monitoringIds": [
+          "outlook",
+          "networking-growth",
+          "concentration"
+        ]
+      }
+    },
+    "stanceHistory": [
+      {
+        "date": "2026-12-13",
+        "stance": "cautious",
+        "conviction": "medium",
+        "price": 202.33,
+        "note": {
+          "zh": "谨慎，确信度中。2026-12-11 收盘 $202.33，市值 $25.52B，EV $22.37B，按 2027 年调整后 EPS 指引计 9.41x。Q3 网络收入同比增长 68%，当季已售未收应收款余额增加 $700.8M，超过自由现金流 $127.5M。增长能否产生现金，取决于回款和扩产节奏。",
+          "en": "Cautious with medium conviction. The 2026-12-11 close of $202.33 implies a $25.52B market cap, $22.37B EV and 9.41x guided 2027 adjusted EPS. Q3 Networking sales rose 68% year over year. The $700.8M increase in outstanding sold receivables exceeded $127.5M of free cash flow. Collection and expansion schedules will shape cash returns."
+        },
+        "priceAsOf": "2026-12-11"
+      }
+    ],
+    "coverageExit": {
+      "zh": "若公司完成出售或关闭交换机业务，或连续四份季度披露都无法将网络业务与服务器分开，则检查客户与芯片厂能否完整替代其交付信息。只有替代来源已核实、现金和客户集中度也不再影响其他判断、且没有未决的独立估值问题，才结束覆盖。评级降至回避仍保留观察。恢复条件为新客户可核实的独立交换机量产及可分拆收入重新出现。",
+      "en": "If the switch business is sold or closed, or four consecutive quarterly disclosures make networking inseparable from servers, check whether customer and silicon vendor reports fully replace delivery evidence. End coverage only after verifying that replacement, resolving independent valuation questions and confirming that liquidity and customer concentration no longer inform other judgments. An avoid rating alone retains monitoring. Reopen when a new customer confirms independent switch production and separate sales become measurable again."
+    }
+  },
+  {
+    "id": "aep-2026",
+    "company": "American Electric Power",
+    "ticker": "NASDAQ: AEP",
+    "priceSymbol": "AEP",
+    "title": "American Electric Power 深度研究报告 · 84 GW 签约负荷，有多少能送电、收款并赚取回报？",
+    "titleEn": "American Electric Power Deep Research Report — How much of 84 GW in contracts will become billable, profitable load?",
+    "summary": "谨慎 / 中确信。2026-12-11 收盘 $121.17，为 2027 年经营 EPS 指引中点的 17.56x。AEP 披露到 2031 年新增签约负荷 84 GW，其中有最低付款义务的供电协议 35 GW，另有 49 GW 协议函。两类受监管业务 Q3 工商业零售用电合计同比增 12.8%，无法单独归给 AI。2027–2031 年计划需外部资本 $58.3B，关键是获准回收的成本与每股收益。",
+    "summaryEn": "Cautious / medium conviction. At $121.17 on 2026-12-11, AEP trades at 17.56x midpoint 2027 operating EPS guidance. Of 84 GW of incremental contracted load through 2031, 35 GW is under take-or-pay service agreements and 49 GW under letters of agreement. Combined commercial and industrial retail volumes across the two regulated businesses rose 12.8% YoY in Q3. AI alone cannot be isolated. The 2027–2031 plan requires $58.3B of external capital, making cost recovery and earnings per share critical.",
+    "tags": [
+      "受监管公用事业",
+      "大负荷接电",
+      "输配电",
+      "费率回收"
+    ],
+    "category": "energy",
+    "date": "2026-12-13",
+    "lastUpdate": "2026-12-13",
+    "file": "/invest/research/reports/view.html?id=aep-2026",
+    "markdownFiles": {
+      "zh": "/invest/research/American_Electric_Power_深度研究报告_2026-12.md",
+      "en": "/invest/research/American_Electric_Power_Deep_Research_Report_2026-12.md"
+    },
+    "highlights": [
+      "谨慎 / 中确信。2026-12-11 收盘 $121.17，2027 年经营 EPS 指引中点 17.56x。",
+      "84 GW 新增签约负荷中，35 GW 有最低付款供电协议。数据中心占比口径包含加密业务。",
+      "前九个月经营现金流 $5.767B，建设支出 $9.107B。五年资本需求中净债务筹资计划为 $44.4B。",
+      "2028 年经营 EPS 指引中点为 $7.55。若期末给 17x 并计八次 $0.97 股息，年化 8% 需要 $7.89。"
+    ],
+    "period": "2026H2",
+    "versionType": "initial",
+    "versionLabel": "2026H2 Initial Full Coverage",
+    "moduleContract": "heading-comment-v1",
+    "isCurrent": true,
+    "chainLayer": "power",
+    "chainRole": "common-constraint",
+    "coverageTier": "full",
+    "stance": "cautious",
+    "conviction": "medium",
+    "priceAsOf": "2026-12-11",
+    "reportedPeriod": "2026 Q3",
+    "related": [
+      "quanta-services-2026",
+      "gevernova-2026",
+      "constellation-energy-2026",
+      "vistra-2026",
+      "vertiv-2026"
+    ],
+    "monitoring": [
+      {
+        "id": "signed-esa",
+        "thesis": "either",
+        "theme": "demand",
+        "metric": {
+          "zh": "最低付款供电协议",
+          "en": "Take-or-pay service agreements"
+        },
+        "trigger": {
+          "zh": "同口径 2031 年前新增 ESA ≥ 40 GW 支持上调，< 30 GW 触发下调",
+          "en": "Comparable incremental ESAs through 2031 ≥ 40 GW support an upgrade, < 30 GW triggers a downgrade"
+        },
+        "latest": {
+          "zh": "12 月材料第 15 页列示 35 GW，另有 49 GW 协议函。",
+          "en": "December presentation p. 15 shows 35 GW plus 49 GW of letters of agreement."
+        },
+        "nextCheck": "2026 全年业绩与下一版投资人材料 / FY2026 results and next investor presentation",
+        "reading": "within",
+        "readingAsOf": "2026-12-13",
+        "readingNote": "35 GW 处于两条线之间，须保持截至 2031 年口径。 / Between thresholds. Hold the 2031 cutoff constant."
+      },
+      {
+        "id": "operating-eps",
+        "thesis": "either",
+        "theme": "execution",
+        "metric": {
+          "zh": "2027 年经营 EPS 指引",
+          "en": "2027 operating EPS guidance"
+        },
+        "trigger": {
+          "zh": "中点 ≥ $7.05 支持上调，< $6.75 触发下调",
+          "en": "Midpoint ≥ $7.05 supports an upgrade, < $6.75 triggers a downgrade"
+        },
+        "latest": {
+          "zh": "10 月 28 日指引 $6.75–7.05，中点 $6.90。",
+          "en": "October 28 guidance of $6.75–7.05, midpoint $6.90."
+        },
+        "nextCheck": "2026 全年业绩与下一版投资人材料 / FY2026 results and next investor presentation",
+        "reading": "within",
+        "readingAsOf": "2026-10-28",
+        "readingNote": "中点在两条线之间。 / Midpoint between the two thresholds."
+      },
+      {
+        "id": "ffo-debt",
+        "thesis": "either",
+        "theme": "leverage-solvency",
+        "metric": {
+          "zh": "公司 FFO / 债务目标下限",
+          "en": "Management FFO/debt target floor"
+        },
+        "trigger": {
+          "zh": "目标下限 ≥ 14% 支持上调，调至 < 13% 触发下调",
+          "en": "A target floor ≥ 14% supports an upgrade, a cut below 13% triggers a downgrade"
+        },
+        "latest": {
+          "zh": "12 月材料列示目标区间 14–15%，实际值单独核实。",
+          "en": "The December deck targets 14–15%. Actual results require separate verification."
+        },
+        "nextCheck": "2026 全年业绩与下一版投资人材料 / FY2026 results and next investor presentation",
+        "reading": "within",
+        "readingAsOf": "2026-12-13",
+        "readingNote": "当前符合资金纪律要求，未触发下调，另外两项不满足上调条件。 / Meets funding discipline with no downgrade, other two upgrade conditions unmet."
+      },
+      {
+        "id": "metered-demand",
+        "thesis": "either",
+        "theme": "demand",
+        "metric": {
+          "zh": "工商业零售电量",
+          "en": "Commercial and industrial retail volume"
+        },
+        "trigger": {
+          "zh": "两类受监管业务工商业电量合计同比增速连续两季低于 5% 时复核，不自动调级",
+          "en": "Review after two quarters of combined regulated commercial and industrial retail volume growth below 5% YoY, no automatic rating change"
+        },
+        "latest": {
+          "zh": "Q3 2026 合计 40,063 GWh，上年同期 35,526 GWh，增长 12.8%。",
+          "en": "Q3 2026 combined 40,063 GWh versus 35,526 GWh, up 12.8%."
+        },
+        "nextCheck": "2026 全年业绩与下一版投资人材料 / FY2026 results and next investor presentation",
+        "reading": "within",
+        "readingAsOf": "2026-10-28",
+        "readingNote": "本季增速高于 5%，未拆分纯 AI。 / Above 5% this quarter, no AI-only split."
+      },
+      {
+        "id": "texas-interconnection",
+        "thesis": "either",
+        "theme": "regulatory",
+        "metric": {
+          "zh": "得州项目获准接电与送电",
+          "en": "Texas energization approval and service"
+        },
+        "trigger": {
+          "zh": "披露 AEP Texas 首批项目的留存、批准通电和实送 MW 后核对公司进度",
+          "en": "Compare retained, approved and energized MW for AEP Texas Batch Zero projects when disclosed"
+        },
+        "latest": {
+          "zh": "12 月 10 日 ERCOT 全系统通过 180,072 MW，未从总表识别 AEP 子集。",
+          "en": "ERCOT qualified 180,072 MW systemwide on December 10. AEP’s subset cannot be read from that total."
+        },
+        "nextCheck": "ERCOT 2026-12-14 通知节点及 AEP 后续披露 / ERCOT 2026-12-14 notification milestone and subsequent AEP disclosures",
+        "reading": "unclear",
+        "readingAsOf": "2026-12-10",
+        "readingNote": "资格审查不等于实际送电。 / Eligibility does not establish energization."
+      }
+    ],
+    "stanceRationale": {
+      "zh": "2026-12-11 收盘 $121.17，假定八次股息各 $0.97、2028 年末 17x 经营 EPS，年化 8% 需 EPS $7.89，高于公司 $7.40–7.70 指引。牛、基准、熊 20/50/30 加权含息年化约 3.96%，基准亦仅 5.82%，融资与监管执行风险令判断为谨慎 / 中确信。",
+      "en": "At $121.17 on 2026-12-11, assuming eight $0.97 dividends and 17x operating EPS at end-2028, an 8% annual return requires $7.89 EPS, above the $7.40–7.70 guide. The 20/50/30 bull/base/bear mix gives a 3.96% annualized return including dividends, just 5.82% centrally. Financing and regulatory execution warrant caution with medium conviction."
+    },
+    "stanceTriggers": {
+      "upgrade": {
+        "zh": "若 2027 年经营 EPS 指引中点至少 $7.05、同口径最低付款供电协议达到 40 GW，且公司展望期 FFO / 债务目标下限仍至少为 14%，三者同次复核满足则上调至中性观察。",
+        "en": "Upgrade to neutral watch if the 2027 operating EPS guidance midpoint reaches at least $7.05, comparable take-or-pay service agreements reach 40 GW and the forecast FFO/debt target floor remains at least 14%, all at one review.",
+        "monitoringIds": [
+          "operating-eps",
+          "signed-esa",
+          "ffo-debt"
+        ]
+      },
+      "downgrade": {
+        "zh": "若 2027 年经营 EPS 指引中点低于 $6.75、同口径最低付款供电协议降至 30 GW 以下，或公司把展望期 FFO / 债务目标下限调至 13% 以下，任一成立则下调至回避。",
+        "en": "Downgrade to bearish-avoid if the 2027 operating EPS guidance midpoint falls below $6.75, comparable take-or-pay service agreements fall below 30 GW, or management cuts the forecast FFO/debt target floor below 13%. Any one is sufficient.",
+        "monitoringIds": [
+          "operating-eps",
+          "signed-esa",
+          "ffo-debt"
+        ]
+      }
+    },
+    "stanceHistory": [
+      {
+        "date": "2026-12-13",
+        "priceAsOf": "2026-12-11",
+        "price": 121.17,
+        "stance": "cautious",
+        "conviction": "medium",
+        "note": {
+          "zh": "2026-12-11 收盘 $121.17，假定八次股息各 $0.97、2028 年末 17x 经营 EPS，年化 8% 需 EPS $7.89，高于公司 $7.40–7.70 指引。牛、基准、熊 20/50/30 加权含息年化约 3.96%，基准亦仅 5.82%，融资与监管执行风险令判断为谨慎 / 中确信。",
+          "en": "At $121.17 on 2026-12-11, assuming eight $0.97 dividends and 17x operating EPS at end-2028, an 8% annual return requires $7.89 EPS, above the $7.40–7.70 guide. The 20/50/30 bull/base/bear mix gives a 3.96% annualized return including dividends, just 5.82% centrally. Financing and regulatory execution warrant caution with medium conviction."
+        }
+      }
+    ],
+    "coverageExit": {
+      "zh": "若交割文件确认 AEP 已全面转出承担大负荷接电与成本回收的相关业务，或连续四个财报季度都无法从公司与监管资料还原签约类别、接电进度和工商业电量，且两种情形均已有其他公用事业或监管数据完整替代这一核验、也无存量成本追索及独立投资问题，则记录结果后停追。若新项目重新带来重大成本风险，或恢复两个季度可比披露且能补充其他来源，再立项。",
+      "en": "Review closure after a completed transfer of all relevant large-load connection and recovery businesses, or four consecutive reporting quarters in which company and regulatory records cannot reconstruct contract mix, connection progress and commercial/industrial volume. In either case, require a complete substitute from another utility or regulator and no unresolved recovery exposure or independent investment question. Document the outcome. Reopen for material new project exposure or two restored quarters of comparable disclosure that add distinct evidence."
+    }
   }
 ]

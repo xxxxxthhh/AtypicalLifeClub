@@ -704,6 +704,9 @@ def validate_enrichment_fields(report, report_idx, reports_by_id, benchmarks_cfg
     if "stanceRationale" in report:
         validate_bilingual_text(report["stanceRationale"], f"report[{report_idx}].stanceRationale")
 
+    if "coverageExit" in report:
+        validate_bilingual_text(report["coverageExit"], f"report[{report_idx}].coverageExit")
+
     if "stanceTriggers" in report:
         validate_stance_triggers(report, report_idx)
 

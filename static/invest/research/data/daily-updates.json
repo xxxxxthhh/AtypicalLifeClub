@@ -3,6 +3,136 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "aep-2026",
+      "signalId": "aep-initial-20261028",
+      "type": "facts",
+      "evidenceDate": "2026-10-28",
+      "title": {
+        "zh": "AEP 首覆｜签约负荷距离实际用电还有多远",
+        "en": "AEP coverage begins with the gap between signed load and power use"
+      },
+      "change": {
+        "zh": "第三季度新增签约负荷 15 GW，至 2031 年的新增签约负荷总计 84 GW，口径包含供电协议和协议函。",
+        "en": "AEP added 15 GW of signed load in Q3. Its 84 GW of incremental contracted load through 2031 includes both service agreements and letters of agreement."
+      },
+      "meaning": {
+        "zh": "各类合同的最低付款义务不同。实际投运和用电量还要看电网工程及客户进度。",
+        "en": "Minimum payment commitments vary by agreement. Grid construction and customer readiness govern when electricity flows."
+      },
+      "next": {
+        "zh": "分别跟踪供电协议、投运容量和数据中心售电量。",
+        "en": "Track service agreements, energized capacity and electricity sales to data centers separately."
+      },
+      "id": "research-8a019d5a5afab31b03844360785fb82d3eb18814d153295f5fe3c65f413b7b3c",
+      "publishedDate": "2026-12-13",
+      "company": "American Electric Power",
+      "ticker": "AEP"
+    },
+    {
+      "reportId": "anthropic-2026",
+      "signalId": "anthropic-initial-20261119",
+      "type": "facts",
+      "evidenceDate": "2026-11-19",
+      "title": {
+        "zh": "Anthropic 首覆｜三季度每新增一美元收入，算力与基础设施费用增加约八角",
+        "en": "Anthropic coverage begins with the cost of growth"
+      },
+      "change": {
+        "zh": "三季度收入由二季度的 115.55 亿美元增至 169.56 亿美元，算力与基础设施费用从 55.58 亿增至 98.63 亿美元。",
+        "en": "Revenue rose from $11.555B in Q2 to $16.956B in Q3. Compute and infrastructure expense rose from $5.558B to $9.863B."
+      },
+      "meaning": {
+        "zh": "费用增量占收入增量的 79.7%。费用同时覆盖训练与推理，无法直接推算单次推理毛利。",
+        "en": "The expense increase absorbed 79.7% of incremental revenue. It covers both training and inference, so it cannot isolate the margin on serving a request."
+      },
+      "next": {
+        "zh": "看新增收入能留下多少现金，以及短期采购转成长约后的成本变化。",
+        "en": "Track cash left from incremental sales and the cost of replacing short-term capacity with committed supply."
+      },
+      "id": "research-ed7aabd4594ecf73aba2a2559e5514c3e85f9eae3b32e9d68978812cb18c21a6",
+      "publishedDate": "2026-12-13",
+      "company": "Anthropic",
+      "ticker": "ANT"
+    },
+    {
+      "reportId": "celestica-2026",
+      "signalId": "celestica-initial-20261026",
+      "type": "facts",
+      "evidenceDate": "2026-10-26",
+      "title": {
+        "zh": "Celestica 首覆｜网络业务增长 68%，回款节奏影响现金流",
+        "en": "Celestica coverage begins with 68% networking growth and a cash-flow check"
+      },
+      "change": {
+        "zh": "三季度网络收入同比增长 68%，其中交换机项目继续增长。已售但客户尚未结清的应收款由季初零增至季末 7.008 亿美元。",
+        "en": "Q3 networking revenue grew 68% year over year, helped by switch programs. Sold receivables outstanding rose from zero to $700.8M during the quarter."
+      },
+      "meaning": {
+        "zh": "网络硬件需求有了来自制造端的证据。应收账款出售也提前带来了现金，需要分开判断。",
+        "en": "Manufacturing data support demand for networking hardware. Receivables sales also brought forward cash collections."
+      },
+      "next": {
+        "zh": "对照 Arista 的网络需求，复核应收出售余额与自由现金流。",
+        "en": "Compare demand with Arista and reconcile outstanding receivables sales with free cash flow."
+      },
+      "id": "research-bf8e9d330937e60aa98874ea44f7ff0da63b68dd53970a4638bbfce486f2fcb7",
+      "publishedDate": "2026-12-13",
+      "company": "Celestica Inc.",
+      "ticker": "CLS"
+    },
+    {
+      "reportId": "dell-2026",
+      "signalId": "dell-initial-20261124",
+      "type": "facts",
+      "evidenceDate": "2026-11-24",
+      "title": {
+        "zh": "Dell 首覆｜AI 服务器在手订单增至 1,323 亿美元",
+        "en": "Dell coverage begins with $132.3B of AI server backlog"
+      },
+      "change": {
+        "zh": "FY2027 第三季度，Dell 新接 AI 服务器订单 602 亿美元，确认收入约 220 亿美元，期末积压订单为 1,323 亿美元。",
+        "en": "Dell booked $60.2B of AI server orders, recognized about $22B in revenue and ended Q3 FY2027 with $132.3B of backlog."
+      },
+      "meaning": {
+        "zh": "订单增长领先收入确认。客户的资金、机房和电力准备情况会影响交付。",
+        "en": "Bookings ran ahead of revenue. Customer funding, site readiness and power availability can shift deliveries."
+      },
+      "next": {
+        "zh": "核对下季 AI 服务器收入、基础设施业务利润率和全年现金转化。",
+        "en": "Check next quarter’s AI server revenue, infrastructure margin and full-year cash conversion."
+      },
+      "id": "research-cdb2a1d9fb4d6b4db9daaadf42e3fe8eb37ece8a0a2a7e1e322ab288435f2010",
+      "publishedDate": "2026-12-13",
+      "company": "Dell Technologies",
+      "ticker": "DELL"
+    },
+    {
+      "reportId": "samsung-electronics-2026",
+      "signalId": "samsung-electronics-initial-20261029",
+      "type": "facts",
+      "evidenceDate": "2026-10-29",
+      "title": {
+        "zh": "三星电子首覆｜HBM4 放量，竞争格局仍待买方验证",
+        "en": "Samsung Electronics coverage begins with the HBM4 ramp"
+      },
+      "change": {
+        "zh": "三星披露三季度 HBM4 销售大幅增长，代工业务也受益于 HBM 基础裸片销售增加。",
+        "en": "Samsung reported a substantial increase in Q3 HBM4 sales. Its foundry also benefited from higher HBM base-die sales."
+      },
+      "meaning": {
+        "zh": "同一批 HBM 可以同时带动两个部门。判断海力士的份额是否下降，仍需客户采购或同口径出货数据。",
+        "en": "The same HBM ramp can lift two divisions. Customer purchases or comparable shipments are needed to establish any loss of share at SK hynix."
+      },
+      "next": {
+        "zh": "对照海力士和美光的出货、产品组合与客户认证。",
+        "en": "Compare shipment mix and customer qualifications with SK hynix and Micron."
+      },
+      "id": "research-01a565cea2011d906f4dd38925785243eb354fe83c73c00f0bc4ab742b29150c",
+      "publishedDate": "2026-12-13",
+      "company": "Samsung Electronics Co., Ltd.",
+      "ticker": "005930.KS"
+    },
+    {
       "reportId": "broadcom-2026",
       "signalId": "broadcom-google-tpu-supply-disclosure-20260406",
       "type": "facts",
