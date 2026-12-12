@@ -716,13 +716,13 @@
     {
       "reportId": "amkr-2026",
       "company": "Amkor Technology",
-      "expectedDate": "2026-10-26",
-      "precision": "day",
-      "status": "stale",
-      "session": "after-close",
-      "sourceUrl": "https://ir.amkor.com/news-releases/news-release-details/amkor-technology-announce-third-quarter-2026-financial-results",
-      "sourceType": "issuer-ir",
-      "verifiedAt": "2026-11-03"
+      "expectedDate": "2027-02",
+      "precision": "month",
+      "status": "estimated",
+      "session": "not-applicable",
+      "sourceUrl": "https://www.gngresearch.com/stock/AMKR/earnings/",
+      "sourceType": "monitoring",
+      "verifiedAt": "2026-12-12"
     },
     {
       "reportId": "kioxia-2026",
