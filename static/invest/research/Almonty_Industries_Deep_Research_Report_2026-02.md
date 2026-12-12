@@ -1,11 +1,13 @@
 # Almonty Industries Deep Research Report
 
 Coverage date: 2026-02-19
-Last updated: 2026-12-05
+Last updated: 2026-12-12
 Ticker: NASDAQ: ALM / TSX: AII
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
+
+> **2026-12-12 · Almonty starts Phase II infrastructure work at Sangdong** Almonty reported that on-site work had started on the underground power network for Sangdong Phase II. It gives design ore throughput of up to 1.2 million tonnes per year, 87.5% above the approximately 640,000 tonnes per year Phase I design. The issuer targets completion in 2027, conditional on Phase I performance and market conditions. Construction is a verified expansion milestone. Design capacity and the completion target leave actual Phase I throughput, sustained operation and unit cash costs unconfirmed. The ramp trigger remains unclear. The historical valuation basis and the published stance and conviction are unchanged. [1](https://www.sec.gov/Archives/edgar/data/1670061/000149315226056292/ex99-1.htm)
 
 > **2026-12-05 · Sangdong water treatment constrained continuous operation (evidence dated 2026-11-08 and 2026-11-22).** In Almonty’s November 8 newsletter, CEO Lewis Black said Sangdong began a 24-hour operating trial on November 1, stopped after ten hours when equipment broke, and reopened two hours later. On November 22 he identified water treatment as the bottleneck, said a replacement filter press had arrived on site, and expected installation by November 29 and 24-hour operation by month-end. The newsletter gives a plant rating of 50,000 tonnes per month once running continuously. Installation, sustained 24-hour operation and achieved throughput remain unconfirmed in the disclosures reviewed. The original ramp-plan trigger remains unclear pending a like-for-like comparison of Phase I operating results and milestones against plan. The report retains its historical valuation basis. The published stance and conviction are unchanged. [November 8 newsletter](https://almonty.com/chinas-permit-trick-apples-reckoning-and-tungstenmaxxing/) · [November 22 newsletter](https://almonty.com/stockpiling-sector-wobbles-and-why-we-bought-a-gas-station/)
 
