@@ -30,8 +30,8 @@ const TEXT = {
         stance: { bullish: '看多', constructive: '偏多', 'neutral-watch': '中性观察', cautious: '谨慎', 'high-risk-watch': '高风险观察', 'bearish-avoid': '回避' },
         stanceShort: { bullish: '看多', constructive: '偏多', 'neutral-watch': '中性', cautious: '谨慎', 'high-risk-watch': '高风险', 'bearish-avoid': '回避' },
         conviction: { high: '高确信', medium: '中确信', low: '低确信' },
-        reading: { within: '未越界', unclear: '读数不明', breached: '越界', none: '未评级' },
-        relAxis: '相对基准 %',
+        reading: { within: '未越界', unclear: '待核实', breached: '越界', none: '未评级' },
+        relAxis: '较指定基准的收益率差，单位为百分点',
         median: '中位',
         hit: '方向判对', miss: '方向判错', neutralPt: '中性（不计对错）',
         since: '自', days: '天',
@@ -50,7 +50,7 @@ const TEXT = {
         stanceShort: { bullish: 'Bullish', constructive: 'Constr.', 'neutral-watch': 'Neutral', cautious: 'Cautious', 'high-risk-watch': 'High-risk', 'bearish-avoid': 'Avoid' },
         conviction: { high: 'High conviction', medium: 'Medium conviction', low: 'Low conviction' },
         reading: { within: 'Within', unclear: 'Unclear', breached: 'Breached', none: 'Unrated' },
-        relAxis: 'Relative to benchmark, %',
+        relAxis: 'Return versus assigned benchmark in percentage points',
         median: 'median',
         hit: 'Direction right', miss: 'Direction wrong', neutralPt: 'Neutral (not scored for direction)',
         since: 'since', days: 'd',
@@ -100,14 +100,20 @@ export function signedPct(value, digits = 1) {
     return (value > 0 ? '+' : '−') + mag.toFixed(digits) + '%';
 }
 
+// relativePct is the arithmetic difference between two percentage returns.
+export function signedPoints(value, lang = 'en', digits = 1) {
+    return signedPct(value, digits).replace('%', lang === 'zh' ? ' 个百分点' : ' pp');
+}
+
 export function ymdMs(value) {
     const m = String(value || '').match(/^(\d{4})-(\d{2})(?:-(\d{2}))?/);
     if (!m) return NaN;
     return Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3] || 1));
 }
 
-export function todayMs() {
-    const now = new Date();
+// Match the publication day (UTC+8) even when the reader is in a different timezone.
+export function todayMs(at = new Date()) {
+    const now = new Date(at.getTime() + 8 * 3600000);
     return Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
 }
 
@@ -134,6 +140,10 @@ export async function loadResearchData(keys = Object.keys(SOURCES).filter((key) 
     const out = {};
     await Promise.all(keys.map(async (key) => {
         try {
+            if (globalThis.ResearchData) {
+                out[key] = await globalThis.ResearchData.get(SOURCES[key].replace(/\.json$/, ''));
+                return;
+            }
             const response = await fetch(DATA_ROOT + SOURCES[key], { cache: 'no-store' });
             if (response.status === 404 && optionalKeys.includes(key)) {
                 out[key] = null;
@@ -142,6 +152,10 @@ export async function loadResearchData(keys = Object.keys(SOURCES).filter((key) 
             if (!response.ok) throw new Error('HTTP ' + response.status);
             out[key] = await response.json();
         } catch (error) {
+            if (error.status === 404 && optionalKeys.includes(key)) {
+                out[key] = null;
+                return;
+            }
             console.warn('research-viz: failed to load ' + key, error);
             out[key] = null;
         }
@@ -157,7 +171,7 @@ export function buildModel(data) {
     const verdictById = new Map(verdictEntries.map((e) => [e.reportId, e]));
     const priceEntries = Array.isArray(data.prices?.entries) ? data.prices.entries : [];
     const priceById = new Map(priceEntries.map((e) => [e.reportId, e]));
-    const earningsById = new Map((data.earnings?.entries || []).map((e) => [e.reportId, e]));
+    const earningsById = new Map((Array.isArray(data.earnings?.entries) ? data.earnings.entries : []).map((e) => [e.reportId, e]));
     return {
         data, reports, current, reportById, verdictEntries, verdictById, priceById, earningsById,
         closed: Array.isArray(data.verdicts?.closed) ? data.verdicts.closed : [],
@@ -258,7 +272,8 @@ export function monitoringItemsFor(report) {
 export function lastStanceChange(report) {
     const hist = Array.isArray(report?.stanceHistory) ? report.stanceHistory : [];
     for (let i = hist.length - 1; i > 0; i -= 1) {
-        if (hist[i].stance !== hist[i - 1].stance) return { from: hist[i - 1], to: hist[i] };
+        // Match update_verdicts.is_migration: a legacy interval is not a call.
+        if (Object.hasOwn(hist[i - 1], 'conviction') && hist[i].stance !== hist[i - 1].stance) return { from: hist[i - 1], to: hist[i] };
     }
     return null;
 }
@@ -324,7 +339,7 @@ export function watchQueue(model, { now = todayMs(), limit = 8, earningsDays = 2
         const earnings = model.earningsById.get(report.id);
         const when = ymdMs(earnings?.expectedDate);
         const dayPrecision = earnings && earnings.precision !== 'month' && /^\d{4}-\d{2}-\d{2}$/.test(String(earnings.expectedDate || ''));
-        if (dayPrecision && Number.isFinite(when) && when >= now && daysBetween(now, when) <= earningsDays) {
+        if (dayPrecision && earnings.status !== 'stale' && Number.isFinite(when) && when >= now && daysBetween(now, when) <= earningsDays) {
             items.push({ kind: 'earnings', report, earnings, date: earnings.expectedDate, rank: 4 + daysBetween(now, when) / 100 });
         }
     }
@@ -373,7 +388,7 @@ export function stripPlotSvg(groups, { lang = 'zh', href = () => null, label = (
     const labelWidth = (text) => [...text].reduce((width, char) => width + (/[^\x00-\xff]/u.test(char) ? 15 : 9), 0);
     const W = compact ? 330 : 760;
     const left = compact ? 17 : 22 + Math.max(...labels.map(labelWidth));
-    const right = compact ? 17 : 78;
+    const right = compact ? 17 : 102;
     const top = 10;
     const x = scale(d0, d1, left, W - right);
     const highlightSet = new Set(Array.isArray(highlight) ? highlight : []);
@@ -411,7 +426,7 @@ export function stripPlotSvg(groups, { lang = 'zh', href = () => null, label = (
         if (g.median != null) {
             const mx = x(g.median);
             parts.push('<line class="rv-median" x1="' + mx + '" x2="' + mx + '" y1="' + (plotTop + 4) + '" y2="' + (plotTop + plotH - 4) + '"/>');
-            const median = signedPct(g.median);
+            const median = signedPoints(g.median);
             parts.push(compact
                 ? '<text class="rv-median-value" x="' + (W - right) + '" y="' + (rowTop + 15) + '" text-anchor="end"><tspan class="rv-lane-n">' + esc(vt(lang, 'median')) + ' </tspan>' + median + '</text>'
                 : '<text class="rv-median-value" x="' + (W - right + 10) + '" y="' + (cy + 6) + '">' + median + '</text>');
@@ -421,7 +436,7 @@ export function stripPlotSvg(groups, { lang = 'zh', href = () => null, label = (
             const low = p.e.conviction === 'low';
             const r = compact ? (low ? 2.7 : 3.5) : (low ? 3.8 : 5);
             const link = href(p.e);
-            const title = label(p.e) + ' · ' + signedPct(p.e.relativePct) + ' ' + vt(lang, 'vsBench') + ' ' + (p.e.benchmarkSymbol || '') +
+            const title = label(p.e) + ' · ' + signedPoints(p.e.relativePct, lang) + ' ' + vt(lang, 'vsBench') + ' ' + (p.e.benchmarkSymbol || '') +
                 ' · ' + (outcome === 'hit' ? vt(lang, 'hit') : outcome === 'miss' ? vt(lang, 'miss') : vt(lang, 'neutralPt')) +
                 (detail ? ' · ' + detail(p.e) : '');
             const reportAttr = reportIds && p.e.reportId ? ' data-report-id="' + esc(p.e.reportId) + '"' : '';
@@ -513,11 +528,11 @@ export function stanceStepSvg(history, { lang = 'zh', lastDate = null, lastClose
 }
 
 /** Inline relative-performance bar for tables (HTML, not SVG). */
-export function relBarHtml(value, { domain = 50 } = {}) {
+export function relBarHtml(value, { domain = 50, lang = 'en' } = {}) {
     if (typeof value !== 'number' || !Number.isFinite(value)) return '<span class="rv-relbar rv-relbar-empty">—</span>';
     const pct = Math.min(Math.abs(value), domain) / domain * 50;
     const side = value >= 0 ? 'pos' : 'neg';
-    return '<span class="rv-relbar" title="' + esc(signedPct(value)) + '"><span class="rv-relbar-track"><span class="rv-relbar-fill rv-relbar-' + side + '" style="width:' + pct.toFixed(1) + '%"></span></span><span class="rv-relbar-value">' + signedPct(value) + '</span></span>';
+    return '<span class="rv-relbar" title="' + esc(signedPoints(value, lang)) + '"><span class="rv-relbar-track"><span class="rv-relbar-fill rv-relbar-' + side + '" style="width:' + pct.toFixed(1) + '%"></span></span><span class="rv-relbar-value">' + signedPoints(value, lang) + '</span></span>';
 }
 
 export function stanceChipHtml(stance, conviction, lang, { short = false } = {}) {
@@ -632,8 +647,12 @@ export function verdictCardHtml(report, model, lang, { compact = false, reportHr
     const T = (k) => vt(lang, k);
     const verdict = model.verdictById.get(report.id);
     const price = model.priceById.get(report.id);
-    const hist = report.stanceHistory || [];
-    const lastHist = hist[hist.length - 1];
+    const history = report.stanceHistory || [];
+    // Keep legacy anchors for price fallback but start the visual history at
+    // the first formal call, just like the report's evolution path.
+    const firstCall = history.findIndex(entry => Object.hasOwn(entry, 'conviction'));
+    const hist = firstCall < 0 ? [] : history.slice(firstCall);
+    const lastHist = history.at(-1);
     const stanceDate = verdict?.stanceDate || lastHist?.date || report.priceAsOf;
     const anchorPrice = verdict?.priceAtStance ?? lastHist?.price ?? price?.basePrice;
     const lastClose = verdict?.lastClose ?? price?.lastClose;
@@ -662,13 +681,15 @@ export function verdictCardHtml(report, model, lang, { compact = false, reportHr
         '<header class="rv-vc-head">' +
             '<div class="rv-vc-stance">' + stanceChipHtml(report.stance, report.conviction, lang) +
             (stanceDate ? '<span class="rv-muted">' + esc(T('since')) + ' ' + esc(stanceDate) + (days != null ? ' · ' + days + ' ' + esc(T('days')) : '') + '</span>' : '') + '</div>' +
-            (reportHref ? '<a class="rv-vc-link" href="' + esc(reportHref) + '">' + (lang === 'en' ? 'Open report →' : '阅读报告 →') + '</a>' : '') +
+            (reportHref ? '<div class="rv-vc-links"><a class="rv-vc-link" href="' + esc(reportHref.split('#')[0]) + '#evolution">' +
+                (lang === 'en' ? 'Follow the thesis' : '判断演变') + '</a><a class="rv-vc-link" href="' + esc(reportHref) + '">' +
+                (lang === 'en' ? 'Open report →' : '阅读报告 →') + '</a></div>' : '') +
         '</header>' +
         '<div class="rv-vc-metrics">' +
             '<div class="rv-metric"><span class="rv-metric-label">' + esc(T('anchor')) + ' → ' + esc(T('last')) + '</span><span class="rv-metric-value">' + esc(anchorPrice ?? '—') + ' → ' + esc(lastClose ?? '—') + '</span>' +
                 '<span class="rv-metric-sub">' + esc(lastDate || '') + (price?.status === 'carried-forward' ? ' · ' + esc(T('carried')) : '') + '</span></div>' +
             '<div class="rv-metric"><span class="rv-metric-label">' + (verdict ? (lang === 'en' ? 'Price change since stance' : '自立场日涨跌') : (lang === 'en' ? 'Price change since anchor' : '自锚点涨跌')) + '</span><span class="rv-metric-value rv-num">' + signedPct(change) + '</span></div>' +
-            (verdict ? '<div class="rv-metric rv-metric-key rv-' + outcome + '"><span class="rv-metric-label">' + esc(T('vsBench')) + ' ' + esc(verdict.benchmarkSymbol || '') + ' (' + signedPct(verdict.benchmarkChangePct) + ')</span><span class="rv-metric-value rv-num">' + signedPct(verdict.relativePct) + '</span><span class="rv-metric-sub">' + esc(outcome === 'hit' ? T('hit') : outcome === 'miss' ? T('miss') : T('neutralPt')) + '</span></div>'
+            (verdict ? '<div class="rv-metric rv-metric-key rv-' + outcome + '"><span class="rv-metric-label">' + esc(T('vsBench')) + ' ' + esc(verdict.benchmarkSymbol || '') + ' (' + signedPct(verdict.benchmarkChangePct) + ')</span><span class="rv-metric-value rv-num">' + signedPoints(verdict.relativePct, lang) + '</span><span class="rv-metric-sub">' + esc(outcome === 'hit' ? T('hit') : outcome === 'miss' ? T('miss') : T('neutralPt')) + '</span></div>'
                 : '<div class="rv-metric"><span class="rv-metric-label">' + esc(T('bench')) + '</span><span class="rv-metric-sub">' + esc(model.verdictsAvailable === false ? T('ledgerDown') : report.chainLayer ? T('noVerdict') : T('offChainNoScore')) + '</span></div>') +
             '<div class="rv-metric"><span class="rv-metric-label">' + esc(T('monitoring')) + ' · ' + items.length + '</span>' + readingPipsHtml(items, lang) +
                 '<span class="rv-metric-sub">' + esc(T('earningsLabel')) + ' ' + earningsText + '</span></div>' +

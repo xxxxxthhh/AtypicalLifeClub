@@ -7,8 +7,23 @@
     <link rel="stylesheet" href="/invest/theme-adapter.css">
     <link rel="stylesheet" href="/invest/styles.css">
     <link rel="stylesheet" href="/invest/research/styles.css">
-    <link rel="stylesheet" href="/invest/research/research-viz.css">
+    <link rel="stylesheet" href="/invest/research/research-viz.css?v=20261213">
     <style>
+        .ledger-nav, .ledger-jumps { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 1rem; }
+        .ledger-nav a, .ledger-jumps a, .ledger-name a.ledger-evolution, .ledger-history summary {
+            color: var(--research-accent-text); font-size: 0.82rem; text-decoration: underline; text-underline-offset: 3px;
+            display: inline-flex; align-items: center; min-height: 1.7rem; cursor: pointer;
+        }
+        .ledger-jumps { margin-top: 0.6rem; }
+        .ledger-page :is(a, summary, button, select, [tabindex]):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+        .ledger-page :is(h2, summary, .score-controls) { scroll-margin-top: 7.5rem; }
+        .ledger-page .score-controls a { font-size: 0.82rem; color: var(--research-accent-text); text-underline-offset: 3px; min-height: 1.7rem; }
+        .ledger-history summary { display: list-item; margin: 0.5rem 0; }
+        .ledger-history table { font-size: 0.81rem; width: 100%; border-collapse: collapse; }
+        .ledger-history td, .ledger-history th { text-align: end; padding: 0.3rem; border-bottom: 1px solid var(--rv-line); }
+        .ledger-history tbody { font-variant-numeric: tabular-nums; white-space: nowrap; }
+        .ledger-history .ledger-table-wrap { max-height: 18rem; }
+        .ledger-history thead { position: sticky; top: 0; background: var(--research-panel-2); }
         .verdict-overview { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 24px; }
         .verdict-overview > div { min-width: 0; }
         .score-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-bottom: 16px; }
@@ -33,7 +48,7 @@
             margin: 6px 0;
         }
         .score-axis { text-align: center; }
-        .score-misses a { color: var(--rv-alert); text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+        .score-misses a { color: var(--rv-alert-text); text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
         .calibration-trend { border-left: 1px solid var(--rv-line); padding-left: 24px; }
         .calibration-trend h3 { font-size: 0.82rem; margin: 12px 0 3px; }
         .ledger-hero .hero-title { margin-top: 0; }
@@ -41,23 +56,28 @@
         .ledger-stat-sample { font-size: 0.76rem; font-weight: 650; color: var(--rv-muted); white-space: nowrap; }
         .ledger-stat-split { margin: 0.3rem 0 0; color: var(--rv-muted); font-size: 0.73rem; line-height: 1.35; }
         .ledger-stat-split span { display: inline-block; margin-inline-end: 0.35rem; }
-        .calibration-chart-head { display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem; }
+        .calibration-chart-head { display: flex; align-items: baseline; justify-content: space-between; gap: 0.15rem 0.5rem; flex-wrap: wrap; }
         .calibration-chart-head strong { font-family: var(--rv-mono); font-size: 0.92rem; white-space: nowrap; }
         .ledger-filter { margin: 0; color: var(--rv-muted); font-size: 0.8rem; }
         .ledger-filter button {
             margin-inline-start: 8px; padding: 2px 7px; font: inherit; cursor: pointer;
             border: 1px solid var(--rv-line); border-radius: 5px; color: var(--accent); background: var(--rv-panel);
         }
-        .ledger-table tr { scroll-margin-top: 5rem; }
+        .ledger-table tr { scroll-margin-top: 7.5rem; }
         .ledger-table tr.ledger-selected { background: var(--accent-soft); outline: 2px solid var(--accent); outline-offset: -2px; }
-        .migration-table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 0.82rem; }
+        .migration-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
         .migration-table th, .migration-table td { padding: 7px 4px; text-align: center; border: 1px solid var(--rv-line); overflow-wrap: anywhere; }
         .migration-table th { color: color-mix(in srgb, var(--tone, var(--rv-ink)) 60%, var(--rv-ink)); }
         .migration-table td { font-family: var(--rv-mono); }
-        .migration-table td small { display: block; color: color-mix(in srgb, var(--rv-muted) 55%, var(--rv-ink)); font-size: 0.73rem; }
+        .migration-table td small { display: block; white-space: nowrap; color: color-mix(in srgb, var(--rv-muted) 55%, var(--rv-ink)); font-size: 0.73rem; }
+        .migration-table th { min-width: 5rem; }
         .migration-table .migration-count { background: color-mix(in srgb, var(--accent) var(--migration-density), var(--rv-panel)); }
         .migration-wrap { margin: 0 0 1rem; }
         @media (max-width: 760px) {
+            .ledger-page .research-compact-header .shell-breadcrumb { flex-wrap: wrap; row-gap: 0; }
+            .migration-table:lang(zh) th { min-width: 2.8rem; }
+            .migration-table:lang(zh) :is(th, td) { padding-inline: 1px; }
+            .migration-table:lang(zh) td small { font-size: 0.7rem; white-space: normal; word-break: keep-all; overflow-wrap: normal; }
             .ledger-page .ledger-hero { margin-top: 12px; padding: 13px 14px; }
             .ledger-hero .hero-title { font-size: 1.55rem; }
             .ledger-hero .hero-subtitle { margin-top: 4px; font-size: 0.85rem; line-height: 1.4; }
@@ -118,6 +138,20 @@
             white-space: normal;
             overflow-wrap: anywhere;
         }
+        @media (max-width: 760px) {
+            .ledger-page .ledger-table th:first-child, .ledger-page .ledger-table .ledger-name {
+                position: sticky;
+                left: 0;
+                z-index: 1;
+                width: 6.5rem;
+                min-width: 6.5rem;
+                max-width: 6.5rem;
+                background: var(--rv-panel);
+                border-right: 1px solid var(--research-line);
+            }
+            .ledger-page .ledger-table-wrap { scroll-padding-inline-start: 6.5rem; }
+            .ledger-page #closedTable td:nth-child(3) { white-space: normal; min-width: 7rem; }
+        }
         .ledger-table th {
             white-space: normal;
             font-size: 0.72rem;
@@ -151,6 +185,7 @@
             text-decoration: none;
         }
         .ledger-name a:hover { text-decoration: underline; }
+        .ledger-report-meta { display: flex; flex-wrap: wrap; gap: 0 0.45rem; align-items: center; }
         .ledger-ticker {
             display: block;
             font-size: 0.72rem;
@@ -227,7 +262,10 @@
                     <span class="shell-breadcrumb-current" id="breadcrumbCurrent" aria-current="page">Verdict Ledger</span>
                 </div>
             </div>
-            <a class="shell-related-link" href="/invest/research/monitoring-dashboard.html" id="navMonitoring">Monitoring</a>
+            <div class="shell-related-link ledger-nav">
+                <a href="/invest/research/?view=library" id="navLibrary">Library</a>
+                <a href="/invest/research/monitoring-dashboard.html" id="navMonitoring">Monitoring</a>
+            </div>
             <nav class="shell-nav" id="pageControls" aria-label="Page controls">
                 <div class="lang-switch" id="languageSwitch" role="group" aria-label="Language switch">
                     <button class="lang-opt" type="button" data-lang="zh" aria-pressed="false">中文</button>
@@ -248,6 +286,12 @@
             <div class="research-hero-stat-grid" id="ledgerStats" aria-label="Verdict ledger statistics">
                 <div class="research-stat-card"><div class="research-stat-value">--</div><div class="research-stat-label">Loading</div></div>
             </div>
+            <nav class="ledger-jumps" aria-labelledby="pageTitle">
+                <a href="#openHeading" id="jumpOpen">Open calls</a>
+                <a href="#closedSummary" id="jumpClosed">Closed intervals</a>
+                <a href="#triggerWatchHeading" id="jumpWatch">Trigger watch</a>
+                <a href="#calibHeading" id="jumpCalib">Benchmark breakdown</a>
+            </nav>
         </section>
 
         <section class="section verdict-overview" aria-labelledby="scoreHeading">
@@ -259,6 +303,7 @@
                         <button type="button" id="scoreClosedBtn" aria-pressed="false">Closed</button>
                     </div>
                     <label for="scoreBenchmark"><span id="scoreBenchmarkLabel">Benchmark</span><select id="scoreBenchmark"></select></label>
+                    <a href="#openHeading" id="scoreDetails">View details</a>
                 </div>
                 <div id="scoreNarrative" aria-live="polite"></div>
                 <div class="score-scroll" id="scorePlot"></div>
@@ -272,12 +317,12 @@
 
         <section class="section">
             <div class="research-header-row">
-                <h2 id="openHeading">Open Calls</h2>
+                <h2 id="openHeading" tabindex="-1">Open Calls</h2>
                 <p class="ledger-filter"><span id="openFilter" aria-live="polite"></span><button id="clearBenchmark" type="button" hidden>Clear filter</button></p>
             </div>
             <p class="ledger-section-intro" id="openIntro">Live positions: each report's current stance vs its benchmark since the stance date. Sortable by relative delta.</p>
-            <div class="ledger-table-wrap">
-                <table class="ledger-table" id="openTable">
+            <div class="ledger-table-wrap" role="region" tabindex="0" aria-labelledby="openHeading">
+                <table class="ledger-table" id="openTable" aria-labelledby="openHeading">
                     <thead></thead>
                     <tbody></tbody>
                 </table>
@@ -286,11 +331,11 @@
 
         <section class="section">
             <div class="research-header-row">
-                <h2 id="triggerWatchHeading">Trigger Watch</h2>
+                <h2 id="triggerWatchHeading" tabindex="-1">Trigger Watch</h2>
             </div>
             <p class="ledger-section-intro" id="triggerWatchIntro">Reports where a monitoring item linked to a published stance trigger reads "breached" and the stance has not moved since that grade. An empty table is the healthy state.</p>
-            <div class="ledger-table-wrap">
-                <table class="ledger-table" id="triggerWatchTable">
+            <div class="ledger-table-wrap" role="region" tabindex="0" aria-labelledby="triggerWatchHeading">
+                <table class="ledger-table" id="triggerWatchTable" aria-labelledby="triggerWatchHeading">
                     <thead></thead>
                     <tbody></tbody>
                 </table>
@@ -300,12 +345,13 @@
         <section class="section" aria-labelledby="migrationHeading">
             <div class="research-header-row"><h2 id="migrationHeading">Stance Transition Matrix</h2></div>
             <p class="ledger-section-intro" id="migrationIntro"></p>
-            <div class="ledger-table-wrap migration-wrap" id="migrationMatrix"></div>
+            <div class="ledger-table-wrap migration-wrap" id="migrationMatrix" role="region" tabindex="0" aria-labelledby="migrationHeading"></div>
             <details class="ledger-closed">
-                <summary><h3 id="closedHeading">Closed Intervals</h3></summary>
+                <summary id="closedSummary"><h3 id="closedHeading">Closed Intervals</h3></summary>
                 <p class="ledger-section-intro" id="closedIntro">Completed stance windows from stanceHistory. Legacy→v5 re-labellings are flagged "migration" and do not count as calls.</p>
-                <div class="ledger-table-wrap">
-                    <table class="ledger-table" id="closedTable">
+                <p class="ledger-filter"><span id="closedFilter" aria-live="polite"></span><button id="clearClosedBenchmark" type="button" hidden>Clear filter</button></p>
+                <div class="ledger-table-wrap" role="region" tabindex="0" aria-labelledby="closedHeading">
+                    <table class="ledger-table" id="closedTable" aria-labelledby="closedHeading">
                         <thead></thead>
                         <tbody></tbody>
                     </table>
@@ -315,7 +361,7 @@
 
         <section class="section">
             <div class="research-header-row">
-                <h2 id="calibHeading">Benchmark Breakdown</h2>
+                <h2 id="calibHeading" tabindex="-1">Benchmark Breakdown</h2>
             </div>
             <p class="ledger-section-intro" id="calibIntro"></p>
             <div class="calibration-buckets" id="calibrationGrid"></div>
@@ -335,9 +381,9 @@
     <script type="module">
         import {
             STANCE_ORDER, STANCE_TONE, biggestMisses, buildModel, directionOutcome,
-            lineChartSvg, loadResearchData, relBarHtml, shortTicker, signedPct, stanceChipHtml,
+            lineChartSvg, loadResearchData, median, relBarHtml, shortTicker, signedPct, signedPoints, stanceChipHtml,
             stanceGroups, stanceLabel, stripPlotSvg, vt, ymdMs
-        } from "/invest/research/research-viz.mjs";
+        } from "/invest/research/research-viz.mjs?v=20261213";
 
         const BOOK_BENCHMARK = "SMH";
         const CALIBRATION_WINDOW_MS = 90 * 86_400_000;
@@ -346,47 +392,52 @@
             zh: {
                 documentTitle: "判断台账 | Atypical Life Club",
                 pageTitle: "判断台账",
-                pageSubtitle: "在场与已关闭判断均按各自指定基准计分。",
-                factNote: "方向命中率排除中性与迁移区间。偏多预期跑赢指定基准，谨慎与回避预期跑输。",
+                pageSubtitle: (date) => (date ? "截至 " + date + " · " : "") + "方向命中率合并在场与已关闭判断，按各自基准计算，排除中性与迁移区间。",
+                factNote: "每个点代表一个判断区间，偏多预期跑赢，谨慎与回避预期跑输。基准筛选只影响成绩单和两张区间明细表。",
                 breadcrumb: "页面路径",
-                research: "研究中心",
+                research: "研究动态",
+                library: "研究库",
+                evolution: "判断演变",
                 controls: "页面控件",
                 languageSwitch: "语言选择",
                 navMonitoring: "监控仪表盘",
                 statsLabel: "判断台账统计",
                 statOpen: "在场判断",
-                statScored: "已计分区间",
+                statScored: "计分区间（含中性）",
                 statBuckets: "指定基准",
                 statDirection: "方向命中率",
                 statBreakdown: (label, hits, total) => `${label} ${hits}/${total}`,
                 openHeading: "在场判断",
-                openIntro: "每篇报告自当前立场起始日以来相对其指定基准的表现，可按相对收益排序。",
+                openIntro: "从各自立场日算起，用标的涨跌幅减去同期指定基准涨跌幅。点公司名读报告，点「判断演变」查看历史证据。",
                 triggerWatchHeading: "触发监视",
-                triggerWatchIntro: "已与公开立场触发条件挂钩的监测项读数为「已触发」，且自该评级之后立场未变动的报告。表为空即为健康状态。",
+                triggerWatchIntro: "仅列出与立场触发条件关联、越界后尚待复核的监控项。越界本身不代表立场改变。",
                 colBreachedMetric: "已触发指标",
                 colDaysSinceBreach: "触发后天数",
                 colBreachDate: "评级日期",
                 triggerWatchTag: "待重新裁定（按规则推断）",
                 emptyTriggerWatch: "暂无已触发未复核的报告。",
                 closedHeading: "已关闭区间",
+                scoreDetails: (n) => "查看明细（" + n + " 个计分区间）",
                 openFilter: (benchmark, shown, total) => `${benchmark ? `基准 ${benchmark}` : "全部基准"} · ${shown}/${total} 项`,
                 clearBenchmark: "清除筛选",
                 migrationHeading: "立场迁移矩阵",
-                migrationIntro: "行是起始立场，列是期末立场。每格为已关闭区间次数及相对各自基准的收益中位数，排除标记为迁移的区间。",
+                migrationIntro: "行是起始立场，列是期末立场。每格为已关闭区间数及相对各自基准的中位差（百分点），排除迁移区间。",
                 migrationAxis: "起始 ↓ / 期末 →",
-                trendScope: "近 90 天 · 统一以 SMH 为基准。",
+                trendScope: (count) => "近 90 天统一与 SMH 对比。最新中位差含 " + count + " 个在场及已关闭区间，含中性、排除迁移。跑赢占比仅看非中性区间有多少超过 SMH。",
+                trendTable: "查看每日数据",
+                trendHeaders: ["日期", "区间数", "中位差（百分点）", "非中性跑赢占比"],
                 trendBreaks: "虚线标记样本扩张（新增至少 10 个计分区间）。",
                 themeToggle: "切换深色主题",
-                closedIntro: "来自 stanceHistory 的已完成立场窗口。legacy→v5 改标标注为 migration，不计为一次判断。",
+                closedIntro: "从起始立场日到下一条立场记录，使用同一时段的指定基准。明细保留标有「迁移」的历史记录，这些记录不计入成绩。",
                 calibHeading: "分基准统计",
-                calibIntro: "合计在场和已关闭的已计分判断，按基准比较各立场相对收益中位数，以及非中性判断跑赢比例。",
+                calibIntro: "合并在场与已关闭的计分区间，按指定基准比较各立场的中位差和非中性判断的跑赢比例。",
                 colReport: "报告",
                 colStance: "立场",
                 colStanceDate: "立场日期",
                 colPriceAtStance: "立场价（拆股调整）",
                 colNow: "最新",
                 colChange: "涨跌",
-                colRelative: "相对基准",
+                colRelative: "相对基准（百分点）",
                 colBenchmark: "基准",
                 bucketNote: (sym, count) => `${sym} 桶 · ${count} 项`,
                 colDays: "持有天数",
@@ -409,10 +460,10 @@
                 scoreResult: (stance, hits, n, beats) => `${stance}判断 ${n} 个中 ${hits} 个${beats ? "跑赢" : "跑输"}基准`,
                 scoreJoin: "，",
                 scoreMisses: "最大反例",
-                scoreLegend: "相对基准（%） · 竖线为组内中位数 · 空心点为方向判错",
+                scoreLegend: "相对基准的差值以百分点（pp）计 · 竖线为组内中位数 · 空心点为方向判错",
                 scoreEmpty: "此筛选下暂无可计分判断。",
                 trendHeading: "SMH 校准走势",
-                trendMedian: "全书相对 SMH 中位数",
+                trendMedian: "相对 SMH 中位差（pp 为百分点）",
                 trendBeat: "非中性判断跑赢 SMH 占比（50% 参考线）",
                 trendComparison: (start, end, m0, m1, b0, b1) => `从 ${start} 到 ${end}，全书相对 SMH 的中位数从 ${m0} 变为 ${m1}，非中性判断跑赢 SMH 的占比从 ${b0} 变为 ${b1}。`,
                 trendNoData: "暂无校准历史。",
@@ -426,38 +477,43 @@
             en: {
                 documentTitle: "Verdict Ledger | Atypical Life Club",
                 pageTitle: "Verdict Ledger",
-                pageSubtitle: "Open and closed calls scored against their assigned benchmarks.",
-                factNote: "Direction hit rate excludes neutral calls and migrations. Positive calls anticipate outperformance, while cautious and avoid calls anticipate underperformance.",
+                pageSubtitle: (date) => (date ? "As of " + date + " · " : "") + "Direction hit rate combines open and closed calls against their assigned benchmarks, excluding neutral calls and migrations.",
+                factNote: "Each dot is one interval. Positive calls expect outperformance, cautious and avoid calls expect underperformance. The benchmark filter applies only to this plot and the open and closed tables.",
                 breadcrumb: "Breadcrumb",
-                research: "Research",
+                research: "Research updates",
+                library: "Library",
+                evolution: "Stance history",
                 controls: "Page controls",
                 languageSwitch: "Language switch",
                 navMonitoring: "Monitoring",
                 statsLabel: "Verdict ledger statistics",
                 statOpen: "Open calls",
-                statScored: "Scored intervals",
+                statScored: "Scored intervals incl. neutral",
                 statBuckets: "Assigned benchmarks",
                 statDirection: "Direction hit rate",
                 statBreakdown: (label, hits, total) => `${label} ${hits}/${total}`,
                 openHeading: "Open Calls",
-                openIntro: "Live positions: each report's current stance vs its benchmark since the stance date. Sortable by relative delta.",
+                openIntro: "From each stance date, subtract the assigned benchmark’s return from the security’s return. Open a company report or trace the evidence in its stance history.",
                 triggerWatchHeading: "Trigger Watch",
-                triggerWatchIntro: "Reports where a monitoring item linked to a published stance trigger reads \"breached\" and the stance has not moved since that grade. An empty table is the healthy state.",
+                triggerWatchIntro: "Breached readings linked to a stance trigger that still await review. A breach alone does not change the stance.",
                 colBreachedMetric: "Breached metric",
                 colDaysSinceBreach: "Days since breach",
                 colBreachDate: "Graded",
                 triggerWatchTag: "Awaiting reassessment (rule-based)",
                 emptyTriggerWatch: "No breached-and-unreviewed reports.",
                 closedHeading: "Closed Intervals",
-                openFilter: (benchmark, shown, total) => `${benchmark ? `${benchmark} benchmark` : "All benchmarks"} · ${shown}/${total} calls`,
+                scoreDetails: (n) => "View details (" + n + " scored)",
+                openFilter: (benchmark, shown, total) => `${benchmark ? `${benchmark} benchmark` : "All benchmarks"} · ${shown}/${total} records`,
                 clearBenchmark: "Clear filter",
                 migrationHeading: "Stance Transition Matrix",
-                migrationIntro: "Rows show starting stances and columns show ending stances. Each cell shows the count and median return relative to the intervals’ assigned benchmarks. Migration intervals are excluded.",
+                migrationIntro: "Rows show starting stances and columns show ending stances. Each cell shows the count and median gap vs assigned benchmarks in percentage points (pp). Migrations are excluded.",
                 migrationAxis: "From ↓ / To →",
-                trendScope: "Last 90 days, using SMH for both curves.",
+                trendScope: (count) => "Last 90 days vs SMH. The latest median spans " + count + " open and closed intervals, including neutral calls and excluding migrations. The beat rate counts only non-neutral calls that outperformed SMH.",
+                trendTable: "View daily values",
+                trendHeaders: ["Date", "Intervals", "Median gap (pp)", "Non-neutral beat rate"],
                 trendBreaks: "Dashed lines mark sample expansions of at least 10 scored intervals.",
                 themeToggle: "Toggle dark theme",
-                closedIntro: "Completed stance windows from stanceHistory. Legacy→v5 re-labellings are flagged \"migration\" and do not count as calls.",
+                closedIntro: "Each interval runs from one stance record to the next, compared with its benchmark over the same period. Migrations remain visible here but do not count toward the score.",
                 calibHeading: "Benchmark Breakdown",
                 calibIntro: "Totals include scored open and closed calls. Each benchmark shows median relative return by stance and the share of non-neutral calls that beat it.",
                 colReport: "Report",
@@ -466,7 +522,7 @@
                 colPriceAtStance: "Stance price (split-adjusted)",
                 colNow: "Now",
                 colChange: "Change",
-                colRelative: "vs benchmark",
+                colRelative: "vs benchmark (pp)",
                 colBenchmark: "Benchmark",
                 bucketNote: (sym, count) => `${sym} bucket · ${count} calls`,
                 colDays: "Days",
@@ -489,7 +545,7 @@
                 scoreResult: (stance, hits, n, beats) => `${hits} of ${n} ${stance.toLowerCase()} ${n === 1 ? "call" : "calls"} correctly anticipated ${beats ? "outperformance" : "underperformance"}`,
                 scoreJoin: ". ",
                 scoreMisses: "Largest misses",
-                scoreLegend: "Relative to benchmark (%) · Vertical marks show medians · Hollow dots mark direction misses",
+                scoreLegend: "Gap vs benchmark in percentage points (pp) · Vertical marks show medians · Hollow dots mark direction misses",
                 scoreEmpty: "No scored calls match these filters.",
                 trendHeading: "SMH Calibration Trend",
                 trendMedian: "Book median vs SMH",
@@ -507,6 +563,7 @@
 
         const state = {
             benchmarks: {},
+            dataAsOf: "",
             calibrationHistory: [],
             reports: [],
             reportsById: new Map(),
@@ -518,6 +575,7 @@
             scoreCompact: false,
             scoreBenchmark: "",
             selectedRowId: "",
+            reportsUnavailable: false,
             verdictsUnavailable: false
         };
 
@@ -537,22 +595,31 @@
                 renderOpenTable();
                 document.getElementById("sortRelative").focus({ preventScroll: true });
             });
-            document.getElementById("clearBenchmark").addEventListener("click", () => {
-                changeScoreBenchmark("");
-                document.getElementById("scoreBenchmark").focus({ preventScroll: true });
-            });
+            for (const [button, target] of [["clearBenchmark", "openHeading"], ["clearClosedBenchmark", "closedSummary"]]) {
+                document.getElementById(button).addEventListener("click", () => {
+                    changeScoreBenchmark("");
+                    document.getElementById(target).focus();
+                });
+            }
+            for (const link of ["jumpClosed", "scoreDetails"]) {
+                document.getElementById(link).addEventListener("click", (event) => {
+                    if (event.currentTarget.hash === "#closedSummary" && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+                        document.querySelector(".ledger-closed").open = true;
+                    }
+                });
+            }
             document.querySelector(".verdict-overview").addEventListener("click", (event) => {
                 const anchor = event.target.closest('a[href^="#ledger-row-"]');
                 if (!anchor || event.button !== 0 || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
                 event.preventDefault();
                 revealScoreRow(anchor.getAttribute("href"));
             });
-            window.addEventListener("hashchange", () => revealScoreRow(location.hash));
+            window.addEventListener("hashchange", revealLedgerTarget);
             await loadData();
             const plot = document.getElementById("scorePlot");
             state.scoreCompact = plot.clientWidth < 520;
             renderPage();
-            revealScoreRow(location.hash);
+            revealLedgerTarget();
             new ResizeObserver(([entry]) => {
                 const compact = entry.contentRect.width < 520;
                 if (compact === state.scoreCompact) return;
@@ -565,6 +632,8 @@
             const data = await loadResearchData(["reports", "verdicts", "benchmarks", "calibration", "triggerDuties"], { optionalKeys: ["triggerDuties"] });
             const model = buildModel(data);
             state.reports = model.reports;
+            state.reportsUnavailable = !Array.isArray(data.reports);
+            state.dataAsOf = model.dataAsOf;
             state.reportsById = model.reportById;
             state.benchmarks = data.benchmarks || {};
             state.calibrationHistory = model.calibration;
@@ -582,12 +651,20 @@
             syncLanguageQuery(currentLang);
             syncThemeButton();
             setText("pageTitle", labels.pageTitle);
-            setText("pageSubtitle", labels.pageSubtitle);
+            setText("pageSubtitle", labels.pageSubtitle(state.dataAsOf));
             setText("factNote", labels.factNote);
             document.getElementById("ledgerStats").setAttribute("aria-label", labels.statsLabel);
             setText("breadcrumbResearch", labels.research);
             setText("breadcrumbCurrent", labels.pageTitle);
             document.getElementById("breadcrumbResearch").href = `/invest/research/?lang=${currentLang}`;
+            setText("navLibrary", labels.library);
+            for (const id of ["navLibrary", "linkResearch"]) {
+                document.getElementById(id).href = `/invest/research/?lang=${currentLang}&view=library`;
+            }
+            setText("jumpOpen", labels.openHeading);
+            setText("jumpClosed", labels.closedHeading);
+            setText("jumpWatch", labels.triggerWatchHeading);
+            setText("jumpCalib", labels.calibHeading);
             document.getElementById("pageBreadcrumb").setAttribute("aria-label", labels.breadcrumb);
             document.getElementById("pageControls").setAttribute("aria-label", labels.controls);
             document.getElementById("languageSwitch").setAttribute("aria-label", labels.languageSwitch);
@@ -602,6 +679,7 @@
             setText("openHeading", labels.openHeading);
             setText("openIntro", labels.openIntro);
             setText("clearBenchmark", labels.clearBenchmark);
+            setText("clearClosedBenchmark", labels.clearBenchmark);
             setText("migrationHeading", labels.migrationHeading);
             setText("migrationIntro", labels.migrationIntro);
             setText("triggerWatchHeading", labels.triggerWatchHeading);
@@ -611,6 +689,7 @@
             setText("calibHeading", labels.calibHeading);
             setText("calibIntro", labels.calibIntro);
             setText("linkMonitoring", `${labels.linkMonitoring} `);
+            document.getElementById("linkMonitoring").href = document.getElementById("navMonitoring").href;
             setText("linkResearch", `${labels.linkResearch} `);
             setText("disclaimer", labels.disclaimer);
 
@@ -717,7 +796,7 @@
                         <td class="num">${formatPrice(entry.priceAtStance)}</td>
                         <td class="num">${scored ? formatPrice(entry.lastClose) : "—"}</td>
                         <td class="num">${scored ? deltaCell(entry.changePct) : "<span class=\"muted-cell\">—</span>"}</td>
-                        <td class="num">${relBarHtml(entry.relativePct)}</td>
+                        <td class="num">${relBarHtml(entry.relativePct, { lang: currentLang })}</td>
                         <td>${benchmarkTag(entry.benchmarkSymbol)}</td>
                         <td class="num">${Number.isFinite(entry.daysHeld) ? entry.daysHeld : "—"}</td>
                         <td>${statusTag(entry, scored)}</td>
@@ -759,7 +838,8 @@
                 ? window.ResearchTracking.buildTriggerWatchRows(state.reports, undefined, state.triggerDuties)
                 : [];
             if (!rows.length) {
-                body.innerHTML = `<tr><td colspan="6" class="muted-cell">${escapeHtml(labels.emptyTriggerWatch)}</td></tr>`;
+                const message = state.reportsUnavailable || !window.ResearchTracking ? labels.loadError : labels.emptyTriggerWatch;
+                body.innerHTML = `<tr><td colspan="6" class="muted-cell">${escapeHtml(message)}</td></tr>`;
                 return;
             }
             body.innerHTML = rows.map((row) => `
@@ -806,7 +886,7 @@
                 const cells = toStances.map((to) => {
                     const values = transitions.get(from).get(to) || [];
                     const scored = values.filter(Number.isFinite);
-                    const result = scored.length ? signedPct(median(scored)) : "—";
+                    const result = scored.length ? signedPoints(median(scored), currentLang) : "—";
                     const density = Math.round(values.length / maxCount * 18);
                     return `<td class="migration-count" style="--migration-density: ${density}%">${values.length}<small>${result}</small></td>`;
                 }).join("");
@@ -834,11 +914,15 @@
                     <th>${escapeHtml(labels.colBenchmark)}</th>
                     <th>${escapeHtml(labels.colFlag)}</th>
                 </tr>`;
-            if (!state.closed.length) {
-                body.innerHTML = `<tr><td colspan="8" class="muted-cell">${escapeHtml((state.verdictsUnavailable ? labels.loadError : labels.emptyClosed))}</td></tr>`;
+            const rows = state.closed.filter((entry) => !state.scoreBenchmark || entry.benchmarkSymbol === state.scoreBenchmark)
+                .sort((a, b) => b.startDate.localeCompare(a.startDate));
+            document.getElementById("clearClosedBenchmark").hidden = !state.scoreBenchmark;
+            setText("closedFilter", labels.openFilter(state.scoreBenchmark, rows.length, state.closed.length));
+            if (!rows.length) {
+                const message = state.verdictsUnavailable ? labels.loadError : state.scoreBenchmark ? labels.scoreEmpty : labels.emptyClosed;
+                body.innerHTML = `<tr><td colspan="8" class="muted-cell">${escapeHtml(message)}</td></tr>`;
                 return;
             }
-            const rows = state.closed.slice().sort((a, b) => (a.startDate < b.startDate ? 1 : -1));
             body.innerHTML = rows.map((row) => {
                 const report = state.reportsById.get(row.reportId);
                 return `
@@ -848,7 +932,7 @@
                         <td class="muted-cell">${escapeHtml(row.startDate)} → ${escapeHtml(row.endDate)}</td>
                         <td class="num">${Number.isFinite(row.daysHeld) ? row.daysHeld : "—"}</td>
                         <td class="num">${deltaCell(row.changePct)}</td>
-                        <td class="num">${relBarHtml(row.relativePct)}</td>
+                        <td class="num">${relBarHtml(row.relativePct, { lang: currentLang })}</td>
                         <td>${benchmarkTag(row.benchmarkSymbol)}</td>
                         <td>${row.migration ? `<span class="flag-tag">${escapeHtml(labels.migrationTag)}</span>` : ""}</td>
                     </tr>`;
@@ -894,7 +978,7 @@
                                 return `
                                     <div class="calib-card">
                                         <div class="calib-stance">${escapeHtml(stanceName(stance))}</div>
-                                        <div class="calib-median">${signedPct(median(vals))}</div>
+                                        <div class="calib-median">${signedPoints(median(vals), currentLang)}</div>
                                         <div class="calib-sub">${escapeHtml(labels.calibCountLabel(vals.length))}</div>
                                     </div>`;
                             }).join("")}
@@ -908,6 +992,7 @@
             state.scoreBenchmark = benchmark;
             renderScorecard();
             renderOpenTable();
+            renderClosedTable();
         }
 
         function ledgerRowId(entry, closed) {
@@ -921,12 +1006,23 @@
             return `id="${escapeHtml(id)}" tabindex="-1" class="${classes.join(" ")}"`;
         }
 
+        function revealLedgerTarget() {
+            if (location.hash === "#closedSummary") document.querySelector(".ledger-closed").open = true;
+            if (["#openHeading", "#closedSummary", "#triggerWatchHeading", "#calibHeading"].includes(location.hash)) {
+                const target = document.getElementById(location.hash.slice(1));
+                target.focus({ preventScroll: true });
+                target.scrollIntoView({ block: "start" });
+                return;
+            }
+            revealScoreRow(location.hash);
+        }
+
         function revealScoreRow(hash) {
             if (!hash.startsWith("#ledger-row-")) return;
             let id;
             try { id = decodeURIComponent(hash.slice(1)); } catch { return; }
             let row = document.getElementById(id);
-            if (!row && state.scoreBenchmark && id.startsWith("ledger-row-open-")) {
+            if (!row && state.scoreBenchmark) {
                 changeScoreBenchmark("");
                 row = document.getElementById(id);
             }
@@ -964,6 +1060,9 @@
 
             const entries = source.filter((entry) => Number.isFinite(entry.relativePct)
                 && (!state.scoreBenchmark || state.scoreBenchmark === entry.benchmarkSymbol));
+            setText("scoreDetails", labels.scoreDetails(entries.length));
+            document.getElementById("scoreDetails").href = closed ? "#closedSummary" : "#openHeading";
+            document.getElementById("scoreDetails").hidden = !entries.length;
             const groups = stanceGroups(entries, stances);
             const narrative = document.getElementById("scoreNarrative");
             const plot = document.getElementById("scorePlot");
@@ -986,7 +1085,7 @@
             };
             const href = (entry) => `#${encodeURIComponent(ledgerRowId(entry, closed))}`;
             const missLinks = misses.map((entry) =>
-                `<a href="${escapeHtml(href(entry))}">${escapeHtml(label(entry))} ${signedPct(entry.relativePct)}</a>`).join(" · ");
+                `<a href="${escapeHtml(href(entry))}">${escapeHtml(label(entry))} ${signedPoints(entry.relativePct, currentLang)}</a>`).join(" · ");
             narrative.innerHTML = `
                 <p class="score-claim"><strong>${escapeHtml(conclusion || labels.scoreCount(entries.length))}</strong></p>
                 ${missLinks ? `<p class="score-misses">${escapeHtml(labels.scoreMisses)} · ${missLinks}</p>` : ""}`;
@@ -1015,15 +1114,15 @@
                 year: "numeric", month: "short", day: "numeric", timeZone: "UTC"
             });
             const comparison = labels.trendComparison(formatDate.format(start.time), formatDate.format(last.time),
-                signedPct(start.medianRelativePct), signedPct(last.medianRelativePct),
+                signedPoints(start.medianRelativePct, currentLang), signedPoints(last.medianRelativePct, currentLang),
                 ratePct(start.nonNeutralBeatRate), ratePct(last.nonNeutralBeatRate));
             const charts = [
-                { title: labels.trendMedian, getValue: (row) => row.medianRelativePct, reference: 0, tickSize: 5, format: (value) => signedPct(value, 0) },
+                { title: labels.trendMedian, getValue: (row) => row.medianRelativePct, reference: 0, tickSize: 5, format: (value) => signedPoints(value, "en", 0) },
                 { title: labels.trendBeat, getValue: (row) => Number.isFinite(row.nonNeutralBeatRate) ? row.nonNeutralBeatRate * 100 : null,
                     reference: 50, tickSize: 10, format: (value) => `${Math.round(value)}%` }
             ];
             root.innerHTML = `
-                <p class="calibration-comparison">${escapeHtml(labels.trendScope)} ${escapeHtml(comparison)}</p>
+                <p class="calibration-comparison">${escapeHtml(labels.trendScope(last.scoredCount))} ${escapeHtml(comparison)}</p>
                 <div class="calibration-charts">${charts.map(({ title, getValue, reference, tickSize, format }, i) => {
                     const values = period.map((row) => ({ t: row.time, v: getValue(row) }));
                     const finite = values.map(({ v }) => v).filter(Number.isFinite);
@@ -1036,11 +1135,22 @@
                     const svg = lineChartSvg([{ label: title, values, className: i === 0 ? "rv-s-a" : "rv-s-b" }], {
                         yDomain: [yTicks[0], yTicks.at(-1)], yTicks, yFormat: format, refLine: reference, ariaLabel: title, breaks
                     });
-                    const latest = i === 0 ? signedPct(last.medianRelativePct) : ratePct(last.nonNeutralBeatRate);
+                    const latest = i === 0 ? signedPoints(last.medianRelativePct, currentLang) : ratePct(last.nonNeutralBeatRate);
                     return `<div><div class="calibration-chart-head"><h3>${escapeHtml(title)}</h3><strong>${latest}</strong></div>${svg || "—"}</div>`;
                 }).join("")}</div>
                 ${expansions.length ? `<p class="calibration-comparison">${escapeHtml(labels.trendBreaks)}
-                    ${expansions.map(({ date, from, to }) => `${escapeHtml(date)} (${from} → ${to})`).join(" · ")}</p>` : ""}`;
+                    ${expansions.map(({ date, from, to }) => `${escapeHtml(date)} (${from} → ${to})`).join(" · ")}</p>` : ""}
+                <details class="ledger-history">
+                    <summary>${escapeHtml(labels.trendTable)}</summary>
+                    <div class="ledger-table-wrap" tabindex="0" role="region" aria-labelledby="trendHeading">
+                        <table aria-labelledby="trendHeading">
+                            <thead><tr>${labels.trendHeaders.map((h) => `<th scope="col">${escapeHtml(h)}</th>`).join("")}</tr></thead>
+                            <tbody>${period.slice().reverse().map((row) => `
+                                <tr><th scope="row">${escapeHtml(row.date)}</th><td>${escapeHtml(row.scoredCount)}</td>
+                                <td>${signedPoints(row.medianRelativePct, currentLang)}</td><td>${ratePct(row.nonNeutralBeatRate)}</td></tr>`).join("")}</tbody>
+                        </table>
+                    </div>
+                </details>`;
         }
 
         // ─── helpers ───
@@ -1067,7 +1177,12 @@
             const name = report ? reportCompanyName(report) : reportId;
             const href = reportHref(reportId);
             const ticker = report && report.ticker ? report.ticker : "";
-            return `<a href="${escapeHtml(href)}">${escapeHtml(name)}</a>${ticker ? `<span class="ledger-ticker">${escapeHtml(ticker)}</span>` : ""}`;
+            const evolution = getLabels().evolution;
+            return `<a href="${escapeHtml(href)}">${escapeHtml(name)}</a>
+                <div class="ledger-report-meta">
+                    ${ticker ? `<span class="ledger-ticker">${escapeHtml(ticker)}</span>` : ""}
+                    <a class="ledger-evolution" href="${escapeHtml(href)}#evolution" aria-label="${escapeHtml(name + ' · ' + evolution)}">${escapeHtml(evolution)} →</a>
+                </div>`;
         }
 
         function stanceChip(stance, conviction) {
@@ -1101,13 +1216,6 @@
             if (typeof value !== "number") return "—";
             if (value >= 1000) return value.toLocaleString("en-US", { maximumFractionDigits: 0 });
             return value.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-        }
-
-        function median(values) {
-            const sorted = values.slice().sort((a, b) => a - b);
-            const mid = Math.floor(sorted.length / 2);
-            const raw = sorted.length % 2 ? sorted[mid] : (sorted[mid - 1] + sorted[mid]) / 2;
-            return Math.round(raw * 10) / 10;
         }
 
         function reportCompanyName(report) {

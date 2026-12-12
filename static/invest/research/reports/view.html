@@ -6,8 +6,9 @@
     <title>Research Report</title>
     <link rel="stylesheet" href="/invest/theme-adapter.css">
     <link rel="stylesheet" href="/invest/styles.css">
-    <link rel="stylesheet" href="/invest/research/report-style.css">
-    <link rel="stylesheet" href="/invest/research/research-viz.css">
+    <link rel="stylesheet" href="/invest/research/report-style.css?v=20261213">
+    <link rel="stylesheet" href="/invest/research/research-viz.css?v=20261213">
+    <script src="/invest/research/research-data.js?v=20261213"></script>
     <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 </head>
 <body class="research-reference-page report-detail-page">
@@ -38,6 +39,7 @@
         <aside class="toc-panel">
             <div class="toc-header" id="tocHeader">Research Modules</div>
             <nav id="tableOfContents"></nav>
+            <select id="mobileModule" aria-labelledby="tocHeader" hidden></select>
             <div class="toc-controls">
                 <div class="view-switch toc-view-switch" id="viewSwitch" role="group" aria-label="Report reading mode" hidden>
                     <button class="view-btn" type="button" data-view="module">Module View</button>
@@ -52,30 +54,35 @@
                 <div class="report-hero-controls">
                     <div class="report-badge" id="reportBadge">Personal Research Note</div>
                     <div class="report-stance" id="reportStance" hidden></div>
+                    <a href="#markdownContent" id="skipBody"></a>
                 </div>
                 <p class="report-stance-rationale" id="reportStanceRationale" hidden></p>
                 <h1 id="heroTitle">Loading...</h1>
-                <h2 id="heroSubtitle"></h2>
+                <p id="heroSubtitle"></p>
                 <div class="report-meta-info" id="heroMeta"></div>
-                <div class="report-verdict-card" id="verdictCard" hidden></div>
                 <div class="previous-report-preview" id="previousReportPreview" hidden></div>
                 <div class="mode-notice" id="modeNotice" hidden></div>
-                <div class="related-signals" id="relatedSignals" hidden></div>
+                <section id="evolution" aria-labelledby="evolutionTitle" hidden></section>
+                <details id="verdictDisclosure" class="report-more" hidden>
+                    <summary id="verdictSummary"></summary>
+                    <div class="report-verdict-card" id="verdictCard" hidden></div>
+                </details>
+                <details class="report-more" id="relatedSignals" hidden></details>
             </header>
-            <div id="markdownContent"></div>
+            <div id="markdownContent" tabindex="-1"></div>
         </article>
     </main>
 
     <script type="module">
-        import { loadResearchData, buildModel, monitoringItemsFor, verdictCardHtml, stanceChipHtml } from '/invest/research/research-viz.mjs';
+        import { loadResearchData, buildModel, monitoringItemsFor, verdictCardHtml, stanceChipHtml } from '/invest/research/research-viz.mjs?v=20261213';
+        import { validateUpdates } from '../daily-updates.mjs?v=20261213';
+        import { bindEvolution, buildEvolution, evolutionHtml, showHistory } from './evolution.mjs?v=20261213';
         import {
             buildModuleDiff,
             buildReportModules,
             REPORT_MODULES,
         } from './report-module-parser.mjs';
 
-        const REPORTS_DATA_URL = '/invest/research/data/reports.json';
-        const SIGNALS_DATA_URL = '/invest/research/data/signals.json';
         const SUPPORTED_LANGS = ['zh', 'en'];
         const REPORT_VIEWS = ['module', 'full', 'previous'];
         const VIEW_LABELS = {
@@ -96,6 +103,9 @@
                 hidePreviousDiff: '隐藏变化对照',
                 previousModuleContent: '上一版模块内容',
                 relatedSignals: '相关信号',
+                verdictSummary: '判断依据、价格与触发条件',
+                skipBody: '读正文 ↓',
+                signalError: '证据记录暂时无法加载',
                 openSignal: '打开信号',
                 removedModule: '当前最新版已不保留该模块内容',
                 noModuleContent: '该模块暂无内容',
@@ -133,6 +143,9 @@
                 hidePreviousDiff: 'Hide changes',
                 previousModuleContent: 'Previous module content',
                 relatedSignals: 'Related signals',
+                verdictSummary: 'Rationale, prices and triggers',
+                skipBody: 'Read report ↓',
+                signalError: 'Evidence is temporarily unavailable',
                 openSignal: 'Open signal',
                 removedModule: 'This module is not retained in the latest report',
                 noModuleContent: 'No content in this module yet',
@@ -163,10 +176,16 @@
         let currentModuleDiffOpen = false;
         let reportsById = new Map();
         let signalEntries = [];
+        let evolutionModel = null;
+        let updatesUnavailable = false;
+        let signalsUnavailable = false;
+        let renderVersion = 0;
 
         document.addEventListener('DOMContentLoaded', async () => {
             bindReportProgress();
             bindThemeToggle();
+            bindEvolution(document.getElementById('evolution'));
+            window.addEventListener('hashchange', () => focusReportTarget());
             await loadReport();
         });
 
@@ -198,20 +217,17 @@
                     throw new Error('缺少报告 id 参数');
                 }
 
-                const [reportsResponse, signalsResponse] = await Promise.all([
-                    fetch(REPORTS_DATA_URL, { cache: 'no-store' }),
-                    fetch(SIGNALS_DATA_URL, { cache: 'no-store' }).catch(() => null),
+                const [reports, signals, journal] = await Promise.all([
+                    window.ResearchData.get('reports'),
+                    window.ResearchData.get('signals').catch(() => null),
+                    window.ResearchData.get('daily-updates').catch(() => null),
                 ]);
-                if (!reportsResponse.ok) {
-                    throw new Error(`加载 reports.json 失败: HTTP ${reportsResponse.status}`);
-                }
-
-                const reports = await reportsResponse.json();
                 if (!Array.isArray(reports)) {
                     throw new Error('reports.json 不是有效数组');
                 }
 
-                signalEntries = await optionalSignals(signalsResponse);
+                signalsUnavailable = !Array.isArray(signals) || signals.some(s => !s || typeof s.id !== 'string');
+                signalEntries = signalsUnavailable ? [] : signals;
                 reportsById = new Map(reports.map((item) => [item.id, item]));
                 const report = reportsById.get(reportId);
 
@@ -223,13 +239,16 @@
                 }
 
                 currentReport = report;
+                const updates = verifiedUpdates(journal, reports, signals);
+                evolutionModel = buildEvolution(report, updates);
                 currentLang = chooseLanguage(requestedLang, report.markdownFiles);
                 currentView = chooseView(requestedView, report);
-                currentModuleId = chooseModule(requestedModule);
+                const anchorModule = location.hash.startsWith('#module-') && location.hash.slice('#module-'.length);
+                currentModuleId = chooseModule(requestedModule || anchorModule);
                 currentModuleDiffOpen = chooseModuleDiff(requestedView, requestedDiff, report);
                 bindLanguageSwitch(report);
                 bindViewSwitch(report);
-                await renderReport();
+                if (await renderReport()) focusReportTarget(requestedModule);
             } catch (error) {
                 console.error('Error loading report:', error);
                 document.getElementById('heroTitle').textContent = '报告加载失败';
@@ -240,13 +259,12 @@
             }
         }
 
-        async function optionalSignals(response) {
-            if (!response || !response.ok) return [];
+        function verifiedUpdates(journal, reports, signals) {
             try {
-                const data = await response.json();
-                return Array.isArray(data) ? data : [];
+                return validateUpdates(journal, reports, signals);
             } catch (error) {
-                console.warn('Failed to load related signals:', error);
+                updatesUnavailable = true;
+                console.warn('Failed to verify research updates:', error);
                 return [];
             }
         }
@@ -317,7 +335,7 @@
                         return;
                     }
                     currentLang = targetLang;
-                    await renderReport();
+                    if (await renderReport()) focusReportTarget();
                 };
             });
         }
@@ -344,12 +362,43 @@
                     }
                     currentView = requestedView;
                     currentModuleDiffOpen = false;
-                    await renderReport();
+                    if (await renderReport(true)) focusModule();
                 };
             });
         }
 
-        async function renderReport() {
+        function focusAt(element) {
+            if (!element) return;
+            element.focus({ preventScroll: true });
+            element.scrollIntoView({ block: 'start' });
+        }
+
+        function focusModule(moduleId = currentView === 'module' ? currentModuleId : '') {
+            const section = document.getElementById('module-' + moduleId);
+            focusAt(section?.querySelector('.module-header h2') ||
+                document.querySelector('#markdownContent .module-header h2') ||
+                document.getElementById('markdownContent'));
+        }
+
+        function focusReportTarget(requestedModule = new URLSearchParams(location.search).get('module')) {
+            const hash = window.location.hash;
+            const update = new URLSearchParams(location.search).get('update');
+            const history = document.getElementById('evolution');
+            if (hash === '#markdownContent') {
+                focusModule();
+            } else if (hash.startsWith('#module-')) {
+                focusModule(hash.slice('#module-'.length));
+            } else if (!history.hidden && (hash === '#evolution' || hash === '#changes' || update)) {
+                const match = update && evolutionModel.records.find(event => event.id === 'update-' + update);
+                showHistory(history, hash === '#changes' && !match ? 'changes' : 'all', match?.id);
+                if (!match) focusAt(document.getElementById('evolutionTitle'));
+            } else if (requestedModule) {
+                focusModule(requestedModule);
+            }
+        }
+
+        async function renderReport(reading = false) {
+            const version = ++renderVersion;
             const report = currentReport;
             if (!report) {
                 throw new Error('未找到当前报告');
@@ -358,18 +407,22 @@
                 currentView = 'module';
             }
 
-            renderHero(report, currentLang);
+            const displayed = currentView === 'previous' ? getPreviousReport(report) : report;
+            renderHero(displayed, currentLang);
+            renderEvolution(displayed, currentLang);
             renderLanguageSwitch(report, currentLang);
             syncThemeButton();
             renderViewSwitch(report, currentLang);
             renderArchiveLink(report, currentLang);
             renderPreviousReportPreview(report, currentLang);
-            renderRelatedSignals(report, currentLang);
-            await renderReportModeContent(report, currentLang);
-            syncQuery();
+            renderRelatedSignals(displayed, currentLang);
+            await renderReportModeContent(report, currentLang, version);
+            if (version !== renderVersion) return false;
+            syncQuery(reading);
+            return true;
         }
 
-        async function renderReportModeContent(report, lang) {
+        async function renderReportModeContent(report, lang, version) {
             const previousReport = getPreviousReport(report);
             if (currentView === 'previous' && !previousReport) {
                 currentView = 'module';
@@ -380,6 +433,7 @@
 
             if (currentView === 'previous' && previousReport) {
                 const previousMarkdown = await fetchReportMarkdown(previousReport, lang);
+                if (version !== renderVersion) return;
                 const previousModules = buildReportModules(
                     previousMarkdown,
                     lang,
@@ -392,6 +446,7 @@
 
             if (currentView === 'full') {
                 const markdown = await fetchReportMarkdown(report, lang);
+                if (version !== renderVersion) return;
                 const currentModules = buildReportModules(markdown, lang, report.moduleContract);
                 renderModeNotice('full', report, lang, previousReport);
                 renderModuleReport(currentModules, lang, { mode: 'full' });
@@ -403,6 +458,7 @@
                     fetchReportMarkdown(report, lang),
                     fetchReportMarkdown(previousReport, lang),
                 ]);
+                if (version !== renderVersion) return;
                 const diff = buildModuleDiff(currentMarkdown, previousMarkdown, {
                     lang,
                     currentContract: report.moduleContract,
@@ -417,27 +473,40 @@
             }
 
             const markdown = await fetchReportMarkdown(report, lang);
+            if (version !== renderVersion) return;
             const currentModules = buildReportModules(markdown, lang, report.moduleContract);
             renderModeNotice('module', report, lang, previousReport);
             renderSingleModule(currentModules, lang, { mode: 'module' });
         }
 
+        const markdownRequests = new Map();
         async function fetchReportMarkdown(report, lang) {
             if (!report || !report.markdownFiles || !report.markdownFiles[lang]) {
                 throw new Error(`未配置 ${lang} 版本内容`);
             }
 
-            const response = await fetch(report.markdownFiles[lang], { cache: 'no-store' });
-            if (!response.ok) {
-                throw new Error(`加载 Markdown 失败: HTTP ${response.status}`);
+            const path = report.markdownFiles[lang];
+            if (!markdownRequests.has(path)) {
+                markdownRequests.set(path, fetch(path, { cache: 'no-store' }).then(response => {
+                    if (!response.ok) throw new Error(`加载 Markdown 失败: HTTP ${response.status}`);
+                    return response.text();
+                }).catch(error => {
+                    markdownRequests.delete(path);
+                    throw error;
+                }));
             }
-            return response.text();
+            return markdownRequests.get(path);
         }
 
         function renderModeNotice(mode, report, lang, previousReport) {
             const root = document.getElementById('modeNotice');
             if (!root) return;
 
+            if (report.isCurrent === false) {
+                root.hidden = false;
+                root.textContent = VIEW_LABELS[lang].previousMode;
+                return;
+            }
             if (!getPreviousReport(report)) {
                 root.hidden = true;
                 root.innerHTML = '';
@@ -468,7 +537,6 @@
                 : `<div class="diff-empty">${escapeHtml((VIEW_LABELS[lang] || VIEW_LABELS.en).noModuleContent)}</div>`;
             wrapReportTables(markdownContent, lang);
             renderModuleNavigation(modules, lang);
-            addSmoothScrolling();
         }
 
         function renderSingleModule(modules, lang, options = {}) {
@@ -536,7 +604,7 @@
                     <header class="module-header">
                         <div class="module-titlebar">
                             <span class="module-kicker">${escapeHtml(moduleDef.number || '')}</span>
-                            <h2>${escapeHtml(title)}</h2>
+                            <h2 tabindex="-1">${escapeHtml(title)}</h2>
                             <span class="module-rule" aria-hidden="true"></span>
                         </div>
                         <div class="module-header-actions">
@@ -590,7 +658,7 @@
             }
             button.onclick = async () => {
                 currentModuleDiffOpen = !currentModuleDiffOpen;
-                await renderReport();
+                if (await renderReport(true)) document.getElementById('moduleDiffToggle')?.focus();
             };
         }
 
@@ -606,25 +674,28 @@
             return marked.parse(content);
         }
 
-        function syncQuery() {
+        function syncQuery(reading) {
             const params = new URLSearchParams(window.location.search);
             params.set('id', currentReport.id);
             params.set('lang', currentLang);
             if (currentView === 'full' || currentView === 'previous') {
                 params.set('view', currentView);
-                params.delete('module');
+                if (reading || location.hash) params.delete('module');
                 params.delete('diff');
             } else {
                 params.delete('view');
-                params.set('module', currentModuleId);
+                if (reading || params.has('module') || currentModuleId !== 'overview') {
+                    params.set('module', currentModuleId);
+                }
                 if (currentModuleDiffOpen) {
                     params.set('diff', '1');
                 } else {
                     params.delete('diff');
                 }
             }
-            const nextUrl = `${window.location.pathname}?${params.toString()}`;
-            window.history.replaceState({}, '', nextUrl);
+            if (reading) params.delete('update');
+            const nextUrl = `${window.location.pathname}?${params.toString()}${reading ? '' : location.hash}`;
+            window.history.replaceState(window.history.state, '', nextUrl);
         }
 
         function renderHero(report, lang) {
@@ -647,6 +718,8 @@
             document.getElementById('pageControls').setAttribute('aria-label', chrome.controls);
             document.getElementById('languageSwitch').setAttribute('aria-label', chrome.languageSwitch);
             document.getElementById('reportBadge').textContent = chrome.researchNote;
+            document.getElementById('skipBody').textContent = chrome.skipBody;
+            document.getElementById('verdictSummary').textContent = chrome.verdictSummary;
             document.getElementById('reportBreadcrumbCurrent').textContent =
                 shortTicker(report.ticker || report.priceSymbol || report.id) || chrome.report;
 
@@ -680,70 +753,32 @@
             return labels[lang]?.[tier] || tier;
         }
 
+        function renderEvolution(report, lang) {
+            const root = document.getElementById('evolution');
+            root.hidden = report.isCurrent === false || !evolutionModel.records.length;
+            if (root.hidden) {
+                root.innerHTML = '';
+                return;
+            }
+            const update = new URLSearchParams(location.search).get('update');
+            root.innerHTML = evolutionHtml(evolutionModel, lang, {
+                unavailable: updatesUnavailable,
+                missing: update && !evolutionModel.records.some(record => record.id === 'update-' + update),
+            });
+        }
+
         function renderReportStance(report, lang) {
-            const root = document.getElementById('reportStance');
-            const rationaleRoot = document.getElementById('reportStanceRationale');
-            if (!root) return;
-            if (!report.stance) {
-                root.hidden = true;
-                root.textContent = '';
-                if (rationaleRoot) {
-                    rationaleRoot.hidden = true;
-                    rationaleRoot.textContent = '';
-                }
-                return;
-            }
-            // Stance v2 labels (research-hub v5) + legacy enum still carried by data.
-            const labels = {
-                zh: {
-                    'bullish': '看多',
-                    'constructive': '偏多',
-                    'neutral-watch': '中性观察',
-                    'cautious': '谨慎',
-                    'high-risk-watch': '高风险观察',
-                    'bearish-avoid': '回避',
-                },
-                en: {
-                    'bullish': 'Bullish',
-                    'constructive': 'Constructive',
-                    'neutral-watch': 'Neutral',
-                    'cautious': 'Cautious',
-                    'high-risk-watch': 'High-Risk Watch',
-                    'bearish-avoid': 'Avoid',
-                },
-            };
-            const convictionLabels = {
-                zh: { high: '高确信', medium: '中确信', low: '低确信' },
-                en: { high: 'High conviction', medium: 'Medium conviction', low: 'Low conviction' },
-            };
-            const stanceText = labels[lang]?.[report.stance] || labels.en[report.stance] || report.stance;
-            const convictionText = report.conviction
-                ? convictionLabels[lang]?.[report.conviction] || convictionLabels.en[report.conviction] || report.conviction
-                : '';
-            root.hidden = !document.getElementById('verdictCard')?.hidden;
-            root.className = `report-stance ${report.stance}`;
-            root.innerHTML = stanceChipHtml(report.stance, report.conviction, lang) || escapeHtml(convictionText ? `${stanceText} · ${convictionText}` : stanceText);
+            const chip = document.getElementById('reportStance');
+            chip.hidden = !report.stance;
+            chip.innerHTML = stanceChipHtml(report.stance, report.conviction, lang);
+            const rationale = document.getElementById('reportStanceRationale');
+            const text = report.stanceRationale;
+            rationale.hidden = report.isCurrent !== false || !text;
+            rationale.textContent = rationale.hidden ? '' : localizeSignal(text, lang);
 
-            // Current reports get the structured verdict card (stance, anchor vs last,
-            // relative performance, stance history, triggers linked to monitoring readings).
-            if (report.isCurrent !== false) {
-                if (rationaleRoot) {
-                    rationaleRoot.hidden = true;
-                    rationaleRoot.textContent = '';
-                }
-                void renderVerdictCard(report, lang);
-                return;
-            }
-
-            if (rationaleRoot) {
-                const rationale = report.stanceRationale
-                    ? (lang === 'en'
-                        ? report.stanceRationale.en || report.stanceRationale.zh
-                        : report.stanceRationale.zh || report.stanceRationale.en)
-                    : '';
-                rationaleRoot.hidden = !rationale;
-                rationaleRoot.textContent = rationale || '';
-            }
+            const current = report.isCurrent !== false && !!report.stance;
+            document.getElementById('verdictDisclosure').hidden = !current;
+            if (current) void renderVerdictCard(report, lang);
         }
 
         const narrowTriggerLayout = window.matchMedia('(max-width: 760px)');
@@ -762,17 +797,17 @@
                     reports: [...reportsById.values()]
                 }));
                 const model = await verdictModelPromise;
-                if (currentReport !== report || currentLang !== lang) return;
+                if (currentReport !== report || currentLang !== lang || currentView === 'previous') return;
                 const triggersWereOpen = root.querySelector('.report-trigger-group')?.open;
                 root.innerHTML = verdictCardHtml(report, model, lang, { enhanced: true });
                 root.hidden = !root.firstElementChild;
-                document.getElementById('reportStance').hidden = !root.hidden;
+                document.getElementById('verdictDisclosure').hidden = root.hidden;
                 if (!root.hidden) groupReportTriggers(root.firstElementChild, report, lang, triggersWereOpen);
             } catch (error) {
-                if (currentReport !== report || currentLang !== lang) return;
+                if (currentReport !== report || currentLang !== lang || currentView === 'previous') return;
                 console.warn('Failed to render verdict card:', error);
                 root.hidden = true;
-                document.getElementById('reportStance').hidden = false;
+                document.getElementById('verdictDisclosure').hidden = true;
             }
         }
 
@@ -823,6 +858,7 @@
                     button.textContent = labels.fullReport;
                 }
                 button.classList.toggle('active', button.dataset.view === currentView);
+                button.setAttribute('aria-pressed', String(button.dataset.view === currentView));
             });
         }
 
@@ -868,6 +904,11 @@
             if (!root) return;
 
             const labels = VIEW_LABELS[lang] || VIEW_LABELS.en;
+            if (signalsUnavailable) {
+                root.hidden = false;
+                root.innerHTML = `<summary>${escapeHtml(labels.relatedSignals)}</summary><p>${escapeHtml(labels.signalError)}</p>`;
+                return;
+            }
             const signals = relatedSignalsForReport(report)
                 .sort((a, b) => parseDateMs(b.date) - parseDateMs(a.date));
             if (!signals.length) {
@@ -878,7 +919,7 @@
 
             root.hidden = false;
             root.innerHTML = `
-                <div class="related-signals-title">${escapeHtml(labels.relatedSignals)}</div>
+                <summary>${escapeHtml(labels.relatedSignals)} · ${signals.length}</summary>
                 <div class="related-signals-list">
                     ${signals.map((signal) => `
                         <a class="related-signal" href="${escapeHtml(signalDashboardUrl(signal, lang))}">
@@ -996,12 +1037,20 @@
                 tocHeader.textContent = labels.moduleNavTitle;
             }
 
+            const mobile = document.getElementById('mobileModule');
+            mobile.hidden = false;
+            mobile.replaceChildren();
+            if (currentView !== 'module') mobile.add(new Option(labels.moduleNavTitle, ''));
             let tocHTML = '<ol class="module-nav-list">';
             REPORT_MODULES.forEach((moduleDef, index) => {
                 const state = moduleState.get(moduleDef.id) || moduleDef;
                 const number = state.number || String(index + 1).padStart(2, '0');
                 const label = getModuleLabel(moduleDef, lang);
                 const hasContent = !!state.hasContent;
+                const option = new Option(`${number}  ${label}`, moduleDef.id);
+                option.disabled = !hasContent;
+                option.selected = currentView === 'module' && currentModuleId === moduleDef.id;
+                mobile.add(option);
                 const statusClass = state.status ? ` module-status-${state.status}` : '';
                 const activeClass = currentView === 'module' && moduleDef.id === currentModuleId ? ' active' : '';
                 const itemContent = `
@@ -1010,7 +1059,7 @@
                 `;
                 tocHTML += `<li class="module-nav-item${hasContent ? '' : ' module-nav-missing'}${statusClass}${activeClass}">`;
                 tocHTML += hasContent
-                    ? `<button type="button" data-module="${escapeHtml(moduleDef.id)}">${itemContent}</button>`
+                    ? `<button type="button" data-module="${escapeHtml(moduleDef.id)}"${activeClass ? ' aria-current="true"' : ''}>${itemContent}</button>`
                     : `<span>${itemContent}</span>`;
                 tocHTML += '</li>';
             });
@@ -1020,37 +1069,27 @@
         }
 
         function bindModuleNavigation() {
-            const toc = document.getElementById('tableOfContents');
-            if (!toc) {
-                return;
-            }
-            toc.querySelectorAll('button[data-module]').forEach((button) => {
-                button.onclick = async () => {
-                    const moduleId = button.dataset.module;
-                    if (!REPORT_MODULES.some((moduleDef) => moduleDef.id === moduleId)) {
-                        return;
-                    }
-                    currentView = 'module';
-                    currentModuleId = moduleId;
-                    currentModuleDiffOpen = false;
-                    await renderReport();
-                };
+            const mobile = document.getElementById('mobileModule');
+            mobile.onchange = () => chooseSection(mobile.value);
+            document.querySelectorAll('#tableOfContents button[data-module]').forEach(button => {
+                button.onclick = () => chooseSection(button.dataset.module);
             });
         }
 
-        function addSmoothScrolling() {
-            document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
-                anchor.addEventListener('click', function (event) {
-                    event.preventDefault();
-                    const target = document.querySelector(this.getAttribute('href'));
-                    if (target) {
-                        target.scrollIntoView({
-                            behavior: 'smooth',
-                            block: 'start'
-                        });
-                    }
-                });
-            });
+        async function chooseSection(moduleId) {
+            if (!REPORT_MODULES.some(def => def.id === moduleId)) return;
+            currentModuleId = moduleId;
+            if (currentView !== 'module') {
+                const url = new URL(location.href);
+                url.searchParams.delete('update');
+                url.searchParams.delete('module');
+                url.hash = 'module-' + moduleId;
+                window.history.replaceState(window.history.state, '', url);
+                focusModule(moduleId);
+                return;
+            }
+            currentModuleDiffOpen = false;
+            if (await renderReport(true)) focusModule();
         }
 
         function escapeHtml(value) {

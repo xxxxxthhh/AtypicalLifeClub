@@ -2,9 +2,13 @@
 
 ## 1. Atmosphere & Identity
 
-A research command center that leads with its verdicts: information-dense, bilingual, and conclusion-first. Position carries the primary meaning (lanes, zero lines, ordering); a single stance palette and one alert colour make the book's calls and the few true exceptions scannable at a glance. Pages open with a data-generated headline, not a navigation menu.
+The research centre opens on one recent publication. Readers can search immediately, trace how a view changed, check the source and return to the same story. The library and track record have separate, shareable views. Every reading path supports Chinese and English, light and dark themes, keyboard navigation and narrow screens.
 
 ## 2. Color
+
+### Reading page
+
+The research index overrides the common foreground tokens on `.research-home`. Light mode uses `#152136` for headings, `#34455e` for copy, `#58677b` for metadata and `#2056b9` for links. Dark mode uses `#f4f6fb`, `#d1d9e8`, `#b0bdd1` and `#9cbfff` on `#141a24`. Use text and shapes alongside stance colours.
 
 ### Palette
 
@@ -143,8 +147,8 @@ All spacing is based on the existing 4px rhythm.
 
 - **Structure**: bordered hero panel with a mono kicker, title, explanatory copy, and a compact stat grid.
 - **Surface**: tonal panel with a faint 26px grid overlay using `--surface-2`, `--surface-3`, and `--border`.
-- **Variants**: research index, coverage map, monitoring dashboard, report detail.
-- **States**: loading stats use `--` placeholders. The research index replaces this hero with the Verdict Scorecard (below).
+- **Variants**: coverage map, monitoring dashboard, report detail.
+- **States**: loading stats use `--` placeholders.
 - **Accessibility**: stats are plain text, not icons; hero text must remain readable with Chinese and English copy.
 
 ### Research Role Filter
@@ -154,14 +158,28 @@ All spacing is based on the existing 4px rhythm.
 - **States**: active uses `--accent-soft` and `--accent`; inactive uses bordered neutral chips; focus rings are visible.
 - **Behavior**: filtering may dim graph nodes and reduce card lists, but should not imply positive/negative investment judgment.
 
-### Verdict Scorecard (research index, verdict ledger)
+### Research centre navigation
 
-- The scorecard has a data-generated headline and one strip plot with a lane per stance. The x-axis is `verdicts.entries[].relativePct`. All lanes share a zero line, and each lane shows a median tick and value. On narrow screens the stance label and median above each lane leave room for the entire plot.
+- The default updates view (`?view=news`) leads with one publication, its evidence date, significance and links to the timeline, report and signal. Two more titles follow. Let readers expand the other stories from that day in place.
+- Put an explicit stance publication first, then order by evidence date descending, ticker and update ID. Label the day of publication in UTC+8 separately from the date of the evidence. When today is empty, identify the most recent issue. A reader-selected empty day and a failed load each have distinct messages.
+- The seven bars count publications on consecutive calendar dates. Label each day and count, let the reader choose a day, and offer a native date list. Below 801px, stack the calendar and watch list after the stories and keep a shortcut near the lead.
+- Search opens the library (`?view=library`). Group report matches, topic matches and mentions in publication titles separately. A mention belongs to its report and can refer to another company. Keep the report list available if market data or publication verification fails.
+- Reuse the current query, filters and date when moving between sections. Browser Back should restore the open record and its position. Keep direct links to the map, ledger, monitoring dashboard, reviews and RSS.
+
+### Judgment evolution
+
+- The compact path begins at the first stance with conviction. Include each subsequent formal change. A transition from a legacy record without conviction is a framework migration. Keep those records and same-stance reviews in the detailed history.
+- Interleave stance records and verified publications by their own dates, newest day first. Preserve the original order within the same day. A nearby signal alone cannot establish why a judgment changed. Show recorded notes when available and acknowledge missing explanations.
+- The report accepts `#changes`, `#evolution` and `?id=…&update=…#evolution`. A publication ID identifies a single update even if multiple updates reuse a signal. Keep both dates, impact, next checks, the evidence link and the report's industry layer within reach.
+
+### Verdict Scorecard (track record and verdict ledger)
+
+- The scorecard has a data-generated headline and one strip plot with a lane per stance. The x-axis is `verdicts.entries[].relativePct`. All lanes share a zero line, and each lane shows a median tick and value. On narrow screens aligned median bars precede an expandable distribution. Individual rows provide a keyboard-accessible route to the same verdicts. Label relative return gaps in percentage points and price moves in percent.
 - Filled dots show correct direction, hollow alert outlines show incorrect direction, and translucent dots show neutral calls. Smaller dots indicate low conviction. Ticker labels identify the biggest misses.
-- The headline calibration metric is direction hit rate against each report’s assigned benchmark, with separate counts for open and closed calls. Neutral calls and migration intervals are excluded. The secondary homepage chart shows the book median against SMH, with breaks where the historical sample expanded.
-- The homepage freshness bar shows the data as-of date, scored chain calls, off-chain research, any chain reports awaiting a score, and the count of unrated monitoring items.
+- The headline calibration metric is direction hit rate against each report’s assigned benchmark, with separate counts for open and closed calls. Neutral calls and migration intervals are excluded. The secondary chart gives the SMH-relative median and its interval count, including neutral calls and excluding migration intervals. Breaks mark large sample expansions.
+- The track record freshness bar shows the data as-of date, scored chain calls, off-chain research, any chain reports awaiting a score, and the count of unrated monitoring items.
 
-### Stance Tile Map (research index)
+### Stance Tile Map (track record)
 
 - Chain rows follow `coverage-map.layers`. Each current report has a tile with its ticker and relative performance against its assigned benchmark. The separate row labelled “Off-chain · Price change since anchor” uses dashed tile outlines and shows each report’s price change since its anchor.
 - The tile tone indicates stance and a dashed left edge indicates low conviction. ▲ marks a breach awaiting reassessment. △ marks a breach without a linked stance trigger. ◆ marks a stance change within 45 days. Unfilled, dashed tiles in chain rows indicate planned coverage.
@@ -171,26 +189,19 @@ All spacing is based on the existing 4px rhythm.
 
 - **Structure**: stance chip and stance age; anchor → last price; price change; relative to benchmark (keyed as hit/miss); monitoring reading pips and next earnings; stance-history step chart; collapsible rationale; upgrade/downgrade columns listing linked `monitoringIds` with their reading.
 
-### Research Reading Path (retired from the index in v8)
-
-- **Structure**: three sibling anchor panels that state a reader task, its scope, and the destination: understand the chain, browse companies, or inspect recent changes.
-- **Surface**: default border and tonal background only; the arrow and focus treatment use `--accent` without encoding investment judgment.
-- **States**: hover and keyboard focus use the existing micro-motion and focus-ring rules; internal list navigation stays on the current language state.
-- **Accessibility**: each panel is one descriptive link with a localized task title and supporting sentence; the group has a localized navigation label.
-
 ### Research Collection Filter
 
-- The collection filter offers all research, the chain book, the research library, and review candidates. It works with stance, ticker-initial, and search filters. The review candidates button shows the number of matches out of all current reports.
+- The collection filter offers all research, the chain book, the research library, and review candidates. It works with stance, ticker-initial, layer and search filters. The review candidates button shows the number of matches out of all current reports.
 - **Semantics**: `chain` means a current report with `chainLayer`; reports without `chainLayer`, including benchmark-only ETF research, belong to `library`; `review` is determined by the shared rerun rule.
 - **States**: active buttons use `--accent-soft` and `--accent`; every button exposes `aria-pressed`, and the localized visible-result count updates through a polite status region.
 - **Accessibility**: controls remain native buttons, keep visible focus, and never reset another active filter when composed.
 
 ### Module Reader Shell
 
-- **Structure**: sticky left module navigation, segmented reading-mode controls, one bordered report panel, and module sections.
+- **Structure**: a sticky module list on desktop, a native module selector above the article on narrow screens, reading-mode controls and a report panel. Keep the detailed verdict and related signals expandable.
 - **Variants**: module view, full report, previous archive, diff comparison.
 - **States**: active module uses accent-soft tonal fill; missing modules remain visible but muted.
-- **Accessibility**: module buttons update the URL query and remain keyboard operable.
+- **Accessibility**: module selectors update the URL query and move focus to the selected heading. Wide financial tables scroll within labelled regions.
 
 ## 6. Motion & Interaction
 

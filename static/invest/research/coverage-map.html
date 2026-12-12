@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="/invest/theme-adapter.css">
     <link rel="stylesheet" href="/invest/styles.css">
     <link rel="stylesheet" href="/invest/research/styles.css">
-    <link rel="stylesheet" href="research-viz.css">
+    <link rel="stylesheet" href="research-viz.css?v=20261213">
     <script>
         function coverageTheme() {
             try {
@@ -70,7 +70,7 @@
             --surface-3: rgba(79, 199, 182, 0.15);
         }
 
-        .coverage-map-page :is(a, button, summary, [tabindex]):focus-visible {
+        .coverage-map-page :is(a, button, select, summary, [tabindex]):focus-visible {
             outline: 2px solid var(--accent);
             outline-offset: 2px;
         }
@@ -125,9 +125,19 @@
             border-top: 1px solid var(--coverage-line);
             list-style: none;
         }
-        .cm-layer-index li { display: flex; justify-content: space-between; align-items: baseline; gap: 0.32rem; }
-        .cm-layer-index span { color: var(--rv-muted); overflow-wrap: anywhere; font-size: 0.73rem; line-height: 1.3; }
+        .cm-layer-index li > :is(a, span) { display: flex; justify-content: space-between; align-items: center; gap: 0.32rem; min-height: 1.65rem; overflow-wrap: anywhere; font-size: 0.78rem; line-height: 1.3; }
+        .cm-layer-index a, .cm-paths a, .cm-layer-checks, .cm-reports a { color: var(--rv-accent-text); text-underline-offset: 0.16em; }
+        .cm-layer-index li > span { color: var(--rv-muted); }
         .cm-layer-index b { font-size: 0.78rem; }
+        .cm-paths, .cm-reports, .cm-check-filter { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 1rem; font-size: 0.85rem; }
+        .cm-paths { margin-top: 0.5rem; font-weight: 600; }
+        .cm-paths a, .cm-reports a, .cm-layer-checks { display: inline-flex; align-items: center; min-height: 2rem; }
+        .cm-check-filter { margin: 0.5rem 0 0.75rem; color: var(--rv-muted); }
+        .cm-check-filter[hidden] { display: none; }
+        .cm-check-filter select { min-width: 0; max-width: 100%; min-height: 2.5rem; padding: 0.25rem 0.6rem; border: 1px solid var(--coverage-line-2); border-radius: 6px; font: inherit; color: var(--coverage-ink); background: var(--coverage-panel); }
+        .cm-layer-checks { margin-top: 0.15rem; font-size: 0.8rem; }
+        .cm-reports { padding: 0 0.75rem 0.65rem; font-size: 0.8rem; color: var(--rv-muted); background: var(--coverage-panel-2); }
+        .cm-reports a { font-family: var(--coverage-mono); }
 
         .cm-section { margin-top: 1.8rem; }
         .cm-section h2, .cm-off-chain h3 { margin: 0; line-height: 1.3; letter-spacing: -0.015em; }
@@ -139,7 +149,8 @@
         .cm-section-intro { margin: 0.25rem 0 0.65rem; }
         .cm-filter { margin: 0.65rem 0; }
         .cm-skip { display: inline-block; margin-bottom: 0.45rem; color: var(--rv-accent-text); text-decoration: underline; }
-        #mapHeading { scroll-margin-top: 4.5rem; }
+        .coverage-map-page :is(#mapHeading, #checkHeading, .cm-layer) { scroll-margin-top: 5rem; }
+        .cm-layer:target { background: var(--surface-2); }
         .cm-filter button, .cm-close {
             min-height: 2rem;
             border: 1px solid var(--coverage-line-2);
@@ -204,7 +215,7 @@
         .cm-layer-heading span { color: var(--rv-muted); font-size: 0.73rem; font-weight: 500; }
         .cm-layer > div, .cm-tile, .cm-rule, .cm-rule-head > span { min-width: 0; }
         .cm-layer-description { margin-top: 0.22rem; font-size: 0.74rem; color: var(--rv-muted); }
-        .cm-layer-description summary { display: flex; align-items: baseline; gap: 0.28rem; list-style: none; cursor: pointer; }
+        .cm-layer-description summary { display: flex; align-items: baseline; min-height: 1.5rem; gap: 0.28rem; list-style: none; cursor: pointer; }
         .cm-layer-description summary::-webkit-details-marker, .cm-rule summary::-webkit-details-marker { display: none; }
         .cm-layer-description summary::before { content: "▸"; color: var(--rv-accent-text); }
         .cm-layer-description[open] summary::before { content: "▾"; }
@@ -301,6 +312,11 @@
             .coverage-map-page .shell-brand-title { gap: 0.28rem; font-size: 0.72rem; }
             .coverage-map-page .lang-opt { min-width: 2.1rem; padding-inline: 0.4rem; }
             .cm-layer-index { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .cm-layer-index li > :is(a, span) { min-height: 2rem; }
+            .cm-layer-description { font-size: 0.84rem; }
+            .cm-layer-description:not([open]) summary span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; white-space: normal; }
+            .cm-rule-head { font-size: 0.86rem; }
+            .cm-rule-signals li { display: grid; gap: 0.08rem; margin-top: 0.45rem; }
             .cm-section { margin-top: 1.4rem; }
             .cm-layer { grid-template-columns: minmax(0, 1fr); }
             .cm-tiles > li { flex-basis: calc((100% - 0.7rem) / 3); }
@@ -339,6 +355,11 @@
     <main class="shell">
         <section class="cm-hero" aria-labelledby="pageTitle">
             <h1 id="pageTitle">AI Infrastructure Coverage Map</h1>
+            <nav class="cm-paths" id="mapPaths">
+                <a href="#mapHeading" id="toLayers"></a>
+                <a href="#checkHeading" id="toChecks"></a>
+                <a href="./?view=library" id="toLibrary"></a>
+            </nav>
             <div id="coverageSummary" aria-live="polite"></div>
         </section>
 
@@ -363,8 +384,13 @@
         </section>
 
         <section class="cm-section" aria-labelledby="checkHeading">
-            <h2 id="checkHeading"></h2>
+            <h2 id="checkHeading" tabindex="-1"></h2>
             <p class="cm-section-intro" id="checkIntro"></p>
+            <div class="cm-check-filter" id="checkFilter" hidden>
+                <label for="checkLayer" id="checkLabel"></label>
+                <select id="checkLayer" aria-controls="crossCheckGrid"></select>
+                <span id="checkCount" role="status"></span>
+            </div>
             <div class="cm-rules" id="crossCheckGrid"></div>
         </section>
 
@@ -383,29 +409,33 @@
     <script type="module">
         import {
             anchorReturn, buildModel, directionOutcome, esc, isRecentChange, lastStanceChange, loadResearchData, loc, median,
-            shortTicker, signedPct, STANCE_ORDER, STANCE_TONE, stanceChipHtml, stanceLabel,
+            shortTicker, signedPct, signedPoints, STANCE_ORDER, STANCE_TONE, stanceChipHtml, stanceLabel,
             verdictCardHtml, watchQueue
-        } from './research-viz.mjs';
+        } from './research-viz.mjs?v=20261213';
 
         const labels = {
             zh: {
-                brandLink: '研究中心', brandCurrent: '覆盖地图', breadcrumb: '当前位置', language: '语言', theme: '暗色主题',
+                brandLink: '研究动态', brandCurrent: '覆盖地图', breadcrumb: '当前位置', language: '语言', theme: '暗色主题',
+                mapPaths: '浏览覆盖地图', toLibrary: '研究库 →', toLayers: '按产业层找公司 ↓', toChecks: '查看交叉校验 ↓',
                 pageTitle: 'AI 基建覆盖地图', loading: '正在加载覆盖地图…', chainHeading: '产业链泳道',
-                chainIntro: '横向浏览各层。节点显示立场和相对基准收益，筛选角色时其他节点淡出。',
+                chainIntro: '横向浏览各层。节点显示立场和相对基准的差值（pp 为百分点）。筛选角色时其他节点淡出。',
                 roleFilter: '按角色', all: '全部', coverage: '覆盖', planned: '计划覆盖',
                 reports: (n) => n + ' 篇报告', selected: (n, total) => n + ' / ' + total + ' 篇',
-                mapHeading: '各层立场与表现', mapIntro: '格内是相对各报告基准的收益。点击格子查看判断卡。',
-                relative: '相对基准收益', median: '相对收益中位数',
+                mapHeading: '各层立场与表现', mapIntro: '数字为自各自立场日起的涨跌幅与指定基准之差，单位为百分点（pp）。点公司看判断卡和判断演变。',
+                relative: '相对基准差值', median: '中位差',
                 conclusion: (n, layers) => '覆盖 ' + layers + ' 层，共 ' + n + ' 篇链上报告。',
                 layerCounts: '各层覆盖数', stanceCounts: '立场分布', skipBoard: '跳过泳道',
                 best: '最高', worst: '最低', noMedian: '暂无至少有 2 个收益样本的层。',
-                comparison: '相对收益中位数（n ≥ 2）', unfiltered: '页首汇总未筛选。',
+                comparison: '相对基准中位差（n ≥ 2）', unfiltered: '页首汇总未筛选。层级目录中仅匹配当前角色的层可跳转。',
                 plannedOnly: '无匹配报告，仅显示计划覆盖。', directionWrong: '方向判错',
                 description: '展开层级描述', noMatch: '当前角色筛选无匹配报告。', noLayers: '暂无可展示的链上报告。',
                 otherHeading: '链外报告 · 自锚点涨跌', absolute: '自锚点涨跌',
                 otherIntro: (n) => '共 ' + n + ' 篇，按设计不纳入判断台账。', offFilter: '链外报告没有产业链角色。切回「全部」可查看。',
-                checkHeading: '交叉校验 · 规则与信号', checkIntro: '现行规则按关联信号数排序。展开规则可查看最近 5 条信号。',
-                ifLabel: '如果', thenLabel: '则', signalCount: (n) => n + ' 条信号', latest: '最近命中',
+                checkHeading: '交叉校验 · 规则与信号', checkIntro: '展开规则查看最近 5 条关联信号。选定产业层后，只列出明确关联该层现行报告的信号。有关联不代表条件已经成立。',
+                checksUnavailable: '信号数据暂不可用，无法按产业层筛选。下方保留全部校验规则。',
+                checkLabel: '按信号关联的产业层查看', allLayers: '全部产业层', checksForLayer: '本层交叉校验 ↓',
+                checkCount: (n) => n + ' 条规则', linkedReports: '以上信号关联的判断演变', noLayerChecks: '该层暂无明确关联的交叉校验信号。',
+                ifLabel: '如果', thenLabel: '则', signalCount: (n) => n + ' 条信号', latest: '最新信号',
                 noSignals: '暂无关联信号', missingSignals: '信号数据暂不可用。', noChecks: '暂无交叉校验规则。', retired: '已退役',
                 pending: '待重新裁定', adjudicated: '已重新裁定', inferred: '按规则推断',
                 pendingReports: (n) => n + ' 份报告待重新裁定',
@@ -414,24 +444,28 @@
                 loadError: '覆盖地图数据加载失败，请稍后重试。'
             },
             en: {
-                brandLink: 'Research', brandCurrent: 'Coverage map', breadcrumb: 'Breadcrumb', language: 'Language', theme: 'Dark theme',
+                brandLink: 'Research updates', brandCurrent: 'Coverage map', breadcrumb: 'Breadcrumb', language: 'Language', theme: 'Dark theme',
+                mapPaths: 'Explore the coverage map', toLibrary: 'Library →', toLayers: 'Companies by layer ↓', toChecks: 'Cross-checks ↓',
                 pageTitle: 'AI Infrastructure Coverage Map', loading: 'Loading coverage map…', chainHeading: 'Value-chain lanes',
-                chainIntro: 'Scroll across layers. Each node shows its stance and benchmark-relative return. Filtering dims other roles.',
+                chainIntro: 'Scroll across layers. Each node shows its stance and difference from its benchmark in percentage points (pp). Filtering dims other roles.',
                 roleFilter: 'By role', all: 'All', coverage: 'Coverage', planned: 'Planned coverage',
                 shortRoles: { 'architecture-check': 'Arch. check', dashboard: 'Dash.' },
                 reports: (n) => n + (n === 1 ? ' report' : ' reports'), selected: (n, total) => n + ' of ' + total + ' reports',
-                mapHeading: 'Stance and performance by layer', mapIntro: 'Tiles show returns relative to each report’s benchmark. Select a tile to open its verdict card.',
-                relative: 'Return vs benchmark', median: 'Median relative return',
+                mapHeading: 'Stance and performance by layer', mapIntro: 'Each tile shows the difference from the assigned benchmark since its stance date, in percentage points (pp). Open a company for its verdict and history.',
+                relative: 'Difference vs benchmark', median: 'Median gap',
                 conclusion: (n, layers) => 'Coverage spans ' + layers + ' layers and ' + n + ' chain reports.',
                 layerCounts: 'Coverage counts by layer', stanceCounts: 'Stance distribution', skipBoard: 'Skip value-chain lanes',
                 best: 'Highest', worst: 'Lowest', noMedian: 'No layer has at least two relative returns.',
-                comparison: 'Median relative return (n ≥ 2)', unfiltered: 'Overview shows all reports.',
+                comparison: 'Median difference vs benchmark (n ≥ 2)', unfiltered: 'Counts include all reports. Only layers matching this role are linked.',
                 plannedOnly: 'No matching reports. Showing planned coverage.', directionWrong: 'Direction wrong',
                 description: 'Expand layer description', noMatch: 'No reports match this role.', noLayers: 'No chain reports available.',
                 otherHeading: 'Off-chain reports · Price change since anchor', absolute: 'Price change since anchor',
                 otherIntro: (n) => n + ' reports outside the verdict ledger by design.', offFilter: 'Off-chain reports have no chain role. Select “All” to view them.',
-                checkHeading: 'Cross-checks · Rules and signals', checkIntro: 'Active rules are sorted by linked signal count. Open a rule to see its five most recent signals.',
-                ifLabel: 'If', thenLabel: 'Then', signalCount: (n) => n + (n === 1 ? ' signal' : ' signals'), latest: 'Latest match',
+                checkHeading: 'Cross-checks · Rules and signals', checkIntro: 'Open a rule for the five latest signals. Selecting a layer limits results to signals explicitly linked to current reports in that layer. A link alone does not establish the condition.',
+                checksUnavailable: 'Signal data is unavailable, so the layer filter is paused. All cross-check rules are shown below.',
+                checkLabel: 'Filter signals by linked layer', allLayers: 'All layers', checksForLayer: 'Layer cross-checks ↓',
+                checkCount: (n) => n + (n === 1 ? ' rule' : ' rules'), linkedReports: 'Verdict histories linked to these signals', noLayerChecks: 'No cross-check signals explicitly linked to this layer.',
+                ifLabel: 'If', thenLabel: 'Then', signalCount: (n) => n + (n === 1 ? ' signal' : ' signals'), latest: 'Latest signal',
                 noSignals: 'No linked signals', missingSignals: 'Signal data unavailable.', noChecks: 'No cross-check rules available.', retired: 'Retired',
                 pending: 'Pending reassessment', adjudicated: 'Reassessed', inferred: 'Inferred by rule',
                 pendingReports: (n) => n + (n === 1 ? ' report' : ' reports') + ' with a breach pending reassessment',
@@ -471,9 +505,11 @@
             return { sample: values.length, value: median(values) };
         }
 
-        function returnLabel(value, directionWrong, className = '') {
+        function returnLabel(value, directionWrong, className = '', relative = true) {
             const classes = [className, directionWrong && 'cm-direction-miss'].filter(Boolean).join(' ');
-            return '<span class="' + classes + '">' + signedPct(value) + (directionWrong ? ' <span aria-hidden="true">×</span>' : '') + '</span>';
+            // Only the compact tiles use pp. Section keys, tooltips and accessible names explain the unit.
+            const label = relative ? signedPoints(value, 'en') : signedPct(value);
+            return '<span class="' + classes + '">' + label + (directionWrong ? ' <span aria-hidden="true">×</span>' : '') + '</span>';
         }
 
         function stanceCounts(reports) {
@@ -508,7 +544,7 @@
             const medians = allLayers.map(({ layer, reports }) => ({ layer, ...layerReturnStats(reports) }))
                 .filter(({ sample }) => sample >= 2).sort((a, b) => b.value - a.value);
             const edge = (value) => medians.filter((entry) => entry.value === value)
-                .map(({ layer, sample }) => esc(localize(layer.title)) + ' <strong>' + signedPct(value) + '</strong> (n=' + sample + ')')
+                .map(({ layer, sample }) => esc(localize(layer.title)) + ' <strong>' + signedPoints(value, lang) + '</strong> (n=' + sample + ')')
                 .join(lang === 'zh' ? '、' : ', ');
             const performance = medians.length
                 ? esc(t.comparison) + ' · ' + esc(t.best) + ' ' + edge(medians[0].value) + ' · ' + esc(t.worst) + ' ' + edge(medians.at(-1).value)
@@ -519,7 +555,11 @@
                 '<div class="cm-stance-key" role="group" aria-label="' + esc(t.stanceCounts) + '">' +
                 stanceCounts(reports).map(({ stance, count }) => '<span>' + stanceChipHtml(stance, null, lang) + '<b>' + count + '</b></span>').join('') + '</div>' +
                 '<ul class="cm-layer-index" role="list" aria-label="' + esc(t.layerCounts) + '">' +
-                allLayers.map(({ layer, reports }) => '<li><span>' + esc(localize(layer.title)) + '</span><b>' + reports.length + '</b></li>').join('') + '</ul>';
+                allLayers.map(({ layer, reports, planned }) => {
+                    const content = '<span>' + esc(localize(layer.title)) + '</span><b>' + reports.length + '</b>';
+                    const visible = reports.some(roleMatches) || (selectedRole === 'all' && planned.length);
+                    return '<li>' + (visible ? '<a href="#layer-' + esc(layer.id) + '">' + content + '</a>' : '<span>' + content + '</span>') + '</li>';
+                }).join('') + '</ul>';
         }
 
         function renderRoleFilters() {
@@ -557,7 +597,7 @@
             const value = relativeReturn(report);
             const miss = directionOutcome(report.stance, value) === 'miss';
             const label = [companyName(report), ticker(report), stanceLabel(report.stance, lang), roleText,
-                text().relative + ' ' + signedPct(value), miss && text().directionWrong].filter(Boolean).join(' · ');
+                text().relative + ' ' + signedPoints(value, lang), miss && text().directionWrong].filter(Boolean).join(' · ');
             return '<li><a class="cm-node ' + tone(report.stance) + (roleMatches(report) ? '' : ' cm-node-muted') +
                 '" href="' + esc(reportUrl(report)) + '" aria-label="' + esc(label) + '" title="' + esc(label) + '">' +
                 '<span class="cm-node-top"><strong>' + esc(ticker(report)) + '</strong>' + returnLabel(value, miss) + '</span>' +
@@ -592,11 +632,14 @@
             const t = text();
             const { sample, value } = layerReturnStats(matches);
             const size = selectedRole === 'all' ? '(n=' + sample + ')' : '(n=' + sample + ' / ' + reports.length + ')';
-            return '<article class="cm-layer" data-layer="' + esc(layer.id) + '"><div>' +
+            const checks = Array.isArray(model.data.signals)
+                ? '<a class="cm-layer-checks" href="' + esc(checksHref(layer.id)) + '" aria-label="' +
+                    esc(localize(layer.title) + ' · ' + t.checksForLayer) + '">' + esc(t.checksForLayer) + '</a>' : '';
+            return '<article class="cm-layer" data-layer="' + esc(layer.id) + '" id="layer-' + esc(layer.id) + '" tabindex="-1"><div>' +
                 '<h3 class="cm-layer-heading">' + esc(localize(layer.title)) + ' <span>' + esc(t.reports(matches.length)) + '</span></h3>' +
                 renderLayerDescription(layer) + '<div class="cm-layer-stats">' + distributionBar(stanceCounts(matches)) +
-                '<span>' + esc(t.median) + ' <strong class="cm-number">' + signedPct(value) + '</strong> ' + size + '</span>' +
-                (matches.length ? '' : '<span>' + esc(t.plannedOnly) + '</span>') + '</div>' +
+                '<span>' + esc(t.median) + ' <strong class="cm-number">' + signedPoints(value, lang) + '</strong> ' + size + '</span>' +
+                (matches.length ? '' : '<span>' + esc(t.plannedOnly) + '</span>') + '</div>' + checks +
                 '</div><ul class="cm-tiles" role="list">' + matches.map(renderTile).join('') + planned.map((item) => renderPlanned(item)).join('') + '</ul></article>';
         }
 
@@ -613,13 +656,14 @@
             const breachLabel = pending ? t.pendingBreach + (pending.inferred ? ' · ' + t.inferred : '') :
                 unlinked ? t.breach + ' · ' + t.unlinked + ' · ' + t.inferred : '';
             const accessible = [ticker(report), company, report.stance ? stanceLabel(report.stance, lang) : t.noStance,
-                (report.chainLayer ? t.relative : t.absolute) + ' ' + signedPct(value), miss && t.directionWrong, breachLabel, recent && t.recent].filter(Boolean).join(' · ');
+                report.chainLayer ? t.relative + ' ' + signedPoints(value, lang) : t.absolute + ' ' + signedPct(value),
+                miss && t.directionWrong, breachLabel, recent && t.recent].filter(Boolean).join(' · ');
             return '<li><a class="cm-tile ' + tileClass + '" href="' + esc(reportUrl(report)) + '" title="' + esc(accessible) +
                 '" aria-label="' + esc(accessible) + '"' + (report.stance ? ' data-report-id="' + esc(report.id) + '" aria-haspopup="dialog"' : '') +
                 '><span class="cm-tile-top"><strong class="cm-number">' + esc(ticker(report)) + '</strong><span class="cm-tile-badges" aria-hidden="true">' +
                 (pending ? '<span class="cm-breach">▲</span>' : unlinked ? '<span class="cm-breach">△</span>' : '') + (recent ? '<span class="cm-change">◆</span>' : '') + '</span></span>' +
                 '<span class="cm-company">' + esc(company) + '</span><span class="cm-tile-foot">' +
-                (chip(report) || '<span class="cm-company">' + esc(t.noStance) + '</span>') + returnLabel(value, miss, 'cm-number') + '</span></a></li>';
+                (chip(report) || '<span class="cm-company">' + esc(t.noStance) + '</span>') + returnLabel(value, miss, 'cm-number', Boolean(report.chainLayer)) + '</span></a></li>';
         }
 
         function rememberDetails(root, key, open) {
@@ -649,31 +693,60 @@
                 '<span><span class="cm-direction-miss" aria-hidden="true">×</span> ' + esc(t.directionWrong) + '</span>';
         }
 
+        function checksHref(layerId) {
+            const url = new URL(location.href);
+            if (layerId) url.searchParams.set('checks', layerId);
+            else url.searchParams.delete('checks');
+            url.hash = 'checkHeading';
+            return url.href;
+        }
+
         function renderCrossChecks() {
             const t = text();
             const root = $('crossCheckGrid');
             rememberDetails(root, 'rule', openRules);
-            const checks = (coverage.crossChecks || []).map((check) => ({ check, signals: signalsByRule.get(check.id) || [] }));
+            const unavailable = !Array.isArray(model.data.signals);
+            const requested = new URLSearchParams(location.search).get('checks');
+            const scope = !unavailable && allLayers.find(({ layer }) => layer.id === requested);
+            $('checkIntro').textContent = unavailable ? t.checksUnavailable : t.checkIntro;
+            $('checkFilter').hidden = unavailable;
+            $('checkLayer').innerHTML = '<option value="">' + esc(t.allLayers) + '</option>' +
+                allLayers.map(({ layer }) => '<option value="' + esc(layer.id) + '">' + esc(localize(layer.title)) + '</option>').join('');
+            $('checkLayer').value = scope ? scope.layer.id : '';
+            // A layer association requires both an explicit rule and a current report ID
+            // on the same signal. Tickers mentioned in prose do not establish a link.
+            const reports = new Map((scope ? scope.reports : model.current).map((report) => [report.id, report]));
+            const checks = (coverage.crossChecks || []).map((check) => {
+                const signals = signalsByRule.get(check.id) || [];
+                return { check, signals: scope ? signals.filter((signal) => signal.reportIds?.some((id) => reports.has(id))) : signals };
+            }).filter(({ signals }) => !scope || signals.length);
+            $('checkCount').textContent = t.checkCount(checks.length);
             checks.sort((a, b) => Number(a.check.status === 'retired') - Number(b.check.status === 'retired') ||
                 b.signals.length - a.signals.length || String(b.signals[0]?.date || '').localeCompare(String(a.signals[0]?.date || '')));
             root.innerHTML = checks.map(({ check, signals }) => {
                 const retired = check.status === 'retired';
                 const field = (key, label) => '<span><span class="cm-rule-label">' + esc(label) + '</span><span class="cm-rule-copy">' +
                     esc(localize(check[key]).replace(descriptionStarts[lang][key], '')) + '</span></span>';
-                const recent = signals.slice(0, 5).map((signal) => {
+                const shown = signals.slice(0, 5);
+                const recent = shown.map((signal) => {
                     const hash = '#signal-' + String(signal.id).replace(/[^A-Za-z0-9_-]/g, '-');
                     const url = localizedHref('monitoring-dashboard.html', hash);
                     return '<li>' + formatDate(signal.date) + '<a href="' + esc(url) + '">' + esc(localize(signal.title) || signal.id) + '</a></li>';
                 });
-                const unavailable = !Array.isArray(model.data.signals);
+                const linked = [...new Set(shown.flatMap((signal) => signal.reportIds || []))]
+                    .map((id) => reports.get(id)).filter(Boolean);
+                const histories = linked.length ? '<div class="cm-reports"><span>' + esc(t.linkedReports) + '</span>' +
+                    linked.map((report) => '<a href="' + esc(reportUrl(report)) + '#evolution">' +
+                        esc(ticker(report)) + ' →</a>').join('') + '</div>' : '';
                 return '<details class="cm-rule" data-rule="' + esc(check.id) + '"' + (openRules.has(check.id) ? ' open' : '') + '>' +
                     '<summary class="cm-rule-head">' + field('if', t.ifLabel) + field('then', t.thenLabel) + '<span class="cm-rule-meta">' +
                     '<strong>' + esc(unavailable ? '—' : t.signalCount(signals.length)) + '</strong>' +
                     '<span class="cm-rule-date">' + esc(t.latest) + ' ' + formatDate(signals[0]?.date) + '</span>' +
                     (retired ? '<span class="cm-rule-date">' + esc(t.retired) + '</span>' : '') + '</span></summary>' +
                     (retired && check.retirementNote ? '<p class="cm-rule-note">' + esc(localize(check.retirementNote)) + '</p>' : '') +
-                    (recent.length ? '<ol class="cm-rule-signals">' + recent.join('') + '</ol>' : empty(unavailable ? t.missingSignals : t.noSignals)) + '</details>';
-            }).join('') || empty(t.noChecks);
+                    (recent.length ? '<ol class="cm-rule-signals">' + recent.join('') + '</ol>' : empty(unavailable ? t.missingSignals : t.noSignals)) +
+                    histories + '</details>';
+            }).join('') || empty(scope ? t.noLayerChecks : t.noChecks);
         }
 
         function renderVerdict(report) {
@@ -700,14 +773,17 @@
             syncLanguageQuery(lang);
             renderLanguageSwitchUI(lang);
             $('breadcrumb').setAttribute('aria-label', t.breadcrumb);
+            $('mapPaths').setAttribute('aria-label', t.mapPaths);
             $('languageSwitch').setAttribute('aria-label', t.language);
             syncTheme();
-            for (const id of ['brandLink', 'brandCurrent', 'chainHeading', 'chainIntro', 'skipBoard', 'mapHeading', 'mapIntro', 'otherHeading', 'checkHeading', 'checkIntro', 'backToResearch', 'toMonitoring']) {
+            for (const id of ['brandLink', 'brandCurrent', 'toLibrary', 'toLayers', 'toChecks', 'chainHeading', 'chainIntro', 'skipBoard', 'mapHeading', 'mapIntro', 'otherHeading', 'checkHeading', 'checkIntro', 'checkLabel', 'backToResearch', 'toMonitoring']) {
                 $(id).textContent = t[id];
             }
             $('pageTitle').textContent = localize(coverage?.page?.title) || t.pageTitle;
             $('disclaimerText').textContent = localize(coverage?.page?.disclaimer);
             $('brandLink').href = localizedHref('./');
+            $('toLibrary').href = localizedHref('./') + '&view=library';
+            $('toChecks').href = checksHref('');
             $('backToResearch').href = localizedHref('./');
             $('toMonitoring').href = localizedHref('monitoring-dashboard.html');
         }
@@ -806,9 +882,27 @@
             renderMaps();
         });
 
+        $('checkLayer').addEventListener('change', (event) => {
+            history.replaceState(history.state, '', checksHref(event.target.value));
+            renderCrossChecks();
+        });
+        window.addEventListener('popstate', () => {
+            if (coverage) renderCrossChecks();
+        });
+
         document.querySelector('main').addEventListener('click', (event) => {
+            if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+            const jump = event.target.closest('.cm-layer-checks, #toChecks');
+            if (jump && coverage) {
+                event.preventDefault();
+                if (jump.href !== location.href) history.pushState(null, '', jump.href);
+                renderCrossChecks();
+                $('checkHeading').focus({ preventScroll: true });
+                $('checkHeading').scrollIntoView();
+                return;
+            }
             const tile = event.target.closest('a[data-report-id]');
-            if (!tile || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+            if (!tile) return;
             const dialog = $('verdictDialog');
             if (typeof dialog.showModal !== 'function') return;
             renderVerdict(model.reportById.get(tile.dataset.reportId));
@@ -835,6 +929,10 @@
         }
         prepareData(loadedData);
         renderPage();
+        // Dynamic rows and the sections below them settle only after the data loads.
+        if (location.hash.startsWith('#layer-') || ['#mapHeading', '#checkHeading'].includes(location.hash)) {
+            $(location.hash.slice(1))?.scrollIntoView();
+        }
 
         function sortLayerReports(reports) {
             return [...reports].sort((left, right) => {

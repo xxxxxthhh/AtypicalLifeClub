@@ -6,13 +6,8 @@ let layerTitles = new Map();
 let reportsLoadFailed = false;
 let pricesLoadedSuccessfully = false;
 let currentLang = chooseInitialLanguage();
-const REPORTS_DATA_URL = '/invest/research/data/reports.json';
-const PRICES_DATA_URL = '/invest/research/data/prices.json';
 const CURRENCY_DATA_URL = '/invest/currency/data/historical.json';
 const METALS_DATA_URL = '/invest/metals/data/historical.json';
-const SIGNALS_DATA_URL = '/invest/research/data/signals.json';
-const VERDICTS_DATA_URL = '/invest/research/data/verdicts.json';
-const COVERAGE_DATA_URL = '/invest/research/data/coverage-map.json';
 const STANCE_SORT = { bullish: 0, constructive: 1, 'neutral-watch': 2, cautious: 3, 'high-risk-watch': 4, 'bearish-avoid': 5 };
 const STANCE_TONES = { bullish: 'pos', constructive: 'pos', 'neutral-watch': 'neutral', cautious: 'caution', 'high-risk-watch': 'neg', 'bearish-avoid': 'neg' };
 
@@ -50,42 +45,13 @@ const CONVICTION_LABELS = {
     }
 };
 
-const COVERAGE_TIER_LABELS = {
-    zh: {
-        seed: '初览 / Seed',
-        lite: '精简 / Lite',
-        full: '完整 / Full'
-    },
-    en: {
-        seed: 'Seed',
-        lite: 'Lite',
-        full: 'Full'
-    }
-};
-
 const I18N = {
     zh: {
         documentTitle: 'Invest Research | Atypical Life Club',
-        shellSubtitle: '公司研究与深度跟踪',
-        navBack: '返回 Blog',
-        heroTitle: '研报中心',
-        heroSubtitle: '先选择阅读路径，再组合筛选当前研究集，同时保留上下文。',
-        coverageLink: 'AI 基建覆盖地图 / 研究思路',
-        monitoringLink: '全书监控仪表盘',
-        ledgerLink: '判断记录',
-        reviewsLink: '半年度复盘',
-        rssLink: 'RSS 订阅',
-        statReports: '研报数量',
-        statCompanies: '覆盖公司',
-        statUpdated: '最近更新',
-        pathNavAria: '研究阅读路径',
-        pathChainTitle: '理解产业链',
-        pathChainCopy: '沿着 AI 基建层级阅读，并理解每篇报告承担的验证角色。',
-        pathBrowseTitle: '浏览公司',
-        pathBrowseCopy: '按研究集合与立场筛选最新公司和 ETF 研究。',
-        pathRecentTitle: '查看近期变化',
-        pathRecentCopy: '检查监控信号、复核候选与跨链验证。',
         listTitle: '全部研究',
+        searchTitle: '搜索结果',
+        filteredTitle: '筛选结果',
+        linkedCount: (n, u) => `${u} 条更新 · 关联 ${n} 份研究`,
         themeToggle: '深色模式',
         metalGold: '黄金',
         metalCopper: '铜',
@@ -94,7 +60,7 @@ const I18N = {
         collectionAria: '研究集合筛选',
         collectionAll: '全部研究',
         collectionChain: '产业链研究',
-        collectionLibrary: '研究资料库',
+        collectionLibrary: '其他研究',
         collectionReview: '待复核',
         stanceFilterLabel: '立场',
         stanceFilterAria: '按立场筛选研报',
@@ -102,19 +68,30 @@ const I18N = {
         homeLoading: '加载中…',
         homeLinksAria: '研究栏目',
         verdictDrawerAria: '判断卡',
-        searchPlaceholder: '搜索代码 / 公司 / 标题',
-        searchAria: '搜索研报',
+        searchPlaceholder: '搜公司、代码、主题或更新标题',
+        searchAria: '搜索公司、代码、主题或研究更新标题',
+        layerFilterLabel: '产业层',
+        moreFilters: '研究集合、立场与首字母',
+        clearFilters: '清除条件',
+        reportMatches: n => `匹配 ${n} 份研究`,
+        relatedUpdates: (n, u) => `${u} 条更新来自 ${n} 份研究`,
+        directMatches: '公司、代码或报告名',
+        topicMatches: '产业层或标签相关',
+        updateMatches: '更新标题提及',
+        mentionHint: '按更新所属报告分组。标题也可能提及其他公司。',
+        updateCount: n => `${n} 条`,
+        moreMentions: n => `另有 ${n} 条提及`,
+        updateDates: (d, e) => `收录 ${d} · 证据 ${e}`,
+        updateError: '暂时无法搜索更新标题，仍可查找报告。',
+        updateLoading: '正在检索更新标题…',
+        evolution: '判断演变',
+        points: '个百分点',
+        reviewError: '价格数据暂不可用，无法筛选待复核报告。',
+        dateRange: (start, end) => `${start} 至 ${end}`,
         letterAria: '按代码首字母筛选',
         loadError: '研报元数据加载失败，请稍后重试。',
         emptyFiltered: '当前筛选条件下暂无研报。',
         reportFallbackTitle: '研究报告',
-        reportDate: '报告日期',
-        updated: '更新',
-        readReport: '阅读完整报告',
-        noPriceData: '无价格数据',
-        priceDataAsOf: (date) => `数据截至 ${date}`,
-        sinceReport: (change, date) => `自报告 ${change}（基准 ${date}）`,
-        rerunCandidate: '复核候选 / rerun candidate',
         latestSignal: '最新信号',
         colCompany: '公司', colStance: '立场', colRelative: '相对基准', colChange: '期间涨跌', colLayer: '链层', colUpdated: '更新',
         sortLabel: '排序', sortUpdated: '最近更新', sortRelative: '相对表现', sortStance: '立场', sortTicker: '代码',
@@ -124,26 +101,10 @@ const I18N = {
     },
     en: {
         documentTitle: 'Invest Research | Atypical Life Club',
-        shellSubtitle: 'Company Notes & Deep Dives',
-        navBack: 'Back to Blog',
-        heroTitle: 'Research Center',
-        heroSubtitle: 'Choose a reading path, then narrow the current research set without losing context.',
-        coverageLink: 'AI Infrastructure Coverage Map',
-        monitoringLink: 'Book-Level Monitoring Dashboard',
-        ledgerLink: 'Verdict Ledger',
-        reviewsLink: 'Semiannual Reviews',
-        rssLink: 'RSS Feed',
-        statReports: 'Reports',
-        statCompanies: 'Companies',
-        statUpdated: 'Latest Update',
-        pathNavAria: 'Research reading paths',
-        pathChainTitle: 'Understand the chain',
-        pathChainCopy: 'Follow the AI infrastructure layers and the role each report plays.',
-        pathBrowseTitle: 'Browse companies',
-        pathBrowseCopy: 'Filter the latest company and ETF research by collection and stance.',
-        pathRecentTitle: 'Inspect recent changes',
-        pathRecentCopy: 'Review monitoring signals, rerun candidates, and cross-checks.',
         listTitle: 'All research',
+        searchTitle: 'Search results',
+        filteredTitle: 'Filtered reports',
+        linkedCount: (n, u) => `${u} update${u === 1 ? '' : 's'} across ${n} report${n === 1 ? '' : 's'}`,
         themeToggle: 'Dark mode',
         metalGold: 'Gold',
         metalCopper: 'Copper',
@@ -152,7 +113,7 @@ const I18N = {
         collectionAria: 'Research collection filter',
         collectionAll: 'All research',
         collectionChain: 'Chain book',
-        collectionLibrary: 'Research library',
+        collectionLibrary: 'Off-chain research',
         collectionReview: 'Review candidates',
         stanceFilterLabel: 'Stance',
         stanceFilterAria: 'Filter reports by stance',
@@ -160,19 +121,30 @@ const I18N = {
         homeLoading: 'Loading…',
         homeLinksAria: 'Research sections',
         verdictDrawerAria: 'Verdict card',
-        searchPlaceholder: 'Search ticker / company / title',
-        searchAria: 'Search reports',
+        searchPlaceholder: 'Company, ticker or topic',
+        searchAria: 'Search companies, tickers, topics or update titles',
+        layerFilterLabel: 'Layer',
+        moreFilters: 'Collection, stance and ticker initial',
+        clearFilters: 'Clear filters',
+        reportMatches: n => `${n} matching report${n === 1 ? '' : 's'}`,
+        relatedUpdates: (n, u) => `${u} update${u === 1 ? '' : 's'} from ${n} report${n === 1 ? '' : 's'}`,
+        directMatches: 'Company, ticker or report title',
+        topicMatches: 'Related layers or tags',
+        updateMatches: 'Mentions in update titles',
+        mentionHint: 'Grouped by the report each update belongs to. A title may mention other companies.',
+        updateCount: n => `${n} update${n === 1 ? '' : 's'}`,
+        moreMentions: n => `${n} more mention${n === 1 ? '' : 's'}`,
+        updateDates: (d, e) => `Published ${d} · Evidence ${e}`,
+        updateError: 'Update titles are unavailable. You can still search reports.',
+        updateLoading: 'Searching update titles…',
+        evolution: 'Thesis history',
+        points: 'pp',
+        reviewError: 'Review candidates are unavailable while price data is offline.',
+        dateRange: (start, end) => `${start} to ${end}`,
         letterAria: 'Filter by ticker initial',
         loadError: 'Report metadata failed to load. Please try again later.',
         emptyFiltered: 'No reports match the current filters.',
         reportFallbackTitle: 'Research Report',
-        reportDate: 'Report date',
-        updated: 'Updated',
-        readReport: 'Read full report',
-        noPriceData: 'No price data',
-        priceDataAsOf: (date) => `Data as of ${date}`,
-        sinceReport: (change, date) => `${change} since report (basis ${date})`,
-        rerunCandidate: 'Rerun candidate',
         latestSignal: 'Latest signal',
         colCompany: 'Company', colStance: 'Stance', colRelative: 'vs benchmark', colChange: 'Price change', colLayer: 'Layer', colUpdated: 'Updated',
         sortLabel: 'Sort', sortUpdated: 'Latest update', sortRelative: 'Relative performance', sortStance: 'Stance', sortTicker: 'Ticker',
@@ -182,39 +154,45 @@ const I18N = {
     }
 };
 
-const filterState = {
-    collection: 'all',
-    stance: 'all',
-    letter: 'all',
-    query: '',
-    sort: 'updated'
-};
+const filterState = window.ResearchLibrary.readFilters(new URLSearchParams(location.search));
+let reportsReady = false;
+let journalEntries; // undefined until validated, null on load/validation failure
+
+// The journal module can finish before DOMContentLoaded or after the directory.
+window.addEventListener('research:updates', ({ detail }) => {
+    journalEntries = Array.isArray(detail) ? detail : null;
+    if (reportsReady && filterState.query.trim()) renderReports();
+});
 
 document.addEventListener('DOMContentLoaded', async () => {
     bindThemeToggle();
     bindLanguageSwitch();
     applyStaticTranslations();
     bindRowNavigation();
-    await loadReportsData();
     setupFilters();
-    setupSearch();
-    buildLetterStrip();
+    syncFilterControls();
+    window.addEventListener('popstate', restoreFilters);
+    // Prices and benchmark results are optional for reading the journal.
+    let supplemental;
+    const openDirectory = () => {
+        renderReports();
+        supplemental ??= Promise.all([loadPricesData(), loadVerdictsData(), loadLayerTitles()]).then(() => {
+            renderLayerFilter();
+            renderReports();
+        });
+    };
+    window.addEventListener('research:library', openDirectory);
+    if (!document.getElementById('report-list').hidden) openDirectory();
+    await loadReportsData();
+    reportsReady = true;
+    syncFilterControls();
     renderReports();
-    updateStats();
-    void Promise.all([loadPricesData(), loadVerdictsData(), loadLayerTitles()])
-        .then(() => renderReports())
-        .catch((error) => console.error('Failed to render reports after price refresh:', error));
-    await loadMarketContext();
+    void loadMarketContext();
 });
 
 async function loadReportsData() {
     try {
-        const response = await fetch(REPORTS_DATA_URL, { cache: 'no-store' });
-        if (!response.ok) {
-            throw new Error(`HTTP ${response.status}`);
-        }
-
-        const data = await response.json();
+        const data = await window.ResearchData.get('reports');
         if (!Array.isArray(data)) {
             throw new Error('reports.json must be an array');
         }
@@ -230,12 +208,7 @@ async function loadReportsData() {
 
 async function loadPricesData() {
     try {
-        const response = await fetch(PRICES_DATA_URL, { cache: 'no-store' });
-        if (!response.ok) {
-            throw new Error(`HTTP ${response.status}`);
-        }
-
-        const data = await response.json();
+        const data = await window.ResearchData.get('prices');
         const entries = Array.isArray(data?.entries) ? data.entries : [];
         pricesByReportId = new Map(entries
             .filter((entry) => entry && typeof entry.reportId === 'string')
@@ -250,9 +223,7 @@ async function loadPricesData() {
 
 async function loadVerdictsData() {
     try {
-        const response = await fetch(VERDICTS_DATA_URL, { cache: 'no-store' });
-        if (!response.ok) throw new Error(`HTTP ${response.status}`);
-        const data = await response.json();
+        const data = await window.ResearchData.get('verdicts');
         verdictsByReportId = new Map((data?.entries || []).map((entry) => [entry.reportId, entry]));
         verdictsLoaded = Array.isArray(data?.entries);
     } catch (error) {
@@ -263,9 +234,7 @@ async function loadVerdictsData() {
 
 async function loadLayerTitles() {
     try {
-        const response = await fetch(COVERAGE_DATA_URL, { cache: 'no-store' });
-        if (!response.ok) throw new Error(`HTTP ${response.status}`);
-        const data = await response.json();
+        const data = await window.ResearchData.get('coverage-map');
         layerTitles = new Map((data?.layers || []).map((layer) => [layer.id, layer.title]));
     } catch (error) {
         console.warn('Failed to load coverage layers:', error);
@@ -285,19 +254,18 @@ async function loadMarketContext() {
     if (!root) return;
 
     try {
-        const [currencyResponse, metalsResponse, signalsResponse] = await Promise.all([
+        const [currencyResponse, metalsResponse, signals] = await Promise.all([
             fetch(CURRENCY_DATA_URL, { cache: 'no-store' }),
             fetch(METALS_DATA_URL, { cache: 'no-store' }),
-            fetch(SIGNALS_DATA_URL, { cache: 'no-store' })
+            window.ResearchData.get('signals')
         ]);
-        if (!currencyResponse.ok || !metalsResponse.ok || !signalsResponse.ok) {
+        if (!currencyResponse.ok || !metalsResponse.ok) {
             throw new Error('market context fetch failed');
         }
 
-        const [currency, metals, signals] = await Promise.all([
+        const [currency, metals] = await Promise.all([
             currencyResponse.json(),
-            metalsResponse.json(),
-            signalsResponse.json()
+            metalsResponse.json()
         ]);
         const cny = currency?.current?.rates?.CNY;
         const gold = metals?.current?.['GC=F']?.price;
@@ -341,15 +309,11 @@ function localizeSignal(value) {
 }
 
 function applyFilters() {
-    const query = filterState.query.trim().toLowerCase();
     let list = reports.filter((report) => {
         if (!matchesCollection(report)) return false;
         if (filterState.stance !== 'all' && report.stance !== filterState.stance) return false;
         if (filterState.letter !== 'all' && tickerLetter(report) !== filterState.letter) return false;
-        if (query) {
-            const haystack = [report.ticker, report.company, report.title, report.titleEn, report.id];
-            if (!haystack.some((value) => String(value || '').toLowerCase().includes(query))) return false;
-        }
+        if (filterState.layer !== 'all' && report.chainLayer !== filterState.layer) return false;
         return true;
     });
 
@@ -366,7 +330,7 @@ function applyFilters() {
     } else if (filterState.sort === 'ticker') {
         list = [...list].sort((a, b) => tickerKey(a).localeCompare(tickerKey(b)));
     }
-    return list;
+    return window.ResearchLibrary.search(list, journalEntries || [], layerTitles, filterState.query);
 }
 
 function matchesCollection(report) {
@@ -388,52 +352,125 @@ function isReviewCandidate(report) {
     return pricesLoadedSuccessfully && Boolean(window.ResearchTracking?.isRerunCandidate(report, pricesByReportId.get(report.id)));
 }
 
+// A late response for prices or coverage need not replace focused links,
+// expanded disclosures or the live count when their contents are unchanged.
+const resultMarkup = new WeakMap();
+function setResultMarkup(target, html) {
+    if (resultMarkup.get(target) === html) return;
+    target.innerHTML = html;
+    resultMarkup.set(target, html);
+}
+
+const expandedMentions = new Map();
+function setMentionResults(journal, html) {
+    const query = filterState.query.trim().toLowerCase();
+    const previous = journal.dataset.query;
+    if (previous === query && resultMarkup.get(journal) === html) return;
+    // Remember only groups the reader opened. Keep filtered-out groups so
+    // returning to a previous search or removing a filter restores them.
+    const opened = expandedMentions.get(previous) || new Set();
+    for (const details of journal.querySelectorAll('[data-journal-open]')) {
+        if (details.open) opened.add(details.dataset.journalOpen);
+        else opened.delete(details.dataset.journalOpen);
+    }
+    if (opened.size) expandedMentions.set(previous, opened);
+    else expandedMentions.delete(previous);
+
+    journal.dataset.query = query;
+    journal.hidden = !html;
+    setResultMarkup(journal, html);
+    for (const details of journal.querySelectorAll('[data-journal-open]')) {
+        details.open = Boolean(expandedMentions.get(query)?.has(details.dataset.journalOpen));
+    }
+}
+
 function renderReports() {
+    if (document.getElementById('report-list').hidden) return;
     const grid = document.getElementById('reportsGrid');
     const reviewLabel = document.querySelector('[data-collection="review"]');
     if (reviewLabel && pricesLoadedSuccessfully && !reportsLoadFailed && window.ResearchTracking) {
         reviewLabel.textContent = t('collectionReview') + ' (' + reports.filter(isReviewCandidate).length + '/' + reports.length + ')';
     }
-    if (reportsLoadFailed) {
-        renderEmptyState(t('loadError'));
+    const table = grid.closest('.report-table-wrap');
+    const journal = document.getElementById('updateMatches');
+    if (!reportsReady || reportsLoadFailed || (filterState.collection === 'review' && !pricesLoadedSuccessfully)) {
+        setMentionResults(journal, '');
+        table.hidden = false;
+        renderEmptyState(t(!reportsReady ? 'homeLoading' : reportsLoadFailed ? 'loadError' : 'reviewError'));
         return;
     }
-    const filteredReports = applyFilters();
-
-    if (!filteredReports.length) {
+    const { direct, topics, mentions } = applyFilters();
+    const filtered = ['collection', 'stance', 'layer', 'letter'].some(key => filterState[key] !== 'all');
+    document.querySelector('#report-list [data-i18n="listTitle"]').textContent =
+        t(filterState.query.trim() ? 'searchTitle' : filtered ? 'filteredTitle' : 'listTitle');
+    const count = direct.length + topics.length;
+    const updateCount = mentions.reduce((n, group) => n + group.updates.length, 0);
+    const searching = Boolean(filterState.query.trim());
+    let journalHtml = '';
+    if (searching && (updateCount || !journalEntries)) {
+        journalHtml = journalEntries
+            ? renderUpdateMatches(mentions)
+            : `<p role="status">${escapeHtml(t(journalEntries === null ? 'updateError' : 'updateLoading'))}</p>`;
+    }
+    setMentionResults(journal, journalHtml);
+    if (!count && journal.hidden) {
+        table.hidden = false;
         renderEmptyState(t('emptyFiltered'));
         return;
     }
 
-    grid.innerHTML = filteredReports.map((report) => {
-        const reportHref = escapeHtml(reportUrl(report));
-        const reportTitle = escapeHtml(reportTitleText(report));
-        const verdict = verdictsByReportId.get(report.id);
-        const price = pricesByReportId.get(report.id);
-        const outcome = verdictOutcome(report.stance, verdict?.relativePct);
-        const tone = STANCE_TONES[report.stance] || 'neutral';
-        return `
+    table.hidden = !count;
+    const group = (rows, key) => rows.length && searching
+        ? `<tr class="library-group"><th colspan="6">${escapeHtml(t(key))} · ${rows.length}</th></tr>`
+        : '';
+    setResultMarkup(grid, group(direct, 'directMatches') + direct.map(renderReportRow).join('')
+        + group(topics, 'topicMatches') + topics.map(renderReportRow).join(''));
+    updateVisibleResultCount(count, searching && journalEntries ? updateCount : null, mentions.length);
+}
+
+function renderUpdateMatches(groups) {
+    const links = groups.map(({ report, updates }) => {
+        const ticker = shortTickerText(report.priceSymbol || report.ticker);
+        const entries = updates.map(entry => {
+            const params = new URLSearchParams({ id: report.id, lang: currentLang, update: entry.id });
+            return `<li>
+                <a href="/invest/research/reports/view.html?${escapeHtml(params.toString())}#evolution">${escapeHtml(entry.title[currentLang])}</a>
+                <small>${escapeHtml(t('updateDates', entry.publishedDate, entry.evidenceDate))}</small>
+            </li>`;
+        });
+        return `<div class="library-mention">
+            <a class="mention-company" href="${escapeHtml(reportUrl(report))}">
+                <b>${escapeHtml(ticker)}</b> · ${escapeHtml(t('updateCount', updates.length))} <span aria-hidden="true">→</span>
+            </a>
+            <ul>${entries[0]}</ul>
+            ${entries.length > 1 ? `<details data-journal-open="mention:${escapeHtml(report.id)}"><summary>${escapeHtml(t('moreMentions', entries.length - 1))}</summary>
+                <ul>${entries.slice(1).join('')}</ul></details>` : ''}
+        </div>`;
+    }).join('');
+    return `<h3>${escapeHtml(t('updateMatches'))}</h3><p>${escapeHtml(t('mentionHint'))}</p>${links}`;
+}
+
+function renderReportRow(report) {
+    const reportHref = escapeHtml(reportUrl(report));
+    const reportTitle = escapeHtml(reportTitleText(report));
+    const verdict = verdictsByReportId.get(report.id);
+    const price = pricesByReportId.get(report.id);
+    const outcome = verdictOutcome(report.stance, verdict?.relativePct);
+    const tone = STANCE_TONES[report.stance] || 'neutral';
+    return `
         <tr class="report-row rv-tone-${tone}${outcome === 'hit' ? ' rv-hit-row' : outcome === 'miss' ? ' rv-miss-row' : ''}">
             <td class="rt-company">
                 <a href="${reportHref}" class="rt-name">${escapeHtml(reportCompanyText(report))}</a>
                 <span class="rt-ticker">${escapeHtml(shortTickerText(report.ticker))}</span>
                 <span class="rt-title">${reportTitle}</span>
+                <a href="${reportHref}#evolution" class="rt-history" aria-label="${escapeHtml(reportCompanyText(report))} · ${escapeHtml(t('evolution'))}">${escapeHtml(t('evolution'))} →</a>
             </td>
             <td class="rt-stance">${renderStanceChip(report)}</td>
-            <td class="rt-rel">${verdict ? renderRelBar(verdict.relativePct, verdict.benchmarkSymbol) : `<span class="rt-muted">${escapeHtml(!verdictsLoaded ? '—' : report.chainLayer ? t('notScored') : t('offChainNoScore'))}</span>`}</td>
-            <td class="rt-change">${renderChangeCell(verdict, price)}</td>
+            <td class="rt-rel"><span class="rt-mobile-label" aria-hidden="true">${escapeHtml(t('colRelative'))}</span>${verdict ? renderRelBar(verdict.relativePct, verdict.benchmarkSymbol) : `<span class="rt-muted">${escapeHtml(!verdictsLoaded ? '—' : report.chainLayer ? t('notScored') : t('offChainNoScore'))}</span>`}</td>
+            <td class="rt-change"><span class="rt-mobile-label" aria-hidden="true">${escapeHtml(t('colChange'))}</span>${renderChangeCell(verdict, price)}</td>
             <td class="rt-layer">${escapeHtml(layerText(report.chainLayer))}</td>
-            <td class="rt-updated"><span class="rt-num">${escapeHtml(report.lastUpdate || '')}</span></td>
+            <td class="rt-updated"><span class="rt-mobile-label" aria-hidden="true">${escapeHtml(t('colUpdated'))}</span><span class="rt-num">${escapeHtml(report.lastUpdate || '')}</span></td>
         </tr>`;
-    }).join('');
-
-    updateVisibleResultCount(filteredReports.length);
-}
-
-function renderTrackingChips(report) {
-    const chips = [renderStanceChip(report), renderTierChip(report), renderPriceChip(report), renderRerunChip(report)].filter(Boolean);
-    if (!chips.length) return '';
-    return `<div class="report-price-row">${chips.join('')}</div>`;
 }
 
 function renderStanceChip(report) {
@@ -456,7 +493,8 @@ function verdictOutcome(stance, rel) {
 function renderRelBar(value, benchmark) {
     if (typeof value !== 'number' || !Number.isFinite(value)) return '<span class="rt-muted">—</span>';
     const width = (Math.min(Math.abs(value), 50) / 50 * 50).toFixed(1);
-    return `<span class="rv-relbar" title="${escapeHtml(formatPercent(value))} vs ${escapeHtml(benchmark || '')}"><span class="rv-relbar-track"><span class="rv-relbar-fill rv-relbar-${value >= 0 ? 'pos' : 'neg'}" style="width:${width}%"></span></span><span class="rv-relbar-value">${escapeHtml(formatPercent(value))}</span></span><span class="rt-sub">${escapeHtml(benchmark || '')}</span>`;
+    const delta = formatPercent(value).replace('%', '') + ' ' + t('points');
+    return `<span class="rv-relbar" title="${escapeHtml(delta)} vs ${escapeHtml(benchmark || '')}"><span class="rv-relbar-track"><span class="rv-relbar-fill rv-relbar-${value >= 0 ? 'pos' : 'neg'}" style="width:${width}%"></span></span><span class="rv-relbar-value">${escapeHtml(delta)}</span></span><span class="rt-sub">${escapeHtml(benchmark || '')}</span>`;
 }
 
 // Scored rows use the ledger window (stanceDate → lastDate) so the price move and the
@@ -464,10 +502,10 @@ function renderRelBar(value, benchmark) {
 // price basis and say so.
 function renderChangeCell(verdict, price) {
     if (typeof verdict?.changePct === 'number') {
-        return `<span class="rt-num">${escapeHtml(formatPercent(verdict.changePct))}</span><span class="rt-sub">${escapeHtml(t('sinceStance', verdict.stanceDate || ''))}</span>`;
+        return `<span class="rt-num">${escapeHtml(formatPercent(verdict.changePct))}</span><span class="rt-sub">${escapeHtml(t('sinceStance', t('dateRange', verdict.stanceDate || '—', verdict.lastDate || '—')))}</span>`;
     }
     if (typeof price?.changePct === 'number') {
-        return `<span class="rt-num">${escapeHtml(formatPercent(price.changePct))}</span><span class="rt-sub">${escapeHtml(t('sinceBasis', price.baseDate || ''))}</span>`;
+        return `<span class="rt-num">${escapeHtml(formatPercent(price.changePct))}</span><span class="rt-sub">${escapeHtml(t('sinceBasis', t('dateRange', price.baseDate || '—', price.lastDate || '—')))}</span>`;
     }
     return '<span class="rt-muted">—</span>';
 }
@@ -484,33 +522,6 @@ function layerText(layerId) {
     return currentLang === 'en' ? (title.en || title.zh || layerId) : (title.zh || title.en || layerId);
 }
 
-function renderTierChip(report) {
-    if (!report.chainLayer || !report.coverageTier) return '';
-    const label = tierLabel(report.coverageTier);
-    if (!label) return '';
-    return `<span class="tag price-chip tier-chip">${escapeHtml(label)}</span>`;
-}
-
-function renderPriceChip(report) {
-    const entry = pricesByReportId.get(report.id);
-    if (!entry) return '';
-    if (entry.status === 'missing') {
-        return `<span class="tag price-chip price-chip-muted">${escapeHtml(t('noPriceData'))}</span>`;
-    }
-
-    if (typeof entry.changePct !== 'number' || !entry.baseDate) return '';
-    const staleSuffix = entry.status === 'carried-forward' && entry.lastDate
-        ? ` · ${t('priceDataAsOf', entry.lastDate)}`
-        : '';
-    return `<span class="tag price-chip">${escapeHtml(t('sinceReport', formatPercent(entry.changePct), entry.baseDate))}${escapeHtml(staleSuffix)}</span>`;
-}
-
-function renderRerunChip(report) {
-    if (!pricesLoadedSuccessfully || !window.ResearchTracking) return '';
-    if (!window.ResearchTracking.isRerunCandidate(report, pricesByReportId.get(report.id))) return '';
-    return `<span class="tag price-chip rerun-chip">${escapeHtml(t('rerunCandidate'))}</span>`;
-}
-
 function formatPercent(value) {
     if (window.ResearchTracking) return window.ResearchTracking.formatPercent(value).replace(/^-/, '−');
     if (typeof value !== 'number' || !Number.isFinite(value)) return '—';
@@ -522,18 +533,70 @@ function formatPercent(value) {
 function renderEmptyState(message) {
     const grid = document.getElementById('reportsGrid');
     if (!grid) return;
-    grid.innerHTML = `<tr><td colspan="6" class="empty-state">${escapeHtml(message)}</td></tr>`;
+    setResultMarkup(grid, `<tr><td colspan="6" class="empty-state">${escapeHtml(message)}</td></tr>`);
     updateVisibleResultCount(0);
 }
 
-function updateVisibleResultCount(count) {
+function updateVisibleResultCount(count, updateCount = null, groupCount = 0) {
     const root = document.getElementById('visibleResultCount');
-    if (root) root.textContent = t('visibleCount', count);
+    if (!root) return;
+    if (count && groupCount) {
+        const reportsLabel = escapeHtml(t('reportMatches', count));
+        const updatesLabel = escapeHtml(t('relatedUpdates', groupCount, updateCount));
+        setResultMarkup(root, `${reportsLabel} · <a href="#updateMatches">${updatesLabel}</a>`);
+    } else {
+        const label = groupCount ? t('linkedCount', groupCount, updateCount) :
+            t(updateCount === null ? 'visibleCount' : 'reportMatches', count);
+        setResultMarkup(root, escapeHtml(label));
+    }
 }
 
-function setupFilters() {
-    setupExclusiveFilter('[data-collection]', 'collection', 'collection');
+function syncFilterControls() {
+    if (reportsReady && !reportsLoadFailed) {
+        if (!reports.some(report => report.chainLayer === filterState.layer)) filterState.layer = 'all';
+        if (!reports.some(report => report.stance === filterState.stance)) filterState.stance = 'all';
+        if (!reports.some(report => tickerLetter(report) === filterState.letter)) filterState.letter = 'all';
+    }
+    document.getElementById('reportSearch').value = filterState.query;
+    document.getElementById('reportSort').value = filterState.sort;
+    renderLayerFilter();
     renderStanceFilters();
+    buildLetterStrip();
+    syncPressedButtons();
+    if ([filterState.collection, filterState.stance, filterState.letter].some(value => value !== 'all')) {
+        document.getElementById('libraryOptions').open = true;
+    }
+}
+
+function restoreFilters() {
+    const params = new URLSearchParams(location.search);
+    Object.assign(filterState, window.ResearchLibrary.readFilters(params));
+    const language = normalizeLanguage(params.get('lang'));
+    if (language && language !== currentLang) {
+        currentLang = language;
+        applyStaticTranslations();
+        void loadMarketContext();
+    }
+    syncFilterControls();
+    renderReports();
+}
+
+function saveFilters() {
+    const url = new URL(location.href);
+    window.ResearchLibrary.writeFilters(url.searchParams, filterState);
+    window.history.replaceState(window.history.state, '', url);
+    renderReports();
+}
+
+function renderLayerFilter() {
+    const ids = new Set(reports.map(report => report.chainLayer).filter(Boolean));
+    // Continue to support filtering with the raw IDs if coverage-map.json fails.
+    const layers = [...new Set([...layerTitles.keys(), ...ids])].filter(id => ids.has(id));
+    const select = document.getElementById('reportLayer');
+    select.innerHTML = `<option value="all">${escapeHtml(t('filterAll'))}</option>` + layers.map(id =>
+        `<option value="${escapeHtml(id)}">${escapeHtml(layerText(id))}</option>`
+    ).join('');
+    select.value = filterState.layer;
 }
 
 function renderStanceFilters() {
@@ -546,37 +609,48 @@ function renderStanceFilters() {
         const label = stance === 'all' ? t('filterAll') : STANCE_LABELS[currentLang][stance];
         return `<button class="filter-btn${active ? ' active' : ''}" type="button" data-stance-filter="${stance}" aria-pressed="${active}">${escapeHtml(label)}</button>`;
     }).join('');
-    setupExclusiveFilter('[data-stance-filter]', 'stance', 'stanceFilter');
 }
 
-function setupExclusiveFilter(selector, stateKey, datasetKey) {
-    const buttons = document.querySelectorAll(selector);
-    buttons.forEach((button) => {
-        button.addEventListener('click', () => {
-            buttons.forEach((candidate) => {
-                const active = candidate === button;
-                candidate.classList.toggle('active', active);
-                candidate.setAttribute('aria-pressed', active ? 'true' : 'false');
-            });
-            filterState[stateKey] = button.dataset[datasetKey];
-            renderReports();
-        });
+const libraryFilters = { collection: 'collection', stanceFilter: 'stance', letter: 'letter' };
+
+function syncPressedButtons() {
+    document.querySelectorAll('#libraryOptions button').forEach(button => {
+        const key = Object.keys(libraryFilters).find(name => name in button.dataset);
+        if (!key) return;
+        const active = button.dataset[key] === filterState[libraryFilters[key]];
+        button.classList.toggle('active', active);
+        button.setAttribute('aria-pressed', String(active));
     });
 }
 
-function setupSearch() {
-    const sort = document.getElementById('reportSort');
-    if (sort) {
-        sort.addEventListener('change', () => {
-            filterState.sort = sort.value;
-            renderReports();
+function setupFilters() {
+    document.getElementById('libraryOptions').addEventListener('click', event => {
+        const button = event.target.closest('button');
+        if (!button) return;
+        const key = Object.keys(libraryFilters).find(name => name in button.dataset);
+        if (!key) return;
+        filterState[libraryFilters[key]] = button.dataset[key];
+        syncPressedButtons();
+        saveFilters();
+    });
+    for (const [id, key] of [['reportSort', 'sort'], ['reportLayer', 'layer']]) {
+        document.getElementById(id).addEventListener('change', event => {
+            filterState[key] = event.target.value;
+            saveFilters();
         });
     }
     const input = document.getElementById('reportSearch');
-    if (!input) return;
     input.addEventListener('input', () => {
         filterState.query = input.value;
-        renderReports();
+        window.dispatchEvent(new CustomEvent('research:search', { detail: input.value }));
+        saveFilters();
+    });
+    document.getElementById('clearLibraryFilters').addEventListener('click', () => {
+        Object.assign(filterState, window.ResearchLibrary.readFilters(new URLSearchParams()));
+        syncFilterControls();
+        document.getElementById('libraryOptions').open = false;
+        saveFilters();
+        input.focus();
     });
 }
 
@@ -593,14 +667,6 @@ function buildLetterStrip() {
         ...letters.map((letter) =>
             `<button class="letter-btn${filterState.letter === letter ? ' active' : ''}" type="button" data-letter="${letter}" ${present.has(letter) ? '' : 'disabled'}>${letter}</button>`)
     ].join('');
-
-    strip.querySelectorAll('.letter-btn').forEach((btn) => {
-        btn.addEventListener('click', () => {
-            filterState.letter = btn.dataset.letter;
-            strip.querySelectorAll('.letter-btn').forEach((b) => b.classList.toggle('active', b === btn));
-            renderReports();
-        });
-    });
 }
 
 function bindRowNavigation() {
@@ -611,27 +677,6 @@ function bindRowNavigation() {
     });
 }
 
-function updateStats() {
-    const reportCountEl = document.getElementById('reportCount');
-    const companyCountEl = document.getElementById('companyCount');
-    const updateDateEl = document.getElementById('updateDate');
-    if (!reportCountEl || !companyCountEl || !updateDateEl) return;
-
-    reportCountEl.textContent = String(reports.length);
-    companyCountEl.textContent = String(new Set(reports.map((r) => r.company)).size);
-
-    if (!reports.length) {
-        updateDateEl.textContent = '--';
-        return;
-    }
-
-    const latestDate = reports.reduce((latest, r) => {
-        return new Date(r.lastUpdate) > new Date(latest) ? r.lastUpdate : latest;
-    }, reports[0].lastUpdate);
-
-    updateDateEl.textContent = latestDate;
-}
-
 function labels() {
     return I18N[currentLang] || I18N.en;
 }
@@ -639,10 +684,6 @@ function labels() {
 function t(key, ...args) {
     const value = labels()[key];
     return typeof value === 'function' ? value(...args) : value || key;
-}
-
-function tierLabel(tier) {
-    return COVERAGE_TIER_LABELS[currentLang]?.[tier] || COVERAGE_TIER_LABELS.en[tier] || tier;
 }
 
 function reportTitleText(report) {
@@ -658,27 +699,6 @@ function reportCompanyText(report) {
     const title = report.titleEn || '';
     const derived = title.split(' Deep Research Report')[0].trim();
     return derived || report.ticker || report.id || company;
-}
-
-function reportSummaryText(report) {
-    if (currentLang === 'en') {
-        return report.summaryEn || '';
-    }
-    return report.summary || report.summaryEn || '';
-}
-
-function reportTags(report) {
-    if (currentLang === 'en') {
-        return Array.isArray(report.tagsEn) ? report.tagsEn : [];
-    }
-    return Array.isArray(report.tags) ? report.tags : [];
-}
-
-function reportHighlights(report) {
-    if (currentLang === 'en') {
-        return Array.isArray(report.highlightsEn) ? report.highlightsEn.slice(0, 2) : [];
-    }
-    return Array.isArray(report.highlights) ? report.highlights.slice(0, 2) : [];
 }
 
 function containsCjk(value) {
@@ -703,18 +723,17 @@ function applyStaticTranslations() {
     document.documentElement.lang = currentLang === 'zh' ? 'zh-CN' : 'en';
     document.title = activeLabels.documentTitle;
     renderLanguageSwitchUI(currentLang);
-    syncLanguageQuery(currentLang);
-    updateLocalizedLinks();
+    // Preserve this history entry's return link and expanded groups.
+    const url = new URL(location.href);
+    if (url.searchParams.get('lang') !== currentLang) {
+        url.searchParams.set('lang', currentLang);
+        window.history.replaceState(window.history.state, '', url);
+    }
 
     document.querySelectorAll('[data-i18n]').forEach((el) => {
         const key = el.dataset.i18n;
         const value = activeLabels[key];
-        if (!key || value === undefined) return;
-        if (el.classList.contains('hero-link')) {
-            el.innerHTML = `${escapeHtml(value)} <span class="hero-link-arrow" aria-hidden="true">→</span>`;
-        } else {
-            el.textContent = value;
-        }
+        if (value !== undefined) el.textContent = value;
     });
 
     document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
@@ -725,12 +744,6 @@ function applyStaticTranslations() {
     document.querySelectorAll('[data-i18n-aria-label]').forEach((el) => {
         const value = activeLabels[el.dataset.i18nAriaLabel];
         if (value !== undefined) el.setAttribute('aria-label', value);
-    });
-}
-
-function updateLocalizedLinks() {
-    document.querySelectorAll('[data-lang-href]').forEach((link) => {
-        link.setAttribute('href', withLang(link.dataset.langHref));
     });
 }
 
@@ -765,10 +778,8 @@ function bindLanguageSwitch() {
             currentLang = nextLang;
             saveLanguage(currentLang);
             applyStaticTranslations();
-            renderStanceFilters();
-            buildLetterStrip();
+            syncFilterControls();
             renderReports();
-            updateStats();
             loadMarketContext();
         });
     });

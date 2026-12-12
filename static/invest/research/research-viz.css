@@ -130,6 +130,9 @@
 .rv-vc-head { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
 .rv-vc-stance { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; font-size: 0.8rem; }
 .rv-vc-stance .rv-stance-chip { font-size: 0.86rem; padding: 0.25rem 0.7rem 0.25rem 0.55rem; }
+.rv-vc-links { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.rv-vc-links a { display: inline-flex; align-items: center; min-height: 36px; }
+.rv-vc-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .rv-vc-link { font-size: 0.8rem; font-weight: 650; color: var(--rv-accent-text); text-decoration: none; }
 .rv-vc-metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.6rem; }
 .rv-metric { display: grid; gap: 0.18rem; align-content: start; padding: 0.55rem 0.7rem; border: 1px solid var(--rv-line); border-radius: 10px; }

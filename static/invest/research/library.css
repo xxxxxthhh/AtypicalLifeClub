@@ -1,0 +1,163 @@
+/* Directory controls, report comparison, and publication-title results. */
+#report-list { min-width: 0; margin-top: 0; }
+#report-list [hidden] { display: none; }
+#report-list :is(a, button, summary, select) { scroll-margin-block-start: 9rem; }
+#report-list a:hover, #report-list summary:hover, #clearLibraryFilters:hover {
+    color: var(--rv-accent-text);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+#report-list .report-list-summary {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.3rem 1rem;
+    cursor: auto;
+}
+.report-list-summary h2 { margin: 0; font-size: 1.18rem; }
+#report-list .visible-result-count { margin: 0; color: var(--rv-muted); font-size: 0.88rem; }
+#visibleResultCount a {
+    display: inline-block;
+    min-height: 26px;
+    color: var(--rv-accent-text);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+#report-list .home-more { margin-inline-start: auto; color: var(--rv-accent-text); }
+#report-list summary, #clearLibraryFilters {
+    padding: 0.5rem 0;
+    color: var(--rv-accent-text);
+    cursor: pointer;
+    font: inherit;
+    font-size: 0.88rem;
+    min-height: 40px;
+}
+#libraryOptions .filter-rail { margin-top: 0.25rem; }
+#libraryOptions .letter-strip { margin: 0.9rem 0 1rem; }
+#libraryOptions .letter-btn { min-width: 32px; min-height: 32px; }
+#libraryOptions .filter-btn { min-height: 36px; }
+#libraryOptions .filter-label, #report-list .report-sort { color: var(--rv-muted); font-size: 0.85rem; }
+#report-list .report-sort select { font-size: 0.9rem; min-height: 40px; max-width: 100%; }
+#report-list .index-toolbar { margin-top: 0.45rem; gap: 0.5rem 1.1rem; }
+#clearLibraryFilters { background: transparent; border: 0; }
+
+#report-list .report-table { table-layout: fixed; }
+#report-list .report-table th { font-size: 0.81rem; color: var(--rv-muted); }
+#report-list .library-group th { background: var(--surface-2); color: var(--rv-ink); white-space: normal; }
+#report-list .report-table :is(td, th) { padding-inline: 0.6rem; }
+#report-list .rt-company { display: table-cell; overflow-wrap: anywhere; min-width: 0; }
+#report-list .rt-ticker { margin-left: 0.4rem; color: var(--rv-muted); }
+#report-list .rt-name { font-size: 0.94rem; }
+#report-list .rt-title { display: block; color: var(--rv-muted); font-size: 0.81rem; }
+#report-list .rt-history {
+    display: inline-flex;
+    align-items: center;
+    min-height: 28px;
+    color: var(--rv-accent-text);
+    font-size: 0.81rem;
+}
+#report-list .rt-layer, #report-list .rt-stance { white-space: normal; overflow-wrap: anywhere; }
+#report-list .rv-stance-chip { white-space: normal; flex-wrap: wrap; }
+#report-list .rt-sub { font-size: 0.78rem; color: var(--rv-muted); }
+#report-list .rt-rel { min-width: 0; }
+#report-list .rv-relbar { min-width: 0; display: flex; }
+#report-list .rv-relbar-track { min-width: 2rem; }
+#report-list .rv-relbar-value { white-space: nowrap; }
+#report-list .rt-rel .rt-sub { display: block; text-align: right; }
+.rt-mobile-label { display: none; }
+@media (min-width: 961px) {
+    #report-list th:nth-child(1) { width: 24%; }
+    #report-list th:nth-child(2) { width: 18%; }
+    #report-list th:nth-child(3) { width: 18%; }
+    #report-list th:nth-child(4) { width: 17%; }
+    #report-list th:nth-child(5) { width: 12%; }
+    #report-list th:nth-child(6) { width: 11%; }
+}
+
+#updateMatches { margin-top: 1.3rem; scroll-margin-block-start: 9rem; }
+#updateMatches h3 { font-size: 1.06rem; margin: 0; }
+#updateMatches p, .library-mention small {
+    display: block;
+    color: var(--rv-muted);
+    font-size: 0.84rem;
+    margin: 0.25rem 0 0.65rem;
+}
+.library-mention {
+    display: grid;
+    grid-template-columns: minmax(11rem, 20%) minmax(0, 1fr);
+    gap: 0 1.2rem;
+    border-top: 1px solid var(--border);
+    padding: 0.85rem 0;
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+}
+.library-mention .mention-company {
+    grid-row: span 2;
+    align-self: start;
+    color: var(--rv-accent-text);
+    font-size: 0.9rem;
+}
+.library-mention .mention-company b { font-family: var(--rv-mono); }
+.library-mention ul { list-style: none; margin: 0; padding: 0; }
+.library-mention ul a { color: var(--rv-ink); font-weight: 600; }
+.library-mention a { display: inline-block; min-height: 26px; }
+.library-mention small { margin-bottom: 0; }
+.library-mention li + li { margin-top: 1rem; }
+
+/* Keep the original table and its column headers available to assistive
+   technology while reflowing each report into a readable narrow-screen row. */
+@media (max-width: 960px) {
+    #report-list .report-table-wrap { overflow: visible; border: none; border-radius: 0; }
+    #report-list :is(.report-table, #reportsGrid, .library-group, .library-group th) { display: block; }
+    #report-list thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        overflow: hidden;
+        clip-path: inset(50%);
+        white-space: nowrap;
+    }
+    #report-list .report-row {
+        display: grid;
+        grid-template-columns: minmax(0,1fr) auto;
+        grid-template-areas: "company company" "stance layer" "rel rel" "change change" "updated updated";
+        gap: 0.3rem 0.6rem;
+        align-items: center;
+        border-top: 1px solid var(--border);
+        padding: 1rem 0;
+    }
+    #report-list .report-row td { min-width: 0; border: 0; padding: 0; }
+    #report-list .report-row .rt-company {
+        grid-area: company;
+        display: grid;
+        grid-template-columns: minmax(0,1fr) auto;
+        max-width: none;
+        justify-content: normal;
+    }
+    #report-list .rt-history { grid-column: 2; grid-row: 1; }
+    #report-list .rt-ticker { grid-column: 1; grid-row: 2; margin-left: 0; }
+    #report-list .rt-title { white-space: normal; max-width: none; line-height: 1.5; }
+    #report-list .rt-stance { grid-area: stance; }
+    #report-list .rt-layer { grid-area: layer; display: block; max-width: 9rem; text-align: right; }
+    #report-list .rt-rel { grid-area: rel; }
+    #report-list .rt-change { grid-area: change; }
+    #report-list .rt-updated { grid-area: updated; }
+    #report-list :is(.rt-rel, .rt-change, .rt-updated) { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0.25rem 0.5rem; }
+    #report-list .rt-mobile-label { display: inline; font-size: 0.8rem; color: var(--rv-muted); }
+    #report-list .rv-relbar { display: inline-flex; }
+    #report-list .rv-relbar-track { display: none; }
+    #report-list .rt-rel .rt-sub { margin: 0; }
+    #report-list .rt-change .rt-sub { line-height: 1.4; }
+    #report-list .report-sort select { font-size: 1rem; min-height: 44px; }
+}
+@media (max-width: 600px) {
+    #report-list .index-toolbar { display: grid; grid-template-columns: 1fr auto; gap: 0 0.75rem; }
+    #report-list .report-sort { min-width: 0; display: grid; grid-template-columns: 3rem minmax(0,1fr); gap: 0.4rem; }
+    #report-list .report-sort:first-child { grid-column: 1 / -1; margin-bottom: 0.5rem; }
+    #report-list .report-sort select { width: 100%; padding-inline: 0.4rem; }
+    .library-mention { grid-template-columns: minmax(0, 1fr); padding-block: 0.8rem; }
+    .library-mention .mention-company { grid-row: auto; min-height: 32px; }
+    .library-mention summary { width: fit-content; }
+}

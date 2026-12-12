@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { validateUpdates, selectUpdates, renderUpdates, mountUpdates, shanghaiDate } from './daily-updates.mjs';
+import { validateUpdates, selectUpdates, renderUpdates, mountUpdates, shanghaiDate, journalState } from './daily-updates.mjs';
 const load = async name => JSON.parse(await readFile(new URL(`./data/${name}.json`, import.meta.url), 'utf8'));
 const [production, reports, signals] = await Promise.all(['daily-updates', 'reports', 'signals'].map(load));
 // Frozen editorial preview fixture: publication growth must not change these UI expectations.
@@ -207,6 +207,109 @@ test('mount uses the current language when initialization changes it during fetc
         assert.match(root.innerHTML, /id=hims-2026&amp;lang=zh/);
         assert.doesNotMatch(root.innerHTML, /lang=en/);
     } finally { Object.assign(globalThis, saved); }
+});
+
+test('homepage defaults to the last real publication with an explicit notice, never a future day', () => {
+    const now = new Date('2026-11-13T02:00:00Z');
+    const rows = [...entries, {...entries[0], id: 'future', publishedDate: '2026-11-16'}];
+    const state = journalState(rows, 'live', '?lang=zh&date=invalid&type=unknown', now);
+    assert.equal(state.date, '2026-11-10');
+    assert.equal(state.type, 'all');
+    const html = renderUpdates(rows, {...state, lang: 'zh'});
+    assert.match(html, /今天暂无收录/);
+    assert.match(html, /value="2026-11-10" selected/);
+    assert.match(html, /2026-11-13/);
+    assert.doesNotMatch(html, /future|2026-11-16/);
+    assert.equal((html.match(/data-update-id=/g) || []).length, 4);
+    const explicit = journalState(rows, 'live', '?date=2026-11-12&type=facts', now);
+    const empty = renderUpdates(rows, {...explicit, lang: 'en'});
+    assert.match(empty, /No research updates have been published/);
+    assert.match(empty, /value="2026-11-12" selected/);
+    assert.doesNotMatch(empty, /Showing the most recent|data-update-id=/);
+});
+
+test('the first story favors a stance change, then newer evidence and ticker, without modifying the shared catalog', () => {
+    const rows = [
+        {...entries[0], id: 'older', evidenceDate: '2026-11-03'},
+        {...entries[0], id: 'laterTicker', ticker: 'XYZ'},
+        {...entries[0], id: 'change', type: 'stance', evidenceDate: '2026-11-01'},
+        {...entries[0], id: 'earlierTicker', ticker: 'ABC'},
+    ];
+    const before = structuredClone(rows);
+    const html = renderUpdates(rows, {lang: 'en', date: '2026-11-10'});
+    assert.deepEqual(Array.from(html.matchAll(/data-update-id="([^"]+)"/g), m => m[1]),
+        ['change', 'earlierTicker', 'laterTicker', 'older']);
+    assert.match(html, /Published <time>2026-11-10/);
+    assert.match(html, /Evidence <time>2026-11-01/);
+    assert.equal((html.split('class="journal-more"')[0].match(/data-update-id=/g) || []).length, 3);
+    assert.deepEqual(rows, before);
+});
+
+test('two write-ups of the same signal open their own histories and share one evidence anchor', () => {
+    const second = {...entries[0], id: 'second-publication', publishedDate: '2026-11-15'};
+    const rows = validateUpdates({...payload, entries: [entries[0], second]}, reports, signals);
+    for (const entry of rows) {
+        const html = renderUpdates(rows, {date: entry.publishedDate, lang: 'zh'});
+        assert.ok(html.includes(`id=${entry.reportId}&amp;lang=zh&amp;update=${entry.id}#evolution`));
+        assert.ok(html.includes(`#signal-${entry.signalId}`));
+    }
+});
+
+test('weekly bars cover seven consecutive calendar days and count publications separately from subjects', () => {
+    const now = new Date('2026-12-31T16:00:00Z');
+    const rows = ['2026-12-25', '2026-12-26', '2026-12-30', '2026-12-30'].map((publishedDate, i) =>
+        ({...entries[0], id: `item-${i}`, publishedDate}));
+    const html = renderUpdates(rows, {...journalState(rows, 'live', '', now), lang: 'en'});
+    assert.deepEqual(Array.from(html.matchAll(/data-journal-day="([^"]+)" aria-pressed/g), match => match[1]), [
+        '2026-12-26', '2026-12-27', '2026-12-28', '2026-12-29', '2026-12-30', '2026-12-31', '2027-01-01'
+    ]);
+    assert.match(html, /3 updates · across 1 report</);
+    assert.match(html, /aria-label="2026-12-30 · 2 updates"/);
+    assert.match(html, /aria-label="2027-01-01 · 0 updates"/);
+});
+
+test('separate calendar uses shared data, preserves filters when switching views, and publishes only validated entries', async t => {
+    const saved = {document: globalThis.document, window: globalThis.window, MutationObserver: globalThis.MutationObserver};
+    const previousError = console.error;
+    t.after(() => { Object.assign(globalThis, saved); console.error = previousError; });
+    const element = () => ({
+        innerHTML: '', listeners: {}, addEventListener(name, handler) { this.listeners[name] = handler; },
+        querySelector: () => ({focus() {}}),
+    });
+    const [root, rail] = [element(), element()];
+    const events = [], calls = [];
+    const catalog = {'daily-updates': payload, reports, signals};
+    const browser = new EventTarget();
+    browser.location = new URL('https://example.org/?lang=en&view=news&date=2026-11-10&collection=chain#daily-updates');
+    browser.history = {state: {position: 8}, replaceState(previous, _, url) {
+        assert.equal(previous, this.state);
+        browser.location = url;
+    }};
+    browser.ResearchData = {get(name) { calls.push(name); return Promise.resolve(catalog[name]); }};
+    browser.addEventListener('research:updates', e => events.push(e.detail));
+    globalThis.window = browser;
+    globalThis.document = {documentElement: {lang: 'en'}, getElementById: id => id === 'journalCalendar' ? rail : null};
+    globalThis.MutationObserver = class { observe() {} };
+    await mountUpdates(root);
+    assert.deepEqual(calls, ['daily-updates', 'reports', 'signals']);
+    assert.equal(events[0], entries);
+    assert.match(rail.innerHTML, /data-journal-date/);
+    assert.doesNotMatch(root.innerHTML, /data-journal-date/);
+    rail.listeners.change({target: {matches: () => true, value: '2026-11-02'}});
+    rail.listeners.click({target: {closest: () => ({dataset: {journalType: 'stance'}})}});
+    assert.match(root.innerHTML, /A rebuilt valuation/);
+    assert.equal(browser.location.search, '?lang=en&view=news&date=2026-11-02&collection=chain&type=stance');
+    assert.equal(browser.location.hash, '#daily-updates');
+    browser.location.search = '?lang=en&view=news&date=2026-11-10&type=facts';
+    browser.dispatchEvent(new Event('popstate'));
+    assert.match(root.innerHTML, /data-update-id="hims-20261110"/);
+    assert.match(rail.innerHTML, /data-journal-type="facts" aria-pressed="true"/);
+    catalog['daily-updates'] = {...payload, entries: [entries[0], entries[0]]};
+    console.error = () => {};
+    await mountUpdates(root);
+    assert.equal(events[1], null);
+    assert.match(root.innerHTML, /could not be loaded/);
+    assert.equal(rail.innerHTML, '');
 });
 test('load errors preserve the named region and follow the current language', async () => {
     const saved = {document: globalThis.document, fetch: globalThis.fetch, MutationObserver: globalThis.MutationObserver};

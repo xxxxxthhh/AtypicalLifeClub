@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="/invest/theme-adapter.css">
     <link rel="stylesheet" href="/invest/styles.css">
     <link rel="stylesheet" href="/invest/research/styles.css">
-    <link rel="stylesheet" href="/invest/research/research-viz.css">
+    <link rel="stylesheet" href="/invest/research/research-viz.css?v=20261213">
     <style>
         .reading-status {
             display: grid;
@@ -35,19 +35,36 @@
             font: inherit;
             font-size: 0.8rem;
             cursor: pointer;
+            min-height: 36px;
         }
         .reading-controls button[aria-pressed="true"] { border-color: var(--rv-ink); font-weight: 700; }
         .monitor-hero .reading-controls { margin-top: 12px; }
         .monitor-disclosure summary { cursor: pointer; }
         .monitor-disclosure summary h2 { display: inline; }
         .monitor-disclosure p { color: var(--rv-muted); font-size: 0.85rem; }
-        .breach-table-wrap { overflow-x: auto; margin-bottom: 24px; }
+        .breach-table-wrap { margin-bottom: 24px; }
+        .breach-summary { font-size: 0.9rem; color: var(--rv-muted); margin: 0.25rem 0 0.5rem; }
+        .breach-summary b { color: var(--rv-ink); font-variant-numeric: tabular-nums; }
+        .breach-summary .pending, .breach-table .pending { color: var(--rv-alert-text); font-weight: 650; }
+        .breach-table-wrap details > summary { color: var(--rv-accent-text); font-size: 0.86rem; cursor: pointer; padding-block: 0.65rem; }
+        .breach-table-wrap tr:target { background: var(--accent-soft); }
         .breach-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
         .breach-table th, .breach-table td { padding: 0.45rem; text-align: left; border-bottom: 1px solid var(--rv-line); vertical-align: top; }
         .breach-table th { color: var(--rv-muted); }
         .breach-table .breach-company { white-space: nowrap; }
         .breach-table .breach-company .rv-pip { margin-inline-end: 4px; }
-        .breach-table button { border: 0; padding: 0; text-align: left; color: var(--accent); background: none; font: inherit; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+        .breach-table button { border: 0; padding: 0; min-height: 24px; text-align: left; color: var(--rv-accent-text); background: none; font: inherit; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+        .monitor-jumps, .evidence-links { display: flex; gap: 0.35rem 1rem; align-items: center; flex-wrap: wrap; }
+        .monitor-jumps { margin-top: 0.65rem; }
+        .evidence-links { margin-top: 0.6rem; }
+        .evidence-source { display: block; padding: .3rem 0; font-size: .84rem; overflow-wrap: anywhere; }
+        .monitor-jumps a, .evidence-links a, .breach-table a, .evidence-detail a, .radar-signal p a {
+            color: var(--rv-accent-text); text-decoration: underline; text-underline-offset: 3px;
+        }
+        .monitor-jumps a, .evidence-links a, .breach-table a { display: inline-flex; align-items: center; min-height: 28px; font-size: 0.85rem; }
+        .monitor-jumps a[hidden] { display: none; }
+        .monitoring-page :is(a,button,summary,select,input):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+        .monitoring-page :is(h2, tr[id], .radar-card, #monitoringEvents) { scroll-margin-top: 7rem; }
         .evidence-tools { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 4px 12px; }
         .evidence-tools label { color: var(--rv-muted); font-size: 0.8rem; }
         .evidence-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }
@@ -55,7 +72,7 @@
         .evidence-tools :is(select, input) { color: var(--rv-ink); background: var(--rv-panel); border: 1px solid var(--rv-line); border-radius: 6px; font: inherit; padding: 4px; }
         #evidenceSearch { width: min(13rem, 48vw); }
         .evidence-skip { display: inline-block; margin-bottom: 8px; font-size: 0.8rem; }
-        #afterEvidenceMatrix { scroll-margin-top: 6rem; }
+        #afterEvidenceMatrix { scroll-margin-top: 7rem; }
         .evidence-pip { scroll-margin-inline-start: 175px; scroll-margin-top: 3rem; }
         .evidence-pip.is-match { background: var(--accent-soft); box-shadow: inset 0 0 0 1px var(--accent); }
         .reading-status-bar { display: flex; gap: 2px; margin: 0 0 8px; }
@@ -95,8 +112,8 @@
         .evidence-pip {
             display: inline-grid;
             place-items: center;
-            width: 20px;
-            height: 20px;
+            width: 24px;
+            height: 24px;
             padding: 0;
             border: 0;
             border-radius: 3px;
@@ -116,14 +133,23 @@
             background: var(--rv-panel);
             box-shadow: 0 10px 48px color-mix(in srgb, var(--rv-ink) 22%, transparent);
         }
-        .evidence-detail-close { float: right; cursor: pointer; border: 1px solid var(--rv-line); border-radius: 6px; padding: 3px 7px; color: inherit; background: var(--rv-panel); }
+        .evidence-detail-close { float: right; cursor: pointer; border: 1px solid var(--rv-line); border-radius: 6px; padding: 6px 10px; color: inherit; background: var(--rv-panel); }
         .evidence-detail h3 { font-size: 1.12rem; margin: 4px 72px 8px 0; }
         .evidence-detail dl { margin-bottom: 0; }
         .evidence-detail dt { font-size: 0.78rem; font-weight: 700; color: var(--rv-muted); }
         .evidence-detail dd { margin: 2px 0 9px; font-size: 0.9rem; overflow-wrap: anywhere; }
         @media (max-width: 760px) {
+            .monitoring-page .research-compact-header .shell-breadcrumb { flex-wrap: wrap; row-gap: 0; }
             .reading-status { grid-template-columns: minmax(0, 1fr); }
             .reading-overdue { border-left: 0; border-top: 1px solid var(--rv-line); padding: 8px 0 0; }
+            .breach-table thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; white-space: nowrap; }
+            .breach-table, .breach-table tbody { display: block; }
+            .breach-table tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 0.65rem; padding-block: 0.5rem; border-bottom: 1px solid var(--rv-line); }
+            .breach-table td { padding: 0.1rem 0; border: 0; overflow-wrap: anywhere; }
+            .breach-table td:nth-child(2) { grid-row: 2; grid-column: 1 / -1; }
+            .breach-table td:nth-child(3) { grid-row: 1; grid-column: 2; align-self: center; color: var(--rv-muted); }
+            .breach-table td:nth-child(4) { grid-row: 3; grid-column: 1 / -1; }
+            .breach-table td:last-child { grid-row: 4; grid-column: 1 / -1; }
         }
         body.monitoring-page {
             --research-shell-width: 1200px;
@@ -169,33 +195,13 @@
         }
 
         .fact-note {
-            margin-top: 0.6rem;
+            margin: 0.6rem 0 0;
+            font-size: 0.8rem;
+            color: var(--rv-muted);
         }
 
-        .monitoring-page .research-stat-card {
-            display: grid;
-            gap: 0.42rem;
-            border-radius: 12px;
-            background: color-mix(in srgb, var(--entry) 78%, transparent);
-            padding: 0.82rem 0.9rem;
-        }
-
-        .monitoring-page .research-stat-value {
-            order: 2;
-            color: var(--primary);
-            font-size: 1.72rem;
-            letter-spacing: 0;
-        }
-
-        .monitoring-page .research-stat-label {
-            order: 1;
-            margin: 0;
-            font-family: var(--research-mono);
-            font-size: 0.66rem;
-            font-weight: 750;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-        }
+        .monitor-stats { font-size: 0.9rem; color: var(--rv-muted); margin-top: 0.55rem; }
+        .monitor-stats b { color: var(--rv-ink); font: 650 1rem var(--rv-mono); }
 
         /* --- shared metadata chips --- */
         .chip {
@@ -631,10 +637,8 @@
             content: "▾";
         }
 
-        .radar-signal p {
-            margin-top: 0.4rem;
-            overflow-wrap: anywhere;
-        }
+        .radar-signal p { margin-top: 0.5rem; max-width: 76ch; overflow-wrap: anywhere; color: var(--content); font-size: 0.94rem; line-height: 1.75; }
+        .radar-signal:target { box-shadow: inset 3px 0 var(--accent); background: var(--accent-soft); }
 
         .radar-empty {
             padding: 0.68rem 0.9rem;
@@ -764,7 +768,7 @@
 
         @media (max-width: 760px) {
             .radar-signal {
-                scroll-margin-top: 6.75rem;
+                scroll-margin-top: 7.5rem;
             }
 
             .monitor-hero-top {
@@ -804,6 +808,7 @@
                     <span class="shell-breadcrumb-current" id="breadcrumbCurrent" aria-current="page">Monitoring</span>
                 </div>
             </div>
+            <a class="shell-related-link" id="navLibrary" href="/invest/research/?view=library">Library</a>
             <nav class="shell-nav" id="pageControls" aria-label="Page controls">
                 <div class="lang-switch" id="languageSwitch" role="group" aria-label="Language switch">
                     <button class="lang-opt" type="button" data-lang="zh" aria-pressed="false">中文</button>
@@ -823,18 +828,19 @@
                 <div class="research-hero-copy monitor-hero-copy">
                     <div class="research-hero-kicker" id="pageKicker">BOOK MONITORING · RESEARCH</div>
                     <h1 class="hero-title" id="pageTitle">全书监控仪表盘</h1>
-                    <p class="hero-subtitle" id="pageSubtitle">各报告的监控读数、证伪条件和跨公司校验。</p>
-                    <p class="fact-note research-fact-note" id="factNote">页首计数、越界清单和论据矩阵随报告范围切换；财报与交叉校验保留各自的覆盖范围。</p>
+                    <div class="monitor-stats" id="monitorStats" role="status" aria-live="polite">Loading…</div>
                     <div class="reading-controls" id="readingScope" role="group" aria-label="Monitoring scope">
                         <button type="button" id="monitorAllBtn" aria-pressed="true">All current</button>
                         <button type="button" id="monitorChainBtn" aria-pressed="false">AI chain</button>
                     </div>
-                    <div class="research-hero-stat-grid" id="monitorStats" aria-label="Monitoring dashboard statistics">
-                        <div class="research-stat-card">
-                            <div class="research-stat-value">--</div>
-                            <div class="research-stat-label">Loading</div>
-                        </div>
-                    </div>
+                    <nav class="monitor-jumps" id="monitorJumps" aria-label="Monitoring sections">
+                        <a id="jumpBreaches" href="#breachHeading">Breaches</a>
+                        <a id="jumpEvidence" href="#evidenceHeading">Evidence</a>
+                        <a id="jumpCalendar" href="#afterEvidenceMatrix">Earnings</a>
+                        <a id="jumpRadar" href="#radarHeading">Cross-checks</a>
+                        <a id="jumpEvents" href="#monitoringEvents">Company events</a>
+                    </nav>
+                    <p class="fact-note" id="factNote"></p>
                 </div>
             </div>
         </section>
@@ -851,10 +857,10 @@
                 <div id="readingBreakdown"></div>
                 <div class="reading-overdue" id="readingOverdue"></div>
             </div>
-            <h2 class="evidence-heading" id="breachHeading">Breached Readings</h2>
+            <h2 class="evidence-heading" id="breachHeading" tabindex="-1">Breached Readings</h2>
             <div class="breach-table-wrap" id="breachWatch"></div>
             <div class="evidence-tools">
-                <h2 class="evidence-heading" id="evidenceHeading">Evidence Matrix</h2>
+                <h2 class="evidence-heading" id="evidenceHeading" tabindex="-1">Evidence Matrix</h2>
                 <div class="evidence-controls">
                     <label for="evidenceSearch"><span id="evidenceSearchLabel">Search</span> <input type="search" id="evidenceSearch"></label>
                     <label for="evidenceThesis"><span id="thesisLabel">Thesis</span> <select id="evidenceThesis"></select></label>
@@ -918,7 +924,7 @@
             <div class="monitor-section-header research-section-header">
                 <div class="research-section-titlebar">
                     <span class="research-section-number alt">03</span>
-                    <h2 id="radarHeading">Cross-Check Radar</h2>
+                    <h2 id="radarHeading" tabindex="-1">Cross-Check Radar</h2>
                     <span class="research-section-rule" aria-hidden="true"></span>
                 </div>
                 <p id="radarIntro">覆盖地图的链级 if/then 校验规则与实际观察到的链级事件放在同一屏：规则在上，信号记录按日期倒序。</p>
@@ -926,7 +932,7 @@
             <div class="radar-stack" id="radarStack">
                 <div class="loading-state">Loading cross-check radar...</div>
             </div>
-            <div class="monitoring-events" id="monitoringEvents"></div>
+            <div class="monitoring-events" id="monitoringEvents" tabindex="-1"></div>
         </section>
 
         <footer class="monitor-footer">
@@ -943,11 +949,12 @@
     <script src="/shared/report-utils.js"></script>
     <script src="/shared/lang-switch.js"></script>
     <script src="/invest/research/tracking-rules.js"></script>
+    <script src="/invest/research/research-data.js?v=20261213"></script>
     <script type="module">
         import {
             STANCE_ORDER, buildModel, dueMs, freshness, loadResearchData, monitoringItemsFor,
             readingKey, shortTicker, stanceChipHtml, stanceLabel, triggerIds, vt
-        } from "/invest/research/research-viz.mjs";
+        } from "/invest/research/research-viz.mjs?v=20261213";
 
         const EARNINGS_RADAR_DAYS = 14;
         const READING_ORDER = ["within", "unclear", "breached", "none"];
@@ -961,25 +968,29 @@
                 documentTitle: "全书监控仪表盘 | Atypical Life Club",
                 pageKicker: "全书监控 · 研究台账",
                 breadcrumb: "页面路径",
-                research: "研究中心",
+                research: "研究动态",
+                library: "研究库",
+                evolution: "判断演变",
+                headings: ["越界复核", "论据矩阵", "财报日历", "交叉校验", "公司事件"],
                 breadcrumbCurrent: "监控仪表盘",
                 controls: "页面控件",
                 languageSwitch: "语言选择",
                 pageTitle: "全书监控仪表盘",
-                pageSubtitle: "各报告的监控读数、证伪条件和跨公司校验。",
-                factNote: "页首计数、越界清单和论据矩阵随报告范围切换；财报与交叉校验保留各自的覆盖范围。",
-                reportsStat: "当前报告",
-                monitoringItemsStat: "监控项",
-                breachedStat: "越界读数",
-                pendingStat: "待重裁报告",
-                breachHeading: "越界读数",
+                factNote: "范围切换适用于监控读数和论据矩阵。财报、交叉校验和公司事件保留各自的范围。",
+                stats: (reports, items, breaches, pending) => `共 <b>${reports}</b> 份研究，<b>${items}</b> 项监控中有 <b>${breaches}</b> 项越界。<b>${pending}</b> 份报告待复核。`,
+                readingNote: "待核实表示已有评级，证据仍不足以确认结果。未评级表示还没有记录评级。",
+                breachHeading: "越界复核",
                 breachState: "裁定状态",
-                breachInferred: "待重新裁定（按规则推断）",
+                breachInferred: "待复核（按规则推断）",
                 breachUnlinked: "未关联立场触发条件",
-                breachOlder: "读数早于当前立场",
+                breachOlder: "已复核（后续有立场记录）",
+                breachUnknown: "复核状态待确认",
+                breachLabels: { pending: "待复核", reviewed: "已复核", unlinked: "未关联立场条件", unknown: "状态待确认" },
+                otherBreaches: (n) => `已复核或未关联的越界记录（${n}）`,
                 breachEmpty: "此范围内暂无越界读数。",
                 earningsRadarHeading: "14 天财报与催化剂雷达",
-                earningsRadarIntro: "财报日历中未来 14 天与过去 14 天的日精度事件，按事件本地时区计算天数；只有月份或日期未知的记录折叠为一行计数。",
+                earningsRadarIntro: "按事件当地时间显示前后各 14 天的财报或已确认电话会。首页只看未来 21 天的财报日期。",
+                earningsStale: (n) => `全日历有 ${n} 条过期的财报日期。未来安排只保留有效日期和单独确认的电话会。`,
                 earningsUpcoming: "未来 14 天",
                 earningsPastDue: "过去 14 天",
                 earningsNoUpcoming: "未来 14 天内没有日精度事件。",
@@ -1012,7 +1023,7 @@
                 readingScope: "监控范围",
                 monitorAll: "全部当前",
                 monitorChain: "AI 链",
-                overdueHeading: "待确认（预期事件日或窗口已过，仍在核实读数）。价格与研究数据照常更新。",
+                overdueHeading: "已过核查期且未见后续读数的项目 / 有明确核查日期的项目",
                 evidenceHeading: "论据矩阵",
                 evidenceHint: "用方向键在方块间移动，按 Enter 查看触发条件、最新读数和下次检查。",
                 evidenceSearch: "搜索",
@@ -1037,6 +1048,8 @@
                 ifLabel: "如果",
                 thenLabel: "则",
                 radarNoSignals: "暂无信号记录",
+                signalError: "信号记录暂不可用，请稍后重试。",
+                coverageError: "校验规则暂不可用。以下为已收录的跨公司信号。",
                 monitoringEventsHeading: (count) => `公司监测事件（${count}）`,
                 monitoringEventsIntro: "单家公司的监测读数和事件。它们不确认任何跨公司规则，所以不放进上面的雷达。按事件日倒序，点开看正文和来源。",
                 retiredRule: "历史规则",
@@ -1102,25 +1115,29 @@
                 documentTitle: "Book-Level Monitoring Dashboard | Atypical Life Club",
                 pageKicker: "Book Monitoring · Research Ledger",
                 breadcrumb: "Breadcrumb",
-                research: "Research",
+                research: "Research updates",
+                library: "Library",
+                evolution: "Stance history",
+                headings: ["Breaches", "Evidence matrix", "Earnings", "Cross-checks", "Company events"],
                 breadcrumbCurrent: "Monitoring",
                 controls: "Page controls",
                 languageSwitch: "Language switch",
                 pageTitle: "Book-Level Monitoring Dashboard",
-                pageSubtitle: "Monitoring readings, falsification criteria and cross-company checks.",
-                factNote: "The headline counts, breach list and evidence matrix follow the report scope. Earnings and cross-checks retain their own coverage.",
-                reportsStat: "Current reports",
-                monitoringItemsStat: "Monitoring items",
-                breachedStat: "Breached readings",
-                pendingStat: "Reports awaiting reassessment",
-                breachHeading: "Breached Readings",
+                factNote: "Scope applies to readings and the evidence matrix. Earnings, cross-checks and company events keep their own coverage.",
+                stats: (reports, items, breaches, pending) => `Reports <b>${reports}</b> · Monitors <b>${items}</b> · Breaches <b>${breaches}</b> · Reports awaiting review <b>${pending}</b>`,
+                readingNote: "Unclear means the evidence was assessed but remains inconclusive. Unrated means no grade has been recorded.",
+                breachHeading: "Breach review",
                 breachState: "Review status",
                 breachInferred: "Awaiting reassessment (rule-based)",
                 breachUnlinked: "No linked stance trigger",
-                breachOlder: "Reading predates current stance",
+                breachOlder: "Reviewed (later stance recorded)",
+                breachUnknown: "Review status unknown",
+                breachLabels: { pending: "Awaiting review", reviewed: "Reviewed", unlinked: "No linked stance trigger", unknown: "Status unknown" },
+                otherBreaches: (n) => `Reviewed or unlinked breaches (${n})`,
                 breachEmpty: "No breached readings in this scope.",
                 earningsRadarHeading: "14D Earnings & Catalyst Radar",
-                earningsRadarIntro: "Day-precision events from the earnings calendar in the next and last 14 days, counted in each event's local timezone; month-only or unknown dates fold into one count line.",
+                earningsRadarIntro: "Releases and confirmed calls within 14 days either side of today, in each event’s local time. The homepage shows upcoming release dates over 21 days.",
+                earningsStale: (n) => `The full calendar has ${n} stale release date${n === 1 ? "" : "s"}. Upcoming events exclude stale dates but include separately confirmed calls.`,
                 earningsUpcoming: "Upcoming 14D",
                 earningsPastDue: "Recent past-due 14D",
                 earningsNoUpcoming: "No day-precision events in the next 14 days.",
@@ -1153,7 +1170,7 @@
                 readingScope: "Monitoring scope",
                 monitorAll: "All current",
                 monitorChain: "AI chain",
-                overdueHeading: "Awaiting confirmation (the expected event date or window has passed and readings are still being verified). Price and research data continue to update.",
+                overdueHeading: "Dated checks past their deadline without a later reading, out of all dated checks.",
                 evidenceHeading: "Evidence Matrix",
                 evidenceHint: "Use the arrow keys to move between squares. Press Enter to inspect a reading.",
                 evidenceSearch: "Search",
@@ -1178,6 +1195,8 @@
                 ifLabel: "If",
                 thenLabel: "Then",
                 radarNoSignals: "No recorded signals yet",
+                signalError: "Signal history is unavailable. Please try again later.",
+                coverageError: "Cross-check rules are unavailable. Recorded cross-company signals are listed below.",
                 monitoringEventsHeading: (count) => `Company monitoring events (${count})`,
                 monitoringEventsIntro: "Readings and events for a single company. They confirm no cross-company rule, so they sit outside the radar above. Newest first; expand a row for the detail and source.",
                 retiredRule: "Retired rule",
@@ -1249,6 +1268,7 @@
             currentReports: [],
             crossChecks: [],
             signals: [],
+            signalsUnavailable: false,
             pricesByReportId: new Map(),
             earningsCalendar: null,
             reportsUnavailable: false,
@@ -1327,6 +1347,7 @@
             for (let parent = target; parent; parent = parent.parentElement) {
                 if (parent.tagName === "DETAILS") parent.open = true;
             }
+            if (target.classList.contains("radar-signal")) target.querySelector("summary")?.focus({ preventScroll: true });
             target.scrollIntoView({ block: "start" });
         }
 
@@ -1344,6 +1365,7 @@
             state.layers = model.layers;
             state.crossChecks = Array.isArray(data.coverage?.crossChecks) ? data.coverage.crossChecks : [];
             state.signals = model.signals.slice().sort((a, b) => parseReportDate(b.date) - parseReportDate(a.date));
+            state.signalsUnavailable = !Array.isArray(data.signals);
             state.currentReports = model.current;
             state.chainReports = state.currentReports.filter((report) => report.chainLayer);
             state.pricesByReportId = indexPriceEntries(data.prices);
@@ -1371,11 +1393,16 @@
             setText("breadcrumbResearch", labels.research);
             setText("breadcrumbCurrent", labels.breadcrumbCurrent);
             document.getElementById("breadcrumbResearch").href = `/invest/research/?lang=${currentLang}`;
+            setText("navLibrary", labels.library);
+            document.getElementById("navLibrary").href = `/invest/research/?lang=${currentLang}&view=library`;
+            document.getElementById("monitorJumps").setAttribute("aria-label", labels.breadcrumbCurrent);
+            document.querySelectorAll("#monitorJumps a").forEach((link, index) => {
+                link.textContent = labels.headings[index];
+            });
             document.getElementById("pageBreadcrumb").setAttribute("aria-label", labels.breadcrumb);
             document.getElementById("pageControls").setAttribute("aria-label", labels.controls);
             document.getElementById("languageSwitch").setAttribute("aria-label", labels.languageSwitch);
             setText("pageTitle", labels.pageTitle);
-            setText("pageSubtitle", labels.pageSubtitle);
             setText("factNote", labels.factNote);
             setText("afterEvidenceMatrix", labels.earningsRadarHeading);
             setText("earningsRadarIntro", labels.earningsRadarIntro);
@@ -1407,6 +1434,9 @@
             setText("backToResearch", labels.backToResearch);
             setText("toCoverageMap", labels.toCoverageMap);
             setText("toVerdictLedger", labels.toVerdictLedger);
+            document.getElementById("backToResearch").href = document.getElementById("navLibrary").href;
+            document.getElementById("toCoverageMap").href = `/invest/research/coverage-map.html?lang=${currentLang}`;
+            document.getElementById("toVerdictLedger").href = `/invest/research/verdict-ledger.html?lang=${currentLang}`;
             const thesis = document.getElementById("evidenceThesis");
             const options = { all: labels.thesisAll, ...labels.theses };
             thesis.innerHTML = Object.entries(options).map(([key, label]) => `<option value="${key}">${escapeHtml(label)}</option>`).join("");
@@ -1420,26 +1450,22 @@
 
         function renderMonitorStats(reports, itemCount, breaches) {
             const labels = getLabels();
-            const pendingReports = new Set(breaches.filter(({ pending }) => pending).map(({ report }) => report.id));
-            const stats = [
-                [reports.length, labels.reportsStat],
-                [itemCount, labels.monitoringItemsStat],
-                [breaches.length, labels.breachedStat],
-                [pendingReports.size, labels.pendingStat]
-            ];
-            document.getElementById("monitorStats").setAttribute("aria-label", currentLang === "en" ? "Monitoring dashboard statistics" : "监控仪表盘统计");
-            document.getElementById("monitorStats").innerHTML = stats.map(([value, label]) => `
-                <div class="research-stat-card">
-                    <div class="research-stat-value">${state.reportsUnavailable ? "—" : value}</div>
-                    <div class="research-stat-label">${escapeHtml(label)}</div>
-                </div>
-            `).join("");
+            const pendingReports = new Set(breaches.filter(({ kind }) => kind === "pending").map(({ report }) => report.id));
+            document.getElementById("monitorStats").innerHTML = state.reportsUnavailable
+                ? escapeHtml(labels.loadError)
+                : labels.stats(reports.length, itemCount, breaches.length, pendingReports.size);
         }
 
         function reportUrl(report) {
             const base = report.file || `/invest/research/reports/view.html?id=${report.id}`;
             const joiner = base.includes("?") ? "&" : "?";
             return `${base}${joiner}lang=${currentLang}`;
+        }
+
+        function evolutionLink(report, includeTicker = false) {
+            const label = getLabels().evolution;
+            const name = shortTicker(report.priceSymbol || report.ticker) || reportCompanyName(report);
+            return `<a href="${escapeHtml(reportUrl(report))}#evolution" aria-label="${escapeHtml(name + " · " + label)}">${escapeHtml(includeTicker ? name + " · " + label : label)} →</a>`;
         }
 
         function stanceChip(report) {
@@ -1486,10 +1512,9 @@
         function reportForTicker(ticker) {
             const text = String(ticker || "").trim().toUpperCase();
             if (!text) return null;
-            return state.chainReports.find((report) => {
+            return state.currentReports.find((report) => {
                 const priceSymbol = String(report.priceSymbol || "").trim().toUpperCase();
-                const displayTicker = String(report.ticker || "").toUpperCase();
-                return priceSymbol === text || displayTicker.includes(text);
+                return priceSymbol === text || shortTicker(report.ticker).toUpperCase() === text;
             }) || null;
         }
 
@@ -1580,11 +1605,16 @@
                 const duty = pendingReview && state.triggerDuties
                     ? tracking.buildTriggerWatchRows([{ ...report, monitoring: [item] }], undefined, state.triggerDuties)[0]?.duty
                     : null;
+                const stanceDate = report.stanceHistory?.at(-1)?.date;
+                const laterStance = item.readingAsOf && stanceDate > item.readingAsOf;
+                const kind = !triggerIds(report).has(item.id) ? "unlinked"
+                    : duty?.status === "owner_maintained" || laterStance ? "reviewed"
+                    : pendingReview ? "pending" : "unknown";
                 const status = duty ? tracking.triggerDutyLabel(duty, currentLang)
-                    : pendingReview ? labels.breachInferred
-                    : triggerIds(report).has(item.id) ? labels.breachOlder : labels.breachUnlinked;
-                return { report, item, status, pending: pendingReview && duty?.status !== "owner_maintained" };
-            }).sort((a, b) => Number(b.pending) - Number(a.pending)
+                    : { pending: labels.breachInferred, reviewed: labels.breachOlder,
+                        unlinked: labels.breachUnlinked, unknown: labels.breachUnknown }[kind];
+                return { report, item, status, kind };
+            }).sort((a, b) => Number(b.kind === "pending") - Number(a.kind === "pending")
                 || String(b.item.readingAsOf || "").localeCompare(String(a.item.readingAsOf || "")));
         }
 
@@ -1595,20 +1625,33 @@
                 root.innerHTML = `<p class="rv-muted">${escapeHtml(state.reportsUnavailable ? labels.loadError : labels.breachEmpty)}</p>`;
                 return;
             }
-            root.innerHTML = `<table class="breach-table" aria-labelledby="breachHeading">
+            const pending = rows.filter(({ kind }) => kind === "pending" || kind === "unknown");
+            const others = rows.filter(({ kind }) => kind === "reviewed" || kind === "unlinked");
+            const summary = Object.entries(labels.breachLabels).map(([kind, label]) => {
+                const count = rows.filter((row) => row.kind === kind).length;
+                if (!count && kind === "unknown") return "";
+                return `<span${kind === "pending" && count ? ' class="pending"' : ""}>${escapeHtml(label)} <b>${count}</b></span>`;
+            }).filter(Boolean).join(" · ");
+            const expanded = root.querySelector("details")?.open;
+            const table = (entries) => `<table class="breach-table" aria-labelledby="breachHeading">
                 <thead><tr>
                     <th scope="col">${escapeHtml(labels.evidenceReport)}</th>
                     <th scope="col">${escapeHtml(labels.colMetric)}</th>
                     <th scope="col">${escapeHtml(labels.evidenceDate)}</th>
                     <th scope="col">${escapeHtml(labels.breachState)}</th>
+                    <th scope="col">${escapeHtml(labels.evolution)}</th>
                 </tr></thead>
-                <tbody>${rows.map(({ report, item, status }) => `<tr>
+                <tbody>${entries.map(({ report, item, status, kind }) => `<tr id="breach-${escapeHtml(report.id)}-${escapeHtml(item.id)}">
                     <td class="breach-company"><span class="rv-pip rv-pip-breached" aria-hidden="true"></span><a href="${escapeHtml(reportUrl(report))}">${escapeHtml(shortTicker(report.ticker) || reportCompanyName(report))}</a></td>
-                    <td><button type="button" data-monitor-item="${escapeHtml(monitoringEntryKey(report, item))}">${escapeHtml(localize(item.metric) || item.id)}</button></td>
+                    <td><button type="button" aria-haspopup="dialog" data-monitor-item="${escapeHtml(monitoringEntryKey(report, item))}">${escapeHtml(localize(item.metric) || item.id)}</button></td>
                     <td>${escapeHtml(item.readingAsOf || "—")}</td>
-                    <td>${escapeHtml(status)}</td>
+                    <td class="${kind}">${escapeHtml(status)}</td>
+                    <td>${evolutionLink(report)}</td>
                 </tr>`).join("")}</tbody>
             </table>`;
+            root.innerHTML = `<p class="breach-summary">${summary}</p>
+                ${pending.length ? table(pending) : ""}
+                ${others.length ? `<details${expanded ? " open" : ""}><summary>${escapeHtml(labels.otherBreaches(others.length))}</summary>${table(others)}</details>` : ""}`;
         }
 
         function renderReadingBreakdown(reports, items) {
@@ -1627,7 +1670,8 @@
                 overdueRoot.innerHTML = "";
                 return;
             }
-            root.innerHTML = `<div class="reading-status-bar" aria-hidden="true">${segments}</div><ul class="reading-legend">${legend}</ul>`;
+            root.innerHTML = `<div class="reading-status-bar" aria-hidden="true">${segments}</div><ul class="reading-legend">${legend}</ul>
+                <p class="fact-note">${escapeHtml(labels.readingNote)}</p>`;
             const { dated, overdue } = freshness(buildModel({ reports }));
             overdueRoot.innerHTML = `<strong>${overdue} / ${dated}</strong><span>${escapeHtml(labels.overdueHeading)}</span>`;
         }
@@ -1772,8 +1816,8 @@
                 <a href="${escapeHtml(reportUrl(report))}">${escapeHtml(reportCompanyName(report))}</a>
                 <h3 id="evidenceDetailHeading">${escapeHtml(localize(item.metric) || item.id || "—")}</h3>
                 <span class="rv-reading-tag rv-reading-${reading}"><span class="rv-pip rv-pip-${reading}" aria-hidden="true"></span> ${escapeHtml(readingLabel)}</span>
-                <dl>${fields.map(([label, value]) => `<dt>${escapeHtml(label)}</dt><dd>${escapeHtml(value || "—")}</dd>`).join("")}</dl>
-                ${lastReadChip(report, item)}`;
+                <dl>${fields.map(([label, value]) => `<dt>${escapeHtml(label)}</dt><dd>${evidenceText(String(value || "—"))}</dd>`).join("")}</dl>
+                <div class="evidence-links">${lastReadChip(report, item)}${evolutionLink(report)}</div>`;
         }
 
         function renderNextCheckTimeline() {
@@ -2037,6 +2081,8 @@
                 if (anchorMs === null || todayMs === null) return;
                 const offset = Math.round((anchorMs - todayMs) / 86400000);
                 if (Math.abs(offset) > EARNINGS_RADAR_DAYS) return;
+                // Stale release dates are historical only. A separately confirmed call has its own date.
+                if (offset >= 0 && anchor.kind === "release" && entry.status === "stale") return;
                 rows.push({ entry, report, anchor, offset });
             });
             const byCompany = (a, b) => (a.entry.company || "").localeCompare(b.entry.company || "");
@@ -2056,6 +2102,7 @@
                 return;
             }
             const radar = buildEarningsRadar();
+            const stale = state.earningsCalendar.entries.filter((entry) => entry.status === "stale").length;
             const group = (title, rows, emptyText, pastDue) => `
                 <div class="earnings-radar-group">
                     <h3 class="earnings-radar-group-title">${escapeHtml(title)}</h3>
@@ -2070,6 +2117,7 @@
                 .map(({ entry, report }) => (report ? reportCompanyName(report) : entry.company || entry.reportId))
                 .join(" · ");
             root.innerHTML = `
+                ${stale ? `<p class="fact-note">${escapeHtml(labels.earningsStale(stale))}</p>` : ""}
                 ${group(labels.earningsUpcoming, radar.upcoming, labels.earningsNoUpcoming, false)}
                 ${group(labels.earningsPastDue, radar.pastDue, labels.earningsNoPastDue, true)}
                 ${radar.folded.length ? `
@@ -2102,7 +2150,7 @@
                 facts.push(`<span class="earnings-radar-note">(${escapeHtml(labels.earningsReleaseNote(statusText(entry.status), entry.expectedDate))})</span>`);
             } else {
                 const session = labels.earningsSessions[entry.session] || "";
-                facts.push(`<span class="chip">${escapeHtml(statusText(entry.status))}${session ? ` · ${escapeHtml(session)}` : ""}</span>`);
+                facts.push(`<span class="chip">${escapeHtml(statusText(entry.status))}${session ? ` · ${escapeHtml(session)}` : ""} · ${escapeHtml(zoneAbbreviation(anchor.timeZone, anchor.date))}</span>`);
                 if (call) {
                     facts.push(`<span class="chip">${escapeHtml(labels.earningsCallTime(`${call.expectedDate}${callTime ? ` ${callTime}` : ""}`))}</span>`);
                 }
@@ -2139,7 +2187,10 @@
             if (!root) return;
 
             if (!state.crossChecks.length) {
-                root.innerHTML = `<div class="empty-state">${escapeHtml(labels.emptyBoard)}</div>`;
+                const signals = state.signals.filter((signal) => signal.crossChecks?.length);
+                const fallback = renderRecentSignals(signals, (signal) =>
+                    renderSignalDisclosure(signal, signalAnchor(signal), false), "orphan-history", false);
+                root.innerHTML = `<p class="empty-state">${escapeHtml(fallback ? labels.coverageError : labels.emptyBoard)}</p>${fallback}`;
                 return;
             }
 
@@ -2184,7 +2235,7 @@
                             </span>
                         </div>
                         <div class="radar-signals">
-                            ${signalRows || `<div class="radar-empty">${escapeHtml(labels.radarNoSignals)}</div>`}
+                            ${signalRows || `<div class="radar-empty">${escapeHtml(state.signalsUnavailable ? labels.signalError : labels.radarNoSignals)}</div>`}
                         </div>
                     </article>
                 `;
@@ -2199,8 +2250,9 @@
             const expanded = new Set([...root.querySelectorAll("details[open]")].map((row) => row.id));
             const events = state.signals.filter((signal) =>
                 !Array.isArray(signal.crossChecks) || !signal.crossChecks.length);
+            document.getElementById("jumpEvents").hidden = !events.length;
             if (!events.length) {
-                root.innerHTML = "";
+                root.innerHTML = state.signalsUnavailable ? `<p class="empty-state">${escapeHtml(labels.signalError)}</p>` : "";
                 return;
             }
             const historyId = "monitoring-event-history";
@@ -2227,16 +2279,42 @@
         }
 
         function renderSignalDisclosure(signal, anchor, expanded, extraClass = "") {
+            const tickers = Array.isArray(signal.tickers) ? signal.tickers : [];
+            const reports = Array.isArray(signal.reportIds)
+                ? state.currentReports.filter((report) => signal.reportIds.includes(report.id))
+                : [...new Set(tickers.map(reportForTicker).filter(Boolean))];
             return `
                 <details class="radar-signal${extraClass}" id="${escapeHtml(anchor)}"${expanded ? " open" : ""}>
                     <summary class="radar-signal-head">
                         <span class="chip">${escapeHtml(signal.date || "")}</span>
                         <span>${escapeHtml(localize(signal.title))}</span>
-                        ${(Array.isArray(signal.tickers) ? signal.tickers : []).map(renderSignalTicker).join("")}
+                        ${tickers.map(renderSignalTicker).join("")}
                     </summary>
-                    <p>${escapeHtml(localize(signal.detail))}</p>
+                    <p>${evidenceText(localize(signal.detail))}</p>
+                    ${reports.length ? `<div class="evidence-links">${reports.map((report) => evolutionLink(report, true)).join("")}</div>` : ""}
                 </details>
             `;
+        }
+
+        // Source URLs live inline. Multiple filings often share the same host.
+        function evidenceText(text) {
+            let html = "";
+            let cursor = 0;
+            let ordinal = 0;
+            for (const match of text.matchAll(/https?:\/\/[a-zA-Z0-9._~:/?#@!$&'*+,;=%-]+/g)) {
+                const source = match[0].replace(/[.,!?;:]+$/, "");
+                let url;
+                try { url = new URL(source); } catch { continue; }
+                if (url.username || url.password) continue;
+                html += escapeHtml(text.slice(cursor, match.index));
+                const filename = url.pathname.split("/").at(-1) || "";
+                const documentName = /\.(?:html?|pdf|txt|xml|xlsx?)$/i.test(filename) ? filename : "";
+                const host = url.hostname.replace(/^www\./, "");
+                const label = (currentLang === "zh" ? "来源 " : "Source ") + (++ordinal) + " · " + host;
+                html += `<a class="evidence-source" href="${escapeHtml(source)}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(source)}">${escapeHtml(label)}${documentName ? " / " + escapeHtml(documentName) : ""} ↗</a>`;
+                cursor = match.index + source.length;
+            }
+            return html + escapeHtml(text.slice(cursor));
         }
 
         function renderSignalTicker(ticker) {
