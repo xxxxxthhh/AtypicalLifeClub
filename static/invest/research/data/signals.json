@@ -8449,5 +8449,28 @@
     "monitoringRefs": [
       "applied-materials-2026:foundry-dram-mix"
     ]
+  },
+  {
+    "id": "nvidia-q3-10q-control-and-china-disclosure-20261209",
+    "date": "2026-12-09",
+    "title": {
+      "en": "NVIDIA discloses material control weaknesses and Q3 China revenue",
+      "zh": "英伟达披露重大内控缺陷及第三季中国收入"
+    },
+    "detail": {
+      "zh": "英伟达在 FY2027 第三季 10-Q 中称，因存在重大缺陷，截至 10 月 25 日的披露控制无效。公司称该缺陷未导致所列财务报表出现错报，潜在出口管制违规仍在调查。该季总部位于中国（含香港）的客户贡献营收 110.50 亿美元，上年同期为 29.73 亿美元，同比增长 271.7%。单独提交的 8-K 披露，薪酬委员会 12 月 7 日批准调整 CEO 薪酬，包括基本年薪 1 美元，至 FY2028 末不参与现金激励。 地域营收按直接客户总部分类，涵盖多类产品。获许可的数据中心计算业务恢复程度及调查对出货的影响仍待核实，监控读数维持待核实。 跟踪后续申报中的内控整改、出口管制调查结论或出货措施，以及单列的中国数据中心计算营收。 https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+      "en": "NVIDIA reported in its FY2027 Q3 Form 10-Q that disclosure controls were ineffective as of October 25 because of material weaknesses. The company said the weaknesses did not cause a misstatement in the financial statements it identified. The filing says the review of potential export-control violations is ongoing. Quarterly revenue from customers headquartered in China, including Hong Kong, was US$11.050 billion versus US$2.973 billion a year earlier, up 271.7%. A separate Form 8-K describes compensation changes approved December 7, including a US$1 annual base salary for the CEO and no cash incentive participation through fiscal 2028. The geographic total covers several product categories and is based on direct-customer headquarters. Licensed data-center compute recovery and the impact of the investigation on shipments remain unverified. The monitor retains its unclear reading. Check the next filing for remediation, any export-control finding or shipment action, and separately disclosed China data-center compute revenue. https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "NVDA"
+    ],
+    "reportIds": [
+      "nvidia-2026"
+    ],
+    "monitoringRefs": [
+      "nvidia-2026:china-structural-loss"
+    ],
+    "scope": "report-monitoring"
   }
 ]
