@@ -8425,5 +8425,29 @@
     "monitoringRefs": [
       "almonty-2026:sangdong-ramp"
     ]
+  },
+  {
+    "id": "applied-materials-fy2026-10k-foundry-dram-demand-20261211",
+    "date": "2026-12-11",
+    "title": {
+      "en": "Applied Materials details FY2026 foundry and DRAM demand drivers",
+      "zh": "应用材料年报披露 FY2026 代工及 DRAM 需求来源"
+    },
+    "detail": {
+      "zh": "应用材料在 FY2026 年报中称，代工及逻辑客户支出增加主要由先进工艺需求推动，成熟工艺逻辑设备需求减弱抵消了部分增长。存储客户支出增加主要受 DRAM 工艺转换推动。半导体系统收入从 214.41 亿美元增至 261.42 亿美元，同比增长 21.9%。 年报为此前披露的产品结构补充了管理层归因。HBM 专项营收和订单仍未量化，复合监控条件继续待核实。 跟踪 HBM 设备订单的一手披露，并按相同口径核对下期代工及 DRAM 结构。 https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+      "en": "In its FY2026 Form 10-K, Applied Materials attributed higher foundry and logic customer spending to stronger leading-edge demand, partly offset by lower trailing-edge logic systems demand. It attributed higher memory customer spending primarily to DRAM technology transitions. Semiconductor Systems revenue rose 21.9%, from US$21.441 billion to US$26.142 billion. The annual filing adds management attribution to the previously reported mix. HBM-specific revenue and orders remain unquantified, so the compound monitoring condition remains unclear. Look for direct evidence on HBM equipment orders and compare the next period’s foundry and DRAM mix on the same basis. https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm"
+    },
+    "crossChecks": [
+      "semicap-eda-capex-commitment"
+    ],
+    "tickers": [
+      "AMAT"
+    ],
+    "reportIds": [
+      "applied-materials-2026"
+    ],
+    "monitoringRefs": [
+      "applied-materials-2026:foundry-dram-mix"
+    ]
   }
 ]
