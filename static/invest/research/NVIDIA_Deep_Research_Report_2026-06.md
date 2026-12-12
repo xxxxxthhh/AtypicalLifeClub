@@ -1,13 +1,15 @@
 # NVIDIA (NVDA) Deep Research Report
 
 Coverage date: 2026-06-26
-Last updated: 2026-12-04
+Last updated: 2026-12-12
 Ticker: NASDAQ: NVDA
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 > **Fiscal-year note:** NVIDIA's fiscal year ends in late January. In this report **FY2026** is the year ended 2026-01-25; **Q1 FY2027** is the quarter ended 2026-04-26 (reported 2026-05-20), the latest quarter at initial publication; as of 2026-11-19 the latest reported quarter is **Q3 FY2027** (ended 2026-10-25, reported 2026-11-17). Unlike the calendar-quarter convention used in this center's other reports, NVIDIA figures always use the company's official fiscal labels. Read alongside this center's Broadcom, AMD, GE Vernova and Bloom Energy reports — NVIDIA and Broadcom form the "compute side" of AI infrastructure, while GE Vernova and Bloom are the "power side"; only together can the full AI-infrastructure chain be assessed.
 
 ---
+
+> **2026-12-12 · NVIDIA discloses material control weaknesses and Q3 China revenue** NVIDIA reported in its FY2027 Q3 Form 10-Q that disclosure controls were ineffective as of October 25 because of material weaknesses. The company said the weaknesses did not cause a misstatement in the financial statements it identified. The filing says the review of potential export-control violations is ongoing. Quarterly revenue from customers headquartered in China, including Hong Kong, was US$11.050 billion versus US$2.973 billion a year earlier, up 271.7%. A separate Form 8-K describes compensation changes approved December 7, including a US$1 annual base salary for the CEO and no cash incentive participation through fiscal 2028. The geographic total covers several product categories and is based on direct-customer headquarters. Licensed data-center compute recovery and the impact of the investigation on shipments remain unverified. The monitor retains its unclear reading. The historical valuation basis and the published stance and conviction are unchanged. [1](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm) · [2](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm)
 
 > **2026-11-30 — NVIDIA begins implementing new U.S. remote-access export controls.** The BIS interim final rule took effect November 19 and adds controls for covered third-country data centers that remotely provide advanced compute to companies in restricted jurisdictions including China. On November 30 NVIDIA said it was implementing the rule worldwide and would require non-U.S. neocloud providers to use Fleet Intelligence to verify equipment identity and location. The new requirement addresses remote access. U.S. licensing for direct shipments to China and the trajectory of NVIDIA’s China revenue still require separate evidence. The overall monitoring reading remains unclear. The report retains its historical valuation basis, and the published stance and conviction are unchanged. [NVIDIA announcement](https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs) · [Federal Register rule](https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23529.pdf)
 

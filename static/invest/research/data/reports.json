@@ -2967,7 +2967,7 @@
     ],
     "category": "tech",
     "date": "2026-06-26",
-    "lastUpdate": "2026-12-04",
+    "lastUpdate": "2026-12-12",
     "file": "/invest/research/reports/view.html?id=nvidia-2026",
     "markdownFiles": {
       "zh": "/invest/research/NVIDIA_深度研究报告_2026-06.md",
@@ -3048,12 +3048,12 @@
           "en": "export controls tighten further or China revenue never recovers"
         },
         "latest": {
-          "zh": "美国 BIS 的远程访问临时最终规则于 2026-11-19 生效，对符合条件、经第三国数据中心向包括中国在内的受限地区企业提供先进算力的安排新增出口管制要求。NVIDIA 于 2026-11-30 称正落实新规则，并将要求非美国 neocloud 服务商使用 Fleet Intelligence 核验设备身份和位置。此前 Q3 FY2027 披露向中国出货的 Data Center Hopper 产品金额为 $2.4B，Q4 指引假设中国 Data Center compute 收入为零。远程访问环节的限制已扩大，直接对华出货许可和收入能否持续恢复仍待核实，整体读数维持 unclear。",
-          "en": "The U.S. BIS interim final rule on remote access took effect on November 19, 2026, adding export-control requirements for covered arrangements where third-country data centers remotely provide advanced compute to companies in restricted jurisdictions including China. On November 30 NVIDIA said it was implementing the rule and would require non-U.S. neocloud providers to use Fleet Intelligence to verify equipment identity and location. NVIDIA previously disclosed $2.4B in Q3 FY2027 Data Center Hopper shipments to China, and its Q4 outlook assumes zero China Data Center compute revenue. The restrictions now extend to covered remote access. Direct-export licensing to China and a sustained revenue recovery still require verification, so the overall reading remains unclear."
+          "zh": "美国 BIS 的远程访问临时最终规则于 2026-11-19 生效，对符合条件、经第三国数据中心向包括中国在内的受限地区企业提供先进算力的安排新增出口管制要求。NVIDIA 于 2026-11-30 称正落实新规则，并将要求非美国 neocloud 服务商使用 Fleet Intelligence 核验设备身份和位置。此前 Q3 FY2027 披露向中国出货的 Data Center Hopper 产品金额为 $2.4B，Q4 指引假设中国 Data Center compute 收入为零。远程访问环节的限制已扩大，直接对华出货许可和收入能否持续恢复仍待核实，整体读数维持 unclear。 英伟达在 FY2027 第三季 10-Q 中称，因存在重大缺陷，截至 10 月 25 日的披露控制无效。公司称该缺陷未导致所列财务报表出现错报，潜在出口管制违规仍在调查。该季总部位于中国（含香港）的客户贡献营收 110.50 亿美元，上年同期为 29.73 亿美元，同比增长 271.7%。单独提交的 8-K 披露，薪酬委员会 12 月 7 日批准调整 CEO 薪酬，包括基本年薪 1 美元，至 FY2028 末不参与现金激励。 地域营收按直接客户总部分类，涵盖多类产品。获许可的数据中心计算业务恢复程度及调查对出货的影响仍待核实，监控读数维持待核实。 https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+          "en": "The U.S. BIS interim final rule on remote access took effect on November 19, 2026, adding export-control requirements for covered arrangements where third-country data centers remotely provide advanced compute to companies in restricted jurisdictions including China. On November 30 NVIDIA said it was implementing the rule and would require non-U.S. neocloud providers to use Fleet Intelligence to verify equipment identity and location. NVIDIA previously disclosed $2.4B in Q3 FY2027 Data Center Hopper shipments to China, and its Q4 outlook assumes zero China Data Center compute revenue. The restrictions now extend to covered remote access. Direct-export licensing to China and a sustained revenue recovery still require verification, so the overall reading remains unclear. NVIDIA reported in its FY2027 Q3 Form 10-Q that disclosure controls were ineffective as of October 25 because of material weaknesses. The company said the weaknesses did not cause a misstatement in the financial statements it identified. The filing says the review of potential export-control violations is ongoing. Quarterly revenue from customers headquartered in China, including Hong Kong, was US$11.050 billion versus US$2.973 billion a year earlier, up 271.7%. A separate Form 8-K describes compensation changes approved December 7, including a US$1 annual base salary for the CEO and no cash incentive participation through fiscal 2028. The geographic total covers several product categories and is based on direct-customer headquarters. Licensed data-center compute recovery and the impact of the investigation on shipments remain unverified. The monitor retains its unclear reading. https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm"
         },
         "nextCheck": "出口管制政策动态 / export-control developments",
         "reading": "unclear",
-        "readingAsOf": "2026-11-30"
+        "readingAsOf": "2026-12-09"
       },
       {
         "id": "circular-financing-exposure",
