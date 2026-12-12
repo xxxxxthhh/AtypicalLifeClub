@@ -8401,5 +8401,29 @@
     "monitoringRefs": [
       "tsmc-2026:advanced-node-utilization"
     ]
+  },
+  {
+    "id": "almonty-sangdong-phase-ii-infrastructure-buildout-20261211",
+    "date": "2026-12-11",
+    "title": {
+      "en": "Almonty starts Phase II infrastructure work at Sangdong",
+      "zh": "Almonty 启动 Sangdong 二期基础设施建设"
+    },
+    "detail": {
+      "zh": "Almonty 披露 Sangdong 二期地下供电工程已开始现场施工。二期设计矿石处理量最高为每年 120 万吨，较一期约 64 万吨的设计能力高 87.5%。公司目标为 2027 年完工，取决于一期运营表现和市场条件。 开工是已披露的扩建节点。设计产能及完工目标仍无法核实一期实际处理量、持续运行和单位现金成本，放量监控读数维持待核实。 按一期运营计划核对实际处理量和单位现金成本，并单独跟踪二期投运。 https://www.sec.gov/Archives/edgar/data/1670061/000149315226056292/ex99-1.htm",
+      "en": "Almonty reported that on-site work had started on the underground power network for Sangdong Phase II. It gives design ore throughput of up to 1.2 million tonnes per year, 87.5% above the approximately 640,000 tonnes per year Phase I design. The issuer targets completion in 2027, conditional on Phase I performance and market conditions. Construction is a verified expansion milestone. Design capacity and the completion target leave actual Phase I throughput, sustained operation and unit cash costs unconfirmed. The ramp trigger remains unclear. Check achieved Phase I throughput and unit cash costs against its operating plan and track Phase II commissioning separately. https://www.sec.gov/Archives/edgar/data/1670061/000149315226056292/ex99-1.htm"
+    },
+    "crossChecks": [
+      "resource-constraints"
+    ],
+    "tickers": [
+      "ALM"
+    ],
+    "reportIds": [
+      "almonty-2026"
+    ],
+    "monitoringRefs": [
+      "almonty-2026:sangdong-ramp"
+    ]
   }
 ]
