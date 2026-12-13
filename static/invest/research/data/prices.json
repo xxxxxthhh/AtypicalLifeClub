@@ -337,11 +337,11 @@
       "symbol": "COIN",
       "status": "carried-forward",
       "attemptedAt": "2026-12-12",
-      "baseDate": "2026-10-01",
-      "basePrice": 189.29,
+      "baseDate": "2026-12-11",
+      "basePrice": 97.53,
       "lastDate": "2026-12-11",
       "lastClose": 97.53,
-      "changePct": -48.5,
+      "changePct": 0.0,
       "currency": "USD"
     },
     {

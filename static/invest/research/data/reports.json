@@ -5492,7 +5492,7 @@
     "ticker": "NASDAQ: COIN",
     "title": "Coinbase 深度研究报告 - 合规加密基础设施平台",
     "titleEn": "Coinbase Deep Research Report - Regulated Crypto Infrastructure Platform",
-    "summary": "2026-10-31 事实更新：Q3 2026（2026-10-29 发布，8-K 附件 99.1 财报演示与 10-Q）总收入 $1,215.6M（公司口径环比持平），订阅与服务 $570.2M（占净收入 49%，落在 $500-580M 展望内），调整后 EBITDA $332.9M（连续第 15 个季度为正），公司口径加密交易量市场份额 10.7%（Q2 为 10.3%）；GAAP 净利润 $718.7M 含 $715.0M 投资性加密资产收益。Q4 订阅与服务展望 $550-630M，FY2026 调整后费用指引下调至 $4,150-4,300M。估值与立场仍按 2026-10-01 收盘的历史基础，新实绩／指引待 Mode B；价格、估值数字、立场和确信度未更新。",
+    "summary": "2026-12-13 估值更新。Nasdaq 12 月 11 日常规收盘 $97.53，低于原 $168 条件。按原情景 30/40/30 权重及固定退出值测得年化 +41.6%。纳入 Q3 10-Q 资本结构和实绩后的加权每股价值为 $201.02，年化 +42.2%，熊市每股 $77.04。立场由谨慎上调至中性观察，确信度仍低。",
     "tags": [
       "加密货币",
       "交易所",
@@ -5501,7 +5501,7 @@
     ],
     "category": "tech",
     "date": "2026-02-11",
-    "lastUpdate": "2026-10-31",
+    "lastUpdate": "2026-12-13",
     "coverageTier": "full",
     "file": "/invest/research/reports/view.html?id=coinbase-2026",
     "markdownFiles": {
@@ -5509,10 +5509,10 @@
       "en": "/invest/research/Coinbase_Deep_Research_Report_2026-02.md"
     },
     "highlights": [
-      "Q3 2026（2026-10-29 发布）：总收入 $1,215.6M、订阅与服务 $570.2M（占净收入 49%，落在 $500-580M 展望内）、调整后 EBITDA $332.9M（连续第 15 季为正）、公司口径交易量份额 10.7%（Q2 10.3%）；Q4 订阅与服务展望 $550-630M，FY2026 调整后费用指引下调至 $4,150-4,300M",
-      "估值仍按 2026-10-01 历史基础；新实绩待 Mode B，价格、估值数字、立场和确信度未更新。"
+      "Nasdaq 2026-12-11 常规收盘 $97.53。以 Q3 10-Q 披露的股本、净现金计算，经营企业价值 $23.23B，对应 4.13x TTM 收入、16.48x TTM 调整后 EBITDA。",
+      "原网格在新收盘价年化 +41.6%，更新后网格年化 +42.2%，熊市约有 21% 累计下行。由谨慎上调至中性观察，低确信度。Q4 季报将检验订阅与服务收入、现金生成及全年调整后费用。"
     ],
-    "summaryEn": "Factual update on 2026-10-31: Q3 2026 (released 2026-10-29 in the 8-K Exhibit 99.1 earnings presentation and the 10-Q) total revenue was $1,215.6M (flat Q/Q per the company), subscription and services revenue $570.2M (49% of net revenue, inside the $500-580M outlook), adjusted EBITDA $332.9M (15th consecutive positive quarter) and company-defined crypto trading volume market share 10.7% (Q2: 10.3%); GAAP net income of $718.7M includes $715.0M of gains on crypto assets held for investment. The Q4 subscription and services outlook is $550-630M and FY2026 adjusted expense guidance was lowered to $4,150-4,300M. Valuation and stance remain on the historical 2026-10-01 close basis; new actuals/guidance await Mode B, and price, valuation numbers, stance and conviction are unchanged.",
+    "summaryEn": "2026-12-13 valuation update. The Nasdaq regular-session close of $97.53 on December 11 was below the registered $168 level. The published 30/40/30 grid at its original exit values annualizes to +41.6%. Updating capital and reported results from the Q3 10-Q gives $201.02 per share weighted, +42.2% annualized, with a $77.04 bear case. Stance moves from cautious to neutral-watch with low conviction.",
     "period": "2026H1",
     "versionType": "full-cycle",
     "versionLabel": "2026H1 Full Rerun",
@@ -5530,16 +5530,16 @@
       "summaryEn": "Archived pre-rerun 2026H1 baseline preserving the Q4/FY2025, trading volume, custody, USDC, and old valuation framework."
     },
     "priceSymbol": "COIN",
-    "stance": "cautious",
+    "stance": "neutral-watch",
     "conviction": "low",
     "stanceRationale": {
-      "zh": "以 2026-10-01 收盘 $189.29、10-Q 封面 263.837M 股（2026-07-23）计，市值 $49.94B；净现金 $2,614M（现金及等价物 $8,614M 减约 $6.0B 票据本金，不计 $1,468M 加密投资组合与 $840M 战略投资），企业价值 $47.33B，对应 EV/TTM 收入 7.53x、EV/Q2 年化收入 9.70x、EV/TTM 调整后 EBITDA 25.2x（$1,878M）、EV/FY2025 调整后 EBITDA 16.8x；TTM GAAP 净亏损，P/E 不适用。30% 牛市 / 40% 基准 / 30% 熊市情景（FY2028 收入 $10,000M / $7,200M / $4,800M，由本报告估计的 FY2026E $5.0B 出发；调整后 EBITDA 利润率 43.4% / 33.7% / 16.3%；退出 EV/收入 9x / 7x / 4x；退出股数 283.1M / 286.4M / 292.8M；退出净现金 $4,858M / $3,997M / $3,219M）每股价值 $335.08 / $189.91 / $76.56，加权 $199.46，较 $189.29 +5.4%，2.248 年（2026-10-02 至 2028-12-31，821 天）年化 +2.4%，低于 8% 门槛 5.6 个百分点。反推：在 7x 退出下，保本需要 FY2028 收入 $7,177M（≈ FY2025 的 $7.18B），获得 8% 需要 $8,514M，高于公司历史上任何一个完整年度。敏感度：退出倍数整体 -1 倍降至 -3.7%、增长放缓降至 -4.5%；但退出倍数整体 +1 倍恰好落在门槛（+8.0%，差 $0.05）、增长加快为 +8.6%、权重改为 40/40/20 为 +8.1%。立场为 cautious 而非 neutral-watch：基准情景只是保本，加权回报比门槛低 5.6 个百分点，且熊市 -59.6% 的深度与牛市 +77.0% 不对称地叠加在一个尚未报告的 Q3 之上；确信度为低而非中：任何一项有利方向的单步调整都能把加权回报推到门槛附近，而币价路径本身不可预测。这是对 $189.29 价格的偏斜判断（股价自 2026-07-31 收盘 +29.4%，主要跟随 BTC 反弹，而 Q3 季度均价与成交量并未改善），不是对 Coinbase 结构性优势（份额 10.3%、订阅占比 48%）的否认。",
-      "en": "At the 2026-10-01 close of $189.29 on 263.837M shares (10-Q cover, 2026-07-23), market capitalization is $49.94B; net cash is $2,614M (cash and equivalents of $8,614M less about $6.0B of note principal, excluding the $1,468M crypto investment portfolio and $840M of strategic investments), for an enterprise value of $47.33B - 7.53x TTM revenue, 9.70x Q2-annualized revenue, 25.2x TTM adjusted EBITDA ($1,878M) and 16.8x FY2025 adjusted EBITDA; TTM GAAP earnings are negative, so P/E does not apply. Weighting 30% bull / 40% base / 30% bear (FY2028 revenue of $10,000M / $7,200M / $4,800M from this report's FY2026E estimate of $5.0B; adjusted EBITDA margins of 43.4% / 33.7% / 16.3%; exit EV/revenue of 9x / 7x / 4x; exit shares of 283.1M / 286.4M / 292.8M; exit net cash of $4,858M / $3,997M / $3,219M) gives values of $335.08 / $189.91 / $76.56 per share and a weighted $199.46, +5.4% against $189.29, or +2.4% annualized over 2.248 years (2026-10-02 to 2028-12-31, 821 days) - 5.6 points below the 8% hurdle. Working backwards at a 7x exit, merely holding value requires FY2028 revenue of $7,177M (about FY2025's $7.18B), and earning 8% requires $8,514M, above any full year in the company's history. Sensitivity: cutting every exit multiple by one turn takes the weighted return to -3.7% and slower growth to -4.5%; but adding one turn lands exactly at the hurdle (+8.0%, $0.05 short), faster growth gives +8.6% and a 40/40/20 weighting +8.1%. The stance is cautious rather than neutral-watch because the base case only breaks even, the weighted return is 5.6 points short of the hurdle, and the -59.6% bear case sits against a +77.0% bull case ahead of an unreported Q3; conviction is low rather than medium because any single favorable notch brings the weighted return to about the hurdle, and the crypto price path itself cannot be forecast. This is a skew judgment at $189.29 - the shares are up 29.4% since the 2026-07-31 close, mostly tracking the BTC rebound, while Q3 average prices and volumes did not improve - not a denial of Coinbase's structural gains (10.3% market share, 48% subscription mix)."
+      "zh": "Nasdaq 2026-12-11 常规收盘 $97.53，原始情景固定值在 751 天期限对应加权年化 +41.6%，核实了原 $168 价格条件。Q3 结果、现金及股本纳入后，30/40/30 情景 $337.77 / $191.45 / $77.04，加权 $201.02（年化 +42.2%）。7x 退出获得 8% 需要 FY2028 收入 $4.29B，5x 则需 $5.84B。估值压力已减轻，熊市仍有约 21.0% 累计下行，2x 熊市退出情景年化约 −32.2%，且交易活动和 Q4 盈利能力仍待实绩。上调至 neutral-watch，确信度保留 low。",
+      "en": "At the $97.53 Nasdaq regular close on 2026-12-11, the original grid with fixed exit values annualizes to +41.6% over 751 days, confirming the registered $168 price condition. With Q3 results, cash and shares included, the 30/40/30 grid is $337.77 / $191.45 / $77.04, for $201.02 weighted (+42.2% annualized). An 8% return requires FY2028 revenue of $4.29B at a 7x exit and $5.84B at 5x. Valuation pressure has eased. The bear case still loses about 21.0% in total and the 2x bear exit loses about 32.2% annualized. Transaction activity and Q4 earnings power need reported evidence. The stance moves to neutral-watch with low conviction."
     },
     "stanceTriggers": {
       "upgrade": {
-        "zh": "以下任一成立则上调至 neutral-watch：（a）Q3 2026 订阅与服务收入达到或超过 $580M 指引上限；（b）CLARITY Act（H.R. 3633）签署成法；（c）在情景取值不变的前提下 COIN 收盘价跌至 $168 或以下（届时 $199.46 的加权价值即可跨过 8% 门槛）。",
-        "en": "Move to neutral-watch if any one of the following holds: (a) Q3 2026 subscription and services revenue at or above the $580M top of guidance; (b) the CLARITY Act (H.R. 3633) is signed into law; (c) COIN closes at or below $168 with scenario values unchanged (the $199.46 weighted value would then clear the 8% hurdle).",
+        "zh": "以下任一成立则上调至 constructive：（a）Q3 2026 订阅与服务收入达到或超过 $580M 指引上限；（b）CLARITY Act（H.R. 3633）签署成法；（c）在情景取值不变的前提下 COIN 收盘价跌至 $168 或以下（届时 $199.46 的加权价值即可跨过 8% 门槛）。",
+        "en": "Move to constructive if any one of the following holds: (a) Q3 2026 subscription and services revenue at or above the $580M top of guidance; (b) the CLARITY Act (H.R. 3633) is signed into law; (c) COIN closes at or below $168 with scenario values unchanged (the $199.46 weighted value would then clear the 8% hurdle).",
         "monitoringIds": [
           "subscription-services-guide",
           "market-structure-regulation",
@@ -5547,8 +5547,8 @@
         ]
       },
       "downgrade": {
-        "zh": "以下任一成立则下调至 bearish-avoid：（a）BTC 月均价连续两个月低于 $60,000；（b）Q3 2026 订阅与服务收入低于 $500M 指引下限，或 Q4 2026 订阅与服务指引中值低于 Q3 实际；（c）公司口径加密交易量市场份额连续两个季度环比下降；（d）任一季度调整后 EBITDA 为负，或 FY2026 调整后费用超过 $4,450M 指引上限；（e）出现公司称为重大的联邦或州层面执法行动。",
-        "en": "Move to bearish-avoid if any one of the following holds: (a) the BTC monthly average price is below $60,000 for two consecutive months; (b) Q3 2026 subscription and services revenue is below the $500M low end of guidance, or the Q4 2026 subscription and services guide midpoint is below the Q3 actual; (c) the company-defined crypto trading volume market share declines quarter over quarter for two consecutive quarters; (d) adjusted EBITDA is negative in any quarter, or FY2026 adjusted expenses exceed the $4,450M top of guidance; (e) a federal or state enforcement action the company describes as material.",
+        "zh": "以下任一成立则下调至 cautious：（a）BTC 月均价连续两个月低于 $60,000；（b）Q3 2026 订阅与服务收入低于 $500M 指引下限，或 Q4 2026 订阅与服务指引中值低于 Q3 实际；（c）公司口径加密交易量市场份额连续两个季度环比下降；（d）任一季度调整后 EBITDA 为负，或 FY2026 调整后费用超过 $4,450M 指引上限；（e）出现公司称为重大的联邦或州层面执法行动。",
+        "en": "Move to cautious if any one of the following holds: (a) the BTC monthly average price is below $60,000 for two consecutive months; (b) Q3 2026 subscription and services revenue is below the $500M low end of guidance, or the Q4 2026 subscription and services guide midpoint is below the Q3 actual; (c) the company-defined crypto trading volume market share declines quarter over quarter for two consecutive quarters; (d) adjusted EBITDA is negative in any quarter, or FY2026 adjusted expenses exceed the $4,450M top of guidance; (e) a federal or state enforcement action the company describes as material.",
         "monitoringIds": [
           "btc-cycle-volume",
           "subscription-services-guide",
@@ -5568,6 +5568,17 @@
           "zh": "立场补录 / Stance backfill：以 2026-10-01 收盘 $189.29 重建 §8 估值。30/40/30 情景网格加权每股 $199.46，2.248 年年化 +2.4%，低于 8% 门槛 5.6 个百分点；基准情景仅保本。退出倍数整体 +1 倍即触及门槛，故确信度为低。此前（2026-07-31）文字倾向为中性偏积极、确信度中低，当时未做情景网格。",
           "en": "Stance backfill: §8 valuation rebuilt at the 2026-10-01 close of $189.29. The 30/40/30 scenario grid weights to $199.46 per share, +2.4% annualized over 2.248 years, 5.6 points below the 8% hurdle; the base case only breaks even. One turn more on every exit multiple reaches the hurdle, so conviction is low. The earlier text lean (2026-07-31) was neutral-to-constructive with medium-low confidence, without a scenario grid."
         }
+      },
+      {
+        "date": "2026-12-13",
+        "priceAsOf": "2026-12-11",
+        "price": 97.53,
+        "stance": "neutral-watch",
+        "conviction": "low",
+        "note": {
+          "zh": "Nasdaq 2026-12-11 常规收盘 $97.53，原始情景固定值在 751 天期限对应加权年化 +41.6%，核实了原 $168 价格条件。Q3 结果、现金及股本纳入后，30/40/30 情景 $337.77 / $191.45 / $77.04，加权 $201.02（年化 +42.2%）。7x 退出获得 8% 需要 FY2028 收入 $4.29B，5x 则需 $5.84B。估值压力已减轻，熊市仍有约 21.0% 累计下行，2x 熊市退出情景年化约 −32.2%，且交易活动和 Q4 盈利能力仍待实绩。上调至 neutral-watch，确信度保留 low。",
+          "en": "At the $97.53 Nasdaq regular close on 2026-12-11, the original grid with fixed exit values annualizes to +41.6% over 751 days, confirming the registered $168 price condition. With Q3 results, cash and shares included, the 30/40/30 grid is $337.77 / $191.45 / $77.04, for $201.02 weighted (+42.2% annualized). An 8% return requires FY2028 revenue of $4.29B at a 7x exit and $5.84B at 5x. Valuation pressure has eased. The bear case still loses about 21.0% in total and the 2x bear exit loses about 32.2% annualized. Transaction activity and Q4 earnings power need reported evidence. The stance moves to neutral-watch with low conviction."
+        }
       }
     ],
     "monitoring": [
@@ -5584,11 +5595,14 @@
           "en": "BTC monthly average price below $60,000 for two consecutive months"
         },
         "latest": {
-          "zh": "CoinGecko 日线：BTC 于 2026-10-02 00:00 UTC 约 $84,842（较 2026-07-31 约 $62,764 +35.2%），ETH 约 $2,705；月均价 7 月 $63,731、8 月 $68,980、9 月 $80,306；Q3 均价 $70,904，较 Q2 的 $71,731 为 -1.2%，BTC 全市场日均成交额（第三方汇总口径）环比 -15.9%、ETH -18.9%——价格反弹集中在 8 月底至 9 月，Q3 季度均值与成交量并未改善",
-          "en": "CoinGecko daily data: BTC about $84,842 at 2026-10-02 00:00 UTC (+35.2% from about $62,764 on 2026-07-31), ETH about $2,705; monthly averages of $63,731 in July, $68,980 in August and $80,306 in September; the Q3 average of $70,904 was 1.2% below Q2's $71,731, and aggregate BTC daily spot volume (third-party proxy) fell 15.9% quarter over quarter, ETH 18.9% - the price rebound came in late August and September, so the Q3 averages and volumes did not improve"
+          "zh": "Coinbase Exchange BTC-USD 日线 UTC 收盘均值：2026 年 10 月 $82,124.89（31 天）、11 月 $67,397.16（30 天），均高于 $60,000。",
+          "en": "Coinbase Exchange BTC-USD average daily UTC closes: October 2026 $82,124.89 (31 days) and November $67,397.16 (30 days), both above $60,000."
         },
         "nextCheck": "每月 BTC 月均价 / Monthly BTC average price",
-        "nextCheckDate": "2026-11"
+        "nextCheckDate": "2026-11",
+        "reading": "within",
+        "readingAsOf": "2026-12-13",
+        "readingNote": "完整已结束两个月均未跌破 $60,000。单交易所日线按月等权均值 / Arithmetic means of daily closes from one exchange, across the last two complete months. Neither month is below $60,000."
       },
       {
         "id": "subscription-services-guide",
@@ -5603,14 +5617,14 @@
           "en": "Q3 2026 subscription and services revenue below the $500M low end of guidance, or a Q4 2026 subscription and services guide midpoint below the Q3 actual (negative); Q3 2026 subscription and services revenue at or above the $580M top of guidance (positive)"
         },
         "latest": {
-          "zh": "Q3 2026（8-K 附件 99.1 财报演示与 10-Q，2026-10-29）：订阅与服务收入 $570.2M（环比 +3%，占净收入 49%），对照 $500-580M 展望；稳定币收入 $307M（环比 +5%）；平台平均 USDC 余额 $22B、平均 USDC 市值 $73B。Q4 2026 订阅与服务展望 $550-630M（中值 $590M，自算），公司列出的驱动为更高的平均利率与 QTD 加密资产价格。",
-          "en": "Q3 2026 (8-K Exhibit 99.1 earnings presentation and 10-Q, 2026-10-29): subscription and services revenue $570.2M (+3% Q/Q, 49% of net revenue) against the $500-580M outlook; stablecoin revenue $307M (+5% Q/Q); average USDC held in Coinbase products $22B and average USDC market cap $73B. Q4 2026 subscription and services outlook $550-630M (midpoint $590M, calculated), with higher average interest rates and quarter-to-date crypto asset prices cited as drivers."
+          "zh": "复核 Q3 10-Q／财报演示：实际 $570.2M，处于 $500–580M 范围。Q4 指引 $550–630M，中值 $590M，较 Q3 实际高 $19.8M。",
+          "en": "Q3 10-Q and earnings deck recheck: Q3 actual $570.2M against $500–580M. Q4 guide $550–630M implies a $590M midpoint, $19.8M above Q3 actual."
         },
         "nextCheck": "Q3 2026 财报（预计 10 月下旬至 11 月上旬，截至 2026-10-02 未公布日期） / Q3 2026 results (estimated late October to early November; date not announced as of 2026-10-02)",
         "nextCheckDate": "2026-10",
         "reading": "within",
-        "readingAsOf": "2026-10-29",
-        "readingNote": "Q3 实际 $570.2M 不低于 $500M 下限，也未达到 $580M 上限；Q4 指引中值 $590M（自算）不低于 Q3 实际，三条腿均未触发。 / The Q3 actual of $570.2M is neither below the $500M floor nor at the $580M top, and the Q4 guide midpoint of $590M (calculated) is not below the Q3 actual, so none of the three legs fired."
+        "readingAsOf": "2026-12-13",
+        "readingNote": "三条条件均未成立 / None of the three conditions holds."
       },
       {
         "id": "trading-market-share",
@@ -5625,14 +5639,14 @@
           "en": "Company-defined crypto trading volume market share declines quarter over quarter for two consecutive quarters"
         },
         "latest": {
-          "zh": "Q3 2026 财报演示（2026-10-29）：公司口径加密交易量市场份额 10.7%，Q2 2026 为 10.3%、Q1 2026 为 9.1%，公司称为连续第四个季度增长，现货与衍生品份额均有提升；演示注明该定义与数字已按稳定币兑换（Stablecoin Conversion）活动调整，且部分依赖第三方数据与公司自定的竞争对手集合。",
-          "en": "Q3 2026 earnings presentation (2026-10-29): company-defined crypto trading volume market share 10.7%, versus 10.3% in Q2 2026 and 9.1% in Q1 2026, described as a fourth consecutive quarter of growth with gains in both spot and derivatives; the deck notes the definition and figures were adjusted for Stablecoin Conversion activity and that the measure relies in part on third-party data and a proprietary competitor set."
+          "zh": "Q3 财报演示的同口径序列在稳定币兑换调整后为 Q1 9.1%、Q2 10.3%、Q3 10.7%。",
+          "en": "On the Q3 deck’s stablecoin-conversion-adjusted series, market share was 9.1% in Q1, 10.3% in Q2 and 10.7% in Q3."
         },
         "nextCheck": "Q3 2026 财报演示 / Q3 2026 earnings deck",
         "nextCheckDate": "2026-10",
         "reading": "within",
-        "readingAsOf": "2026-10-29",
-        "readingNote": "在同一份 Q3 演示序列内，Q3 较 Q2 上升，未出现环比下降，更无连续两季下降。 / Within the same Q3-deck series Q3 rose versus Q2, so there is no quarter-over-quarter decline, let alone two consecutive ones."
+        "readingAsOf": "2026-12-13",
+        "readingNote": "连续两季上升，未触发连续下降 / Two consecutive increases; the consecutive-decline condition did not fire."
       },
       {
         "id": "adj-ebitda-expense",
@@ -5647,14 +5661,14 @@
           "en": "Negative adjusted EBITDA in any quarter, or FY2026 adjusted expenses above the $4,450M top of guidance"
         },
         "latest": {
-          "zh": "Q3 2026（财报演示与 10-Q，2026-10-29）：调整后 EBITDA $332.9M（环比 +60%），连续第 15 个季度为正；Q3 调整后费用 $975.0M，对照 $980-1,080M 展望；Q4 调整后费用展望 $1,007-1,157M；FY2026 调整后费用指引由 $4,200-4,450M 下调至 $4,150-4,300M；员工 4,204 人。",
-          "en": "Q3 2026 (earnings presentation and 10-Q, 2026-10-29): adjusted EBITDA $332.9M (+60% Q/Q), the 15th consecutive positive quarter; Q3 adjusted expenses $975.0M against the $980-1,080M outlook; Q4 adjusted expense outlook $1,007-1,157M; FY2026 adjusted expense guidance lowered to $4,150-4,300M from $4,200-4,450M; FTEs 4,204."
+          "zh": "Q3 10-Q 调整后 EBITDA $332.868M，财报演示列 Q3 调整后费用 $975.0M；FY2026 指引 $4,150–4,300M，全年实绩未公布。",
+          "en": "Q3 10-Q adjusted EBITDA was $332.868M. Q3 deck adjusted expenses were $975.0M, with FY2026 guidance of $4,150–4,300M. Full-year actuals are unavailable."
         },
         "nextCheck": "Q3 2026 财报 / Q3 2026 results",
         "nextCheckDate": "2026-10",
         "reading": "unclear",
-        "readingAsOf": "2026-10-29",
-        "readingNote": "调整后 EBITDA 腿截至 Q3 未触发（Q3 为正）；费用腿要到 FY2026 结束才有实绩，$4,150-4,300M 只是指引而非已实现结果，故为 unclear。 / The adjusted EBITDA leg has not fired through Q3 (Q3 is positive), but the FY2026 expense leg is only guided ($4,150-4,300M) until the year is reported, so the item is unclear."
+        "readingAsOf": "2026-12-13",
+        "readingNote": "Q3 EBITDA 为正。全年费用实绩公布前，第二个条件仍待核实 / Q3 EBITDA is positive. The second condition remains open until full-year expense actuals."
       },
       {
         "id": "market-structure-regulation",
@@ -5669,14 +5683,14 @@
           "en": "The CLARITY Act (H.R. 3633) is signed into law (positive), or a federal or state enforcement action the company describes as material (negative)"
         },
         "latest": {
-          "zh": "2026-10-29 10-Q：新泽西州证券监管机构通知拟撤销 summary penalty 和 cease-and-desist order，尚非已撤销；既有州质押案件不利结果仍可能有重大影响。参议院民主党团官方 2026-09-15 当日记录：H.R.3633 议事动议的 cloture 以49票赞成、50票反对未获通过。该历史表决不认证本轮全部立法／执法状态，故 unclear。",
-          "en": "The 2026-10-29 10-Q says New Jersey informed the company that it intends to rescind its summary penalty and cease-and-desist order; this is not a completed rescission. An adverse outcome in existing state staking matters could still be material. The Senate Democratic Caucus official 2026-09-15 record says cloture on the motion to proceed to H.R.3633 was not invoked, 49 for and 50 against. This historical vote does not certify all current legislative/enforcement status; unclear."
+          "zh": "GovInfo 法案记录截至 12 月 5 日更新，最新动作仍为 9 月 15 日提出重新考虑程序表决。Q3 10-Q 载明新泽西州拟撤销罚款和停止令，并称既有案件的不利结果可能有重大影响。",
+          "en": "The GovInfo bill record updated December 5 lists a September 15 motion to reconsider the procedural vote as its latest action. The Q3 10-Q reports New Jersey’s intent to rescind its orders and says an adverse outcome in existing matters could be material."
         },
         "nextCheck": "中期选举后的国会会期与公司 8-K / The post-midterm congressional session and company 8-Ks",
         "nextCheckDate": "2026-11",
         "reading": "unclear",
-        "readingAsOf": "2026-10-29",
-        "readingNote": "历史表决和公司披露已核；本轮完整当前法律状态未核，不以未发现替代阴性证明。 / Historical vote and issuer disclosure verified; complete current legal status is not certified."
+        "readingAsOf": "2026-12-13",
+        "readingNote": "官方法案记录未列签署。州案件全部当前状态及公司是否认定已有重大行动，证据仍不完整 / No signing appears in the official bill record. Current proceedings and whether an action is described as material remain incompletely evidenced."
       },
       {
         "id": "valuation-hurdle-price",
@@ -5691,14 +5705,17 @@
           "en": "COIN closes at or below $168 with scenario values unchanged (the $199.46 weighted value would then clear the 8% hurdle)"
         },
         "latest": {
-          "zh": "2026-10-01 收盘 $189.29；30/40/30 网格加权每股 $199.46，2.248 年年化 +2.4%，低于 8% 门槛 5.6 个百分点",
-          "en": "2026-10-01 close of $189.29; the 30/40/30 grid weights to $199.46 per share, +2.4% annualized over 2.248 years, 5.6 points below the 8% hurdle"
+          "zh": "Nasdaq 2026-12-11 常规收盘 $97.53，低于 $168；固定原 $199.456 加权值，年化 +41.6%；新资本及财务输入重算后为 $201.02，年化 +42.2%。",
+          "en": "Nasdaq December 11, 2026 regular close was $97.53, below $168. Holding the original $199.456 weighted value fixed gives +41.6% annualized. Updating capital and financial inputs gives $201.02 and +42.2%."
         },
         "nextCheck": "每日价格账本 / Daily price ledger",
-        "nextCheckDate": "2026-10"
+        "nextCheckDate": "2026-10",
+        "reading": "breached",
+        "readingAsOf": "2026-12-11",
+        "readingNote": "按原条件指定的固定情景值，价格腿命中。重建的网格仅用于评估方向 / The price leg fired on the specified frozen values. The rebuilt grid tests the resulting direction."
       }
     ],
-    "priceAsOf": "2026-10-01",
+    "priceAsOf": "2026-12-11",
     "reportedPeriod": "Q3 2026"
   },
   {
