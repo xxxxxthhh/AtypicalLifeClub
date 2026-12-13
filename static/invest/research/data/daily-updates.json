@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "applied-materials-2026",
+      "signalId": "applied-materials-fy2026-10k-backlog-20261211",
+      "type": "facts",
+      "evidenceDate": "2026-12-11",
+      "title": {
+        "en": "Applied Materials discloses $25.756 billion in fiscal 2026 year-end backlog",
+        "zh": "应用材料 FY2026 年末积压订单为 257.56 亿美元"
+      },
+      "change": {
+        "en": "The FY2026 filing adds the October 25 backlog balance of $25.756 billion, including $16.783 billion for Semiconductor Systems. The company did not reasonably expect to fill about 20% within 12 months.",
+        "zh": "FY2026 年报首次为本条监控补充 10 月 25 日期末积压订单，合计 257.56 亿美元，其中半导体系统占 167.83 亿美元。公司预计约 20% 无法在未来 12 个月内履行。"
+      },
+      "meaning": {
+        "en": "The backlog measure includes contractual services and maintenance. The supply-chain condition remains unclear because the filing does not quantify orders attributable to expanded build and logistics capacity or the related inventory risk.",
+        "zh": "积压口径包含服务和维护费。原供应链条件仍待验证，因为年报没有量化新增生产计划和物流能力对应的订单及相关库存风险。"
+      },
+      "next": {
+        "en": "Check subsequent issuer disclosures on order fulfillment, build plans, logistics capacity and inventory turnover.",
+        "zh": "跟踪后续发行人对订单履约、生产计划、物流能力及库存周转的披露。"
+      },
+      "id": "research-9dc173b81352283dbb2820ea162d06b8e262e0609b5eca9c806330240924adeb",
+      "publishedDate": "2026-12-13",
+      "company": "Applied Materials",
+      "ticker": "AMAT"
+    },
+    {
       "reportId": "sk-hynix-2026",
       "signalId": "sk-hynix-chongqing-packaging-ownership-20261208",
       "type": "facts",
