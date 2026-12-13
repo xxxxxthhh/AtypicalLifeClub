@@ -623,7 +623,7 @@
     ],
     "category": "tech",
     "date": "2026-07-05",
-    "lastUpdate": "2026-12-12",
+    "lastUpdate": "2026-12-13",
     "file": "/invest/research/reports/view.html?id=applied-materials-2026",
     "markdownFiles": {
       "zh": "/invest/research/Applied_Materials_深度研究报告_2026-07.md",
@@ -808,13 +808,13 @@
           "en": "higher build plan, inventory, and logistics capacity convert to orders rather than inventory risk"
         },
         "latest": {
-          "zh": "2026-10-25 存货 $6,889M，对上年财年末 $5,915M 为 +16.5%；应收账款 $8,998M 对 $5,185M 为 +73.5%（自算）；两者是期末对期末比较，不是与单季收入同比同一期间。业绩稿未给出订单或 backlog 金额；收入实现和存货变化不能证明原条目要求的订单转化或物流能力，故维持 unclear。 来源：https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm",
-          "en": "At October 25, 2026 inventories were $6,889M versus $5,915M at the prior fiscal year-end (+16.5%) and receivables $8,998M versus $5,185M (+73.5%, derived). These are end-point balance comparisons, not the same measurement period as quarterly YoY revenue. The release gives no order or backlog amount; recognized revenue and inventory changes do not establish the original order-conversion or logistics-capacity requirement, so unclear. Source: https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/exhibit991q42026earningsre.htm"
+          "zh": "2026-12-11 提交的 FY2026 Form 10-K 披露，截至 2026-10-25，积压订单总额 $25,756M，包括半导体系统 $16,783M、Applied Global Services $7,911M 和其他业务 $1,062M。该口径包含尚未确认收入的客户订单、合同服务收入和维护费。公司预计约 20% 无法在随后 12 个月内履行。存货 $6,889M，较上年财年末 $5,915M 增长 16.5%，应收账款由 $5,185M 增至 $8,998M（+73.5%，均为期末比较）。年报未量化扩大的生产计划和物流能力贡献了多少积压订单，也未量化相关库存风险，故读数维持 unclear。来源：https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+          "en": "The FY2026 Form 10-K filed on 2026-12-11 reports $25,756M of backlog at 2026-10-25: Semiconductor Systems $16,783M, Applied Global Services $7,911M and Other $1,062M. Backlog includes orders for which revenue has yet to be recognized, contractual service revenue and maintenance fees. The company did not reasonably expect to fill about 20% within the next 12 months. Inventories were $6,889M versus $5,915M at the prior fiscal year-end (+16.5%) and receivables rose to $8,998M from $5,185M (+73.5%, both end-point comparisons). The filing does not quantify how much backlog came from the higher build plan or expanded logistics capacity or quantify the related inventory risk. The reading remains unclear. Source: https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm"
         },
         "nextCheck": "FY2026 Q4 and full-year results",
         "nextCheckDate": "2026-11",
         "reading": "unclear",
-        "readingAsOf": "2026-11-12"
+        "readingAsOf": "2026-12-11"
       }
     ]
   },

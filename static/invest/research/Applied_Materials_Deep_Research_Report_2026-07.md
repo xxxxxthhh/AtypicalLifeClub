@@ -1,11 +1,13 @@
 # Applied Materials Deep Research Report - Broad Semicap Dashboard For AI Capacity Buildout
 
 Coverage date: 2026-07-05
-Last updated: 2026-12-12
+Last updated: 2026-12-13
 Ticker: NASDAQ: AMAT
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
+
+> **2026-12-13 · Fiscal 2026 year-end backlog** Applied Materials reported $25.756 billion of backlog as of October 25 in its Form 10-K filed December 11. Semiconductor Systems accounted for $16.783 billion, Applied Global Services for $7.911 billion and Other for $1.062 billion. Backlog includes orders for which revenue has yet to be recognized, contractual service revenue and maintenance fees. The company did not reasonably expect to fill about 20% within the next 12 months. The filing does not quantify how much backlog came from the higher build plan or expanded logistics capacity or whether those increases added inventory risk. The supply-chain trigger remains `unclear`. The historical valuation basis and the published stance and conviction are unchanged. [Form 10-K](https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm)
 
 > **2026-12-12 · Applied Materials details FY2026 foundry and DRAM demand drivers** In its FY2026 Form 10-K, Applied Materials attributed higher foundry and logic customer spending to stronger leading-edge demand, partly offset by lower trailing-edge logic systems demand. It attributed higher memory customer spending primarily to DRAM technology transitions. Semiconductor Systems revenue rose 21.9%, from US$21.441 billion to US$26.142 billion. The annual filing adds management attribution to the previously reported mix. HBM-specific revenue and orders remain unquantified, so the compound monitoring condition remains unclear. The historical valuation basis and the published stance and conviction are unchanged. [1](https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm)
 
