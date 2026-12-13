@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "minimax-2026",
+      "signalId": "minimax-h1-2026-operating-cash-burn-20260930",
+      "type": "facts",
+      "evidenceDate": "2026-09-30",
+      "title": {
+        "en": "MiniMax full interim report adds operating cash flow",
+        "zh": "MiniMax 完整中报补齐经营现金流"
+      },
+      "change": {
+        "en": "Net operating cash outflow increased to US$318.106 million in the first half from US$168.538 million a year earlier.",
+        "zh": "上半年经营净现金流出 3.18106 亿美元，高于上年同期的 1.68538 亿美元。"
+      },
+      "meaning": {
+        "en": "Net operating cash outflow fell from 553.9% to 272.9% of revenue, still above the 200% downside cash-burn threshold. Gross margin rose from 12.1% to 17.9%.",
+        "zh": "经营净现金流出占收入比由 553.9% 降至 272.9%，仍超过 200% 的下行现金门槛。同期毛利率由 12.1% 升至 17.9%。"
+      },
+      "next": {
+        "en": "Check comparable gross margin and cash flow in the next filing and clarify the comparison period for the margin-stall condition.",
+        "zh": "核对下一期可比毛利率和经营现金流，厘清原条件中用于判断毛利率停滞的比较期间。"
+      },
+      "id": "research-693eca051ccece6b3338f9e954c412964b0ccd97767030fcbb351c79de114bc4",
+      "publishedDate": "2026-12-14",
+      "company": "MiniMax Group",
+      "ticker": "0100.HK"
+    },
+    {
       "reportId": "axti-2026",
       "signalId": "axti-q3-2026-prepayment-sequential-check-20261112",
       "type": "facts",
