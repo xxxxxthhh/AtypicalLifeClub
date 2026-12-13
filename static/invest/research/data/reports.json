@@ -10178,8 +10178,8 @@
     "priceSymbol": "0100.HK",
     "title": "MiniMax Group 深度研究报告 - 应用层需求验证与高估值压力测试",
     "titleEn": "MiniMax Group Deep Research Report - Application-Layer Demand Validation and Valuation Stress Test",
-    "summary": "截至 2026 年 11 月，MiniMax 已发行 352,480,183 股，包含 9 月股份激励实际增发的 3,244,875 股。11 月未因可转债转股增发。2026-08-26 港交所 H1 业绩：收入 US$116.573M、+283.1%，AI-native 产品 US$42.644M、+100.9%、占比 36.6%，Open Platform 与其他 AI 企业服务 US$73.929M、+703.1%、占比 63.4%；毛利率 17.9%，期内亏损 US$358.0M，调整后净亏损 US$293.0M。公告不含现金流量表，也未披露 MAU、付费用户或 ARPU。2026-08-17 价格与 FY2025 分母形成的旧估值快照已被 H1 实际数取代；谨慎 / 低确信仅暂时保留，并未重新验证，须待当前价格、股本、EV、前瞻分母、现金流与完整论文复核。",
-    "summaryEn": "MiniMax had 352,480,183 issued shares at the end of November 2026, including 3,244,875 shares issued under its incentive plan in September. No shares were issued on bond conversion in November. MiniMax's 2026-08-26 HKEX H1 results reported revenue of US$116.573M, up 283.1%; AI-native products of US$42.644M, up 100.9% and 36.6% of revenue; and Open Platform and other AI-based enterprise services of US$73.929M, up 703.1% and 63.4% of revenue. Gross margin was 17.9%, loss for the period US$358.0M, and adjusted net loss US$293.0M. The announcement carries no cash-flow statement and discloses no MAU, paying-user count, or ARPU. The old valuation snapshot based on the 2026-08-17 price and FY2025 denominator is superseded by H1 actuals; cautious / low conviction is retained provisionally, not revalidated, pending a complete current price, share-count, EV, forward-denominator, cash-flow and thesis review.",
+    "summary": "截至 2026 年 11 月，MiniMax 已发行 352,480,183 股，包含 9 月股份激励实际增发的 3,244,875 股。11 月未因可转债转股增发。2026-08-26 港交所 H1 业绩：收入 US$116.573M、+283.1%，AI-native 产品 US$42.644M、+100.9%、占比 36.6%，Open Platform 与其他 AI 企业服务 US$73.929M、+703.1%、占比 63.4%；毛利率 17.9%，期内亏损 US$358.0M，调整后净亏损 US$293.0M。9 月 30 日完整中报披露经营净现金流出 US$318.106M，占同期收入 272.9%；可比 MAU、付费用户数及 ARPU 仍待披露。2026-08-17 价格与 FY2025 分母形成的旧估值快照已被 H1 实际数取代；谨慎 / 低确信仅暂时保留，并未重新验证，须待当前价格、股本、EV、前瞻分母、现金流与完整论文复核。",
+    "summaryEn": "MiniMax had 352,480,183 issued shares at the end of November 2026, including 3,244,875 shares issued under its incentive plan in September. No shares were issued on bond conversion in November. MiniMax's 2026-08-26 HKEX H1 results reported revenue of US$116.573M, up 283.1%; AI-native products of US$42.644M, up 100.9% and 36.6% of revenue; and Open Platform and other AI-based enterprise services of US$73.929M, up 703.1% and 63.4% of revenue. Gross margin was 17.9%, loss for the period US$358.0M, and adjusted net loss US$293.0M. The September 30 full interim report shows net operating cash outflow of US$318.106M, or 272.9% of same-period revenue. Comparable MAU, paying-user counts and ARPU are still unavailable. The old valuation snapshot based on the 2026-08-17 price and FY2025 denominator is superseded by H1 actuals; cautious / low conviction is retained provisionally, not revalidated, pending a complete current price, share-count, EV, forward-denominator, cash-flow and thesis review.",
     "tags": [
       "基础模型",
       "生成式AI",
@@ -10188,7 +10188,7 @@
     ],
     "category": "tech",
     "date": "2026-07-15",
-    "lastUpdate": "2026-12-08",
+    "lastUpdate": "2026-12-14",
     "file": "/invest/research/reports/view.html?id=minimax-2026",
     "markdownFiles": {
       "zh": "/invest/research/MiniMax_深度研究报告_2026-07.md",
@@ -10201,7 +10201,7 @@
     "highlights": [
       "H1 2026 收入 US$116.573M、+283.1%；AI-native 产品 +100.9%、占比 36.6%，Open Platform 与其他 AI 企业服务 +703.1%、占比 63.4%",
       "H1 毛利率 17.9%、研发费用 US$296.870M、期内亏损 US$357.997M、调整后净亏损 US$293.031M",
-      "公告不含现金流量表，亦未披露 MAU、付费用户或 ARPU；现金消耗和付费转化仍无法评级",
+      "完整中报补齐经营现金流：H1 经营净现金流出 US$318.106M，占收入 272.9%；可比 MAU、付费用户数和 ARPU 仍待披露",
       "旧 2026-08-17 价格/FY2025 分母估值已失去当前性；谨慎 / 低确信仅暂时保留，完整估值与论文复核 deferred"
     ],
     "chainLayer": "demand-risk",
@@ -10301,13 +10301,13 @@
           "en": "gross margin exceeds 40% and cash burn falls below 100% of revenue, or margin stalls while burn remains above 200% of revenue"
         },
         "latest": {
-          "zh": "H1 2026 毛利率 17.9%（H1 2025 为 12.1%），毛利 US$20.813M、+464.8%；研发费用 US$296.870M、+138.8%；期内亏损 US$357.997M、-11.0%，调整后净亏损 US$293.031M、+111.2%。第一分句因毛利率未达 40% 而证伪；公告不含现金流量表，现金消耗/收入无法计算，整体维持 unclear。来源：2026-08-26 港交所中期业绩公告。",
-          "en": "H1 2026 gross margin was 17.9% (12.1% in H1 2025), gross profit US$20.813M, up 464.8%; R&D expense US$296.870M, up 138.8%; loss for the period US$357.997M, down 11.0%, and adjusted net loss US$293.031M, up 111.2%. The first limb is falsified because margin is below 40%; the announcement has no cash-flow statement, so burn-to-revenue cannot be computed and the overall reading remains unclear. Source: 2026-08-26 HKEX interim results."
+          "zh": "H1 2026 毛利率 17.9%（H1 2025 为 12.1%），毛利 US$20.813M、+464.8%；研发费用 US$296.870M、+138.8%；期内亏损 US$357.997M、-11.0%，调整后净亏损 US$293.031M、+111.2%。9 月 30 日完整中报披露经营净现金流出 US$318.106M，上年同期 US$168.538M；分别为同期间收入的 272.9% 和 553.9%。上行分句的两项门槛均未满足。下行分句的现金消耗门槛已达到，但同比毛利率改善，原条件也未定义停滞的比较期间，整体维持 unclear。",
+          "en": "H1 2026 gross margin was 17.9% (12.1% in H1 2025), gross profit US$20.813M, up 464.8%; R&D expense US$296.870M, up 138.8%; loss for the period US$357.997M, down 11.0%, and adjusted net loss US$293.031M, up 111.2%. The September 30 full interim report shows net operating cash outflow of US$318.106M versus US$168.538M a year earlier, or 272.9% and 553.9% of same-period revenue. Both upside thresholds were unmet. The downside cash-burn threshold was met, but gross margin improved year over year and the original rule gives no comparison period for a stall, so the overall reading remains unclear."
         },
         "nextCheck": "H1 2026 interim report with cash-flow statement",
         "nextCheckDate": "2026-09",
         "reading": "unclear",
-        "readingAsOf": "2026-08-26"
+        "readingAsOf": "2026-09-30"
       },
       {
         "id": "paying-user-conversion",

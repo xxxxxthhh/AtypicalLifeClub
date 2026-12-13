@@ -1,7 +1,7 @@
 # MiniMax Group Deep Research Report: Application-Layer Demand Validation and Valuation Stress Test
 
 Coverage date: 2026-07-15
-Last updated: 2026-12-08
+Last updated: 2026-12-14
 Ticker: HKEX: 0100
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
@@ -9,7 +9,7 @@ Disclaimer: This report is for informational and research purposes only. It does
 
 ## 1. Executive Summary and Current View <!-- report-module:overview -->
 
-**One-sentence thesis:** MiniMax's H1 2026 revenue and platform/API mix grew rapidly, but a **17.9% gross margin**, a larger adjusted net loss, and the absence of current cash-flow and paying-user disclosures leave unit economics unresolved. The prior 2026-08-17 valuation conclusion used a FY2025 denominator that H1 2026 has superseded; **cautious / low conviction is retained provisionally, not revalidated, pending a complete current valuation review**.
+**One-sentence thesis:** MiniMax's H1 2026 revenue and platform/API mix grew rapidly, but a **17.9% gross margin**, a larger adjusted net loss, operating cash burn above twice revenue, and absent paying-user metrics leave unit economics unresolved. The prior 2026-08-17 valuation conclusion used a FY2025 denominator that H1 2026 has superseded; **cautious / low conviction is retained provisionally, not revalidated, pending a complete current valuation review**.
 
 > **2026-08-31 H1 monitoring update; no valuation or stance re-anchor.** MiniMax's 2026-08-26 HKEX interim-results announcement reported unaudited H1 revenue of **US$116.573M (+283.1%)**, above FY2025 revenue in only six months. AI-native products were **US$42.644M (+100.9%; 36.6% of revenue)** and Open Platform and other AI-based enterprise services were **US$73.929M (+703.1%; 63.4%)**. Gross profit was **US$20.813M (+464.8%)**, gross margin improved from 12.1% to **17.9%**, R&D expense was **US$296.870M (+138.8%)**, loss for the period was **US$357.997M (-11.0%)**, and adjusted net loss was **US$293.031M (+111.2%)**. The issuer-defined cash balance was **US$1,322.8M** and the gearing ratio was **21.5%** at 2026-06-30. The announcement contains no cash-flow statement and discloses no MAU, paying-user count, or ARPU, so burn-to-revenue and paid conversion remain ungradeable. `revenue-mix-and-growth` moves to **within** on the published product/platform revenue test; `unit-economics` and `paying-user-conversion` remain **unclear**. The next formal evidence point is the interim report, which HKEX Main Board Rule 13.48 requires no later than three months after the half-year end.
 
@@ -211,7 +211,7 @@ This report does not issue a target price. The valuation exercise measures the t
 
 | Timing or event | Catalyst or risk | Auditable reading to monitor |
 |---|---|---|
-| ~~2026 interim results~~ **delivered 2026-08-26** | First listed interim operating update | Segment revenue, gross margin, R&D, and cash balance disclosed; operating cash flow and consumer KPIs await the interim report |
+| 2026 interim results and full interim report | August 26 announcement and September 30 report | Revenue mix and gross margin were disclosed in August. The full interim report added operating cash flow. Comparable consumer KPIs remain open. |
 | M3 commercialization | Model capability becomes platform demand | Paying API customers, token consumption, enterprise adoption, and inference unit cost |
 | Hailuo and Talkie updates | Consumer conversion and retention | MAU, paying users, ARPU, and AI-native gross margin |
 | Placement proceeds | Financing becomes growth | Use of HK$9.491B net proceeds, compute purchases, and R&D efficiency |
@@ -220,9 +220,11 @@ This report does not issue a target price. The valuation exercise measures the t
 
 ~~The next formal review should follow the 2026 interim results and update three trends together: FY2025 revenue growth versus 2026 growth, 25.4% gross margin versus the new margin, and US$279.6M operating cash outflow versus new burn.~~ **2026-08-31 update:** revenue growth and gross margin are now refreshed from the 2026-08-26 announcement, but cash burn cannot be updated because the announcement has no cash-flow statement. The old price/FY2025-denominator valuation is historical and must not be read as current; a complete current price, share-count, EV, forward-denominator, cash-flow and thesis review is required before changing the stance or valuation conclusion.
 
+**September 30 full interim report.** Net cash used in operating activities increased 88.7% year over year, from US$168.538M to US$318.106M. The ratio to revenue fell from 553.9% to 272.9%. Gross margin improved from 12.1% to 17.9% on the same half-year comparison. Both upside thresholds for `unit-economics` were unmet. The downside cash-burn threshold was met, and the overall reading remains `unclear` because the rule does not specify the comparison period for a margin stall. The valuation remains anchored to its historical inputs. The published stance and conviction are unchanged. [HKEX full interim report, pp. 6–8 and 38](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0930/2026093002173.pdf)
+
 ## 10. Conclusion and Review Rules <!-- report-module:conclusion -->
 
-**Conclusion: cautious / low conviction retained provisionally, not revalidated.** H1 2026 confirms rapid paid product and platform/API revenue growth, but 17.9% gross margin remains below the upgrade threshold and cash flow, MAU, paying-user count and ARPU are still unavailable. The 2026-08-17 price/FY2025-denominator valuation is now historical, so its negative expectation-gap conclusion cannot be carried forward as current. A complete current price, share-count, EV, forward-denominator, cash-flow and scenario review is the next adjudication gate; until then the stance is administratively retained rather than freshly supported.
+**Conclusion: cautious / low conviction retained provisionally, not revalidated.** H1 2026 confirms rapid paid product and platform/API revenue growth, but 17.9% gross margin remains below the upgrade threshold and operating cash burn remains above twice revenue. Comparable MAU, paying-user counts and ARPU remain unavailable. The 2026-08-17 price/FY2025-denominator valuation is now historical, so its negative expectation-gap conclusion cannot be carried forward as current. A complete current price, share-count, EV, forward-denominator, cash-flow and scenario review is the next adjudication gate; until then the stance is administratively retained rather than freshly supported.
 
 **Upgrade rule:** Move toward `neutral-watch` or `constructive` if an interim or later report shows revenue growth above 80%, consolidated gross margin above 40%, continued Open Platform mix and paying-customer gains, operating cash burn below 100% of revenue, and at least 24 months of funding without another large equity raise.
 
