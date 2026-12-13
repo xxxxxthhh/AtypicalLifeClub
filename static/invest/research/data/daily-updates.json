@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "axti-2026",
+      "signalId": "axti-q3-2026-prepayment-sequential-check-20261112",
+      "type": "facts",
+      "evidenceDate": "2026-11-12",
+      "title": {
+        "en": "AXT’s Q3 current contract liabilities and revenue both rose sequentially",
+        "zh": "AXT Q3 流动合同负债和营收均环比上升"
+      },
+      "change": {
+        "en": "Current contract liabilities rose from $12.078M at the end of Q2 2026 to $82.512M at the end of Q3, and quarterly revenue rose from $47.589M to $73.410M.",
+        "zh": "流动合同负债从 2026 年二季度末的 $12.078M 升至三季度末的 $82.512M，季度营收从 $47.589M 升至 $73.410M。"
+      },
+      "meaning": {
+        "en": "Both rose sequentially, so the simultaneous-decline condition was unmet in Q3. Actual refunds or termination under the Coherent or Lumentum agreement remain unverified.",
+        "zh": "两项均环比上升，Q3 未出现两者同时下降。Coherent 或 Lumentum 协议是否实际退款或终止仍待核实。"
+      },
+      "next": {
+        "en": "Compare current contract liabilities and quarterly revenue in the next periodic filing and look for refund, termination or performance disclosures for the two named agreements.",
+        "zh": "核对下一份定期申报的流动合同负债与季度营收，并查找两份具名协议的退款、终止或履约更新。"
+      },
+      "id": "research-5507a46e3d110c444f718bf5d0b910f92749988bb5ecf93d61cae79cc9d32572",
+      "publishedDate": "2026-12-13",
+      "company": "AXT Inc",
+      "ticker": "AXTI"
+    },
+    {
       "reportId": "applied-materials-2026",
       "signalId": "applied-materials-fy2026-10k-backlog-20261211",
       "type": "facts",
