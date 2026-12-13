@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "sk-hynix-2026",
+      "signalId": "sk-hynix-chongqing-packaging-ownership-20261208",
+      "type": "facts",
+      "evidenceDate": "2026-12-08",
+      "title": {
+        "en": "SK hynix clarifies ownership of its Chongqing packaging subsidiary",
+        "zh": "SK 海力士澄清重庆封装子公司股权"
+      },
+      "change": {
+        "en": "The company told the Korea Exchange it has no plan to sell a stake in the subsidiary and continues to review ways to improve its packaging competitiveness.",
+        "zh": "公司回复韩国交易所称无计划出售重庆子公司股权，仍在研究提高封装业务竞争力的途径。"
+      },
+      "meaning": {
+        "en": "The disclosure clarifies the ownership question. It gives no new throughput, capacity or customer qualification figures.",
+        "zh": "此次披露提供了封装产能的归属线索，未量化吞吐、新增产能或客户认证。"
+      },
+      "next": {
+        "en": "Watch for a definitive ownership transaction, production start or customer qualification disclosure.",
+        "zh": "等待明确的股权交易、产线投产或客户认证披露。"
+      },
+      "id": "research-9e8773ef0336fcb91cb1b787adf091ba76a554024f3dcc94ed897e682f314c7e",
+      "publishedDate": "2026-12-13",
+      "company": "SK hynix",
+      "ticker": "000660.KS"
+    },
+    {
       "reportId": "aep-2026",
       "signalId": "aep-initial-20261028",
       "type": "facts",
