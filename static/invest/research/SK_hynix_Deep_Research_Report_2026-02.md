@@ -1,11 +1,13 @@
 # SK hynix (000660) Deep Research Report
 
 Coverage date: 2026-02-25
-Last updated: 2026-12-03
+Last updated: 2026-12-13
 Ticker: KRX: 000660 / NASDAQ: SKHY
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
+
+> **2026-12-08 · SK hynix clarifies ownership of its Chongqing packaging operation.** In a response to the Korea Exchange, SK hynix said it had no plan to sell a stake in its Chongqing subsidiary and was reviewing ways to improve the competitiveness of its packaging business. The filing gives no new capacity figure or customer qualification milestone. Watch for a definitive ownership or production disclosure before changing the packaging-capacity assessment. The historical valuation basis and the published stance and conviction are unchanged. [Form 6-K](https://www.sec.gov/Archives/edgar/data/2120882/000119312526490199/d130108d6k.htm)
 
 > **2026-12-01 · SK hynix responds to report of an Ohio DRAM fab.** In a December 1 Form 6-K responding to a Korea Exchange inquiry, SK hynix said it had neither pursued nor decided to commence construction of a DRAM wafer fab in Ohio by the end of 2026. The response addresses a specific location and construction window. It provides no incremental salable DRAM bit supply or HBM shipments. The report retains its historical valuation basis. [Original filing 1](https://www.sec.gov/Archives/edgar/data/2120882/000119312526482781/d150693d6k.htm)
 
