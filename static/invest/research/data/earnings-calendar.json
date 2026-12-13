@@ -728,13 +728,13 @@
       "reportId": "kioxia-2026",
       "company": "Kioxia Holdings",
       "timezone": "Asia/Tokyo",
-      "expectedDate": "2026-10-30",
-      "precision": "day",
-      "status": "stale",
-      "session": "after-close",
-      "sourceUrl": "https://www.kioxia-holdings.com/en-jp/ir/news.html",
-      "sourceType": "issuer-ir",
-      "verifiedAt": "2026-11-02"
+      "expectedDate": "2027-02",
+      "precision": "month",
+      "status": "estimated",
+      "session": "not-applicable",
+      "sourceUrl": "https://stockanalysis.com/quote/tyo/285A/statistics/",
+      "sourceType": "monitoring",
+      "verifiedAt": "2026-12-13"
     },
     {
       "reportId": "pltr-2026",
