@@ -8730,5 +8730,28 @@
     "monitoringRefs": [
       "digital-realty-2026:leverage-valuation-risk"
     ]
+  },
+  {
+    "id": "digital-realty-kul12-site-development-20261211",
+    "date": "2026-12-11",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Digital Realty 开始 KUL12 场地开发",
+      "en": "Digital Realty starts KUL12 site development"
+    },
+    "detail": {
+      "zh": "Digital Realty 在公司页面列为 12 月 11 日发布的公告中称，马来西亚 Cyberjaya 的 KUL12 已开始场地开发。KUL12 规划容量 14 MW，三座设施合计规划 32 MW。公告没有确认新容量已通电、已交付或已转成租金。 https://www.financialcontent.com/article/gnwcq-2026-12-11-digital-realty-advances-development-on-kul12-extending-platformdigitals-global-connectivity-in-malaysia",
+      "en": "In the announcement dated December 11 on its corporate site, Digital Realty said site development had begun for KUL12 in Cyberjaya, Malaysia. The facility is planned for 14 MW, bringing the three-site campus to a planned 32 MW. The release did not establish energized or delivered capacity or rent commencement. https://www.financialcontent.com/article/gnwcq-2026-12-11-digital-realty-advances-development-on-kul12-extending-platformdigitals-global-connectivity-in-malaysia"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "DLR"
+    ],
+    "reportIds": [
+      "digital-realty-2026"
+    ],
+    "monitoringRefs": [
+      "digital-realty-2026:development-power-capacity"
+    ]
   }
 ]
