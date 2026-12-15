@@ -8753,5 +8753,32 @@
     "monitoringRefs": [
       "digital-realty-2026:development-power-capacity"
     ]
+  },
+  {
+    "id": "oracle-fy2027-q2-oci-rpo-capex-20261214",
+    "date": "2026-12-14",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Oracle 云基础设施收入增 146%，资本开支前移",
+      "en": "Oracle OCI revenue rises 146% as capex comes forward"
+    },
+    "detail": {
+      "zh": "甲骨文 FY2027 第二季度 OCI 收入 100 亿美元，同比增长 146%。RPO 为 6,380 亿美元，环比减少 260 亿美元。提前交付带来部分云收入并使资本开支前移。经营现金流 64.07 亿美元减资本开支 308.25 亿美元，自由现金流为负 244.18 亿美元。全年资本开支指引维持 900 至 950 亿美元。继续核对 10-Q 的 RPO 各期限确认比例、客户集中及供应商融资成本。 https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+      "en": "Oracle FY2027 Q2 OCI revenue reached $10.0B, up 146% YoY. RPO was $638B, down $26B sequentially. Early capacity delivery generated part of the cloud revenue growth and brought capex forward. Operating cash flow of $6.407B less capex of $30.825B yielded −$24.418B of free cash flow. Oracle reaffirmed full-year capex of $90–95B. Check the 10-Q for RPO recognition shares, customer concentration and supplier financing costs. https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "ORCL"
+    ],
+    "reportIds": [
+      "oracle-2026"
+    ],
+    "monitoringRefs": [
+      "oracle-2026:rpo-conversion-quality",
+      "oracle-2026:capex-financing-burden",
+      "oracle-2026:oci-growth-margin",
+      "oracle-2026:customer-concentration",
+      "oracle-2026:data-center-power-delivery"
+    ]
   }
 ]
