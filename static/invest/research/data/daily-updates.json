@@ -3,6 +3,84 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "digital-realty-2026",
+      "signalId": "digital-realty-apg-stabilized-capital-20261214",
+      "type": "facts",
+      "evidenceDate": "2026-12-14",
+      "title": {
+        "en": "APG commits $600M to Digital Realty’s stabilized data center strategy",
+        "zh": "APG 承诺 6 亿美元投资 Digital Realty 已运营数据中心策略"
+      },
+      "change": {
+        "en": "The ten-facility initial portfolio has over 350 MW of IT capacity. Digital Realty plans to maintain at least 10% of committed capital.",
+        "zh": "初始组合为十座数据中心、超过 350 MW IT 容量，Digital Realty 将持有至少 10% 的承诺资本。"
+      },
+      "meaning": {
+        "en": "The commitment brings private capital to stabilized facilities. Cash contributions and consolidated debt effects are still open.",
+        "zh": "机构承诺为已运营设施引入私募资本，实缴和合并债务影响待核。"
+      },
+      "next": {
+        "en": "Track actual capital contributions and consolidated net debt.",
+        "zh": "跟踪实际出资和合并净债务变动。"
+      },
+      "id": "research-e4d07738be4eeaa56847f5076e3f2d97ddf765737f82d6c54ceaddd3eec9904b",
+      "publishedDate": "2026-12-15",
+      "company": "Digital Realty",
+      "ticker": "DLR"
+    },
+    {
+      "reportId": "digital-realty-2026",
+      "signalId": "digital-realty-kul12-site-development-20261211",
+      "type": "facts",
+      "evidenceDate": "2026-12-11",
+      "title": {
+        "en": "Digital Realty starts KUL12 site development",
+        "zh": "Digital Realty 开始 KUL12 场地开发"
+      },
+      "change": {
+        "en": "KUL12 adds 14 MW to the plan, bringing the three-site Cyberjaya campus to a planned 32 MW.",
+        "zh": "KUL12 规划 14 MW，Cyberjaya 三座设施合计规划 32 MW。"
+      },
+      "meaning": {
+        "en": "The release establishes early project progress and planned capacity.",
+        "zh": "公告明确了早期项目进度与规划容量。"
+      },
+      "next": {
+        "en": "Verify permits, energization, delivery timing and lease commencements.",
+        "zh": "核实许可、通电、交付时间和租约开租。"
+      },
+      "id": "research-babd74144dae328c66b90adbbb160a218dd6f43c879bd02f500b866da6c0e59e",
+      "publishedDate": "2026-12-15",
+      "company": "Digital Realty",
+      "ticker": "DLR"
+    },
+    {
+      "reportId": "oracle-2026",
+      "signalId": "oracle-fy2027-q2-oci-rpo-capex-20261214",
+      "type": "facts",
+      "evidenceDate": "2026-12-14",
+      "title": {
+        "en": "Oracle OCI revenue rises 146% as capex comes forward",
+        "zh": "Oracle 云基础设施收入增 146%，资本开支前移"
+      },
+      "change": {
+        "en": "OCI rose to $10.0B, RPO fell $26B from the prior quarter, and free cash flow was −$24.418B.",
+        "zh": "OCI 增至 100 亿美元，RPO 环比减少 260 亿美元，季度自由现金流为负 244.18 亿美元。"
+      },
+      "meaning": {
+        "en": "Early delivery brought forward both revenue and capex. The full-year capex range stays $90–95B.",
+        "zh": "提前交付同时带来收入与资本开支，全年资本开支区间仍为 900 至 950 亿美元。"
+      },
+      "next": {
+        "en": "Check RPO recognition shares, customer mix and financing costs in subsequent filings.",
+        "zh": "在后续 10-Q 核实 RPO 确认比例、客户占比及融资成本。"
+      },
+      "id": "research-9f1796bdaca2255c7fac69a64f24bf0782bc705d3a42c9102782940eee9c4421",
+      "publishedDate": "2026-12-15",
+      "company": "Oracle",
+      "ticker": "ORCL"
+    },
+    {
       "reportId": "minimax-2026",
       "signalId": "minimax-h1-2026-operating-cash-burn-20260930",
       "type": "facts",
