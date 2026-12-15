@@ -1,13 +1,17 @@
 # Oracle (ORCL) Deep Research Report
 
 Coverage date: 2026-07-04
-Last updated: 2026-12-02
+Last updated: 2026-12-15
 Ticker: NYSE: ORCL
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive Summary
+
+> **December 14, 2026 FY2027 Q2 results.** For the quarter ended November 30, Oracle reported $22.089B in revenue (+38% YoY) and $10.0B in cloud infrastructure revenue (+146%). Remaining performance obligations (RPO) were $638B, down $26B from Q1 and up $115B year over year. Oracle signed $42B in new cloud infrastructure contracts with Google, Meta and other customers. The release gives neither the share of RPO expected to convert in 12 or 13–36 months nor a customer-level breakdown. Oracle reported early delivery at its completed Abilene campus. The release gives no new Project Jupiter schedule.
+>
+> Operating cash flow was $6.407B and capex was $30.825B, yielding −$24.418B of free cash flow. Oracle reaffirmed FY2027 capex of $90–95B and expects about $70B in net cash outlay for capex. The company expects to defer approximately $110B of upfront outlay through contracted customer prepayments ($40B), customer-provided hardware ($45B), and vendor financing ($25B). These commitments describe projected timing and funding arrangements. Supplier financing costs remain undisclosed. The September 23, 2026 valuation basis remains historical. The published stance and conviction are unchanged. [Form 8-K](https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm) [Exhibit 99.1](https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm)
 
 > **Project Jupiter power permit update, 2026-10-15.** On 2026-10-15 Oracle and Yucca Growth Infrastructure announced a proposed operating cap on fuel-cell output in the Project Jupiter microgrid air permit application. The proposal reduces projected annual greenhouse gas emissions from about 8.8 million to 5.7 million tons, about 35%. Oracle says planned data-center IT capacity is unchanged. The release confirms a change to the power permit application. Permit approval, fuel pipeline commissioning and any shift in campus or revenue timing remain unconfirmed. The delivery trigger remains unclear. Check the microgrid permit, fuel pipeline commissioning, campus delivery schedule and the capex and revenue timing in the next filing. The September 23, 2026 valuation remains a historical snapshot. The published stance and conviction are unchanged. [Oracle release](https://www.oracle.com/news/announcement/project-jupiter-microgrid-cuts-permitted-emissions-by-35-percent-2026-10-15/)
 
@@ -34,13 +38,13 @@ Disclaimer: This report is for informational and research purposes only. It does
 | Share price | $144.56 (2026-09-23 close, Nasdaq historical; 09-24 intraday $138.17 not used as anchor) |
 | Market cap / shares | About $437B; 3,023.7M shares outstanding at 2026-09-07 (10-Q cover) |
 | Enterprise value | About $525B (market cap plus about $88.3B net debt: notes payable $125.34B less cash and marketable securities $37.08B). Lease-inclusive old basis: about $556B |
-| Latest reported period | FY2027 Q1 (quarter ended August 31, 2026) |
-| Q1 revenue / YoY | $19.35B, +30% |
-| Q1 OCI revenue / YoY | $7.39B, +121% |
-| Q1 RPO | $664B; +$26B sequentially, +$209B YoY; ~13% within 12 months, 37% in months 13-36 |
-| Q1 OCF / capex / FCF | $23.10B (incl. $11.36B prepayments) / $28.50B / -$5.40B |
-| TTM FCF (FY26 Q2-FY27 Q1) | -$28.72B |
-| FY2027 guide | Revenue at least $90B; non-GAAP EPS $8.10; capex $90-95B, net cash capex at most $70B (transcript) |
+| Latest reported period | FY2027 Q2 (quarter ended November 30, 2026) |
+| Q2 revenue / YoY | $22.089B, +38% |
+| Q2 OCI revenue / YoY | $10.0B, +146% |
+| Q2 RPO | $638B, −$26B sequentially and +$115B YoY. Q2 recognition shares are pending. |
+| Q2 OCF / capex / FCF | $6.407B / $30.825B / −$24.418B |
+| TTM FCF (FY26 Q3–FY27 Q2) | −$43.171B, sum of four reported quarters |
+| FY2027 guide | Revenue above $90B, non-GAAP EPS above $8.10, capex $90–95B and net cash outlay for capex about $70B |
 | Financing | $20B ATM completed in Q1 (~141M shares); S&P BBB-/A-3, stable (2026-07-09) |
 | Chain role | demand-risk dashboard: RPO conversion, financing, concentration, capex ROI |
 
