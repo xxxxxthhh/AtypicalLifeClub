@@ -3,7 +3,7 @@
 > **2026-10-31 review of monitoring**: Q3 2026 0-1MW plus interconnection bookings grew to a record $152M (interconnection-0-1mw within), and the power and permitting legs of development capacity remain undisclosed (development-power-capacity unclear); the backlog-commencement-lag and ai-lease-bookings readings were not updated, pending reviewer adjudication.
 
 Coverage date: 2026-07-04
-Last updated: 2026-12-09
+Last updated: 2026-12-15
 Ticker: NYSE: DLR
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
@@ -18,6 +18,8 @@ Disclaimer: This report is for informational and research purposes only. It does
 ---
 
 ## Executive Summary
+
+> **December 2026 private capital and Malaysia development.** On December 14, Digital Realty and APG announced a $600M cornerstone commitment to a perpetual private capital strategy for stabilized North American hyperscale data centers. The initial ten facilities have more than 350 MW of IT capacity in total. Digital Realty plans to keep at least 10% of aggregate committed capital. The release gives no paid-in amounts, transfer consideration or change in consolidated net debt. In the announcement dated December 11 on its corporate site, Digital Realty said site development had begun for KUL12 in Cyberjaya, Malaysia. The facility is planned for 14 MW, bringing the three-site campus to a planned 32 MW. The release did not establish energized or delivered capacity or rent commencement. The report uses its historical valuation basis. The published stance and conviction are unchanged. [APG and Digital Realty announcement](https://markets.financialcontent.com/stocks/article/gnwcq-2026-12-14-apg-anchors-digital-realtys-stabilized-hyperscale-data-center-strategy) [Digital Realty KUL12 announcement](https://www.financialcontent.com/article/gnwcq-2026-12-11-digital-realty-advances-development-on-kul12-extending-platformdigitals-global-connectivity-in-malaysia)
 
 > **2026-12-09 · Digital Realty operating partnership guarantees Teraco credit obligations** A December 9 Form 8-K states that Teraco’s amended ZAR-denominated senior secured credit arrangements took effect on December 3, with aggregate commitments of ZAR19.506B. Digital Realty Trust, L.P. gave an irrevocable, unconditional payment and performance guaranty on the same day, including certain hedging obligations. The guaranty establishes the operating partnership’s obligations. Aggregate commitments describe facility capacity. Draws and the consolidated interest and cash-flow impact remain open. The report retains its historical valuation basis. The published stance and conviction are unchanged. [SEC filing](https://www.sec.gov/Archives/edgar/data/1297996/000119312526492021/d158533d8k.htm)
 
