@@ -3,7 +3,7 @@
 > **2026-10-31 监测复核**: Q3 2026 0-1MW + interconnection bookings 增至创纪录的 $152M（interconnection-0-1mw 为 within）；开发容量的电力与许可两腿仍无披露（development-power-capacity 为 unclear）；backlog-commencement-lag 与 ai-lease-bookings 读数未更新，待复核人裁定。
 
 标的收录日期：2026-07-04
-最近更新日期：2026-12-09
+最近更新日期：2026-12-15
 代码：NYSE: DLR
 免责声明：本报告仅用于信息与研究交流，不构成任何投资建议，请自行完成尽职调查。
 
@@ -18,6 +18,8 @@
 ---
 
 ## 执行摘要
+
+> **2026 年 12 月私募资本与马来西亚开发进展。** 12 月 14 日，Digital Realty 和 APG 公告称，APG 向投资北美已稳定运营超大规模数据中心的永续私募策略作出 6 亿美元基石承诺。初始组合含 10 座数据中心，IT 容量合计超过 350 MW。Digital Realty 将维持至少 10% 的承诺资本份额。公告未披露出资实缴、交易对价或合并净债务变化。 Digital Realty 在公司页面列为 12 月 11 日发布的公告中称，马来西亚 Cyberjaya 的 KUL12 已开始场地开发。KUL12 规划容量 14 MW，三座设施合计规划 32 MW。公告没有确认新容量已通电、已交付或已转成租金。 报告沿用原历史估值口径，已发布的立场与确信度保持原样。[APG 与 Digital Realty 公告](https://markets.financialcontent.com/stocks/article/gnwcq-2026-12-14-apg-anchors-digital-realtys-stabilized-hyperscale-data-center-strategy) [Digital Realty KUL12 公告](https://www.financialcontent.com/article/gnwcq-2026-12-11-digital-realty-advances-development-on-kul12-extending-platformdigitals-global-connectivity-in-malaysia)
 
 > **2026-12-09 · Digital Realty 运营合伙企业为 Teraco 信贷义务提供担保** 12 月 9 日 8-K 披露，Teraco 重订的兰特计价优先担保信贷自 12 月 3 日生效，合计承诺额 195.06 亿南非兰特。Digital Realty Trust, L.P. 同日提供不可撤销、无条件的付款与履约担保，涵盖部分套保义务。 担保明确了运营合伙企业的责任范围。承诺额度只说明融资上限，提款以及合并利息和现金流影响仍须核实。 本次更新沿用报告原有的历史估值口径，维持已发布判断与确信度。 [SEC 申报原文](https://www.sec.gov/Archives/edgar/data/1297996/000119312526492021/d158533d8k.htm)
 
