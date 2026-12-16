@@ -1,13 +1,17 @@
 # Oracle (ORCL) Deep Research Report
 
 Coverage date: 2026-07-04
-Last updated: 2026-12-15
+Last updated: 2026-12-16
 Ticker: NYSE: ORCL
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive Summary
+
+> **2026-12-15 · Oracle discloses RPO recognition shares and refundable prepayments**
+>
+> At November 30, Oracle expected to recognize about 15% of its $638B RPO in the next 12 months and 39% in months 13–36, versus 13% and 37% at the prior quarter-end. The FY2027 Q2 10-Q says Oracle reduced RPO for certain contracts it canceled or expects to stop servicing in response to a November US rule. Related refundable prepayments were $6.5B current and $6.8B noncurrent, totaling $13.3B. Both expected recognition shares rose about 2 percentage points. The filing identifies a reason for some contract reductions without quantifying that amount or disclosing the customer shares of new bookings. Check the remaining contract review, refund payments and customer-concentration disclosures. The 2026-09-23 valuation remains a historical snapshot. The published stance and conviction are unchanged. [Primary filing 1](https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm) [Primary filing 2](https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm)
 
 > **December 14, 2026 FY2027 Q2 results.** For the quarter ended November 30, Oracle reported $22.089B in revenue (+38% YoY) and $10.0B in cloud infrastructure revenue (+146%). Remaining performance obligations (RPO) were $638B, down $26B from Q1 and up $115B year over year. Oracle signed $42B in new cloud infrastructure contracts with Google, Meta and other customers. The release gives neither the share of RPO expected to convert in 12 or 13–36 months nor a customer-level breakdown. Oracle reported early delivery at its completed Abilene campus. The release gives no new Project Jupiter schedule.
 >
