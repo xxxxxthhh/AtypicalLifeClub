@@ -8874,5 +8874,28 @@
     "monitoringRefs": [
       "neov-2026:dilution-runway"
     ]
+  },
+  {
+    "id": "rocket-lab-iridium-fcc-approval-20261215",
+    "date": "2026-12-15",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Rocket Lab 披露收购 Iridium 已获 FCC 批准",
+      "en": "Rocket Lab reports FCC approval for the Iridium acquisition"
+    },
+    "detail": {
+      "zh": "Rocket Lab 于 12 月 15 日披露已获 FCC 批准，并称已取得交易所需全部监管批准。公司预计约于 12 月 17 日交割，仍须满足其余惯常交割条件。 公司此前预计 2027 年交割。最新公告给出了较早的有条件交割目标，实际交割和资本结构仍待确认。 https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/g086076_8k.htm https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/g086076_ex99-1.htm",
+      "en": "On December 15 Rocket Lab disclosed FCC approval and said it had received all required regulatory approvals for the acquisition. It expects closing around December 17, subject to remaining customary closing conditions. The new conditional timetable is earlier than the prior 2027 expectation. Actual closing and the resulting capital structure are still open. https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/g086076_8k.htm https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/g086076_ex99-1.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "RKLB"
+    ],
+    "reportIds": [
+      "rklb-2026"
+    ],
+    "monitoringRefs": [
+      "rklb-2026:iridium-financing-dilution"
+    ]
   }
 ]
