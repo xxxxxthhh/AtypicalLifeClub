@@ -8803,5 +8803,30 @@
     "monitoringRefs": [
       "oracle-2026:rpo-conversion-quality"
     ]
+  },
+  {
+    "id": "coreweave-ddtl-45-facility-signed-20261211",
+    "date": "2026-12-11",
+    "scope": "chain",
+    "title": {
+      "zh": "CoreWeave 签订 43.47 亿美元延迟提款贷款",
+      "en": "CoreWeave signs a $4.347B delayed-draw term facility"
+    },
+    "detail": {
+      "zh": "CoreWeave 子公司 12 月 11 日签订 DDTL 4.5 信贷协议。延迟提款额度为 43.47 亿美元，SOFR 贷款利率为日复利 SOFR 加 300 个基点，可提款至 2027 年 9 月 30 日，2032 年 12 月 11 日到期。公司 12 月 14 日披露，按当时一个月 SOFR 并计入发行折价，隐含收益率约 7.4%。 额度用于履行客户合同所需的资本开支。额度和定价已有原文证据，实际提款和 24 个月偿债压力仍待核对。 https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/ex991ddtl45.htm",
+      "en": "A CoreWeave subsidiary entered into DDTL 4.5 on December 11. The $4.347B facility is available for draws through September 30, 2027 and matures December 11, 2032. SOFR loans bear daily compounded SOFR plus 300 basis points. The December 14 release estimates a 7.4% implied yield using then-current one-month SOFR and original issue discount. The facility finances capital spending required for a customer contract. Its size and pricing are documented. Draws and coverage under the 24-month debt-service stress test remain open. https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/ex991ddtl45.htm"
+    },
+    "crossChecks": [
+      "neocloud-financing"
+    ],
+    "tickers": [
+      "CRWV"
+    ],
+    "reportIds": [
+      "coreweave-2026"
+    ],
+    "monitoringRefs": [
+      "coreweave-2026:solvency-gpu-life-stress"
+    ]
   }
 ]
