@@ -1,7 +1,7 @@
 # NeoVolta (NEOV) Deep Research Report
 
 Coverage date: 2026-02-09
-Last updated: 2026-11-29
+Last updated: 2026-12-16
 Ticker: NASDAQ: NEOV
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
@@ -32,6 +32,10 @@ Disclaimer: This report is for informational and research purposes only. It does
 
 
 ## Executive Summary
+
+> **2026-12-14 · NeoVolta signs a roughly $15M registered direct offering**
+>
+> NeoVolta signed an agreement on December 14 to sell 8,875,737 common shares paired with warrants for up to the same number of shares. At $1.69 per share-and-warrant package, gross proceeds would be about $15M. The warrants have a $1.94 strike and require shareholder approval before exercise. Closing was expected around December 16, subject to customary conditions. The agreement establishes the offering size and potential dilution. Cash received, actual issuance and runway still need post-closing confirmation. Verify closing, net cash received, actual share issuance and loan prepayment. The 2026-08-17 valuation remains a historical snapshot. The published stance and conviction are unchanged. [Primary filing 1](https://www.sec.gov/Archives/edgar/data/1748137/000168316826009520/neovolta_8k.htm) [Primary filing 2](https://www.sec.gov/Archives/edgar/data/1748137/000168316826009522/neovolta_424b5.htm) [Primary filing 3](https://www.sec.gov/Archives/edgar/data/1748137/000168316826009520/neovolta_ex9901.htm)
 
 NeoVolta is a Poway, California-based energy storage company specializing in LiFePO₄ (lithium iron phosphate) battery systems for residential, commercial, and utility-scale applications. The company has demonstrated explosive revenue growth — Q1 FY2026 revenue hit $6.7M, a 1,027% YoY increase — driven by expanding its installer network and launching new products like the neuClick™ modular platform. ~~Q1 was the latest data point.~~ Q2 FY2026 revenue came in at $4.65M (beating the $4.40M estimate), bringing H1 FY2026 to $11.30M vs $1.66M YoY. However, gross margin declined to 17% and net loss widened significantly to -$5.54M. **Q3 FY2026 revenue collapsed further to $2.02M**, with revenue contracting sharply for two straight quarters (Q1→Q2→Q3: $6.7M→$4.65M→$2.02M), raising serious questions about growth sustainability. The stock has plunged from its February high of $4.21 to ~$1.93, and a public offering raised shares outstanding from ~33M to ~54.5M (~65% dilution).
 
