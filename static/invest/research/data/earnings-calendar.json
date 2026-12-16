@@ -591,13 +591,13 @@
     {
       "reportId": "microsoft-2026",
       "company": "Microsoft",
-      "expectedDate": "2026-10-28",
-      "precision": "day",
-      "status": "stale",
-      "session": "after-close",
-      "sourceUrl": "https://news.microsoft.com/source/2026/10/07/microsoft-announces-quarterly-earnings-release-date-69/",
-      "sourceType": "issuer-ir",
-      "verifiedAt": "2026-11-03"
+      "expectedDate": "2027-01",
+      "precision": "month",
+      "status": "estimated",
+      "session": "not-applicable",
+      "sourceUrl": "https://www.gngresearch.com/stock/MSFT/earnings/",
+      "sourceType": "monitoring",
+      "verifiedAt": "2026-12-16"
     },
     {
       "reportId": "meta-2026",
