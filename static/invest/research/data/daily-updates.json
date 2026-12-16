@@ -3,6 +3,136 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "coreweave-2026",
+      "signalId": "coreweave-ddtl-45-facility-signed-20261211",
+      "type": "facts",
+      "evidenceDate": "2026-12-11",
+      "title": {
+        "en": "CoreWeave signs a $4.347B delayed-draw term facility",
+        "zh": "CoreWeave 签订 43.47 亿美元延迟提款贷款"
+      },
+      "change": {
+        "en": "A CoreWeave subsidiary entered into DDTL 4.5 on December 11. The $4.347B facility is available for draws through September 30, 2027 and matures December 11, 2032. SOFR loans bear daily compounded SOFR plus 300 basis points. The December 14 release estimates a 7.4% implied yield using then-current one-month SOFR and original issue discount.",
+        "zh": "CoreWeave 子公司 12 月 11 日签订 DDTL 4.5 信贷协议。延迟提款额度为 43.47 亿美元，SOFR 贷款利率为日复利 SOFR 加 300 个基点，可提款至 2027 年 9 月 30 日，2032 年 12 月 11 日到期。公司 12 月 14 日披露，按当时一个月 SOFR 并计入发行折价，隐含收益率约 7.4%。"
+      },
+      "meaning": {
+        "en": "The facility finances capital spending required for a customer contract. Its size and pricing are documented. Draws and coverage under the 24-month debt-service stress test remain open.",
+        "zh": "额度用于履行客户合同所需的资本开支。额度和定价已有原文证据，实际提款和 24 个月偿债压力仍待核对。"
+      },
+      "next": {
+        "en": "Check actual draws and the timing of contract cash flows, interest, leases and purchase payments.",
+        "zh": "核对实际提款及该合同现金流、利息、租赁和采购付款的时间表。"
+      },
+      "id": "research-1abca16b7ae27950f9aca7481f0c6c90120e9383d8d2557f2e98f0a2d1cbeb03",
+      "publishedDate": "2026-12-16",
+      "company": "CoreWeave",
+      "ticker": "CRWV"
+    },
+    {
+      "reportId": "eqix-2026",
+      "signalId": "equinix-750m-senior-notes-issued-20261214",
+      "type": "facts",
+      "evidenceDate": "2026-12-14",
+      "title": {
+        "en": "Equinix subsidiary issues $750M of senior notes",
+        "zh": "Equinix 子公司完成 7.5 亿美元票据发行"
+      },
+      "change": {
+        "en": "Equinix’s indirect wholly owned subsidiary Equinix Europe 2 Financing Corporation LLC issued and sold $750M of 6.300% senior notes on December 14, due February 15, 2034. Equinix fully and unconditionally guarantees the notes on an unsecured basis.",
+        "zh": "Equinix 的间接全资子公司 Equinix Europe 2 Financing Corporation LLC 于 12 月 14 日发行并出售本金 7.5 亿美元的优先票据，票息 6.300%，2034 年 2 月 15 日到期。Equinix 提供无担保的全额无条件担保。"
+      },
+      "meaning": {
+        "en": "The 8-K confirms issuance after pricing. Project-level use of proceeds, power availability and cabinet deliveries remain open.",
+        "zh": "8-K 确认此前定价的融资已发行，项目层面的用款、供电和机柜交付仍待核对。"
+      },
+      "next": {
+        "en": "Check the next report for actual use of proceeds, project timing and deliveries.",
+        "zh": "核对下一份财报的实际资金用途、项目进度和交付情况。"
+      },
+      "id": "research-768dc4426872a560ca8767bdf78b710d103df0363b636bd275681bc4e5fae3f4",
+      "publishedDate": "2026-12-16",
+      "company": "Equinix",
+      "ticker": "EQIX"
+    },
+    {
+      "reportId": "neov-2026",
+      "signalId": "neovolta-registered-direct-offering-signed-20261214",
+      "type": "facts",
+      "evidenceDate": "2026-12-14",
+      "title": {
+        "en": "NeoVolta signs a roughly $15M registered direct offering",
+        "zh": "NeoVolta 签署约 1,500 万美元直接发行协议"
+      },
+      "change": {
+        "en": "NeoVolta signed an agreement on December 14 to sell 8,875,737 common shares paired with warrants for up to the same number of shares. At $1.69 per share-and-warrant package, gross proceeds would be about $15M. The warrants have a $1.94 strike and require shareholder approval before exercise. Closing was expected around December 16, subject to customary conditions.",
+        "zh": "NeoVolta 于 12 月 14 日签署协议，拟发行 8,875,737 股普通股，以及可认购等量普通股的权证。每股及所附权证的组合价格为 1.69 美元，按股数乘组合价格计算毛额约 1,500 万美元。权证行权价 1.94 美元，须经股东批准后方可行权。公司预计约于 12 月 16 日交割，仍须满足惯常条件。"
+      },
+      "meaning": {
+        "en": "The agreement establishes the offering size and potential dilution. Cash received, actual issuance and runway still need post-closing confirmation.",
+        "zh": "新协议提供了发行规模和潜在稀释的证据。到账、实际新增股数和现金跑道仍待交割后核对。"
+      },
+      "next": {
+        "en": "Verify closing, net cash received, actual share issuance and loan prepayment.",
+        "zh": "核实交割、净到账、实际股本变化及贷款预付款。"
+      },
+      "id": "research-61fb75857382d4eb15f54cd846394b03bd43a62a940e85367fe71b44730dd6b9",
+      "publishedDate": "2026-12-16",
+      "company": "NeoVolta",
+      "ticker": "NEOV"
+    },
+    {
+      "reportId": "oracle-2026",
+      "signalId": "oracle-fy2027-q2-10q-rpo-and-refunds-20261215",
+      "type": "facts",
+      "evidenceDate": "2026-12-15",
+      "title": {
+        "en": "Oracle discloses RPO recognition shares and refundable prepayments",
+        "zh": "Oracle 披露 RPO 确认比例和预付款退款负债"
+      },
+      "change": {
+        "en": "At November 30, Oracle expected to recognize about 15% of its $638B RPO in the next 12 months and 39% in months 13–36, versus 13% and 37% at the prior quarter-end. The FY2027 Q2 10-Q says Oracle reduced RPO for certain contracts it canceled or expects to stop servicing in response to a November US rule. Related refundable prepayments were $6.5B current and $6.8B noncurrent, totaling $13.3B.",
+        "zh": "FY2027 第二季度 10-Q 披露，截至 11 月 30 日，6,380 亿美元 RPO 预计约 15% 在未来 12 个月、39% 在第 13 至 36 个月确认，上一季分别为 13% 和 37%。Oracle 称已因美国 11 月的新规扣减部分已取消或预计停止提供服务的合同 RPO，并列示相关可退预付款为流动负债 65 亿美元、非流动负债 68 亿美元，合计 133 亿美元。"
+      },
+      "meaning": {
+        "en": "Both expected recognition shares rose about 2 percentage points. The filing identifies a reason for some contract reductions without quantifying that amount or disclosing the customer shares of new bookings.",
+        "zh": "两段预计确认比例均上升约 2 个百分点。季报披露了合同扣减机制，但未列出扣减金额或新增订单的客户份额。"
+      },
+      "next": {
+        "en": "Check the remaining contract review, refund payments and customer-concentration disclosures.",
+        "zh": "后续核对剩余合同审查、退款支付和客户集中披露。"
+      },
+      "id": "research-aa20b789df1f0c0147775b12cd675b2e0733139c1d2b37fbd4dcfae593f4fcdc",
+      "publishedDate": "2026-12-16",
+      "company": "Oracle",
+      "ticker": "ORCL"
+    },
+    {
+      "reportId": "rklb-2026",
+      "signalId": "rocket-lab-iridium-fcc-approval-20261215",
+      "type": "facts",
+      "evidenceDate": "2026-12-15",
+      "title": {
+        "en": "Rocket Lab reports FCC approval for the Iridium acquisition",
+        "zh": "Rocket Lab 披露收购 Iridium 已获 FCC 批准"
+      },
+      "change": {
+        "en": "On December 15 Rocket Lab disclosed FCC approval and said it had received all required regulatory approvals for the acquisition. It expects closing around December 17, subject to remaining customary closing conditions.",
+        "zh": "Rocket Lab 于 12 月 15 日披露已获 FCC 批准，并称已取得交易所需全部监管批准。公司预计约于 12 月 17 日交割，仍须满足其余惯常交割条件。"
+      },
+      "meaning": {
+        "en": "The new conditional timetable is earlier than the prior 2027 expectation. Actual closing and the resulting capital structure are still open.",
+        "zh": "公司此前预计 2027 年交割。最新公告给出了较早的有条件交割目标，实际交割和资本结构仍待确认。"
+      },
+      "next": {
+        "en": "Verify consideration, cash uses, retained debt and shares issued against the closing disclosure.",
+        "zh": "以交割披露核实对价、现金支出、保留债务和发行股数。"
+      },
+      "id": "research-3b290fdbbebf422963010d7bd1563e272cea2f64c57659202412b6db3da51bd1",
+      "publishedDate": "2026-12-16",
+      "company": "Rocket Lab",
+      "ticker": "RKLB"
+    },
+    {
       "reportId": "digital-realty-2026",
       "signalId": "digital-realty-apg-stabilized-capital-20261214",
       "type": "facts",
