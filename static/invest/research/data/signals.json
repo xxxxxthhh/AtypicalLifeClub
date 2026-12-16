@@ -8828,5 +8828,28 @@
     "monitoringRefs": [
       "coreweave-2026:solvency-gpu-life-stress"
     ]
+  },
+  {
+    "id": "equinix-750m-senior-notes-issued-20261214",
+    "date": "2026-12-14",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Equinix 子公司完成 7.5 亿美元票据发行",
+      "en": "Equinix subsidiary issues $750M of senior notes"
+    },
+    "detail": {
+      "zh": "Equinix 的间接全资子公司 Equinix Europe 2 Financing Corporation LLC 于 12 月 14 日发行并出售本金 7.5 亿美元的优先票据，票息 6.300%，2034 年 2 月 15 日到期。Equinix 提供无担保的全额无条件担保。 8-K 确认此前定价的融资已发行，项目层面的用款、供电和机柜交付仍待核对。 https://www.sec.gov/Archives/edgar/data/1101239/000110465926136948/tm2631772d1_8k.htm",
+      "en": "Equinix’s indirect wholly owned subsidiary Equinix Europe 2 Financing Corporation LLC issued and sold $750M of 6.300% senior notes on December 14, due February 15, 2034. Equinix fully and unconditionally guarantees the notes on an unsecured basis. The 8-K confirms issuance after pricing. Project-level use of proceeds, power availability and cabinet deliveries remain open. https://www.sec.gov/Archives/edgar/data/1101239/000110465926136948/tm2631772d1_8k.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "EQIX"
+    ],
+    "reportIds": [
+      "eqix-2026"
+    ],
+    "monitoringRefs": [
+      "eqix-2026:power-capex-availability"
+    ]
   }
 ]
