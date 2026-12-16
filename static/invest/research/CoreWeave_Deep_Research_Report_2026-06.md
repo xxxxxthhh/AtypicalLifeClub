@@ -1,7 +1,7 @@
 # CoreWeave (CRWV) Deep Research Report
 
 Coverage date: 2026-06-30
-Last updated: 2026-12-11
+Last updated: 2026-12-16
 Ticker: NASDAQ: CRWV
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence. All prices and market caps are point-in-time snapshots; financial figures are per company disclosure unless noted otherwise.
 
@@ -10,6 +10,10 @@ Disclaimer: This report is for informational and research purposes only. It does
 ---
 
 ## Executive Summary
+
+> **2026-12-11 · CoreWeave signs a $4.347B delayed-draw term facility**
+>
+> A CoreWeave subsidiary entered into DDTL 4.5 on December 11. The $4.347B facility is available for draws through September 30, 2027 and matures December 11, 2032. SOFR loans bear daily compounded SOFR plus 300 basis points. The December 14 release estimates a 7.4% implied yield using then-current one-month SOFR and original issue discount. The facility finances capital spending required for a customer contract. Its size and pricing are documented. Draws and coverage under the 24-month debt-service stress test remain open. Check actual draws and the timing of contract cash flows, interest, leases and purchase payments. The 2026-07-30 valuation remains a historical snapshot. The published stance and conviction are unchanged. [Primary filing 1](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm) [Primary filing 2](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/ex991ddtl45.htm)
 
 > **2026-12-09 · CoreWeave closed its equity and warrant offering** CoreWeave’s December 9 Form 8-K confirms the offering closed on December 9 with about US$2.9604 billion in net proceeds after underwriting discounts and estimated expenses. The offering comprised 7 million Class A shares, 43 million pre-funded warrants and 50 million detachable warrants. Each share or pre-funded warrant was sold with a detachable warrant at US$60 per package. The detachable warrants carry a US$95 exercise price. The filing confirms a financing inflow. Future warrant exercise proceeds and the terms, availability and escrow release of the separate proposed delayed-draw facility of up to about US$4.3 billion remain unverified. The 24-month stress reading stays unclear. Verify loan closing and unrestricted cash, and reconcile debt service, leases and purchase commitments against contracted cash receipts on the original stress basis. The report retains its published historical valuation basis. The published stance and conviction are unchanged. [Primary filing](https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm) · [Second filing](https://www.sec.gov/Archives/edgar/data/1769628/000162828026077540/coreweave-prelimprosupp.htm)
 
