@@ -885,14 +885,13 @@
     {
       "reportId": "aehr-2026",
       "company": "Aehr Test Systems",
-      "expectedDate": "2026-11-02",
-      "precision": "day",
-      "status": "stale",
-      "session": "after-close",
-      "sourceUrl": "https://www.aehr.com/2026/11/aehr-test-systems-reports-record-first-quarter-fiscal-2027-revenue-of-33-0-million-raises-full-year-revenue-outlook-to-150-million-triple-fiscal-2026-revenue/",
-      "sourceType": "issuer-ir",
-      "verifiedAt": "2026-11-25",
-      "fiscalPeriod": "Q1 FY2027"
+      "expectedDate": "2027-01",
+      "precision": "month",
+      "status": "estimated",
+      "session": "not-applicable",
+      "sourceUrl": "https://www.gngresearch.com/stock/AEHR/earnings/",
+      "sourceType": "monitoring",
+      "verifiedAt": "2026-12-16"
     },
     {
       "reportId": "anthropic-2026",
