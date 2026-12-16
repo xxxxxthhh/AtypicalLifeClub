@@ -615,7 +615,7 @@
       "company": "Oracle",
       "expectedDate": "2026-12-14",
       "precision": "day",
-      "status": "issuer-confirmed",
+      "status": "stale",
       "session": "after-close",
       "sourceUrl": "https://www.prnewswire.com/news-releases/oracle-sets-the-date-for-its-second-quarter-fiscal-year-2027-earnings-announcement-302958203.html",
       "sourceType": "issuer-ir",
