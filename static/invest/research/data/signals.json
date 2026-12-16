@@ -8851,5 +8851,28 @@
     "monitoringRefs": [
       "eqix-2026:power-capex-availability"
     ]
+  },
+  {
+    "id": "neovolta-registered-direct-offering-signed-20261214",
+    "date": "2026-12-14",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "NeoVolta 签署约 1,500 万美元直接发行协议",
+      "en": "NeoVolta signs a roughly $15M registered direct offering"
+    },
+    "detail": {
+      "zh": "NeoVolta 于 12 月 14 日签署协议，拟发行 8,875,737 股普通股，以及可认购等量普通股的权证。每股及所附权证的组合价格为 1.69 美元，按股数乘组合价格计算毛额约 1,500 万美元。权证行权价 1.94 美元，须经股东批准后方可行权。公司预计约于 12 月 16 日交割，仍须满足惯常条件。 新协议提供了发行规模和潜在稀释的证据。到账、实际新增股数和现金跑道仍待交割后核对。 https://www.sec.gov/Archives/edgar/data/1748137/000168316826009520/neovolta_8k.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826009522/neovolta_424b5.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826009520/neovolta_ex9901.htm",
+      "en": "NeoVolta signed an agreement on December 14 to sell 8,875,737 common shares paired with warrants for up to the same number of shares. At $1.69 per share-and-warrant package, gross proceeds would be about $15M. The warrants have a $1.94 strike and require shareholder approval before exercise. Closing was expected around December 16, subject to customary conditions. The agreement establishes the offering size and potential dilution. Cash received, actual issuance and runway still need post-closing confirmation. https://www.sec.gov/Archives/edgar/data/1748137/000168316826009520/neovolta_8k.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826009522/neovolta_424b5.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826009520/neovolta_ex9901.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "NEOV"
+    ],
+    "reportIds": [
+      "neov-2026"
+    ],
+    "monitoringRefs": [
+      "neov-2026:dilution-runway"
+    ]
   }
 ]
