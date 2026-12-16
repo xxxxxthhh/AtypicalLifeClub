@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T23:11:09Z",
+  "generatedAt": "2026-12-16T09:44:42Z",
   "reference": {
     "mode": "instant",
-    "value": "2026-12-15T23:11:09Z"
+    "value": "2026-12-16T09:44:42Z"
   },
   "tasks": [
     {
-      "id": "earnings:oracle-2026:2026-12-14:T+1",
-      "reportId": "oracle-2026",
+      "id": "earnings:micron-2026:call-2026-12-17:T-1",
+      "reportId": "micron-2026",
       "type": "research-update",
-      "window": "T+1",
-      "expectedDate": "2026-12-14",
-      "reason": "Issuer-confirmed earnings window; verify release and update the research package."
+      "window": "T-1",
+      "expectedDate": "2026-12-17",
+      "reason": "Issuer-confirmed earnings call window (release time unconfirmed); first verify actual release filing/press release, then update the research package."
     }
   ]
 }
