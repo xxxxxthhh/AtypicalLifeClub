@@ -874,14 +874,13 @@
     {
       "reportId": "rklb-2026",
       "company": "Rocket Lab",
-      "expectedDate": "2026-11-09",
-      "precision": "day",
-      "status": "stale",
-      "session": "after-close",
-      "sourceUrl": "https://investors.rocketlabcorp.com/node/13431/pdf",
-      "sourceType": "issuer-ir",
-      "verifiedAt": "2026-10-21",
-      "fiscalPeriod": "Q3 2026"
+      "expectedDate": "2027-02",
+      "precision": "month",
+      "status": "estimated",
+      "session": "not-applicable",
+      "sourceUrl": "https://www.gngresearch.com/stock/RKLB/earnings/",
+      "sourceType": "monitoring",
+      "verifiedAt": "2026-12-16"
     },
     {
       "reportId": "aehr-2026",
