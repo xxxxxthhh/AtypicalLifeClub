@@ -3,7 +3,7 @@
 > **2026-10-30 review of monitoring**: Interconnection revenue and net additions support density but do not independently validate the proximity moat; interconnection-revenue-density is unclear.
 
 Coverage date: 2026-07-05
-Last updated: 2026-12-09
+Last updated: 2026-12-16
 Ticker: NASDAQ: EQIX
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
@@ -12,6 +12,10 @@ Disclaimer: This report is for informational and research purposes only. It does
 ---
 
 ## Executive Summary
+
+> **2026-12-14 · Equinix subsidiary issues $750M of senior notes**
+>
+> Equinix’s indirect wholly owned subsidiary Equinix Europe 2 Financing Corporation LLC issued and sold $750M of 6.300% senior notes on December 14, due February 15, 2034. Equinix fully and unconditionally guarantees the notes on an unsecured basis. The 8-K confirms issuance after pricing. Project-level use of proceeds, power availability and cabinet deliveries remain open. Check the next report for actual use of proceeds, project timing and deliveries. The 2026-07-30 valuation remains a historical snapshot. The published stance and conviction are unchanged. [Primary filing 1](https://www.sec.gov/Archives/edgar/data/1101239/000110465926136948/tm2631772d1_8k.htm)
 
 > **2026-12-08 · Equinix subsidiary prices $750M of senior notes** The December 8 prospectus supplement records December 7 pricing of $750M of 6.300% senior notes due February 15, 2034 through Equinix Europe 2 Financing Corporation LLC. The offering price was 99.865% of principal, implying $748.9875M before expenses. Estimated net proceeds were about $742M. Delivery against payment was expected on or about December 14. The documents price financing whose permitted uses include development and refinancing. They leave settlement, project allocation and actual effects on capacity, power or returns open. Verify settlement and follow subsequent filings for actual use of proceeds, project delivery and return effects. The report retains its published historical valuation basis. The published stance and conviction are unchanged. [Primary filing 1](https://www.sec.gov/Archives/edgar/data/1101239/000110465926135586/tm2630906-2_424b2.htm) · [Primary filing 2](https://www.sec.gov/Archives/edgar/data/1101239/000110465926135311/tm2630906d3_fwp.htm)
 
