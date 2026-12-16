@@ -1,12 +1,16 @@
 # Rocket Lab (RKLB) Deep Research Report — Delivery, Neutron Risk and Per-Share Capital Returns
 
 Coverage date: 2026-10-20
-Last updated: 2026-11-20
+Last updated: 2026-12-16
 Ticker: NASDAQ: RKLB
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 Reporting period: Q2/H1 2026, ended 2026-06-30; material developments published by 2026-10-20 Singapore / the 2026-10-19 U.S. session in progress are incorporated. ~~The common market anchor is the completed 2026-10-16 U.S. regular close.~~ **2026-11-10 Mode B update:** financials now run through Q3 2026 (ended 2026-09-30; 10-Q filed 2026-11-09) and the common market anchor is the completed 2026-11-09 U.S. regular close of $58.86, before the after-close Q3 release; the first post-release session (2026-11-10) was not complete at the original cutoff. **2026-11-11 writer revision:** that session has since closed at $62.71 (Nasdaq and stockanalysis.com agree), +6.54% from the anchor; the anchor and the full grid are unchanged, and reading the same $39.33 weighted value over the same 3.94 years from $62.71 gives approximately -11.16% annualized (derived), below the anchor reading, so the cautious conclusion is unchanged. Unless stated otherwise, amounts are U.S. dollars; M means million and B billion. Facts, company objectives and analytical assumptions are distinguished.
 
 ## Executive summary <!-- report-module:overview -->
+
+> **2026-12-15 · Rocket Lab reports FCC approval for the Iridium acquisition**
+>
+> On December 15 Rocket Lab disclosed FCC approval and said it had received all required regulatory approvals for the acquisition. It expects closing around December 17, subject to remaining customary closing conditions. The new conditional timetable is earlier than the prior 2027 expectation. Actual closing and the resulting capital structure are still open. Verify consideration, cash uses, retained debt and shares issued against the closing disclosure. The 2026-11-09 valuation remains a historical snapshot. The published stance and conviction are unchanged. [Primary filing 1](https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/g086076_8k.htm) [Primary filing 2](https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/g086076_ex99-1.htm)
 
 > **2026-11-10 factual update**: Q3 2026 (quarter ended 2026-09-30; 8-K Ex 99.1 and 10-Q, after the close on 2026-11-09) revenue was $267.834M (Q3 2025: $155.080M) and gross profit $90.071M, a 33.63% GAAP gross margin (derived; non-GAAP 38.4%), with an operating loss of $79.189M. Nine-month operating cash flow of -$127.254M against H1's -$134.407M gives Q3 +$7.153M; Q3 capex of $31.073M gives Q3 CFO-capex of -$23.920M (all derived). Cash and cash equivalents were $4,447.665M at 9-30; backlog was $3,572.965M ($2.355949B in June; about 33% expected within 12 months). Neutron's first launch is 'targeted for no earlier than 2027', consistent with the 2027 timing disclosed on 2026-10-14 and not a new delay; the Iridium transaction is expected to close in 2027. Q4 guidance is $270-290M revenue and a 34%-36% GAAP gross margin.
 >
