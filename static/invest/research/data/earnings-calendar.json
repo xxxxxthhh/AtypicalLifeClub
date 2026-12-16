@@ -308,13 +308,13 @@
     {
       "reportId": "airbnb-2026",
       "company": "Airbnb",
-      "expectedDate": "2026-11-05",
-      "precision": "day",
-      "status": "stale",
-      "session": "after-close",
-      "sourceUrl": "https://www.prnewswire.com/news-releases/airbnb-to-announce-third-quarter-2026-results-302895691.html",
-      "sourceType": "issuer-ir",
-      "verifiedAt": "2026-10-06"
+      "expectedDate": "2027-02",
+      "precision": "month",
+      "status": "estimated",
+      "session": "not-applicable",
+      "sourceUrl": "https://www.gngresearch.com/stock/ABNB/earnings/",
+      "sourceType": "monitoring",
+      "verifiedAt": "2026-12-16"
     },
     {
       "reportId": "hims-2026",
