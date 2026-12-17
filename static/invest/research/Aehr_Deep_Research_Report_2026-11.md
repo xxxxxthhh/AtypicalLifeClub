@@ -1,13 +1,15 @@
 # Aehr Test Systems (AEHR) Deep Research Report
 
 Coverage date: 2026-11-05
-Last updated: 2026-11-05
+Last updated: 2026-12-17
 Ticker: NASDAQ: AEHR
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive summary <!-- report-module:overview -->
+
+> **2026-11-06 · Aehr’s first-quarter 10-Q quantifies concentration and restricted cash** The November 6 Form 10-Q for the quarter ended September 25 discloses that Customers A and B supplied 47.5% and 25.1% of revenue, or 72.6% combined. Cash, equivalents and restricted cash were $105.052 million, including $0.150 million of restricted cash by reconciliation to the $104.902 million balance-sheet cash figure. The filing quantifies dependence on two anonymous customers. The cash-and-equivalents balance remained above the published cash monitor’s $75 million threshold at quarter-end. The filing does not identify those customers or establish a production conversion by the evaluation customer. Check the next filing for updated unrestricted cash and any new offering, and look for a named production order with a delivery schedule. The report retains its historical valuation basis. The published stance and conviction are unchanged. [FY2027 Q1 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1040470/000165495426009601/aehr_10q.htm)
 
 **One-line thesis:** Effective backlog of $109.3M equals about 93% of remaining FY2027 revenue, so the debate is not about this year. At the 2026-11-04 close of $60.84, the stock needs about $310M of FY2028 revenue (2.07x the FY2027 guide) just to break even at the base-case multiple. On this report's bridge (derived), the path excluding the evaluation customer reaches about $213M, so $310M also needs that customer, which has no disclosed production order, to convert in time and at sufficient scale. Sonoma economics are undisclosed, so a larger second-processor path cannot be ruled out.
 
