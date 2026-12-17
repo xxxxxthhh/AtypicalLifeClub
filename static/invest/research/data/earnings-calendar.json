@@ -489,13 +489,14 @@
     {
       "reportId": "micron-2026",
       "company": "Micron Technology",
-      "expectedDate": "2026-09-30",
+      "expectedDate": "2026-12-17",
       "precision": "day",
-      "status": "stale",
+      "status": "issuer-confirmed",
       "session": "after-close",
-      "sourceUrl": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-Fourth-Quarter-Results-on-September-30-2026/default.aspx",
+      "sourceUrl": "https://micron.gcs-web.com/news-releases/news-release-details/micron-technology-inc-reports-record-results-first-quarter",
       "sourceType": "issuer-ir",
-      "verifiedAt": "2026-09-01",
+      "verifiedAt": "2026-12-17",
+      "fiscalPeriod": "Q1 FY2027",
       "call": {
         "eventType": "call",
         "timezone": "America/Denver",
