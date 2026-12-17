@@ -13002,7 +13002,7 @@
     ],
     "category": "tech",
     "date": "2026-10-02",
-    "lastUpdate": "2026-11-05",
+    "lastUpdate": "2026-12-17",
     "coverageTier": "full",
     "file": "/invest/research/reports/view.html?id=applovin-2026",
     "markdownFiles": {
@@ -13107,8 +13107,8 @@
           "en": "Management describes consumer advertiser spend as down quarter over quarter, or there is still no quantitative consumer-revenue disclosure by the FY2026 10-K"
         },
         "latest": {
-          "zh": "2026-11-04 Q3 10-Q：只提到向游戏以外的垂直领域（如电商、CTV）扩展，没有消费品或电商收入拆分。公司发布的财务更新与电话会本包未读，因此未判断管理层是否描述消费品广告支出环比下降。",
-          "en": "2026-11-04 Q3 10-Q: the filing mentions expanding into verticals outside gaming such as e-commerce and CTV, with no consumer or e-commerce revenue split. The company financial update and earnings call were not read in this package, so whether management described consumer advertiser spend as down quarter over quarter is not determined."
+          "zh": "2026-12-16 8-K 及联合公告：AppLovin 就拟以每股 27.50 美元现金收购 Criteo 签署出售选择权协议，双方将拓展消费广告列为原因之一。选择权、后续签署合并协议和交割各有条件，公告未披露有机消费广告主支出趋势或消费业务收入拆分。 https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026d8k.htm https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026dex991.htm\n\n2026-11-04 Q3 10-Q：只提到向游戏以外的垂直领域（如电商、CTV）扩展，没有消费品或电商收入拆分。公司发布的财务更新与电话会本包未读，因此未判断管理层是否描述消费品广告支出环比下降。",
+          "en": "2026-12-16 Form 8-K and joint release: AppLovin signed a put option agreement for a proposed $27.50-per-share cash acquisition of Criteo. The companies cite consumer advertising as a rationale. The option, a future merger agreement and completion are separate milestones. The announcement gives no organic consumer advertiser spend trend or consumer revenue split. https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026d8k.htm https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026dex991.htm\n\n2026-11-04 Q3 10-Q: the filing mentions expanding into verticals outside gaming such as e-commerce and CTV, with no consumer or e-commerce revenue split. The company financial update and earnings call were not read in this package, so whether management described consumer advertiser spend as down quarter over quarter is not determined."
         },
         "nextCheck": "Q3 2026 电话会与 10-Q / Q3 2026 call and 10-Q",
         "nextCheckDate": "2026-11",

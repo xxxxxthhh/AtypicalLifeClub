@@ -1,13 +1,15 @@
 # AppLovin Corporation (NASDAQ: APP) Deep Research Report
 
 Coverage date: 2026-10-02
-Last updated: 2026-11-05
+Last updated: 2026-12-17
 Ticker: NASDAQ: APP
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## 1. Executive Summary and Current View <!-- report-module:overview -->
+
+> **2026-12-16 · AppLovin signs a put option agreement for a proposed Criteo acquisition** On December 16 AppLovin signed a put option agreement under which Criteo may require AppLovin to sign the proposed merger agreement after the French works-council consultation and U.S. redomiciliation, subject to the option terms. The proposed consideration is $27.50 per share in cash. The companies put the equity value at about $1.5 billion, or about $1.2 billion net of Criteo’s September 30 cash and marketable securities, and expect to fund the deal from cash on hand. The proposal adds a possible route to expand consumer advertising through Criteo’s advertiser network and European presence. The option does not establish a signed merger agreement or a closing, and the disclosure gives no quarterly consumer advertiser spending or revenue reading. Track the consultation and redomiciliation, option exercise, a signed merger agreement, and shareholder and regulatory approvals. The report retains its historical valuation basis. The published stance and conviction are unchanged. [Form 8-K](https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026d8k.htm) · [Joint release](https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026dex991.htm)
 
 > **2026-11-05 factual update**: Q3 2026 (quarter ended 2026-09-30; 8-K Ex 99.1 and 10-Q, 2026-11-04) revenue was $2,184.8M (+55% YoY) against guidance of $2,055-2,085M; net income $1,438.9M, adjusted EBITDA $1,842M (84% margin), GAAP diluted EPS $4.30; operating cash flow $1,428.8M and free cash flow $1,418.4M. 10-Q: net revenue per installation +55% and installations +2%. Q4 2026 guidance: revenue $2,365-2,395M, adjusted EBITDA $1,995-2,025M (84-85% margin). [Filing text read for this update](https://cdn.yahoofinance.com/prod/sec-filings/0001751008/000175100826000069/app-20260930.htm).
 > Nine-month free cash flow was $3,568.508M, 71.2% of adjusted EBITDA (derived); the full-year trigger is not yet due.
