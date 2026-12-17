@@ -8944,5 +8944,28 @@
     "monitoringRefs": [
       "applovin-2026:ecommerce-traction"
     ]
+  },
+  {
+    "id": "aehr-fy2027-q1-10q-concentration-cash-20261106",
+    "date": "2026-11-06",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Aehr 第一季度 10-Q 补充客户集中度及受限现金",
+      "en": "Aehr’s first-quarter 10-Q quantifies concentration and restricted cash"
+    },
+    "detail": {
+      "zh": "11 月 6 日公布的 10-Q 显示，截至 9 月 25 日的季度，客户 A 和 B 分别贡献 47.5% 和 25.1% 的营收，合计 72.6%。现金、现金等价物及受限现金为 1.05052 亿美元，减去资产负债表的 1.04902 亿美元现金及等价物，对应受限现金 15 万美元。 两家未具名客户占比较高。期末现金及现金等价物仍高于既有监测的 7,500 万美元阈值。申报没有披露这两家客户的身份，也未确认评估客户转入量产。 下一期申报继续核对非受限现金及新增发行，并关注是否公布具名量产订单和交付排程。 https://www.sec.gov/Archives/edgar/data/1040470/000165495426009601/aehr_10q.htm",
+      "en": "The November 6 Form 10-Q for the quarter ended September 25 discloses that Customers A and B supplied 47.5% and 25.1% of revenue, or 72.6% combined. Cash, equivalents and restricted cash were $105.052 million, including $0.150 million of restricted cash by reconciliation to the $104.902 million balance-sheet cash figure. The filing quantifies dependence on two anonymous customers. The cash-and-equivalents balance remained above the published cash monitor’s $75 million threshold at quarter-end. The filing does not identify those customers or establish a production conversion by the evaluation customer. Check the next filing for updated unrestricted cash and any new offering, and look for a named production order with a delivery schedule. https://www.sec.gov/Archives/edgar/data/1040470/000165495426009601/aehr_10q.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "AEHR"
+    ],
+    "reportIds": [
+      "aehr-2026"
+    ],
+    "monitoringRefs": [
+      "aehr-2026:cash-and-dilution"
+    ]
   }
 ]
