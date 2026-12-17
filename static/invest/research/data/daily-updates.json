@@ -3,6 +3,84 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "aehr-2026",
+      "signalId": "aehr-fy2027-q1-10q-concentration-cash-20261106",
+      "type": "facts",
+      "evidenceDate": "2026-11-06",
+      "title": {
+        "en": "Aehr’s first-quarter 10-Q quantifies concentration and restricted cash",
+        "zh": "Aehr 第一季度 10-Q 补充客户集中度及受限现金"
+      },
+      "change": {
+        "en": "The November 6 Form 10-Q for the quarter ended September 25 discloses that Customers A and B supplied 47.5% and 25.1% of revenue, or 72.6% combined. Cash, equivalents and restricted cash were $105.052 million, including $0.150 million of restricted cash by reconciliation to the $104.902 million balance-sheet cash figure.",
+        "zh": "11 月 6 日公布的 10-Q 显示，截至 9 月 25 日的季度，客户 A 和 B 分别贡献 47.5% 和 25.1% 的营收，合计 72.6%。现金、现金等价物及受限现金为 1.05052 亿美元，减去资产负债表的 1.04902 亿美元现金及等价物，对应受限现金 15 万美元。"
+      },
+      "meaning": {
+        "en": "The filing quantifies dependence on two anonymous customers. The cash-and-equivalents balance remained above the published cash monitor’s $75 million threshold at quarter-end. The filing does not identify those customers or establish a production conversion by the evaluation customer.",
+        "zh": "两家未具名客户占比较高。期末现金及现金等价物仍高于既有监测的 7,500 万美元阈值。申报没有披露这两家客户的身份，也未确认评估客户转入量产。"
+      },
+      "next": {
+        "en": "Check the next filing for updated unrestricted cash and any new offering, and look for a named production order with a delivery schedule.",
+        "zh": "下一期申报继续核对非受限现金及新增发行，并关注是否公布具名量产订单和交付排程。"
+      },
+      "id": "research-0b74acce13655e0495c9ca720660022f21484b948e8e7ae6f42d0fa972b4c266",
+      "publishedDate": "2026-12-17",
+      "company": "Aehr Test Systems",
+      "ticker": "AEHR"
+    },
+    {
+      "reportId": "applovin-2026",
+      "signalId": "applovin-criteo-put-option-20261216",
+      "type": "facts",
+      "evidenceDate": "2026-12-16",
+      "title": {
+        "en": "AppLovin signs a put option agreement for a proposed Criteo acquisition",
+        "zh": "AppLovin 就拟收购 Criteo 签署出售选择权协议"
+      },
+      "change": {
+        "en": "On December 16 AppLovin signed a put option agreement under which Criteo may require AppLovin to sign the proposed merger agreement after the French works-council consultation and U.S. redomiciliation, subject to the option terms. The proposed consideration is $27.50 per share in cash. The companies put the equity value at about $1.5 billion, or about $1.2 billion net of Criteo’s September 30 cash and marketable securities, and expect to fund the deal from cash on hand.",
+        "zh": "12 月 16 日，AppLovin 签署出售选择权协议。法国职工委员会磋商和 Criteo 迁册美国完成后，Criteo 可依约行权，要求 AppLovin 签署拟定合并协议。拟议对价为每股 27.50 美元现金。两家公司披露股权价值约为 15 亿美元，扣除 Criteo 截至 9 月 30 日的现金和有价证券后约为 12 亿美元，拟以现有现金支付。"
+      },
+      "meaning": {
+        "en": "The proposal adds a possible route to expand consumer advertising through Criteo’s advertiser network and European presence. The option does not establish a signed merger agreement or a closing, and the disclosure gives no quarterly consumer advertiser spending or revenue reading.",
+        "zh": "提案为借助 Criteo 的广告主网络和欧洲业务基础扩大消费广告业务提供了一条可能路径。合并协议仍待行权后签署，交易尚未交割，公告也未提供季度消费广告主支出或相关收入读数。"
+      },
+      "next": {
+        "en": "Track the consultation and redomiciliation, option exercise, a signed merger agreement, and shareholder and regulatory approvals.",
+        "zh": "跟踪职工委员会磋商、迁册、选择权行使、合并协议签署，以及股东和监管审批。"
+      },
+      "id": "research-e686fb01198ab30cf3536654efba2da9f1d9d8fd9a157a2fc6ee92b14fa90b7d",
+      "publishedDate": "2026-12-17",
+      "company": "AppLovin",
+      "ticker": "APP"
+    },
+    {
+      "reportId": "broadcom-2026",
+      "signalId": "avgo-fy2026-10k-concentration-rpo-20261216",
+      "type": "facts",
+      "evidenceDate": "2026-12-16",
+      "title": {
+        "en": "Broadcom discloses FY2026 customer concentration and contracted RPO",
+        "zh": "Broadcom 披露 FY2026 客户集中度和已承诺合同的待履约金额"
+      },
+      "change": {
+        "en": "Broadcom estimated that its five largest end customers across all channels accounted for about 50% of FY2026 revenue, versus about 40% in FY2025, an increase of about 10 percentage points. As of November 1, approximately $186 billion in remaining performance obligations (RPO) came from firmly committed, noncancelable multiyear contracts. Broadcom expects to recognize about 35% over the following 12 months, implying approximately $65.1 billion.",
+        "zh": "Broadcom 估计，FY2026 所有销售渠道的前五大终端客户合计贡献约 50% 的营收，FY2025 约为 40%，上升约 10 个百分点。截至 11 月 1 日，具有明确承诺且不可撤销的多年期合同对应约 1,860 亿美元剩余履约义务（RPO）。公司预计未来 12 个月确认约 35%，对应约 651 亿美元。"
+      },
+      "meaning": {
+        "en": "The customer group can differ by year. The concentration figure covers total company revenue, and the RPO includes a long-term custom AI accelerator contract. The filing leaves the AI-only RPO and the share of each XPU customer undisclosed.",
+        "zh": "前五大客户名单可能随年份变化，集中度以公司整体营收为分母。RPO 包含一份长期定制 AI 加速器合同，申报未单列 AI 业务 RPO 或各 XPU 客户份额。"
+      },
+      "next": {
+        "en": "Compare subsequent recognized revenue and any disclosed customer-specific delivery changes with the filing.",
+        "zh": "后续核对实际确认的收入以及是否披露具名客户的交付变化。"
+      },
+      "id": "research-d7cac05c12226d433e043169e6b3ebe6b8ae9ca7070bf3b4d487795e289d3d5b",
+      "publishedDate": "2026-12-17",
+      "company": "Broadcom",
+      "ticker": "AVGO"
+    },
+    {
       "reportId": "coreweave-2026",
       "signalId": "coreweave-ddtl-45-facility-signed-20261211",
       "type": "facts",
