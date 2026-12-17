@@ -8921,5 +8921,28 @@
       "broadcom-2026:xpu-customer-concentration",
       "broadcom-2026:fy2027-ai-delivery"
     ]
+  },
+  {
+    "id": "applovin-criteo-put-option-20261216",
+    "date": "2026-12-16",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "AppLovin 就拟收购 Criteo 签署出售选择权协议",
+      "en": "AppLovin signs a put option agreement for a proposed Criteo acquisition"
+    },
+    "detail": {
+      "zh": "12 月 16 日，AppLovin 签署出售选择权协议。法国职工委员会磋商和 Criteo 迁册美国完成后，Criteo 可依约行权，要求 AppLovin 签署拟定合并协议。拟议对价为每股 27.50 美元现金。两家公司披露股权价值约为 15 亿美元，扣除 Criteo 截至 9 月 30 日的现金和有价证券后约为 12 亿美元，拟以现有现金支付。 提案为借助 Criteo 的广告主网络和欧洲业务基础扩大消费广告业务提供了一条可能路径。合并协议仍待行权后签署，交易尚未交割，公告也未提供季度消费广告主支出或相关收入读数。 跟踪职工委员会磋商、迁册、选择权行使、合并协议签署，以及股东和监管审批。 https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026d8k.htm https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026dex991.htm",
+      "en": "On December 16 AppLovin signed a put option agreement under which Criteo may require AppLovin to sign the proposed merger agreement after the French works-council consultation and U.S. redomiciliation, subject to the option terms. The proposed consideration is $27.50 per share in cash. The companies put the equity value at about $1.5 billion, or about $1.2 billion net of Criteo’s September 30 cash and marketable securities, and expect to fund the deal from cash on hand. The proposal adds a possible route to expand consumer advertising through Criteo’s advertiser network and European presence. The option does not establish a signed merger agreement or a closing, and the disclosure gives no quarterly consumer advertiser spending or revenue reading. Track the consultation and redomiciliation, option exercise, a signed merger agreement, and shareholder and regulatory approvals. https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026d8k.htm https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026dex991.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "APP"
+    ],
+    "reportIds": [
+      "applovin-2026"
+    ],
+    "monitoringRefs": [
+      "applovin-2026:ecommerce-traction"
+    ]
   }
 ]
