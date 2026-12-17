@@ -1,7 +1,7 @@
 # Broadcom (AVGO) Deep Research Report
 
 Coverage date: 2026-06-26
-Last updated: 2026-12-09
+Last updated: 2026-12-17
 Ticker: NASDAQ: AVGO
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
@@ -10,6 +10,8 @@ Disclaimer: This report is for informational and research purposes only. It does
 ---
 
 ## Executive Summary
+
+> **2026-12-16 · Broadcom discloses FY2026 customer concentration and contracted RPO** Broadcom estimated that its five largest end customers across all channels accounted for about 50% of FY2026 revenue, versus about 40% in FY2025, an increase of about 10 percentage points. As of November 1, approximately $186 billion in remaining performance obligations (RPO) came from firmly committed, noncancelable multiyear contracts. Broadcom expects to recognize about 35% over the following 12 months, implying approximately $65.1 billion. The customer group can differ by year. The concentration figure covers total company revenue, and the RPO includes a long-term custom AI accelerator contract. The filing leaves the AI-only RPO and the share of each XPU customer undisclosed. Compare subsequent recognized revenue and any disclosed customer-specific delivery changes with the filing. The report retains its historical valuation basis. The published stance and conviction are unchanged. [FY2026 Form 10-K](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm)
 
 > **2026-12-09 · Broadcom Q4 FY2026 AI semiconductor revenue exceeds guidance** In Q4 FY2026 ended November 1, revenue reached $35.442B (+97% YoY). Semiconductor Solutions and Infrastructure Software contributed $26.534B and $8.908B. The CEO reported $22.3B of AI semiconductor revenue (+245% YoY), above the $21.7B guide. Operating cash flow of $14.289B less $0.945B in capex gives $13.344B of FCF. FY2026 revenue was $106.531B, with $45.281B in FCF. Q1 FY2027 guidance is about $38.7B of revenue, including $26.0B in AI semiconductors, and about 66% non-GAAP operating margin. Net debt at quarter-end was $28.599B, $6.845B lower sequentially. The release supports a near-term AI ramp and lower quarter-end net debt. Full-year order conversion, customer concentration and VMware retention remain unverified. The report retains its historical valuation basis. The published stance and conviction are unchanged. [SEC filing](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm)
 
