@@ -8990,5 +8990,30 @@
     "monitoringRefs": [
       "tsmc-2026:n3-n2-ramp"
     ]
+  },
+  {
+    "id": "micron-fy2027-q1-earnings-20261217",
+    "date": "2026-12-17",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "美光 FY2027 首季营收超过原指引上沿",
+      "en": "Micron’s fiscal Q1 revenue beats the top of guidance"
+    },
+    "detail": {
+      "zh": "美光 12 月 17 日公布截至 12 月 3 日的 FY2027 Q1 业绩。营收 636.13 亿美元，环比增 17.3%，高于原指引区间 600–630 亿美元。GAAP 与非 GAAP 毛利率分别为 86.7% 和 87.0%，经营现金流 482.5 亿美元。公司给出 FY2027 Q2 营收 680 亿美元上下 15 亿美元、毛利率约 87% 的指引。 实际毛利率仍高于监测项的 80% 观察线。季报未量化 2027 年 HBM 订单覆盖或战略客户协议收入占比。 https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm",
+      "en": "Micron reported fiscal Q1 2027 results on December 17 for the quarter ended December 3. Revenue of $63.613 billion rose 17.3% sequentially and exceeded the $60–63 billion guidance range. GAAP and non-GAAP gross margins were 86.7% and 87.0%. Operating cash flow was $48.25 billion. Micron guided to fiscal Q2 revenue of $68 billion plus or minus $1.5 billion and about 87% gross margin. Reported margins remain above the monitor’s 80% line. The release leaves 2027 HBM order coverage and the strategic customer agreement revenue mix unquantified. https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm"
+    },
+    "crossChecks": [
+      "memory-cycle"
+    ],
+    "tickers": [
+      "MU"
+    ],
+    "reportIds": [
+      "micron-2026"
+    ],
+    "monitoringRefs": [
+      "micron-2026:valuation-cycle-risk"
+    ]
   }
 ]
