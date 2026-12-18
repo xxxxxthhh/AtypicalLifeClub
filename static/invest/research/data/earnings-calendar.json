@@ -464,14 +464,13 @@
     {
       "reportId": "broadcom-2026",
       "company": "Broadcom",
-      "expectedDate": "2026-12-09",
-      "precision": "day",
-      "status": "stale",
-      "session": "after-close",
-      "sourceUrl": "https://www.prnewswire.com/news-releases/broadcom-inc-to-announce-fourth-quarter-and-fiscal-year-2026-financial-results-on-wednesday-december-9-2026-302932749.html",
-      "sourceType": "issuer-ir",
-      "verifiedAt": "2026-11-23",
-      "fiscalPeriod": "Q4 FY2026"
+      "expectedDate": "2027-03",
+      "precision": "month",
+      "status": "estimated",
+      "session": "not-applicable",
+      "sourceUrl": "https://www.gngresearch.com/stock/AVGO/earnings/",
+      "sourceType": "monitoring",
+      "verifiedAt": "2026-12-21"
     },
     {
       "reportId": "tsmc-2026",
