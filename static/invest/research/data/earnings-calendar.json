@@ -74,13 +74,13 @@
     {
       "reportId": "synopsys-2026",
       "company": "Synopsys",
-      "expectedDate": "2026-12-08",
-      "precision": "day",
-      "status": "stale",
-      "session": "after-close",
-      "sourceUrl": "https://news.synopsys.com/2026-11-05-Synopsys-Announces-Earnings-Release-Date-For-Fourth-Quarter-and-Fiscal-Year-2026",
-      "sourceType": "issuer-ir",
-      "verifiedAt": "2026-11-11"
+      "expectedDate": "2027-02",
+      "precision": "month",
+      "status": "estimated",
+      "session": "not-applicable",
+      "sourceUrl": "https://www.gngresearch.com/stock/SNPS/earnings/",
+      "sourceType": "monitoring",
+      "verifiedAt": "2026-12-21"
     },
     {
       "reportId": "cadence-2026",
