@@ -1,13 +1,15 @@
 # Micron Technology (MU) Deep Research Report
 
 Coverage date: 2026-07-04
-Last updated: 2026-11-27
+Last updated: 2026-12-18
 Ticker: NASDAQ: MU
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive Summary
+
+> **2026-12-17 · Micron’s fiscal Q1 revenue beats the top of guidance** Micron reported fiscal Q1 2027 results on December 17 for the quarter ended December 3. Revenue of $63.613 billion rose 17.3% sequentially and exceeded the $60–63 billion guidance range. GAAP and non-GAAP gross margins were 86.7% and 87.0%. Operating cash flow was $48.25 billion. Micron guided to fiscal Q2 revenue of $68 billion plus or minus $1.5 billion and about 87% gross margin. Reported margins remain above the monitor’s 80% line. The release leaves 2027 HBM order coverage and the strategic customer agreement revenue mix unquantified. Check reported margins, HBM order coverage and the strategic customer agreement revenue mix next quarter. The report retains its historical valuation basis and published stance and conviction. [Primary filing 1](https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm) [Primary filing 2](https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm)
 
 > **2026-10-09 · Micron reports $12.75B in FY2026 strategic customer agreement deposits.** Micron's FY2026 10-K describes multiyear take-or-pay commitments, with pricing bands in most strategic customer agreements. The cash flow statement records $12.747B of customer contract liability deposits as financing inflows. Micron expects nearly all of the deposits to be repaid in 2029–2031. At September 3, transaction price allocated to companywide remaining performance obligations was about $134B, including about $13B recorded as contract liabilities. The filing excludes contracts without fixed prices or pricing bands and contracts with original terms of one year or less from that measure. Management expects margins at the bands' floors to exceed its peak quarterly margins from past cycles. The realized revenue mix, effect on realized gross margin, and any customer or regulatory pushback remain open. The report retains its historical valuation basis. [SEC filing](https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm)
 
