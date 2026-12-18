@@ -14824,5 +14824,137 @@
         }
       }
     }
+  },
+  {
+    "date": "2026-12-17",
+    "scoredCount": 127,
+    "medianRelativePct": 0.4,
+    "nonNeutralBeatRate": 0.4523809523809524,
+    "byBenchmark": {
+      "COPX": {
+        "scoredCount": 4,
+        "medianRelativePct": -10.0,
+        "nonNeutralBeatRate": 0.5,
+        "byStance": {
+          "cautious": {
+            "scoredCount": 4,
+            "medianRelativePct": -10.0
+          }
+        }
+      },
+      "PAVE": {
+        "scoredCount": 1,
+        "medianRelativePct": 2.5,
+        "nonNeutralBeatRate": null,
+        "byStance": {
+          "neutral-watch": {
+            "scoredCount": 1,
+            "medianRelativePct": 2.5
+          }
+        }
+      },
+      "QQQ": {
+        "scoredCount": 20,
+        "medianRelativePct": -3.7,
+        "nonNeutralBeatRate": 0.4375,
+        "byStance": {
+          "constructive": {
+            "scoredCount": 1,
+            "medianRelativePct": 13.4
+          },
+          "neutral-watch": {
+            "scoredCount": 4,
+            "medianRelativePct": -2.7
+          },
+          "cautious": {
+            "scoredCount": 12,
+            "medianRelativePct": -4.2
+          },
+          "bearish-avoid": {
+            "scoredCount": 3,
+            "medianRelativePct": -21.2
+          }
+        }
+      },
+      "REMX": {
+        "scoredCount": 1,
+        "medianRelativePct": 10.2,
+        "nonNeutralBeatRate": null,
+        "byStance": {
+          "neutral-watch": {
+            "scoredCount": 1,
+            "medianRelativePct": 10.2
+          }
+        }
+      },
+      "SMH": {
+        "scoredCount": 74,
+        "medianRelativePct": -1.9,
+        "nonNeutralBeatRate": 0.41304347826086957,
+        "byStance": {
+          "constructive": {
+            "scoredCount": 7,
+            "medianRelativePct": 2.7
+          },
+          "neutral-watch": {
+            "scoredCount": 28,
+            "medianRelativePct": 1.1
+          },
+          "cautious": {
+            "scoredCount": 37,
+            "medianRelativePct": -5.2
+          },
+          "bearish-avoid": {
+            "scoredCount": 2,
+            "medianRelativePct": -13.1
+          }
+        }
+      },
+      "SRVR": {
+        "scoredCount": 4,
+        "medianRelativePct": 7.5,
+        "nonNeutralBeatRate": 1.0,
+        "byStance": {
+          "constructive": {
+            "scoredCount": 1,
+            "medianRelativePct": 12.3
+          },
+          "neutral-watch": {
+            "scoredCount": 3,
+            "medianRelativePct": 5.3
+          }
+        }
+      },
+      "URA": {
+        "scoredCount": 1,
+        "medianRelativePct": -0.4,
+        "nonNeutralBeatRate": null,
+        "byStance": {
+          "neutral-watch": {
+            "scoredCount": 1,
+            "medianRelativePct": -0.4
+          }
+        }
+      },
+      "XLU": {
+        "scoredCount": 22,
+        "medianRelativePct": -1.9,
+        "nonNeutralBeatRate": 0.4117647058823529,
+        "byStance": {
+          "constructive": {
+            "scoredCount": 4,
+            "medianRelativePct": -7.5
+          },
+          "neutral-watch": {
+            "scoredCount": 5,
+            "medianRelativePct": -1.9
+          },
+          "cautious": {
+            "scoredCount": 13,
+            "medianRelativePct": -2.0
+          }
+        }
+      }
+    }
   }
 ]
