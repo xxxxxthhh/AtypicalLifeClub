@@ -11482,8 +11482,8 @@
     "priceSymbol": "PLTR",
     "title": "Palantir 深度研究报告 - AI 应用变现跑通了，但价格在跟倍数赛跑",
     "titleEn": "Palantir Deep Research Report - Application-Layer AI Monetization Works, but the Price Is Racing the Multiple",
-    "summary": "2026-11-04 — Q3 10-Q（0001321655-26-000048，申报日 2026-11-03）：公司称截至 2026-09-30 对美国与英国递延所得税资产维持全额估值备抵，并称未来有合理可能释放全部或部分；国际（Rest of world）收入 $376.2M（同比 +26.0%），占总收入 16%（上年同期 25%）。 2026-11-03 — Q3 2026（季度截至 2026-09-30；8-K Ex 99.1，2026-11-02 盘后）收入 $2,313.4M（同比 +96%、环比 +20%）；美国商业 $984M（同比 +148%、环比 +29%）首次超过美国政府 $953M（同比 +96%、环比 +18%）；美国商业 TCV $1.463B（同比 +11%），总 TCV $2.918B（同比 +6%）；美国商业 RDV $6.517B（同比 +79%、环比 +4%）。GAAP／调整后营业利润率 47%／62%，调整后自由现金流 $1.216B（利润率 53%）。FY2026 指引上调至收入 $8.530–8.534B、美国商业逾 $3.559B（至少 +143%）、调整后营业利润 $5.245–5.249B、调整后自由现金流 $4.8–5.0B；Q4 收入指引 $2.649–2.653B。 估值与立场仍按 2026-08-03 历史基础；Q3 实绩与新指引待 Mode B 重算，价格、估值数字、立场和确信度本包未更新。",
-    "summaryEn": "2026-11-04 — Q3 10-Q (0001321655-26-000048, filing date 2026-11-03): the company says it maintained a full valuation allowance on its U.S. and U.K. deferred tax assets as of 2026-09-30, and that there is a reasonable possibility of releasing all or a portion in the future; international (rest of world) revenue was $376.2M (+26.0% YoY), 16% of total revenue (25% a year earlier). 2026-11-03 — Q3 2026 (quarter ended 2026-09-30; 8-K Ex 99.1, released after the 2026-11-02 close) revenue was $2,313.4M (+96% YoY, +20% QoQ); US commercial $984M (+148% YoY, +29% QoQ) exceeded US government $953M (+96% YoY, +18% QoQ) for the first time; US commercial TCV was $1.463B (+11% YoY) and total TCV $2.918B (+6% YoY); US commercial RDV was $6.517B (+79% YoY, +4% QoQ). GAAP / adjusted operating margin was 47% / 62% and adjusted free cash flow $1.216B (53% margin). FY2026 guidance was raised to revenue of $8.530-8.534B, US commercial above $3.559B (at least +143%), adjusted operating income of $5.245-5.249B and adjusted free cash flow of $4.8-5.0B; the Q4 revenue guide is $2.649-2.653B. Valuation and stance remain on the 2026-08-03 historical basis; Q3 actuals and the new guidance await Mode B recomputation, and price, valuation figures, stance and conviction are not updated in this package.",
+    "summary": "2026-12-21 复核。12 月 18 日收盘 $204.26，按 Q3 申报口径市值 $492.16B、EV $481.72B，FY2026 指引市销率 57.7 倍。Q3 收入增长 96%，GAAP 营业利润率 46.9%，美国商业增长 148%。股权激励占收入 13.78%，命中约 13% 以上且环比未降的监测分项，封面股数同比增 1.09%。新网格加权 $161.57，低于收盘 20.9%。立场为谨慎、中确信。",
+    "summaryEn": "December 21 reassessment. The December 18 close of $204.26 implies $492.16B of market cap, $481.72B of EV and 57.7× FY2026 guided sales. Q3 revenue rose 96%, with a 46.9% GAAP operating margin and 148% US commercial growth. SBC was 13.78% of sales, meeting the above-~13% monitoring leg on the sequential comparison, while cover-page shares rose 1.09% YoY. The updated weighted grid gives $161.57, 20.9% below the close. Cautious, medium conviction.",
     "tags": [
       "AI基础设施",
       "AI应用层",
@@ -11492,28 +11492,27 @@
     ],
     "category": "tech",
     "date": "2026-08-04",
-    "lastUpdate": "2026-11-28",
+    "lastUpdate": "2026-12-21",
     "file": "/invest/research/reports/view.html?id=pltr-2026",
     "markdownFiles": {
       "zh": "/invest/research/Palantir_深度研究报告_2026-08.md",
       "en": "/invest/research/Palantir_Deep_Research_Report_2026-08.md"
     },
     "period": "2026H1",
-    "versionType": "initial",
-    "versionLabel": "2026H1 Initial Coverage",
+    "versionType": "incremental",
+    "versionLabel": "2026H1 Incremental Update",
     "highlights": [
-      "Q3 2026（2026-11-02 盘后发布）：收入 $2,313.4M（+96%），美国商业 $984M（+148%）首次超过美国政府 $953M（+96%）；国际（10-Q 地理表）$376.2M（+26.0%，占 16%）",
-      "订单：美国商业 TCV $1.463B（+11%），明显低于上季 +153%；美国商业 RDV $6.517B（+79%、环比 +4%）",
-      "盈利：GAAP／调整后营业利润率 47%／62%，调整后自由现金流 $1.216B（利润率 53%）；所得税费用 $13.56M 对税前利润 $1,148.0M；10-Q 称截至 9-30 对美英递延所得税资产维持全额估值备抵",
-      "FY2026 指引上调至收入 $8.530–8.534B、美国商业逾 $3.559B（至少 +143%）；Q4 收入指引 $2.649–2.653B",
-      "估值仍按 2026-08-03 历史基础；新实绩／指引待 Mode B，价格、估值数字、立场和确信度未更新。"
+      "2026-12-18 常规时段收盘 $204.26，FY2026 指引市销率 57.7 倍，追溯 GAAP 市盈率 143.2 倍。",
+      "Q3 收入 $2.313B（+96%），美国商业 $984M（+148%），国际 $376.222M（+26.0%，占比 16.3%）。",
+      "Q2/Q3 美国商业 RDV 增速均低于收入；TCV 仅 Q3 低于收入。Q3 股权激励占比 13.78%，封面股数同比增 1.09%，九个月回购 $1.5M。",
+      "FY2026 收入指引 $8.530–8.534B，调整后 FCF 指引 $4.8–5.0B。新情景加权 $161.57（低于收盘 20.9%），维持谨慎、中确信。"
     ],
     "chainLayer": "demand-risk",
     "coverageTier": "full",
     "chainRole": "dashboard",
     "stance": "cautious",
     "conviction": "medium",
-    "priceAsOf": "2026-08-03",
+    "priceAsOf": "2026-12-18",
     "reportedPeriod": "Q3 2026",
     "related": [
       "microsoft-2026",
@@ -11541,7 +11540,9 @@
         },
         "nextCheck": "2026 Q3 财报（2026 年 11 月初）/ Q3 2026 earnings (early Nov 2026)",
         "nextCheckDate": "2026-11",
-        "readingNote": "RDV 连续两季低于收入增速，命中原监测条件的 RDV 分项；TCV 只低一季（Q2 TCV +153% 快于收入 +149%）。美国商业增速仍高于约 60%，总收入高于指引。立场规则所称订单增速是否包含 RDV 属估值与立场判断，交由 Mode B 评估，本次 Mode A 不改动。 / RDV meets the RDV leg of the original two-quarter monitoring test. TCV trails for one quarter only (Q2 TCV growth of 153% was above revenue growth of 149%). US commercial growth remains above ~60% and total revenue exceeded guidance. Whether the stance rule’s bookings measure includes RDV is a valuation and stance judgement for Mode B; Mode A leaves it untouched."
+        "readingNote": "RDV 连续两季低于美国商业收入增速，触发原监测分项。TCV 仅 Q3 低于收入。美国商业增速仍高于约 60%，总收入超指引。 / RDV trailed US commercial revenue growth in both quarters and meets the monitoring test. TCV trailed in Q3 only. Growth stayed above ~60% and total revenue beat guidance.",
+        "reading": "breached",
+        "readingAsOf": "2026-12-21"
       },
       {
         "id": "valuation-allowance-tax-transition",
@@ -11562,8 +11563,8 @@
         "nextCheck": "每季 10-Q 税务附注，下次为 2026 年 11 月初 / Quarterly 10-Q tax footnote, next early Nov 2026",
         "nextCheckDate": "2026-11",
         "reading": "within",
-        "readingAsOf": "2026-11-03",
-        "readingNote": "10-Q 明确截至期末未释放备抵，trigger 的释放事件尚未发生。 / The 10-Q states the allowance was still maintained at period end, so the release event in the trigger has not occurred."
+        "readingAsOf": "2026-12-21",
+        "readingNote": "Q3 10-Q 截至期末仍维持全额备抵，释放事件未发生。 / The Q3 10-Q shows that a full allowance remained in place at period end, so the release event had not occurred."
       },
       {
         "id": "sbc-dilution-intensity",
@@ -11583,7 +11584,9 @@
         },
         "nextCheck": "每季现金流量表与股本披露 / Quarterly cash-flow statement and share-count disclosure",
         "nextCheckDate": "2026-11",
-        "readingNote": "股权激励占比环比未降、仍高于约 13%，但同比下降。原监测条件未指定比较期间，保留两种比较。封面流通股同比低于 3%，未命中股数与回购的组合条件。 / SBC intensity remained above ~13% and did not decline sequentially, while it fell year over year. The original monitor does not specify the comparison period. Cover-page shares grew below 3% YoY, so the combined share-count and buyback test did not fire."
+        "readingNote": "13.78% 高于约 13%，高于 Q2 的 13.70%，低于 2025 Q3 的 14.59%。环比非下降分项成立。封面股数同比 +1.09%，低于 3%，股数与回购组合分项未命中。 / 13.78% exceeds ~13% and Q2’s 13.70% while below Q3 2025’s 14.59%. The sequential non-decline leg applies. Cover-page share growth of 1.09% is below 3%, so the combined share and repurchase leg does not apply.",
+        "reading": "breached",
+        "readingAsOf": "2026-12-21"
       },
       {
         "id": "international-inflection",
@@ -11603,9 +11606,9 @@
         },
         "nextCheck": "每季分部披露与欧洲商业客户数 / Quarterly segment disclosure and European commercial customer counts",
         "nextCheckDate": "2026-11",
-        "reading": "unclear",
-        "readingAsOf": "2026-11-03",
-        "readingNote": "增速未破约 50%；+26.0% 低于已发布的「30% 出头」区间，字面区间未命中，是否算确认「仅美国」论点留待完整裁定。 / Growth did not break above ~50%; +26.0% sits below the published low-30s band, so the literal band is not met and whether it confirms the US-only thesis is left to a full adjudication."
+        "reading": "within",
+        "readingAsOf": "2026-12-21",
+        "readingNote": "国际增速 +26.0%，收入占比由 25.3% 降至 16.3%。+26.0% 未突破约 50%，也低于「30% 出头」字面区间。 / International growth was +26.0% and its revenue share dropped from 25.3% to 16.3%. Growth falls short of ~50% and lies below the literal low-30s band."
       },
       {
         "id": "government-concentration",
@@ -11630,8 +11633,8 @@
       }
     ],
     "stanceRationale": {
-      "zh": "这是一个估值与倍数风险的判断，不是对生意质量的判断——本书其他 cautious 结论（Oracle 的负自由现金流、Nebius 的杠杆、MiniMax 的模型层商品化）都源于生意本身有问题，而这门生意没有：现金 $92 亿对债务 $2.12 亿、每季 GAAP 盈利、47% GAAP 营业利润率、Rule of 40 155%，是本书最强的经营答卷。问题在价格：以 2026-08-03 收盘 $125.65 计约 107 倍追溯 GAAP 盈利（还原 1.3% 有效税率后约 134 倍）、约 48.9 倍追溯收入；以盘后指示价 $144.42 计为约 123 倍与约 56.2 倍——两个锚点指向同一结论。决定性证据是它自己的历史：2025-11-03 至 2026-06-25 股价跌 48%，同期季度增速却从 63% 加速到 85%，倍数压缩快于生意复利。30/40/30 网格把预期差读为负向。",
-      "en": "This is a valuation and multiple-risk call, not a business-quality call. Every other cautious verdict in this book (Oracle's negative free cash flow, Nebius's leverage, MiniMax's model-layer commoditization) rests on something being wrong with the business; nothing is wrong with this one - $9.2B of cash against $212M of debt, GAAP-profitable every quarter, a 47% GAAP operating margin, and a Rule of 40 score of 155% make it the strongest operating print in the book. The problem is the price: ~107x trailing GAAP earnings at the 2026-08-03 close of $125.65 (~134x once the ~1.3% effective tax rate is normalized) and ~48.9x trailing sales; ~123x and ~56.2x at the $144.42 post-market indication - both anchors reach the same verdict. The decisive evidence is the stock's own history: it fell 48% between 2025-11-03 and 2026-06-25 while quarterly growth accelerated from 63% to 85%, because the multiple compressed faster than the business compounded. The 30/40/30 grid reads the expectation gap as negative."
+      "zh": "12 月 18 日收盘 $204.26，相当于 FY2026 指引收入的 57.7 倍。以当前股本重新计算，旧英文与中文假设加权为 $153.00 和 $142.63，新假设加权为 $161.57。Q3 股权激励占比 13.78%，环比未降且仍逾约 13%；同比占比下降，实际股数增速 1.09% 且 GAAP 营业利润率 46.9%。这些经营与资本读数支持谨慎、中确信。",
+      "en": "The December 18 close of $204.26 implies 57.7× FY2026 guided sales. Rebasing the prior English and Chinese assumptions gives weighted prices of $153.00 and $142.63. The updated assumptions give $161.57. Q3 SBC was 13.78% of revenue, above about 13% and slightly higher sequentially. SBC intensity fell year over year, share growth was 1.09% and GAAP operating margin was 46.9%. These operating and capital readings support cautious, medium conviction."
     },
     "stanceTriggers": {
       "upgrade": {

@@ -692,11 +692,11 @@
       "symbol": "PLTR",
       "status": "carried-forward",
       "attemptedAt": "2026-12-21",
-      "baseDate": "2026-08-03",
-      "basePrice": 125.65,
+      "baseDate": "2026-12-18",
+      "basePrice": 204.26,
       "lastDate": "2026-12-18",
       "lastClose": 204.26,
-      "changePct": 62.6,
+      "changePct": 0.0,
       "currency": "USD"
     },
     {

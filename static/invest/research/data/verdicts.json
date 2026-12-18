@@ -869,7 +869,7 @@
       "stanceDate": "2026-08-04",
       "priceAtStance": 144.42,
       "benchmarkSymbol": "QQQ",
-      "monitoringOverdue": true,
+      "monitoringOverdue": false,
       "lastDate": "2026-12-18",
       "lastClose": 204.26,
       "changePct": 41.4,
@@ -879,7 +879,7 @@
       "bookBenchmarkChangePct": -18.3,
       "bookRelativePct": 59.7,
       "daysHeld": 136,
-      "stale": true
+      "stale": false
     },
     {
       "reportId": "ase-technology-2026",
