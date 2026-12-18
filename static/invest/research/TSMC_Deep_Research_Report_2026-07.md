@@ -1,7 +1,7 @@
 # TSMC (TSM) Deep Research Report
 
 Coverage date: 2026-07-04
-Last updated: 2026-12-12
+Last updated: 2026-12-18
 Ticker: NYSE: TSM / TWSE: 2330
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
@@ -20,6 +20,8 @@ Disclaimer: This report is for informational and research purposes only. It does
 > **2026-11-22 factual update: October monthly revenue.** TSMC's November 10 Form 6-K reports October consolidated revenue of NT$586,890M, up 14.7% from NT$511,857M in September and 59.7% from NT$367,473M a year earlier. January–October revenue was NT$4,485,617M, up 43.3%. October was about 17.8% above the Q3 monthly average on a consolidated NT-dollar basis. ASE Technology's separate October release reports ATM net revenue of NT$56,840M, up 7.9% sequentially and 57.7% year over year. Both monthly series grew, while advanced-packaging capacity, customer schedules and October node mix remain unverified. The `advanced-node-utilization` reading stays unclear pending a comparable full-year trajectory and current-period node data. The historical valuation basis and the published stance and conviction are unchanged. [TSMC Form 6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000796/tsm-revenue20261110.htm) · [ASE Technology Form 6-K](https://www.sec.gov/Archives/edgar/data/1122411/000095010326017186/dp256592_6k.htm)
 
 ## Executive Summary
+
+> **2026-12-17 · TSMC announces a Texas 2nm fab plan** On December 17, TSMC announced plans to build and operate a 2nm fab in Brazos County, Texas, with estimated project capital spending of about US$22.6 billion. The company has started land purchases and ordered custom equipment and long-lead facility parts. Land purchases and equipment orders establish that preparatory work has begun. The filing gives no production dates, yields or customer schedules, so the N3/N2 ramp condition remains unresolved. Check subsequent permits, equipment installation, volume-production timing and comparable customer schedules. The report retains its historical valuation basis and published stance and conviction. [Primary filing 1](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm)
 
 > **Framework note:** This report fills the AI-infrastructure book's foundry layer. TSMC is not another chip designer. It is the hard manufacturing constraint in the chain: if AI demand is real, it should show up in advanced-node utilization, advanced packaging, N3/N2 capacity, customer scheduling, and pricing power. If demand is amplified by financing or pre-stocking, that should eventually show up in utilization, capex, and customer schedules too.
 
