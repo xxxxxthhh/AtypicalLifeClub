@@ -9063,5 +9063,30 @@
     "monitoringRefs": [
       "synopsys-2026:design-automation-growth"
     ]
+  },
+  {
+    "id": "micron-fy2027-q1-sca-deposits-rpo-20261218",
+    "date": "2026-12-18",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "美光季报披露 137.8 亿美元客户押金和 1,720 亿美元履约义务",
+      "en": "Micron quarterly filing details $13.78 billion of customer deposits and $172 billion of RPO"
+    },
+    "detail": {
+      "en": "Micron received $13.78 billion of customer deposits under strategic customer agreements and other sales agreements in fiscal Q1 2027, substantially all classified as financing. Contract liabilities rose from $12.91 billion to $26.69 billion. Nearly all deposits are scheduled for repayment between 2028 and 2033. At December 3, $172 billion of transaction price was allocated to companywide remaining performance obligations, with about one quarter expected to be recognized over the next twelve months. Deposits and RPO strengthen the evidence of long-term commitments and future cash repayment. The filing leaves the realized SCA revenue mix and margin effect unquantified. Follow repayments, revenue recognition and realized gross margins on covered products. https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+      "zh": "美光在 FY2027 首季按战略客户协议及其他销售协议收到 137.8 亿美元客户押金，几乎全部列作融资活动。合同负债由 129.1 亿美元增至 266.9 亿美元，几乎所有押金计划于 2028 至 2033 年返还。截至 12 月 3 日，分配给公司整体剩余履约义务的交易价格为 1,720 亿美元，预计约四分之一在未来 12 个月确认为收入。 押金及履约义务补充了长期承诺与现金返还的证据。季报未量化战略客户协议的实际收入占比及毛利率影响。 后续核对押金返还、收入确认节奏及协议覆盖产品的实际毛利率。 https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
+    },
+    "crossChecks": [
+      "memory-cycle"
+    ],
+    "tickers": [
+      "MU"
+    ],
+    "reportIds": [
+      "micron-2026"
+    ],
+    "monitoringRefs": [
+      "micron-2026:strategic-customer-agreements"
+    ]
   }
 ]
