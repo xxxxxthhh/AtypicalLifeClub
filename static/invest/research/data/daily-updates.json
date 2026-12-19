@@ -4,6 +4,58 @@
   "entries": [
     {
       "reportId": "micron-2026",
+      "signalId": "micron-fy2027-q1-sca-deposits-rpo-20261218",
+      "type": "facts",
+      "evidenceDate": "2026-12-18",
+      "title": {
+        "en": "Micron quarterly filing details $13.78 billion of customer deposits and $172 billion of RPO",
+        "zh": "美光季报披露 137.8 亿美元客户押金和 1,720 亿美元履约义务"
+      },
+      "change": {
+        "en": "Micron received $13.78 billion of customer deposits under strategic customer agreements and other sales agreements in fiscal Q1 2027, substantially all classified as financing. Contract liabilities rose from $12.91 billion to $26.69 billion. Nearly all deposits are scheduled for repayment between 2028 and 2033. At December 3, $172 billion of transaction price was allocated to companywide remaining performance obligations, with about one quarter expected to be recognized over the next twelve months.",
+        "zh": "美光在 FY2027 首季按战略客户协议及其他销售协议收到 137.8 亿美元客户押金，几乎全部列作融资活动。合同负债由 129.1 亿美元增至 266.9 亿美元，几乎所有押金计划于 2028 至 2033 年返还。截至 12 月 3 日，分配给公司整体剩余履约义务的交易价格为 1,720 亿美元，预计约四分之一在未来 12 个月确认为收入。"
+      },
+      "meaning": {
+        "en": "Deposits and RPO strengthen the evidence of long-term commitments and future cash repayment. The filing leaves the realized SCA revenue mix and margin effect unquantified.",
+        "zh": "押金及履约义务补充了长期承诺与现金返还的证据。季报未量化战略客户协议的实际收入占比及毛利率影响。"
+      },
+      "next": {
+        "en": "Follow repayments, revenue recognition and realized gross margins on covered products.",
+        "zh": "后续核对押金返还、收入确认节奏及协议覆盖产品的实际毛利率。"
+      },
+      "id": "research-f1fce5705edb3fe89ac00dc4cad36f65b2a62294013a737478661bf9f5933c87",
+      "publishedDate": "2026-12-21",
+      "company": "Micron Technology",
+      "ticker": "MU"
+    },
+    {
+      "reportId": "synopsys-2026",
+      "signalId": "synopsys-fy2026-backlog-fsa-mix-20261217",
+      "type": "facts",
+      "evidenceDate": "2026-12-17",
+      "title": {
+        "en": "Synopsys annual filing details non-cancellable commitments in backlog",
+        "zh": "新思科技年报拆分订单积压中的不可撤销承诺"
+      },
+      "change": {
+        "en": "At October 31, 2026, approximately $4.1 billion of the $14.0 billion backlog, or about 29%, was in non-cancellable Flexible Spending Account commitments. Customers select the products and quantities later. Synopsys expected to recognize about 42% of the implied $9.9 billion of backlog excluding those commitments over the next 12 months.",
+        "zh": "截至 2026 年 10 月 31 日，140 亿美元积压中包含 41 亿美元不可撤销的灵活支出账户（FSA）承诺，约占 29%。客户后续决定具体产品与数量。剔除这部分后的积压约 99 亿美元，公司预计其中约 42% 将在未来 12 个月确认为收入。"
+      },
+      "meaning": {
+        "en": "The filing makes the timing and commitment mix of aggregate backlog measurable. It leaves orders for verification, manufacturing software and system-integration workflows unquantified.",
+        "zh": "年报给出了订单期限和合同构成，可用于检验整体积压转化。它未单独披露验证、制造软件或系统集成工作流的订单。"
+      },
+      "next": {
+        "en": "Track the conversion of backlog excluding FSA and any new order disclosures by workflow.",
+        "zh": "后续核对剔除 FSA 的积压与实际收入确认，并跟踪各工作流的订单披露。"
+      },
+      "id": "research-93f59b0d383afb82d89a8cce15ba4b34b38d63c7d0a31824b2a11a19047c1580",
+      "publishedDate": "2026-12-21",
+      "company": "Synopsys",
+      "ticker": "SNPS"
+    },
+    {
+      "reportId": "micron-2026",
       "signalId": "micron-fy2027-q1-earnings-20261217",
       "type": "facts",
       "evidenceDate": "2026-12-17",
