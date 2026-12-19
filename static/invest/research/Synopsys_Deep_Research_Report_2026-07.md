@@ -1,13 +1,15 @@
 # Synopsys Deep Research Report - EDA/IP And Simulation Constraint For AI Silicon Design
 
 Coverage date: 2026-07-05
-Last updated: 2026-12-09
+Last updated: 2026-12-17
 Ticker: NASDAQ: SNPS
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive Summary
+
+> **2026-12-17 · Synopsys annual filing details non-cancellable commitments in backlog** At October 31, 2026, approximately $4.1 billion of the $14.0 billion backlog, or about 29%, was in non-cancellable Flexible Spending Account commitments. Customers select the products and quantities later. Synopsys expected to recognize about 42% of the implied $9.9 billion of backlog excluding those commitments over the next 12 months. The filing makes the timing and commitment mix of aggregate backlog measurable. It leaves orders for verification, manufacturing software and system-integration workflows unquantified. Track the conversion of backlog excluding FSA and any new order disclosures by workflow. The published historical valuation frame, investment judgment and conviction are unchanged. [SEC filing](https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031.htm)
 
 > **2026-12-08 · Synopsys FY2026 free cash flow exceeds guidance** The December 8 release reports fiscal 2026 revenue of $9.774B, including $3.030B from Ansys. Operating cash flow of $3.294B less capital expenditure of $258M gives $3.036B of free cash flow, $436M above the prior approximately $2.6B guide. Fourth-quarter Design Automation revenue was $2.089B (+13.1% year over year), and Design IP revenue was $523.4M (+28.5% year over year). Reported full-year Design IP revenue rose 6.1% to $1.8584B. Year-end backlog was approximately $14B, versus $10.9B at the end of Q3. The fixed full-year cash-flow hurdle was met. The release does not isolate sales from joint Ansys products, demand by Design Automation workflow, or like-for-like Design IP growth after the Processor IP sale. The FY2027 outlook assumes no further changes to export controls or the Entity List. Use the FY2026 annual filing and subsequent disclosures to reconcile the backlog mix, post-sale IP comparables and demand by product. The report retains its published historical valuation basis. The published stance and conviction are unchanged. [Primary filing 1](https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275dex991.htm) · [Primary filing 2](https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/snps-20260731.htm)
 
