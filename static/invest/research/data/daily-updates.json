@@ -3,6 +3,58 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "almonty-2026",
+      "signalId": "almonty-sangdong-continuous-operation-20261221",
+      "type": "facts",
+      "evidenceDate": "2026-12-21",
+      "title": {
+        "en": "Almonty reports seven days of continuous operation at Sangdong",
+        "zh": "Almonty 披露 Sangdong 选矿厂连续运行七天"
+      },
+      "change": {
+        "en": "On December 21, Almonty reported that the Sangdong plant had run around the clock for seven consecutive days as of the evening of December 18 and had completed commissioning. Management put throughput at about 55% of the design level of 90 tonnes per hour. Concentrate graded about 58% tungsten trioxide against a 60% target.",
+        "zh": "Almonty 于 12 月 21 日披露，截至 12 月 18 日晚，Sangdong 选矿厂已连续七天全天运转，试车结束。管理层称处理速率约为设计水平的 55%，完整设计速率为每小时 90 吨。精矿约含 58% 三氧化钨，目标为 60%。"
+      },
+      "meaning": {
+        "en": "Continuous operation resolves the earlier question about sustained operating hours. About 50 tonnes per hour is an estimate from the disclosed percentage and design rate. Recovery, unit cash cost, actual deliveries and performance against a comparable ramp plan still need disclosure, so the original monitoring reading remains unclear.",
+        "zh": "连续运行确认了此前待核的运营节点。设计水平的 55% 对应约每小时 50 吨，仅是按管理层披露推算的速率。回收率、单位现金成本、实际交付及与同口径爬坡计划的对照仍待披露，原监测读数仍不明确。"
+      },
+      "next": {
+        "en": "Compare sustained throughput, recovery, unit cash cost and deliveries against the Phase I operating plan.",
+        "zh": "核对持续处理量、回收率、单位现金成本、交付量与一期运营计划。"
+      },
+      "id": "research-96c718d1ada976a4d14bc7b731ff52aab3f993fd674a174621c209239c0ba3fd",
+      "publishedDate": "2026-12-22",
+      "company": "Almonty Industries",
+      "ticker": "ALM"
+    },
+    {
+      "reportId": "vistra-2026",
+      "signalId": "vistra-amazon-beaver-valley-agreement-20261221",
+      "type": "facts",
+      "evidenceDate": "2026-12-21",
+      "title": {
+        "en": "Vistra signs a long-term Beaver Valley nuclear agreement with Amazon",
+        "zh": "Vistra 与 Amazon 签订 Beaver Valley 核电长约"
+      },
+      "change": {
+        "en": "Vistra disclosed in its December 21 Form 8-K a 20-year agreement to supply Amazon with 1,872 MW of carbon-free energy, capacity and attributes from Beaver Valley. The agreement starts January 1, 2027 and ramps fully by January 1, 2029. Separate development agreements with Amazon and X-energy support feasibility work for a 960 MW small modular reactor project at the site.",
+        "zh": "Vistra 在 12 月 21 日的 8-K 披露，将向 Amazon 供应 Beaver Valley 核电站合计 1,872 MW 的无碳电力、容量和相关属性，期限为 20 年。协议于 2027 年 1 月 1 日开始，并于 2029 年 1 月 1 日达到全量。Vistra 同时披露另一组与 Amazon 和 X-energy 的开发协议，用于评估同址 960 MW 小型模块化反应堆项目的可行性。"
+      },
+      "meaning": {
+        "en": "The contract documents bilateral demand for existing nuclear generation. New construction remains at the feasibility stage, with a final investment decision, licensing, actual deliveries and contract pricing still to verify. The filing gives no new Meta agreement terms or PJM capacity-auction prices.",
+        "zh": "长约为既有核电的双边需求提供了证据。新建项目仍处可行性评估阶段，最终投资决定、许可、实际交付和合同价格均待核实。该披露没有提供 Meta 协议的新条款，也没有给出 PJM 容量拍卖价格。"
+      },
+      "next": {
+        "en": "Track delivery from the existing units, licensing, a final investment decision and interconnection milestones for the proposed project.",
+        "zh": "跟踪既有机组交付、新项目许可、最终投资决定及并网节点。"
+      },
+      "id": "research-39c2acc3ae3af2fa872682982a3d9de4f5fb5dc7ebbd2cfb3e2a9670f10f8e21",
+      "publishedDate": "2026-12-22",
+      "company": "Vistra",
+      "ticker": "VST"
+    },
+    {
       "reportId": "micron-2026",
       "signalId": "micron-fy2027-q1-sca-deposits-rpo-20261218",
       "type": "facts",
