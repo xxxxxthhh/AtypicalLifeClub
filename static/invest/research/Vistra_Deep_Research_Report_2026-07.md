@@ -1,13 +1,15 @@
 # Vistra (VST) Deep Research Report
 
 Coverage date: 2026-07-04
-Last updated: 2026-12-02
+Last updated: 2026-12-21
 Ticker: NYSE: VST
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive Summary
+
+> **2026-12-21 · Vistra signs a long-term Beaver Valley nuclear agreement with Amazon.** Vistra disclosed in its December 21 Form 8-K a 20-year agreement to supply Amazon with 1,872 MW of carbon-free energy, capacity and attributes from Beaver Valley. The agreement starts January 1, 2027 and ramps fully by January 1, 2029. Separate development agreements with Amazon and X-energy support feasibility work for a 960 MW small modular reactor project at the site. The contract documents bilateral demand for existing nuclear generation. New construction remains at the feasibility stage, with a final investment decision, licensing, actual deliveries and contract pricing still to verify. The filing gives no new Meta agreement terms or PJM capacity-auction prices. The report retains its historical valuation basis. The published stance and conviction are unchanged. [Source 1](https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm) · [Source 2](https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_ex99-1.htm)
 
 > **2026-12-02 PJM capacity monitoring follow-up.** Vistra's Q3 Form 10-Q shows 10,924 MW cleared for delivery year 2028/29 at $325.00/MW-day, compared with about 10,566 MW at a weighted average of $333.44/MW-day for 2027/28 in its December 2025 Form 8-K. The price fell about 2.5% across the two forward delivery years and cleared volume rose about 3.4%. The Q3 filing identifies higher realized East capacity prices and higher realized Texas energy margins as separate drivers of improved nine-month revenue net of fuel. The disclosures leave data-center demand attribution and comparable Texas capacity pricing unverified. The overall monitoring reading is unclear. The report retains its historical valuation basis dated 2026-07-30. The published stance and conviction are unchanged. [Q3 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm) · [Prior auction Form 8-K](https://www.sec.gov/Archives/edgar/data/1692819/000119312525322976/d933668d8k.htm)
 
