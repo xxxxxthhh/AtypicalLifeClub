@@ -9112,5 +9112,27 @@
     "monitoringRefs": [
       "almonty-2026:sangdong-ramp"
     ]
+  },
+  {
+    "id": "vistra-amazon-beaver-valley-agreement-20261221",
+    "date": "2026-12-21",
+    "title": {
+      "zh": "Vistra 与 Amazon 签订 Beaver Valley 核电长约",
+      "en": "Vistra signs a long-term Beaver Valley nuclear agreement with Amazon"
+    },
+    "detail": {
+      "zh": "Vistra 在 12 月 21 日的 8-K 披露，将向 Amazon 供应 Beaver Valley 核电站合计 1,872 MW 的无碳电力、容量和相关属性，期限为 20 年。协议于 2027 年 1 月 1 日开始，并于 2029 年 1 月 1 日达到全量。Vistra 同时披露另一组与 Amazon 和 X-energy 的开发协议，用于评估同址 960 MW 小型模块化反应堆项目的可行性。 长约为既有核电的双边需求提供了证据。新建项目仍处可行性评估阶段，最终投资决定、许可、实际交付和合同价格均待核实。该披露没有提供 Meta 协议的新条款，也没有给出 PJM 容量拍卖价格。 跟踪既有机组交付、新项目许可、最终投资决定及并网节点。 https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm · https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_ex99-1.htm",
+      "en": "Vistra disclosed in its December 21 Form 8-K a 20-year agreement to supply Amazon with 1,872 MW of carbon-free energy, capacity and attributes from Beaver Valley. The agreement starts January 1, 2027 and ramps fully by January 1, 2029. Separate development agreements with Amazon and X-energy support feasibility work for a 960 MW small modular reactor project at the site. The contract documents bilateral demand for existing nuclear generation. New construction remains at the feasibility stage, with a final investment decision, licensing, actual deliveries and contract pricing still to verify. The filing gives no new Meta agreement terms or PJM capacity-auction prices. Track delivery from the existing units, licensing, a final investment decision and interconnection milestones for the proposed project. https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm · https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_ex99-1.htm"
+    },
+    "crossChecks": [
+      "merchant-power-capacity",
+      "grid-epc-delivery"
+    ],
+    "tickers": [
+      "VST"
+    ],
+    "reportIds": [
+      "vistra-2026"
+    ]
   }
 ]
