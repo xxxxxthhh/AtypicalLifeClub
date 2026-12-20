@@ -1,11 +1,13 @@
 # Almonty Industries Deep Research Report
 
 Coverage date: 2026-02-19
-Last updated: 2026-12-12
+Last updated: 2026-12-21
 Ticker: NASDAQ: ALM / TSX: AII
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
+
+> **2026-12-21 · Almonty reports seven days of continuous operation at Sangdong.** On December 21, Almonty reported that the Sangdong plant had run around the clock for seven consecutive days as of the evening of December 18 and had completed commissioning. Management put throughput at about 55% of the design level of 90 tonnes per hour. Concentrate graded about 58% tungsten trioxide against a 60% target. Continuous operation resolves the earlier question about sustained operating hours. About 50 tonnes per hour is an estimate from the disclosed percentage and design rate. Recovery, unit cash cost, actual deliveries and performance against a comparable ramp plan still need disclosure, so the original monitoring reading remains unclear. The report retains its historical valuation basis. The published stance and conviction are unchanged. [Source 1](https://www.sec.gov/Archives/edgar/data/1670061/000149315226057558/ex99-1.htm) · [Source 2](https://press.almonty.com/almontys-sangdong-processing-plant-achieves-continuous-24-7-operation-reaching-steady-state-as-commissioning-concludes/)
 
 > **2026-12-12 · Almonty starts Phase II infrastructure work at Sangdong** Almonty reported that on-site work had started on the underground power network for Sangdong Phase II. It gives design ore throughput of up to 1.2 million tonnes per year, 87.5% above the approximately 640,000 tonnes per year Phase I design. The issuer targets completion in 2027, conditional on Phase I performance and market conditions. Construction is a verified expansion milestone. Design capacity and the completion target leave actual Phase I throughput, sustained operation and unit cash costs unconfirmed. The ramp trigger remains unclear. The historical valuation basis and the published stance and conviction are unchanged. [1](https://www.sec.gov/Archives/edgar/data/1670061/000149315226056292/ex99-1.htm)
 
