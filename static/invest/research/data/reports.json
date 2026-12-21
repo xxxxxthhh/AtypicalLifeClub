@@ -3628,14 +3628,14 @@
           "en": "the ~$42B minimum contracted revenue across five NBM agreements (management framing) gets confirmed in filings and delivery"
         },
         "latest": {
-          "zh": "SanDisk 2026-10-30 提交的 Q1 FY2027 10-Q 披露，截至 10 月 2 日，NBM 剩余履约义务为 889 亿美元，其中 874 亿美元未开票，约 15 亿美元计入合同负债，约 20% 预计未来 12 个月确认为收入。 本季从期初合同负债确认收入 2.81 亿美元。该附注没有把 RPO 总额与管理层提及的五份协议最低收入逐项对账。FY2027 bit 覆盖和五份协议的逐单兑现仍待证实。",
-          "en": "Sandisk’s Q1 FY2027 10-Q, filed October 30, 2026, reports $88.9 billion of NBM remaining performance obligations at October 2. Of that total, $87.4 billion was unbilled and $1.5 billion recorded as contract liabilities. The company expects to recognize about 20% over the next 12 months. The company recognized $281 million of opening contract liabilities as revenue during the quarter. The footnote does not reconcile the aggregate RPO to the minimum revenue management attributed to five agreements. FY2027 bit coverage and deliveries against those five agreements remain unverified."
+          "zh": "SanDisk 2026-10-30 提交的 Q1 FY2027 10-Q 披露，截至 10 月 2 日，NBM 剩余履约义务为 889 亿美元，其中 874 亿美元未开票，约 15 亿美元计入合同负债，约 20% 预计未来 12 个月确认为收入。 本季从期初合同负债确认收入 2.81 亿美元。FY2026 10-K 另披露，7 月 3 日后签署两份新增 NBM，合计交易价格为 313 亿美元，约定了跨年度采购量。申报未逐份对账，无法将这两个披露口径与管理层所述五份协议最低收入对应。FY2027 bit 覆盖和五份协议的逐单兑现仍待证实。",
+          "en": "Sandisk’s Q1 FY2027 10-Q, filed October 30, 2026, reports $88.9 billion of NBM remaining performance obligations at October 2. Of that total, $87.4 billion was unbilled and $1.5 billion recorded as contract liabilities. The company expects to recognize about 20% over the next 12 months. The company recognized $281 million of opening contract liabilities as revenue during the quarter. The FY2026 Form 10-K separately discloses two additional NBMs entered into after July 3 with a combined transaction price of $31.3 billion, covering specified multi-year purchase volumes. The filings provide no contract-by-contract reconciliation between these figures and the minimum revenue management attributed to five agreements. FY2027 bit coverage and deliveries against those five agreements remain unverified."
         },
         "nextCheck": "Q1 FY2027 交付与 bit 覆盖 / Q1 FY2027 delivery and committed-bit coverage",
         "nextCheckDate": "2026-11",
         "reading": "unclear",
         "readingAsOf": "2026-10-30",
-        "readingNote": "10-Q 核实 NBM 合计 RPO。具名协议的最低收入与实际交付仍待核实。 / The 10-Q verifies aggregate NBM RPO. Minimum revenue and delivery for the specified agreements still need verification."
+        "readingNote": "10-Q 披露合计 RPO，10-K 另披露两份期后合同的合计交易价格。五份协议最低收入与实际交付仍待核对。 / The 10-Q discloses aggregate RPO and the 10-K separately discloses the combined transaction price of two subsequent agreements. Minimum revenue and actual deliveries for the five agreements remain open."
       },
       {
         "id": "datacenter-mix",
