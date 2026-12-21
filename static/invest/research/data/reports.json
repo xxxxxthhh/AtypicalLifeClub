@@ -9436,13 +9436,13 @@
           "en": "OCI revenue keeps growing 70%+ while margin or ROIC disclosures improve"
         },
         "latest": {
-          "zh": "Q2 OCI 收入 $10.0B，同比增长 146%。按披露数据计算集团 GAAP 营业利润率约 33.6%（$7.430B／$22.089B）。业绩稿未列 OCI 单项毛利率或 ROIC，需季报或后续披露判定合取条件。",
-          "en": "Q2 OCI revenue was $10.0B, up 146% YoY. Consolidated GAAP operating margin was about 33.6%, calculated as $7.430B / $22.089B. The release does not identify OCI-specific gross margin or ROIC, so the second part of the joint condition still needs supporting disclosure."
+          "zh": "FY2027 Q2 10-Q 附注 10 列示 OCI 收入 $10.037B，上年同期 $4.079B，复算同比增长 146.1%，超过 70% 门槛。按附注列报值复算，云与软件合并业务的分部利润率约为 53.9%，上年同期为 59.0%。季报只单列 OCI 收入，未给出 OCI 单项毛利率或 ROIC 的可比读数，合取条件仍待判定。",
+          "en": "Note 10 of the FY2027 Q2 Form 10-Q lists OCI revenue of $10.037B versus $4.079B a year earlier, up 146.1% on recomputation and above the 70% threshold. The combined cloud and software segment margin was approximately 53.9%, versus 59.0% a year earlier, calculated from the amounts in the note. The filing breaks out OCI revenue and leaves comparable OCI-specific gross margin and ROIC undisclosed. The joint condition remains unresolved."
         },
         "nextCheck": "10 月投资者日毛利率/ROIC 框架 / October investor-day margin and ROIC framing",
         "nextCheckDate": "2026-10",
         "reading": "unclear",
-        "readingAsOf": "2026-12-14"
+        "readingAsOf": "2026-12-15"
       },
       {
         "id": "customer-concentration",
