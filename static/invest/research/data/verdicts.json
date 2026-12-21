@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20",
+  "generatedAt": "2026-12-21",
   "dataAsOf": "2026-12-18",
   "benchmark": "SMH",
   "entries": [
@@ -316,7 +316,7 @@
       "benchmarkSymbol": "SMH",
       "monitoringOverdue": true,
       "recordedPriceAtStance": 1786.85,
-      "priceBasisDate": "2026-12-20",
+      "priceBasisDate": "2026-12-21",
       "lastDate": "2026-12-18",
       "lastClose": 92.32,
       "changePct": -58.7,
@@ -850,7 +850,7 @@
       "benchmarkSymbol": "SMH",
       "monitoringOverdue": true,
       "recordedPriceAtStance": 46500.0,
-      "priceBasisDate": "2026-12-20",
+      "priceBasisDate": "2026-12-21",
       "lastDate": "2026-12-18",
       "lastClose": 9623.0,
       "changePct": -37.9,
