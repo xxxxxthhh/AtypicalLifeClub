@@ -650,13 +650,13 @@
     {
       "reportId": "coherent-2026",
       "company": "Coherent",
-      "expectedDate": "2026-11-04",
-      "precision": "day",
-      "status": "stale",
-      "session": "after-close",
-      "sourceUrl": "https://ir.coherent.com/news-releases/news-release-details/coherent-corp-announces-timing-fy2027-first-quarter-earnings",
-      "sourceType": "issuer-ir",
-      "verifiedAt": "2026-10-15"
+      "expectedDate": "2027-02",
+      "precision": "month",
+      "status": "estimated",
+      "session": "not-applicable",
+      "sourceUrl": "https://beta.earningswhispers.com/stocks/COHR",
+      "sourceType": "monitoring",
+      "verifiedAt": "2026-12-21"
     },
     {
       "reportId": "digital-realty-2026",
