@@ -9180,5 +9180,28 @@
     "monitoringRefs": [
       "minimax-2026:ip-regulatory-exposure"
     ]
+  },
+  {
+    "id": "oracle-fy2027-q2-10q-oci-segment-disclosure-20261215",
+    "date": "2026-12-15",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Oracle 季报细化 OCI 收入和云与软件分部利润",
+      "en": "Oracle filing details OCI revenue and combined segment margin"
+    },
+    "detail": {
+      "zh": "FY2027 Q2 10-Q 附注 10 列示 OCI 收入 $10.037B，对比 $4.079B，复算同比增长 146.1%。云与软件合并业务分部利润率以 $10.765B 除以 $19.965B 得 53.9%，上年同期以 $8.177B 除以 $13.854B 得 59.0%。季报未披露可比的 OCI 单项毛利率或 ROIC，原合取条件仍待判定。 https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+      "en": "Note 10 of the FY2027 Q2 Form 10-Q lists $10.037B of OCI revenue against $4.079B a year earlier, up 146.1% on recomputation. The combined cloud and software segment margin was 53.9% ($10.765B divided by $19.965B), versus 59.0% ($8.177B divided by $13.854B). The filing leaves comparable OCI-specific gross margin and ROIC undisclosed, so the joint trigger remains unresolved. https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "ORCL"
+    ],
+    "reportIds": [
+      "oracle-2026"
+    ],
+    "monitoringRefs": [
+      "oracle-2026:oci-growth-margin"
+    ]
   }
 ]
