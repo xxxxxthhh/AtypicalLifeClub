@@ -695,13 +695,13 @@
     {
       "reportId": "mp-2026",
       "company": "MP Materials",
-      "expectedDate": "2026-11-05",
-      "precision": "day",
-      "status": "stale",
-      "session": "after-close",
-      "sourceUrl": "https://investors.mpmaterials.com/investor-news/news-details/2026/MP-Materials-Announces-Date-for-Third-Quarter-2026-Financial-Results-and-Webcast/default.aspx",
-      "sourceType": "issuer-ir",
-      "verifiedAt": "2026-10-09"
+      "expectedDate": "2027-02",
+      "precision": "month",
+      "status": "estimated",
+      "session": "not-applicable",
+      "sourceUrl": "https://beta.earningswhispers.com/stocks/MP",
+      "sourceType": "monitoring",
+      "verifiedAt": "2026-12-21"
     },
     {
       "reportId": "alab-2026",
