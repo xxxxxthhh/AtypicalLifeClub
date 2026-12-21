@@ -29,13 +29,13 @@
     {
       "reportId": "applied-materials-2026",
       "company": "Applied Materials",
-      "expectedDate": "2026-11-12",
-      "precision": "day",
-      "status": "stale",
-      "session": "unspecified",
-      "sourceUrl": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026",
-      "sourceType": "issuer-ir",
-      "verifiedAt": "2026-11-25",
+      "expectedDate": "2027-02",
+      "precision": "month",
+      "status": "estimated",
+      "session": "not-applicable",
+      "sourceUrl": "https://beta.earningswhispers.com/stocks/AMAT",
+      "sourceType": "monitoring",
+      "verifiedAt": "2026-12-21",
       "call": {
         "eventType": "call",
         "timezone": "America/New_York",
@@ -46,8 +46,7 @@
         "sourceUrl": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-report-fourth-quarter-and-fiscal-2026-results",
         "sourceType": "issuer-ir",
         "verifiedAt": "2026-11-03"
-      },
-      "fiscalPeriod": "Q4 FY2026"
+      }
     },
     {
       "reportId": "lam-research-2026",
