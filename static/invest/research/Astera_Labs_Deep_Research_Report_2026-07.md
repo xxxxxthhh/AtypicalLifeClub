@@ -1,13 +1,15 @@
 # Astera Labs (ALAB) Deep Research Report
 
 Coverage date: 2026-07-31
-Last updated: 2026-12-05
+Last updated: 2026-12-22
 Ticker: NASDAQ: ALAB
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive Summary
+
+> **2026-12-22 · Inventory comparison (Q3 filing dated 2026-11-04).** Note 5 of the Q2 and Q3 Forms 10-Q shows total inventory rising from $113.781M at June 30 to $200.893M at September 30 (+76.6%). Work in process rose from $98.694M to $160.735M (+62.9%). Both percentages are calculated from the filings. The increase leaves the supply trigger unresolved. Product-specific allocation, materially longer lead times, and delays to customer clusters due to interconnect chip shortages still require direct evidence. The report retains its historical valuation basis. The published stance and conviction are unchanged. [Q2 10-Q](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000035/alab-20260630.htm) · [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000045/alab-20260930.htm)
 
 > **2026-12-05 monitoring review (Q3 10-Q filed 2026-11-04):** The largest direct customer accounted for 53% of quarterly revenue, up from 29% in Q2 and above the existing ~35% threshold. The filing lists three direct customers at 10% or more (53%/14%/10%, 77% combined), versus four in Q2 (29%/25%/15%/13%, 82% combined). The count fell by one. The anonymized tables and the issuer's manufacturing-partner disclosure leave the identity and retention of individual end customers unresolved. [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000045/alab-20260930.htm) · [Q2 10-Q](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000035/alab-20260630.htm)
 >
