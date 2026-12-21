@@ -752,13 +752,13 @@
     {
       "reportId": "ase-technology-2026",
       "company": "ASE Technology Holding",
-      "expectedDate": "2026-10-29",
-      "precision": "day",
-      "status": "stale",
-      "session": "unspecified",
-      "sourceUrl": "https://ir.aseglobal.com/html/ir_events_details.php?id=22006",
+      "expectedDate": "2027-01",
+      "precision": "month",
+      "status": "estimated",
+      "session": "not-applicable",
+      "sourceUrl": "https://beta.earningswhispers.com/stocks/ASX",
       "sourceType": "monitoring",
-      "verifiedAt": "2026-11-02",
+      "verifiedAt": "2026-12-21",
       "timezone": "Asia/Taipei"
     },
     {
