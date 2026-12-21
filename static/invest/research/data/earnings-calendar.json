@@ -62,13 +62,13 @@
     {
       "reportId": "kla-2026",
       "company": "KLA",
-      "expectedDate": "2026-10-28",
-      "precision": "day",
-      "status": "stale",
-      "session": "after-close",
-      "sourceUrl": "https://ir.kla.com/news-events/press-releases/detail/522/kla-announces-first-quarter-fiscal-year-2027-earnings-date",
-      "sourceType": "issuer-ir",
-      "verifiedAt": "2026-11-03"
+      "expectedDate": "2027-01",
+      "precision": "month",
+      "status": "estimated",
+      "session": "not-applicable",
+      "sourceUrl": "https://beta.earningswhispers.com/stocks/KLAC",
+      "sourceType": "monitoring",
+      "verifiedAt": "2026-12-21"
     },
     {
       "reportId": "synopsys-2026",
