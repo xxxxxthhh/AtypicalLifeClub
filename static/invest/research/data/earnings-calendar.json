@@ -842,14 +842,13 @@
     {
       "reportId": "crdo-2026",
       "company": "Credo",
-      "expectedDate": "2026-12-01",
-      "precision": "day",
-      "status": "stale",
-      "session": "after-close",
-      "sourceUrl": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Schedules-Second-Quarter-Fiscal-Year-2027-Financial-Results-Conference-Call/default.aspx",
-      "sourceType": "issuer-ir",
-      "verifiedAt": "2026-11-23",
-      "fiscalPeriod": "Q2 FY2027"
+      "expectedDate": "2027-03",
+      "precision": "month",
+      "status": "estimated",
+      "session": "not-applicable",
+      "sourceUrl": "https://beta.earningswhispers.com/stocks/CRDO",
+      "sourceType": "monitoring",
+      "verifiedAt": "2026-12-21"
     },
     {
       "reportId": "lumentum-2026",
