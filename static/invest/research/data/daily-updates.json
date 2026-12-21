@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "alab-2026",
+      "signalId": "alab-q3-2026-inventory-basis-20261104",
+      "type": "facts",
+      "evidenceDate": "2026-11-04",
+      "title": {
+        "en": "Astera Labs Q2 total inventory and work in process reconciled",
+        "zh": "Astera Labs 区分二季度末总存货与在制品"
+      },
+      "change": {
+        "en": "June-end total inventory and work in process were $113.781M and $98.694M. The September-end figures rose to $200.893M and $160.735M.",
+        "zh": "二季度末总存货为 1.13781 亿美元，在制品为 9,869.4 万美元。三季度末分别增加至 2.00893 亿和 1.60735 亿美元。"
+      },
+      "meaning": {
+        "en": "On a like-for-like basis, total inventory rose 76.6% and work in process increased 62.9% from June. The interconnect supply trigger still requires direct evidence.",
+        "zh": "按同口径复算，总存货环比增加 76.6%，在制品增加 62.9%。互连供应触发条件仍待直接证据。"
+      },
+      "next": {
+        "en": "Check issuer and peer disclosures on product allocation and lead times, and customer disclosures attributing cluster delays to interconnect chip shortages.",
+        "zh": "核查发行人及同层供应商的产品配给与交期披露，以及客户是否把集群延期归因于互连芯片短缺。"
+      },
+      "id": "research-e20bc12887fbc45ed4c4bfa776aaf24bc3e2c1054464fe3b3d50ac73f5077ab0",
+      "publishedDate": "2026-12-22",
+      "company": "Astera Labs",
+      "ticker": "ALAB"
+    },
+    {
       "reportId": "rklb-2026",
       "signalId": "rocket-lab-iridium-closing-20261217",
       "type": "facts",
