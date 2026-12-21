@@ -606,13 +606,13 @@
     {
       "reportId": "meta-2026",
       "company": "Meta Platforms",
-      "expectedDate": "2026-10-21",
-      "precision": "day",
-      "status": "stale",
-      "session": "after-close",
-      "sourceUrl": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-to-Announce-Third-Quarter-2026-Results/default.aspx",
-      "sourceType": "issuer-ir",
-      "verifiedAt": "2026-11-03"
+      "expectedDate": "2027-01",
+      "precision": "month",
+      "status": "estimated",
+      "session": "not-applicable",
+      "sourceUrl": "https://beta.earningswhispers.com/stocks/META",
+      "sourceType": "monitoring",
+      "verifiedAt": "2026-12-21"
     },
     {
       "reportId": "oracle-2026",
