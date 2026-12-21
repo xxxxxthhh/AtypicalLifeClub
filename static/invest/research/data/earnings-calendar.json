@@ -405,13 +405,13 @@
     {
       "reportId": "neov-2026",
       "company": "NeoVolta",
-      "expectedDate": "2026-11-12",
-      "precision": "day",
-      "status": "stale",
-      "session": "after-close",
-      "sourceUrl": "https://neovolta.com/blog/neovolta-announces-timing-of-first-quarter-fiscal-year-2027-earnings-release-and",
-      "sourceType": "issuer-ir",
-      "verifiedAt": "2026-11-03"
+      "expectedDate": "2027-02",
+      "precision": "month",
+      "status": "estimated",
+      "session": "not-applicable",
+      "sourceUrl": "https://beta.earningswhispers.com/stocks/NEOV",
+      "sourceType": "monitoring",
+      "verifiedAt": "2026-12-21"
     },
     {
       "reportId": "amd-2026",
