@@ -10804,7 +10804,7 @@
     ],
     "category": "tech",
     "date": "2026-07-31",
-    "lastUpdate": "2026-12-05",
+    "lastUpdate": "2026-12-22",
     "file": "/invest/research/reports/view.html?id=alab-2026",
     "markdownFiles": {
       "zh": "/invest/research/Astera_Labs_深度研究报告_2026-07.md",
@@ -10958,8 +10958,8 @@
           "en": "Astera or a peer states that retimers or fabric switches are on allocation or that lead times have extended materially, or a customer cluster slips for want of interconnect silicon - any of which would upgrade this layer from an architecture read to a constraint read"
         },
         "latest": {
-          "zh": "Q3 10-Q（2026-11-04 申报）：存货 $200.9M（在制品 $160.7M；Q2 为 $113.8M），公司称增加主要为支持预期需求；购买承诺 $163.6M，原文称也包括软件许可和云服务；没有各类拆分，不能据此认定晶圆或封装产能已被锁定。所读章节没有配额、短缺或交期延长的表述；风险因素部分称相对 10-K 无重大变化。",
-          "en": "Q3 10-Q (filed 2026-11-04): inventory was $200.9M (work-in-progress $160.7M; $113.8M at Q2), which the company says was primarily built to support anticipated demand; purchase commitments of $163.6M also include software licenses and cloud services; the filing gives no category breakdown or proof of wafer or packaging capacity reservations. The sections read have no statement of allocation, shortage or extended lead times; the risk-factor item reports no material change from the 10-K."
+          "zh": "Q2 和 Q3 10-Q 附注 5：6 月末总存货 $113.781M，其中在制品 $98.694M；9 月末总存货 $200.893M，其中在制品 $160.735M，分别环比增加 76.6% 和 62.9%（据披露复算）。公司称存货增加主要用于支持预期需求。Q3 购买承诺 $163.595M 也含软件许可和云服务，未按类别拆分。配给、交期显著拉长或客户集群因互连芯片短缺延期仍待证实。",
+          "en": "Note 5 of the Q2 and Q3 Forms 10-Q: June-end total inventory was $113.781M, including $98.694M of work in process. September-end total inventory was $200.893M, including $160.735M of work in process, up 76.6% and 62.9% respectively from June (calculated from the filings). The company says it built inventory primarily to support anticipated demand. The $163.595M in Q3 purchase commitments also includes software licenses and cloud services, without a category breakdown. Allocation, materially longer lead times, or a customer cluster delay due to an interconnect-chip shortage remain unverified."
         },
         "nextCheck": "Astera 与同层竞争者每季的供应与交期口径 / quarterly supply and lead-time commentary from Astera and its peers",
         "nextCheckDate": "2026-11",
