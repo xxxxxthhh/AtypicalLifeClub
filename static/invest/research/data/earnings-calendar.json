@@ -227,13 +227,13 @@
     {
       "reportId": "aaoi-2026",
       "company": "Applied Optoelectronics",
-      "expectedDate": "2026-11-05",
-      "precision": "day",
-      "status": "stale",
-      "session": "after-close",
-      "sourceUrl": "https://investors.ao-inc.com/news-releases/news-release-details/applied-optoelectronics-announces-date-third-quarter-2026",
-      "sourceType": "issuer-ir",
-      "verifiedAt": "2026-10-26"
+      "expectedDate": "2027-02",
+      "precision": "month",
+      "status": "estimated",
+      "session": "not-applicable",
+      "sourceUrl": "https://beta.earningswhispers.com/stocks/AAOI",
+      "sourceType": "monitoring",
+      "verifiedAt": "2026-12-21"
     },
     {
       "reportId": "gevernova-2026",
