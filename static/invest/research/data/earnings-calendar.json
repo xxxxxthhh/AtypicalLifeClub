@@ -864,14 +864,13 @@
     {
       "reportId": "cerebras-2026",
       "company": "Cerebras Systems",
-      "expectedDate": "2026-11-12",
-      "precision": "day",
-      "status": "stale",
-      "session": "after-close",
-      "sourceUrl": "https://investors.cerebras.ai/news-releases/news-release-details/cerebras-systems-announces-date-third-quarter-2026-financial",
-      "sourceType": "issuer-ir",
-      "verifiedAt": "2026-10-21",
-      "fiscalPeriod": "Q3 2026"
+      "expectedDate": "2027-02",
+      "precision": "month",
+      "status": "estimated",
+      "session": "not-applicable",
+      "sourceUrl": "https://beta.earningswhispers.com/stocks/CBRS",
+      "sourceType": "monitoring",
+      "verifiedAt": "2026-12-21"
     },
     {
       "reportId": "rklb-2026",
