@@ -416,13 +416,13 @@
     {
       "reportId": "amd-2026",
       "company": "AMD",
-      "expectedDate": "2026-11-03",
-      "precision": "day",
-      "status": "stale",
-      "session": "after-close",
-      "sourceUrl": "https://ir.amd.com/news-events/press-releases/detail/1300/amd-to-report-fiscal-third-quarter-2026-financial-results",
-      "sourceType": "issuer-ir",
-      "verifiedAt": "2026-10-08"
+      "expectedDate": "2027-02",
+      "precision": "month",
+      "status": "estimated",
+      "session": "not-applicable",
+      "sourceUrl": "https://beta.earningswhispers.com/stocks/AMD",
+      "sourceType": "monitoring",
+      "verifiedAt": "2026-12-21"
     },
     {
       "reportId": "jinpan-2026",
