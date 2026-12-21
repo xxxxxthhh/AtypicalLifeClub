@@ -3,6 +3,58 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "minimax-2026",
+      "signalId": "minimax-interim-note12-ip-disputes-20260930",
+      "type": "facts",
+      "evidenceDate": "2026-09-30",
+      "title": {
+        "en": "MiniMax interim report discloses subsidiary IP disputes",
+        "zh": "MiniMax 完整中报披露子公司知识产权争议"
+      },
+      "change": {
+        "en": "Note 12 of the full interim report discloses ongoing alleged IP infringement cases involving some subsidiaries as of June 30, with no provision recorded for those cases.",
+        "zh": "完整中报附注 12 披露，截至 6 月底有子公司涉及仍在审理的知识产权争议，公司未为这些案件计提拨备。"
+      },
+      "meaning": {
+        "en": "The directors could not predict the likelihood of prevailing or the amount of damages. The note did not name Hailuo or resolve the original trigger.",
+        "zh": "董事无法预测胜诉可能性和赔偿金额。附注未点名 Hailuo 或判定原触发条件。"
+      },
+      "next": {
+        "en": "Watch for a Hailuo injunction, a damages award, or a restriction on distribution in a key market.",
+        "zh": "继续核对 Hailuo 的禁令、赔偿及关键市场分发限制。"
+      },
+      "id": "research-63e82206f5c2dfdac57f24eb0304c2f0705e2309bfd758842ddddec2184f3f4b",
+      "publishedDate": "2026-12-22",
+      "company": "MiniMax Group",
+      "ticker": "0100.HK"
+    },
+    {
+      "reportId": "oracle-2026",
+      "signalId": "oracle-fy2027-q2-10q-oci-segment-disclosure-20261215",
+      "type": "facts",
+      "evidenceDate": "2026-12-15",
+      "title": {
+        "en": "Oracle filing details OCI revenue and combined segment margin",
+        "zh": "Oracle 季报细化 OCI 收入和云与软件分部利润"
+      },
+      "change": {
+        "en": "The filing shows OCI revenue of $10.037B, up 146.1% on recomputation. The combined cloud and software segment margin was 53.9%, versus 59.0% a year earlier.",
+        "zh": "季报披露 OCI 收入 100.37 亿美元，复算同比增 146.1%。云与软件合并分部利润率复算为 53.9%，上年同期为 59.0%。"
+      },
+      "meaning": {
+        "en": "Growth exceeds the original threshold. The filing still leaves comparable OCI-specific gross margin or ROIC undisclosed.",
+        "zh": "增速超过原门槛，季报仍缺少 OCI 单项毛利率或 ROIC 的可比读数。"
+      },
+      "next": {
+        "en": "Look for comparable OCI-specific gross margin or ROIC alongside OCI revenue growth.",
+        "zh": "核对后续披露的 OCI 单项毛利率或 ROIC 及同期收入增速。"
+      },
+      "id": "research-32b2ac5ab0943227cd68ad5c111f5a26a993af7df8bbc2ae11850754b37b80e9",
+      "publishedDate": "2026-12-22",
+      "company": "Oracle",
+      "ticker": "ORCL"
+    },
+    {
       "reportId": "alab-2026",
       "signalId": "alab-q3-2026-inventory-basis-20261104",
       "type": "facts",
