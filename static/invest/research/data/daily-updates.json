@@ -3,6 +3,58 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "rklb-2026",
+      "signalId": "rocket-lab-iridium-closing-20261217",
+      "type": "facts",
+      "evidenceDate": "2026-12-17",
+      "title": {
+        "en": "Rocket Lab files Iridium closing cash sources and credit maturities",
+        "zh": "Rocket Lab 申报 Iridium 交割的现金来源和贷款期限"
+      },
+      "change": {
+        "en": "Cash on hand, including net proceeds from the ATM equity program, funded the cash consideration. Retained term loans mature in September 2030, and revolving commitments terminate in September 2028.",
+        "zh": "现金对价由手头现金支付，其中包括 ATM 股权发行净所得。留存定期贷款于 2030 年 9 月到期，循环信贷承诺于 2028 年 9 月终止。"
+      },
+      "meaning": {
+        "en": "The filing establishes the closing funding source and refinancing dates. Aggregate cash paid and combined liquidity still need reconciliation.",
+        "zh": "申报让交割资金来源和再融资时点可核实，实际总现金支出及合并流动性仍待核对。"
+      },
+      "next": {
+        "en": "Reconcile total cash paid, shares issued and liquidity against acquisition accounting, the closing cap table and consolidated statements.",
+        "zh": "以收购会计、交割股本和合并报表核对现金支出、实际发行股份及流动性。"
+      },
+      "id": "research-0fbf50212b43e2bc0f67a9b15213e30899eac45e858f7c37fd18cefdd5732d49",
+      "publishedDate": "2026-12-22",
+      "company": "Rocket Lab",
+      "ticker": "RKLB"
+    },
+    {
+      "reportId": "sandisk-2026",
+      "signalId": "sandisk-nbm-rpo-q1-fy2027",
+      "type": "facts",
+      "evidenceDate": "2026-10-30",
+      "title": {
+        "en": "Sandisk annual filing separately quantifies two additional NBMs",
+        "zh": "SanDisk 年报另列两份新增 NBM 的交易价格"
+      },
+      "change": {
+        "en": "The annual filing reports a $31.3 billion combined transaction price for two NBMs entered into after July 3. The subsequent quarterly filing reports $88.9 billion in aggregate NBM RPO at October 2.",
+        "zh": "年报披露两份 7 月 3 日后签署的新增 NBM，合计交易价格为 313 亿美元。季度报告列示 10 月 2 日的 NBM 合计 RPO 为 889 亿美元。"
+      },
+      "meaning": {
+        "en": "The disclosures cover different measures and do not supply a contract-by-contract reconciliation to the five agreements’ minimum revenue.",
+        "zh": "两个披露的口径不同，尚无法逐份对应管理层所述五份协议最低收入。"
+      },
+      "next": {
+        "en": "Look for a reconciliation of minimum revenue, committed-bit coverage and deliveries under the five agreements.",
+        "zh": "查核原五份协议的最低收入、承诺 bit 覆盖及逐单交付。"
+      },
+      "id": "research-3385bc3567a55c3850916e6e4af3ed251eeb660e1d935dbb1b65d466bcc85504",
+      "publishedDate": "2026-12-22",
+      "company": "SanDisk",
+      "ticker": "SNDK"
+    },
+    {
       "reportId": "almonty-2026",
       "signalId": "almonty-sangdong-continuous-operation-20261221",
       "type": "facts",
