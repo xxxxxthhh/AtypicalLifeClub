@@ -9226,5 +9226,28 @@
     "monitoringRefs": [
       "sk-hynix-2026:rerating-realized"
     ]
+  },
+  {
+    "id": "aaoi-authorized-common-shares-proxy-20261221",
+    "date": "2026-12-21",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "AAOI 拟将普通股授权上限提高至 2 亿股",
+      "en": "AAOI proposes raising its common share authorization to 200 million"
+    },
+    "detail": {
+      "zh": "AAOI 将于 2027 年 1 月 29 日提请股东表决，拟将普通股授权上限从 1.2 亿股提高至 2 亿股。12 月 17 日股权登记日有 95,570,279 股普通股已发行在外。 按文件列明的预留及可发行股份计算，现有额度下余 8,567,590 股，未扣除当前 ATM 可能销售的股份。提案涉及未来额度，文件未拆分 ATM 的实际销售。 https://www.sec.gov/Archives/edgar/data/1158114/000110465926139601/tm2631408-2_def14a.htm",
+      "en": "AAOI will ask shareholders on January 29, 2027 to raise authorized common shares from 120 million to 200 million. The December 17 record date count was 95,570,279 common shares outstanding. The filing shows 8,567,590 shares available under the current authorization after listed reserves and issuable shares, excluding any potential sales under the current ATM. The proposal concerns future capacity and the proxy does not attribute actual sales to the ATM. https://www.sec.gov/Archives/edgar/data/1158114/000110465926139601/tm2631408-2_def14a.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "AAOI"
+    ],
+    "reportIds": [
+      "aaoi-2026"
+    ],
+    "monitoringRefs": [
+      "aaoi-2026:cash-burn-dilution"
+    ]
   }
 ]
