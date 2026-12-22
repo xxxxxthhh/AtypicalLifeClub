@@ -3,6 +3,58 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "aaoi-2026",
+      "signalId": "aaoi-authorized-common-shares-proxy-20261221",
+      "type": "facts",
+      "evidenceDate": "2026-12-21",
+      "title": {
+        "en": "AAOI proposes raising its common share authorization to 200 million",
+        "zh": "AAOI 拟将普通股授权上限提高至 2 亿股"
+      },
+      "change": {
+        "en": "AAOI will ask shareholders on January 29, 2027 to raise authorized common shares from 120 million to 200 million. The December 17 record date count was 95,570,279 common shares outstanding.",
+        "zh": "AAOI 将于 2027 年 1 月 29 日提请股东表决，拟将普通股授权上限从 1.2 亿股提高至 2 亿股。12 月 17 日股权登记日有 95,570,279 股普通股已发行在外。"
+      },
+      "meaning": {
+        "en": "The filing shows 8,567,590 shares available under the current authorization after listed reserves and issuable shares, excluding any potential sales under the current ATM. The proposal concerns future capacity and the proxy does not attribute actual sales to the ATM.",
+        "zh": "按文件列明的预留及可发行股份计算，现有额度下余 8,567,590 股，未扣除当前 ATM 可能销售的股份。提案涉及未来额度，文件未拆分 ATM 的实际销售。"
+      },
+      "next": {
+        "en": "Check the vote outcome and the FY2026 10-K for quarter cash flow, the cover share count and actual ATM sales.",
+        "zh": "核对表决结果，以及 FY2026 10-K 中的季度经营现金流、封面股数和 ATM 实际销售。"
+      },
+      "id": "research-3484b42792812f61672fbdada9d76188c4e9d8fd9656464d8fbdca221589bd90",
+      "publishedDate": "2026-12-22",
+      "company": "Applied Optoelectronics",
+      "ticker": "AAOI"
+    },
+    {
+      "reportId": "sk-hynix-2026",
+      "signalId": "sk-hynix-treasury-share-purchases-20261221",
+      "type": "facts",
+      "evidenceDate": "2026-12-21",
+      "title": {
+        "en": "SK hynix reports purchases of 16.31 million treasury shares",
+        "zh": "SK 海力士披露购入 1,631 万股库存股"
+      },
+      "change": {
+        "en": "SK hynix acquired 16,311,851 common shares in the open market from October 29 to December 16 for ₩20.0077 trillion, excluding brokerage commissions. It held 17,927,643 treasury shares on December 21, or 2.54% of total shares.",
+        "zh": "SK 海力士于 10 月 29 日至 12 月 16 日在公开市场购入 16,311,851 股普通股，支出约 20.0077 万亿韩元，未含券商佣金。12 月 21 日持有 17,927,643 股库存股，占股份总数 2.54%。"
+      },
+      "meaning": {
+        "en": "The filing verifies execution of this purchase and the treasury balance. Cancellation, fulfillment of the full-year return target and the peak-earnings change in the re-rating monitor remain to be verified.",
+        "zh": "该申报核实本批回购的执行和库存股余额。实际注销、全年回报目标的完成情况以及重新定价监测要求的峰值盈利变化仍待核查。"
+      },
+      "next": {
+        "en": "Check any subsequent cancellation, post-transaction capital position and the next results filing.",
+        "zh": "核对后续注销、交易后资本状况和下一份业绩申报。"
+      },
+      "id": "research-a7fe0f53caab31e409326e09fb24a764ea97938fd0d2bd92571aaaa6ba395052",
+      "publishedDate": "2026-12-22",
+      "company": "SK hynix",
+      "ticker": "000660.KS"
+    },
+    {
       "reportId": "minimax-2026",
       "signalId": "minimax-interim-note12-ip-disputes-20260930",
       "type": "facts",
