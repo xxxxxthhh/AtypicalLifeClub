@@ -1,13 +1,15 @@
 # Synopsys Deep Research Report - EDA/IP And Simulation Constraint For AI Silicon Design
 
 Coverage date: 2026-07-05
-Last updated: 2026-12-17
+Last updated: 2026-12-23
 Ticker: NASDAQ: SNPS
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive Summary
+
+> **2026-12-17 · Synopsys replenishes its share-repurchase authorization.** The December 17 Form 8-K says the board approved replenishing the existing program on December 16, allowing purchases of up to $2.5 billion in common stock. The authorization is discretionary and the filing provides no executed purchases or cash spent under it. Check the next periodic filing for actual purchases and cash paid. The report retains its historical valuation basis and published stance and conviction. [SEC filing](https://www.sec.gov/Archives/edgar/data/883241/000119312526500401/d14631d8k.htm)
 
 > **2026-12-17 · Synopsys annual filing details non-cancellable commitments in backlog** At October 31, 2026, approximately $4.1 billion of the $14.0 billion backlog, or about 29%, was in non-cancellable Flexible Spending Account commitments. Customers select the products and quantities later. Synopsys expected to recognize about 42% of the implied $9.9 billion of backlog excluding those commitments over the next 12 months. The filing makes the timing and commitment mix of aggregate backlog measurable. It leaves orders for verification, manufacturing software and system-integration workflows unquantified. Track the conversion of backlog excluding FSA and any new order disclosures by workflow. The published historical valuation frame, investment judgment and conviction are unchanged. [SEC filing](https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031.htm)
 
