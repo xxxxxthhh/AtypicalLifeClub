@@ -13,6 +13,7 @@ import os
 import time
 
 from fetch_historical import (
+    ETFS,
     fetch_chart_result,
     fetch_daily_rows,
     parse_chart_rows,
@@ -306,7 +307,26 @@ def fetch_recent(symbol, observed_at, history):
     # only a symbol that fails every attempt aborts the run.
     for attempt in range(1, FETCH_ATTEMPTS + 1):
         try:
-            return fetch_daily_rows(symbol, window_days(history, observed_at), observed_at)
+            rows = fetch_daily_rows(symbol, window_days(history, observed_at), observed_at)
+            if rows:
+                # A missing weekday could be a vendor omission. Reconciliation
+                # may remove weekend phantoms, but never a stored weekday close.
+                covered = {row["date"] for row in rows}
+                first, last = rows[0]["date"], rows[-1]["date"]
+                missing = [
+                    row["date"] for row in history
+                    if first <= row["date"] <= last and row["date"] not in covered
+                    and datetime.fromisoformat(row["date"]).weekday() < 5
+                ]
+                if missing:
+                    raise ValueError(f"window omits stored weekday(s): {', '.join(missing)}")
+                # An in-progress bar can turn yesterday's missing ETF close into
+                # an interior null. Do not advance across an unpriced new session.
+                if symbol in ETFS:
+                    for row in rows:
+                        if row["close"] is None and (not history or row["date"] > history[-1]["date"]):
+                            raise ValueError(f"new ETF session {row['date']} has no close")
+            return rows
         except Exception as e:
             print(f"  ✗ {symbol}: attempt {attempt}/{FETCH_ATTEMPTS}: {e}")
         if attempt < FETCH_ATTEMPTS:

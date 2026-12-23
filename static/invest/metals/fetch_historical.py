@@ -72,6 +72,11 @@ def fetch_chart_result(symbol, days, events=None):
     """
     end_ts = int(time.time())
     start_ts = end_ts - (days * 86400)
+    return fetch_chart_period(symbol, start_ts, end_ts, events)
+
+
+def fetch_chart_period(symbol, start_ts, end_ts, events=None):
+    """Request daily bars between two Unix timestamps (end exclusive)."""
     url = (
         f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}"
         f"?period1={start_ts}&period2={end_ts}&interval=1d"
@@ -226,6 +231,59 @@ def completed_rows(symbol, rows, observed_at, tz=None):
     return completed
 
 
+def is_daily_etf_chart(result, symbol):
+    meta = result.get("meta") or {}
+    return (
+        meta.get("symbol") == symbol and meta.get("instrumentType") == "ETF"
+        and meta.get("currency") == "USD"
+        and meta.get("dataGranularity") == "1d"
+        and meta.get("exchangeTimezoneName") == DEFAULT_EXCHANGE_TIMEZONE
+    )
+
+
+def recover_etf_close(symbol, result, unpublished, tz):
+    """Resolve a single trailing null using the same vendor's exact-session daily bar."""
+    error = IncompleteChartResponse(
+        f"{symbol}: session closed but vendor has no usable close for {', '.join(unpublished)}"
+    )
+    if symbol not in ETFS or len(unpublished) != 1 or not is_daily_etf_chart(result, symbol):
+        raise error
+
+    day = datetime.strptime(unpublished[0], "%Y-%m-%d").date()
+    start = datetime.combine(day, time_of_day.min, tzinfo=tz)
+    timestamps = result["timestamp"]
+    quote = result["indicators"]["quote"][0]
+    # Recover only the observed shape: an aligned window ending with an explicit
+    # null on the target session. Never replace the window with the one-day reply.
+    opening = datetime.combine(day, time_of_day(9, 30), tzinfo=tz)
+    if (timestamps[-1] != int(opening.timestamp())
+            or len(timestamps) != len(quote.get("close") or [])
+            or len(timestamps) != len(quote.get("volume") or [])
+            or quote["close"][-1] is not None):
+        raise error
+
+    end = start + timedelta(days=1)
+    daily = fetch_chart_period(symbol, int(start.timestamp()), int(end.timestamp()))
+    bell = datetime.combine(day, EQUITY_SESSION_CLOSE, tzinfo=tz)
+    if not is_daily_etf_chart(daily, symbol) or daily.get("timestamp") != [int(bell.timestamp())]:
+        raise error
+
+    quotes = (daily.get("indicators") or {}).get("quote") or []
+    if len(quotes) != 1:
+        raise error
+    bar = quotes[0]
+    for field in ("low", "high", "close", "volume"):
+        if not isinstance(bar.get(field), list) or len(bar[field]) != 1:
+            raise error
+    low, high, close, volume = (bar[field][0] for field in ("low", "high", "close", "volume"))
+    if (not all(type(v) in (int, float) and math.isfinite(v) for v in (low, high, close))
+            or not 0 < low <= close <= high
+            or type(volume) is not int or volume <= 0 or volume != quote["volume"][-1]):
+        raise error
+    print(f"  {symbol}: recovered {day} close from the exact-session Yahoo daily bar")
+    return {"date": day.isoformat(), "close": round(close, 4), "volume": volume}
+
+
 def fetch_daily_rows(symbol, days, observed_at=None):
     """Completed daily bars for `symbol` over the last `days` calendar days.
 
@@ -243,15 +301,12 @@ def fetch_daily_rows(symbol, days, observed_at=None):
     observed_at = observed_at or datetime.now(timezone.utc)
     tz = exchange_timezone(result)
     unpublished = closed_sessions_without_close(symbol, result, observed_at, tz)
-    if unpublished:
-        raise IncompleteChartResponse(
-            f"{symbol}: session closed but vendor has no usable close for "
-            f"{', '.join(unpublished)}"
-        )
     rows = parse_chart_rows(result) + [
         {"date": date, "close": None, "volume": 0}
         for date in interior_gap_dates(result)
     ]
+    if unpublished:
+        rows.append(recover_etf_close(symbol, result, unpublished, tz))
     rows.sort(key=lambda row: row["date"])
     return completed_rows(symbol, rows, observed_at, tz)
 
