@@ -3,11 +3,13 @@
 > **2026-10-31 review of monitoring**: Against the Q3 2026 release and MD&A (2026-10-30), term-vs-spot-spread reads within (long-term US$96.50 vs spot US$89.63 at 2026-09-30); contract-book-depth reads unclear (the terms on which 2029-2030 fill are undisclosed) and westinghouse-doe-conversion reads unclear (definitive agreements remain pending with 2026 not yet over). The realized-vs-market-price-gap and mine-supply-reliability readings were not updated pending reviewer adjudication.
 
 Coverage date: 2026-07-31
-Last updated: 2026-12-10
+Last updated: 2026-12-23
 Ticker: NYSE: CCJ
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
+
+> **2026-12-04 · NRC withdraws the direct final AP1000 renewal rule**. The NRC withdrew its October 14 direct final rule renewing AP1000 design certification and incorporating Revision 20, effective December 4, 2026, after receiving a significant adverse comment. The NRC said it would address the comment in a subsequent final rule under the companion proposal. This affects the renewal procedure. Separately, the Department of Energy’s June conditional financing commitment still requires definitive documents and satisfaction of conditions before funding. [Federal Register](https://www.federalregister.gov/documents/full_text/xml/2026/12/04/2026-24698.xml) · [DOE](https://www.energy.gov/articles/department-energy-announces-american-nuclear-supply-chain-loans)
 
 > **Cameco’s Key Lake mill outage carried into Q4 as the annual production range narrowed** The Q3 MD&A says the Key Lake mill outage carried into Q4, with new infrastructure being commissioned. The 2026 attributable production range narrowed from 19.5–21.5M lb to 19.5–20.5M lb. Cameco attributed the narrower range to greater certainty about production timing near year-end. The Q2 MD&A gave a start quarter and a longer planned outage without giving a completion date. The two original tests still lack disruption attribution and a planned completion date, respectively. The reading moves from within range to unclear. [Source 1](https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf) [Source 2](https://www.cameco.com/sites/default/files/documents/2026%20Q3%20News%20Release.pdf) [Source 3](https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf)
 
