@@ -9318,5 +9318,28 @@
     "monitoringRefs": [
       "kioxia-2026:capital-returns-execution"
     ]
+  },
+  {
+    "id": "tsmc-november-capital-appropriation-breakdown-20261223",
+    "date": "2026-12-23",
+    "scope": "report-monitoring",
+    "title": {
+      "en": "TSMC discloses November capital appropriation breakdown",
+      "zh": "台积电披露 11 月资本拨款分项"
+    },
+    "detail": {
+      "en": "TSMC’s December 23 Form 6-K gives the breakdown of November board-approved capital appropriations. It lists US$19.442 billion for advanced-technology equipment, US$4.626 billion for equipment covering advanced packaging, mature and/or specialty capacity, US$6.051 billion for R&D and sustaining equipment, and US$10.807 billion for real estate and capitalized leases. The line items total US$40.926 billion at the filing’s precision, consistent with the approximately US$40.9267 billion November 10 approval. The US$4.626 billion line pools multiple purposes. It gives no standalone CoWoS or 3DFabric allocation, realized spending, output or customer delivery schedule. The disclosure adds allocation detail to an already announced approval. Evidence for the original packaging bottleneck trigger is still incomplete. https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm https://www.sec.gov/Archives/edgar/data/1046179/000104617926000797/tsm-boardx202611xx.htm",
+      "zh": "台积电于 12 月 23 日提交的 6-K 列出 11 月董事会批准的资本拨款明细。先进制程设备为 194.42 亿美元，先进封装、成熟及／或特殊制程设备合计 46.26 亿美元，研发与维持性设备 60.51 亿美元，房地产及资本化租赁资产 108.07 亿美元。按申报披露精度合计 409.26 亿美元，与 11 月 10 日披露的约 409.267 亿美元一致。46.26 亿美元涵盖多种用途，原文没有提供 CoWoS 或 3DFabric 单列金额、实际支出、产出或客户交付时间。 该申报补充了此前资本拨款的用途分项。原先进封装瓶颈触发条件仍待核实。 https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm https://www.sec.gov/Archives/edgar/data/1046179/000104617926000797/tsm-boardx202611xx.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "TSM"
+    ],
+    "reportIds": [
+      "tsmc-2026"
+    ],
+    "monitoringRefs": [
+      "tsmc-2026:cowos-3dfabric-capacity"
+    ]
   }
 ]
