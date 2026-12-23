@@ -1,7 +1,7 @@
 # Jinpan Technology (688676.SH) Deep Research Report
 
 Coverage date: 2026-02-03
-Last updated: 2026-11-26
+Last updated: 2026-12-23
 Ticker: 688676.SH
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
@@ -83,6 +83,8 @@ Founded in 1993 and headquartered in Haikou, Jinpan is a leader in China's dry-t
 
 ## 3. Financial Health
 
+> **December 17, 2026 · Proposed cash dividend.** The board proposed RMB 0.26 per A share before tax for the first nine months of 2026. Applying that rate to the 459,077,404 eligible shares disclosed in the filing gives approximately RMB 119.36 million. Shareholders are scheduled to vote on January 5, 2027. The eligibility date and final amount await the implementation notice. [Dividend proposal](https://pdf.dfcfw.com/pdf/H2_AN202612161832785494_1.pdf) · [Meeting notice](https://pdf.dfcfw.com/pdf/H2_AN202612161832785493_1.pdf)
+
 Q1 2026 revenue growth of +13.4% confirms demand, but profit growth (+4.8%) lagged revenue, and operating cash flow remains the first risk. The 25.7% Q1 gross margin is respectable, yet a 57.8% asset-liability ratio plus receivable and inventory pressure mean this is not an asset-light AI beneficiary.
 
 **Financial health matrix (Feb baseline + Q1 update):**
@@ -105,7 +107,7 @@ Q1 2026 revenue growth of +13.4% confirms demand, but profit growth (+4.8%) lagg
 
 ## 4. Management & Governance
 
-**Core team:** Chairman Li Zhiyuan (born 1955, 40+ years in power design and management, leading Jinpan since 1993) and rotating president Yang Xialing (joined 1994, 32-year tenure, grown from the front line). The management is technically oriented and internally cultivated.
+**Core team:** Chairman Li Zhiyuan (born 1955, 40+ years in power design and management, leading Jinpan since 1993). At its December 22 meeting the board appointed former vice president Sun Weiwei as rotating president for a two-year term. He leaves the vice president role. Yang Xialing (joined 1994, 32-year tenure, grown from the front line) has completed her term as rotating president and remains with the company in another role. The management is technically oriented and internally cultivated. [SSE announcement (December 23)](https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-23/688676_20261223_C94M.pdf)
 
 **Execution:** digital transformation (7 digital factories), overseas expansion (Mexico and Poland in production, U.S. in preparation), and new business (AIDC orders +604% in 2024, SST prototype completed in 2025) have all been delivered — though 2024 net profit of RMB 574M fell short of some brokers' RMB 654-773M forecasts. 2024 R&D spend was RMB 353M (~5% of revenue). **Management grade: B+.** Investors should read the technology roadmap together with capex discipline: if SST and AIDC scale into larger delivery, management must prove project selection, customer credit, and capacity-expansion pacing are controlled. An H-share listing could improve financing and investor coverage, but may add short-term cost, disclosure pressure, and re-rating risk; insider-ownership and compensation transparency are detractors.
 
