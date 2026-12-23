@@ -1,7 +1,7 @@
 # TSMC (TSM) Deep Research Report
 
 Coverage date: 2026-07-04
-Last updated: 2026-12-18
+Last updated: 2026-12-23
 Ticker: NYSE: TSM / TWSE: 2330
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
@@ -175,6 +175,8 @@ The following is valuation context, not a target price or recommendation. **Valu
 TSMC should not be valued only with a legacy foundry-cycle frame, but it should not get NVIDIA's fabless premium either. It is closer to a long-duration option on global leading-edge logic scarcity. The risk is that the option is no longer cheap.
 
 ## 9. Catalysts & Timeline
+
+> **2026-12-23 TSMC discloses November capital appropriation breakdown**. TSMC’s December 23 Form 6-K gives the breakdown of November board-approved capital appropriations. It lists US$19.442 billion for advanced-technology equipment, US$4.626 billion for equipment covering advanced packaging, mature and/or specialty capacity, US$6.051 billion for R&D and sustaining equipment, and US$10.807 billion for real estate and capitalized leases. The line items total US$40.926 billion at the filing’s precision, consistent with the approximately US$40.9267 billion November 10 approval. The US$4.626 billion line pools multiple purposes. It gives no standalone CoWoS or 3DFabric allocation, realized spending, output or customer delivery schedule. The disclosure adds allocation detail to an already announced approval. Evidence for the original packaging bottleneck trigger is still incomplete. The published stance and conviction are unchanged. The valuation figures reflect the historical report date. [Form 6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm) · [November board approval](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000797/tsm-boardx202611xx.htm)
 
 | Catalyst | Timing | Impact |
 |----------|--------|--------|
