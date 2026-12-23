@@ -3,6 +3,162 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "applovin-2026",
+      "signalId": "applovin-nevada-reincorporation-20261218",
+      "type": "facts",
+      "evidenceDate": "2026-12-18",
+      "title": {
+        "en": "AppLovin’s Nevada reincorporation takes effect",
+        "zh": "AppLovin 迁册内华达州生效"
+      },
+      "change": {
+        "en": "AppLovin’s Nevada reincorporation took effect, with one-for-one conversion in each share class and APP continuing to trade on Nasdaq.",
+        "zh": "AppLovin 迁册内华达州生效，两类股份一比一承继，APP 继续在纳斯达克交易。"
+      },
+      "meaning": {
+        "en": "The bylaws designate forums for certain disputes. Criteo’s proposed redomiciliation has its own transaction conditions, and the filing contains no ruling in Brownback or the Unity dispute.",
+        "zh": "章程细则为部分争议指定法院。Criteo 自身拟迁册另有交易条件；现有申报没有 Brownback 或 Unity 的裁决。"
+      },
+      "next": {
+        "en": "Check post-reincorporation court orders and Criteo transaction filings.",
+        "zh": "核对迁册后的案件命令及 Criteo 交易申报。"
+      },
+      "id": "research-d172e96d672f2809774e6c5a3d44cd5fd6ba65e1d77131d2ccc2637311a81ae6",
+      "publishedDate": "2026-12-23",
+      "company": "AppLovin",
+      "ticker": "APP"
+    },
+    {
+      "reportId": "cameco-2026",
+      "signalId": "cameco-ap1000-direct-final-rule-withdrawal-20261204",
+      "type": "facts",
+      "evidenceDate": "2026-12-04",
+      "title": {
+        "en": "NRC withdraws the direct final AP1000 renewal rule",
+        "zh": "美国 NRC 撤回 AP1000 认证续期直接最终规则"
+      },
+      "change": {
+        "en": "NRC withdrew the direct final design-certification renewal rule on December 4, 2026 and will address the adverse comment through the companion rulemaking.",
+        "zh": "NRC 于 2026 年 12 月 4 日撤回设计认证续期直接最终规则，并将在配套程序中回应反对意见。"
+      },
+      "meaning": {
+        "en": "The withdrawal adds uncertainty to the renewal timetable. DOE conditional financing is a separate process.",
+        "zh": "撤回使设计认证续期时点仍待确认。能源部附条件融资走独立程序。"
+      },
+      "next": {
+        "en": "Check the companion final rule and separately verify any signed DOE financing documents or funding.",
+        "zh": "核对配套提案最终规则，并另行核实美国能源部融资协议签署和资金拨付。"
+      },
+      "id": "research-5e132649e08d54415e399a75d380d7e3e3f3e898ff13155a4cf957ccaea72e98",
+      "publishedDate": "2026-12-23",
+      "company": "Cameco Corporation",
+      "ticker": "CCJ"
+    },
+    {
+      "reportId": "constellation-energy-2026",
+      "signalId": "constellation-pjm-2029-30-auction-20261222",
+      "type": "facts",
+      "evidenceDate": "2026-12-22",
+      "title": {
+        "en": "Constellation reports 18,625 MW cleared in PJM auction",
+        "zh": "Constellation 披露 PJM 拍卖中标 18,625 MW"
+      },
+      "change": {
+        "en": "Constellation’s December 22 Form 8-K reports that all of its PJM plants cleared the 2029/30 Base Residual Auction, totaling 18,625 MW, including 15,650 MW of nuclear and 2,975 MW of fossil and other capacity. The zone table shows about $338 per MW-day. Results take effect June 1, 2029.",
+        "zh": "Constellation 12 月 22 日提交的 8-K 披露，2029/30 交付年 PJM 基础剩余拍卖中，公司位于 PJM 的电厂全部中标，合计 18,625 MW，其中核电 15,650 MW、化石及其他电源 2,975 MW。分区表所列中标价格约为 338 美元／MW-日，结果自 2029 年 6 月 1 日生效。"
+      },
+      "meaning": {
+        "en": "The filing establishes a forward capacity result for the company’s PJM fleet. Constellation says nuclear capacity revenue is included in the gross-receipts calculation for the Production Tax Credit. The separately monitored one-time reliability backstop procurement still needs its own evidence.",
+        "zh": "该结果给出了公司 PJM 容量的远期清算读数。公司称核电容量收入计入生产税收抵免的总收入计算。原监测条件所指的 PJM 一次性可靠性兜底采购仍待单独核查。"
+      },
+      "next": {
+        "en": "Check the separate reliability backstop result and subsequent company disclosures for the tax-credit and realized capacity-revenue effects.",
+        "zh": "单独核查可靠性兜底采购的正式结果，并用公司后续披露核对税收抵免与实际容量收入。"
+      },
+      "id": "research-08941610dddde79b2edacb17110ea76ea946e91c11b6c2086e86dbe0170dc7cc",
+      "publishedDate": "2026-12-23",
+      "company": "Constellation Energy",
+      "ticker": "CEG"
+    },
+    {
+      "reportId": "kioxia-2026",
+      "signalId": "kioxia-provisional-parent-accounts-20261218",
+      "type": "facts",
+      "evidenceDate": "2026-12-18",
+      "title": {
+        "en": "Kioxia approves provisional parent-company accounts",
+        "zh": "铠侠批准母公司临时决算"
+      },
+      "change": {
+        "en": "Kioxia approved its provisional parent-company accounts, reporting ¥2.275321 trillion of April–November profit.",
+        "zh": "铠侠批准母公司临时决算，列示 4 至 11 月利润 2.275321 万亿日元。"
+      },
+      "meaning": {
+        "en": "The company includes the period’s profit or loss in the parent’s distributable amount, with no impact on consolidated fiscal-year results. This completes the accounting step for the repurchase facility.",
+        "zh": "公司将该期间损益纳入母公司可分配额，合并本财年业绩无影响。此事完成回购安排中的会计步骤。"
+      },
+      "next": {
+        "en": "Verify shares repurchased, the amount paid and any ADS terms from subsequent issuer disclosures.",
+        "zh": "用后续发行人公告核对实际买回股数、金额和 ADS 条款。"
+      },
+      "id": "research-c895e911c7b080bc6b9289973554deb558c7ef132d2fd9116cb58c1483e580b5",
+      "publishedDate": "2026-12-23",
+      "company": "Kioxia Holdings",
+      "ticker": "285A.T"
+    },
+    {
+      "reportId": "tsmc-2026",
+      "signalId": "tsmc-november-capital-appropriation-breakdown-20261223",
+      "type": "facts",
+      "evidenceDate": "2026-12-23",
+      "title": {
+        "en": "TSMC discloses November capital appropriation breakdown",
+        "zh": "台积电披露 11 月资本拨款分项"
+      },
+      "change": {
+        "en": "TSMC’s December 23 Form 6-K gives the breakdown of November board-approved capital appropriations. It lists US$19.442 billion for advanced-technology equipment, US$4.626 billion for equipment covering advanced packaging, mature and/or specialty capacity, US$6.051 billion for R&D and sustaining equipment, and US$10.807 billion for real estate and capitalized leases. The line items total US$40.926 billion at the filing’s precision, consistent with the approximately US$40.9267 billion November 10 approval. The US$4.626 billion line pools multiple purposes. It gives no standalone CoWoS or 3DFabric allocation, realized spending, output or customer delivery schedule.",
+        "zh": "台积电于 12 月 23 日提交的 6-K 列出 11 月董事会批准的资本拨款明细。先进制程设备为 194.42 亿美元，先进封装、成熟及／或特殊制程设备合计 46.26 亿美元，研发与维持性设备 60.51 亿美元，房地产及资本化租赁资产 108.07 亿美元。按申报披露精度合计 409.26 亿美元，与 11 月 10 日披露的约 409.267 亿美元一致。46.26 亿美元涵盖多种用途，原文没有提供 CoWoS 或 3DFabric 单列金额、实际支出、产出或客户交付时间。"
+      },
+      "meaning": {
+        "en": "The disclosure adds allocation detail to an already announced approval. Evidence for the original packaging bottleneck trigger is still incomplete.",
+        "zh": "该申报补充了此前资本拨款的用途分项。原先进封装瓶颈触发条件仍待核实。"
+      },
+      "next": {
+        "en": "Check issuer disclosures for packaging-only spending, realized capacity and customer delivery, alongside HBM and substrate evidence.",
+        "zh": "继续核对封装单独支出、实际产能、客户交付，以及 HBM 和基板供给。"
+      },
+      "id": "research-8e09fbee93acde52cb5a8678a8ffda83fb074ac94c42001a0c7c36b819371678",
+      "publishedDate": "2026-12-23",
+      "company": "Taiwan Semiconductor Manufacturing Company",
+      "ticker": "TSM"
+    },
+    {
+      "reportId": "vistra-2026",
+      "signalId": "vistra-pjm-2029-30-auction-20261222",
+      "type": "facts",
+      "evidenceDate": "2026-12-22",
+      "title": {
+        "en": "Vistra reports about 12,529 MW cleared in PJM auction",
+        "zh": "Vistra 披露 PJM 拍卖中标约 12,529 MW"
+      },
+      "change": {
+        "en": "Vistra’s December 22 Form 8-K reports 12,528.90 MW cleared for PJM delivery year 2029/30 at a weighted $337.83 per MW-day. Against the prior delivery year’s 10,924 MW and $325.00 per MW-day reported in its Q3 Form 10-Q, cleared volume rose about 14.7% and the clearing price rose about 3.9%. The fleets differ: the Cogentrix acquisition closed on October 30, 2026, so the volume increase is not like-for-like.",
+        "zh": "Vistra 12 月 22 日提交的 8-K 披露，2029/30 交付年 PJM 容量拍卖中标 12,528.90 MW，加权清算价为 337.83 美元／MW-日。相较公司 Q3 10-Q 披露的 2028/29 交付年 10,924 MW 和 325.00 美元／MW-日，中标容量增加约 14.7%，清算价上升约 3.9%。两次机组范围不同：Cogentrix 收购于 2026 年 10 月 30 日完成，中标量增幅并非同口径增长。"
+      },
+      "meaning": {
+        "en": "These results cover different forward PJM delivery years. The contribution of data-center load to pricing, the Texas capacity premium and the gas-specific split remain unresolved, leaving the overall trigger reading unclear.",
+        "zh": "这是两个不同远期交付年的 PJM 容量读数。数据中心负荷对价格的独立贡献、Texas 容量溢价和燃气分项仍待核实，整体触发读数维持不明。"
+      },
+      "next": {
+        "en": "Review later segment disclosures for gas capacity cleared, realized Texas margins and actual capacity revenue by delivery year.",
+        "zh": "核对后续分部披露中的燃气资产中标容量、Texas 已实现利润与各交付年度实际容量收入。"
+      },
+      "id": "research-ccbfb8221c0ae800ec00b5e19474c49d4486452ab8a8d3c078b4a2c263dd5288",
+      "publishedDate": "2026-12-23",
+      "company": "Vistra",
+      "ticker": "VST"
+    },
+    {
       "reportId": "aaoi-2026",
       "signalId": "aaoi-authorized-common-shares-proxy-20261221",
       "type": "facts",
