@@ -107,6 +107,32 @@
       "ticker": "285A.T"
     },
     {
+      "reportId": "sofi-2026",
+      "signalId": "sofi-q3-2026-capital-baseline-20261105",
+      "type": "facts",
+      "evidenceDate": "2026-11-05",
+      "title": {
+        "en": "SoFi coverage begins: CET1 falls to 16.9% as lending grows",
+        "zh": "SoFi 首覆｜贷款快速增长，核心一级资本充足率降至 16.9%"
+      },
+      "change": {
+        "en": "Risk-weighted assets rose from $37.2B to $56.2B in the first nine months of 2026, and CET1 fell from 22.8% to 16.9%. Brokered deposits reached 15.2% of the total, against 10.0% in June.",
+        "zh": "2026 年前九个月，风险加权资产从 372 亿美元增至 562 亿美元，核心一级资本充足率从 22.8% 降到 16.9%。经纪存款占比从 6 月末的 10.0% 升至 15.2%。"
+      },
+      "meaning": {
+        "en": "Growth relies mainly on SoFi’s own balance sheet, so its pace decides how fast capital is used. There is no regulatory capital pressure today.",
+        "zh": "增长主要靠自己的资产负债表，增速决定资本消耗的快慢。目前没有监管资本压力。"
+      },
+      "next": {
+        "en": "Check the total capital ratio and 2027 guidance in the fourth-quarter report, then the platform fee rate and brokered deposits in the annual report.",
+        "zh": "四季报核对总资本充足率和 2027 年指引，年报核对平台费率和经纪存款。"
+      },
+      "id": "sofi-20261223",
+      "publishedDate": "2026-12-23",
+      "company": "SoFi Technologies",
+      "ticker": "SOFI"
+    },
+    {
       "reportId": "tsmc-2026",
       "signalId": "tsmc-november-capital-appropriation-breakdown-20261223",
       "type": "facts",
