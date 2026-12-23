@@ -1,7 +1,7 @@
 # Lumentum (LITE) Deep Research Report — Laser Economics, Architecture Migration and Growth Pricing
 
 Coverage date: 2026-10-19
-Last updated: 2026-12-04
+Last updated: 2026-12-22
 Ticker: NASDAQ: LITE
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 Reporting period: FY2026, ended 2026-06-27, incorporating issuer updates available through 2026-10-19. Common price anchor: the completed U.S. regular-session close on 2026-10-16. Dollar amounts are USD millions (M) unless specified; B denotes billions. Actual results, company objectives and research assumptions are identified separately.
@@ -285,6 +285,8 @@ The base case's **58.5%** three-year revenue CAGR and roughly fourfold FY2026 re
 **Appeal:** The close is near the main grid's $818 discounted reading at 8%, easing the valuation burden, but leaving little room for execution and multiple error. LITE has stronger demonstrated operating profits than AAOI and more concentrated high-value laser growth, yet its same-day sales multiple substantially exceeds COHR's. Prioritize research and cash evidence; the stance is neutral-watch. Rapid business growth or a recent share-price decline alone does not establish cheapness.
 
 ## 9. Catalysts and Monitoring Checklist <!-- report-module:catalysts -->
+
+> **2026-12-22 Marvell and Lumentum schedule merger votes for February 9, 2027**. On December 22 Marvell filed the definitive joint proxy statement and prospectus, and Lumentum filed its definitive proxy statement. Each company scheduled a special stockholder meeting for February 9, 2027 at 10 a.m. Pacific Time to consider its merger-related proposals. Both filings give the fixed exchange ratio of 4.500 Marvell common shares per Lumentum common share. The definitive filings set a date for the stockholder votes. Closing remains subject to stockholder and regulatory approvals and other conditions. Shipments, pricing and customer purchases in optical interconnects still require operating evidence. The published stance and conviction are unchanged. The valuation figures reflect the historical report date. [Filing 1](https://www.sec.gov/Archives/edgar/data/1835632/000110465926140110/tm2630233-11_424b3.htm) · [Filing 2](https://www.sec.gov/Archives/edgar/data/1633978/000110465926140133/tm2632407-1_defm14a.htm)
 
 | Timing | Catalyst | Evidence to verify |
 |---|---|---|
