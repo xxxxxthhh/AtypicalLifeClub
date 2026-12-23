@@ -3,7 +3,7 @@
 > **2026-10-31 review of monitoring**: Q2 FY2026 (released 2026-10-30) operating margin rose to 80.43% from Q1's 71.87%, so peak-margin-mean-reversion is within; capacity-discipline stays unclear (K3 site preparation and a capex plan, but no equipment-investment decision and no Samsung / SK / YMTC evidence in this window); h1-guidance-delivery, capital-returns-execution and nand-supply-gap are not re-graded in this factual pass.
 
 Coverage date: 2026-07-31
-Last updated: 2026-12-08
+Last updated: 2026-12-23
 Ticker: TSE: 285A
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence. All prices and market caps are point-in-time snapshots; financial figures follow the company's disclosed basis.
 
@@ -14,6 +14,8 @@ Disclaimer: This report is for informational and research purposes only. It does
 ---
 
 ## Executive Summary <!-- report-module:overview -->
+
+> **2026-12-18 · Kioxia approves provisional parent-company accounts.** The board approved the November 30 provisional close. The parent-only statements show ¥2.275321 trillion of profit for April through November, which the company says is included in its distributable amount. Kioxia reports no effect on consolidated results for the fiscal year ending March 2027. This completes the accounting step described in the December 4 repurchase authorization. Actual repurchases and ADS offering terms still require separate disclosures. The report retains its historical valuation basis and published stance and conviction. [Provisional close](https://ssl4.eir-parts.net/doc/285A/tdnet/2931391/00.pdf) · [Repurchase authorization](https://ssl4.eir-parts.net/doc/285A/tdnet/2926372/00.pdf)
 
 > **2026-12-04 capital update.** Kioxia Holdings’ board authorized Tokyo Stock Exchange purchases of up to 400 million common shares (25.0% of outstanding shares excluding treasury shares as of November 30), subject to a ¥2.2 trillion cash ceiling, from December 21, 2026 through March 31, 2027. Kioxia says it received dividends from a consolidated subsidiary and, once provisional account closing is completed in December, expects a ¥2.2149 trillion profit for the April 1–November 30 closing period to be included in the distributable amount. In a separate notice it said it had confidentially submitted a draft Form F-1 for a proposed U.S. ADS listing and offering. Timing, size and price are undetermined and the proposal remains subject to SEC review and other conditions. The company intends to use some or all of the acquired treasury shares in the offering and some or all of the offering proceeds for repurchases to offset dilution. Actual purchases, offering terms and the net effect on cash and outstanding shares remain open. The report retains the September 29 historical valuation basis and the published stance and conviction. [Buyback authorization](https://ssl4.eir-parts.net/doc/285A/tdnet/2926372/00.pdf) · [Draft ADS registration](https://ssl4.eir-parts.net/doc/285A/tdnet/2926374/00.pdf)
 
