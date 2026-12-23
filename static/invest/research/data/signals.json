@@ -9272,5 +9272,28 @@
     "monitoringRefs": [
       "cameco-2026:westinghouse-doe-conversion"
     ]
+  },
+  {
+    "id": "applovin-nevada-reincorporation-20261218",
+    "date": "2026-12-18",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "AppLovin 迁册内华达州生效",
+      "en": "AppLovin’s Nevada reincorporation takes effect"
+    },
+    "detail": {
+      "zh": "AppLovin 于 12 月 18 日迁册内华达州，原 A 类和 B 类股一比一转换，A 类股继续以 APP 交易。新章程细则为部分派生诉讼及内部事务相关索赔指定法院。Brownback 和 Unity 的实际程序变化仍待案件原始记录确认，Criteo 自身拟迁册美国另有交易条件。 https://www.sec.gov/Archives/edgar/data/1751008/000175100826000082/app-20261218.htm https://www.sec.gov/Archives/edgar/data/1751008/000175100826000082/exhibit32-bylawsofapplovin.htm https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026d8k.htm",
+      "en": "AppLovin reincorporated in Nevada on December 18. Existing Class A and B shares converted one-for-one and Class A continues to trade as APP. The new bylaws designate forums for certain derivative and internal-affairs claims. Any procedural effect on Brownback or Unity requires case records. Criteo’s proposed U.S. redomiciliation has its own transaction conditions. https://www.sec.gov/Archives/edgar/data/1751008/000175100826000082/app-20261218.htm https://www.sec.gov/Archives/edgar/data/1751008/000175100826000082/exhibit32-bylawsofapplovin.htm https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026d8k.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "APP"
+    ],
+    "reportIds": [
+      "applovin-2026"
+    ],
+    "monitoringRefs": [
+      "applovin-2026:litigation-unity-dispute"
+    ]
   }
 ]
