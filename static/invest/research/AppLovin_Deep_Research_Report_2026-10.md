@@ -1,13 +1,15 @@
 # AppLovin Corporation (NASDAQ: APP) Deep Research Report
 
 Coverage date: 2026-10-02
-Last updated: 2026-12-17
+Last updated: 2026-12-23
 Ticker: NASDAQ: APP
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## 1. Executive Summary and Current View <!-- report-module:overview -->
+
+> **2026-12-18 · AppLovin’s Nevada reincorporation takes effect.** Its Form 8-K puts the effective time at 11:11 a.m. Pacific. Existing Class A and Class B shares converted one-for-one into the corresponding Nevada classes, and Class A continues to trade on Nasdaq as APP. Section 9.5 of the new bylaws specifies Nevada forums for certain derivative and internal-affairs claims, subject to legal limits and written consent. The filing provides no ruling in Brownback or the Unity dispute. Criteo’s own proposed U.S. redomiciliation remains a distinct step under the December 16 put option agreement. Track case orders and subsequent transaction filings. The report retains its historical valuation basis and the published stance and conviction. [Form 8-K](https://www.sec.gov/Archives/edgar/data/1751008/000175100826000082/app-20261218.htm) · [Bylaws](https://www.sec.gov/Archives/edgar/data/1751008/000175100826000082/exhibit32-bylawsofapplovin.htm) · [Criteo agreement disclosure](https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026d8k.htm)
 
 > **2026-12-16 · AppLovin signs a put option agreement for a proposed Criteo acquisition** On December 16 AppLovin signed a put option agreement under which Criteo may require AppLovin to sign the proposed merger agreement after the French works-council consultation and U.S. redomiciliation, subject to the option terms. The proposed consideration is $27.50 per share in cash. The companies put the equity value at about $1.5 billion, or about $1.2 billion net of Criteo’s September 30 cash and marketable securities, and expect to fund the deal from cash on hand. The proposal adds a possible route to expand consumer advertising through Criteo’s advertiser network and European presence. The option does not establish a signed merger agreement or a closing, and the disclosure gives no quarterly consumer advertiser spending or revenue reading. Track the consultation and redomiciliation, option exercise, a signed merger agreement, and shareholder and regulatory approvals. The report retains its historical valuation basis. The published stance and conviction are unchanged. [Form 8-K](https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026d8k.htm) · [Joint release](https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026dex991.htm)
 
