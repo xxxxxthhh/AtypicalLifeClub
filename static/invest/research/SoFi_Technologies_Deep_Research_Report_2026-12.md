@@ -53,11 +53,11 @@ The Loan Platform Business (LPB) originates loans for asset managers and other t
 | Platform fees ($M) | 146.1 | 166.6 | 113.6 | 107.2 | 115.9 |
 | Fee rate | 4.51% | 4.70% | 4.04% | 3.55% | 3.35% |
 
-Third-quarter volume was up 7% from a year earlier and fees were down 21%. The 10-Q attributes the fee decline to lower rates. On the third-quarter call the CFO said monetization depends on asset mix, supply and demand, and the timing and structure of new partnerships, and "will fluctuate from time to time". The CFO added that take rates were strong so far in the fourth quarter. The loan-transfer note in the 2026 annual report will test that. [2,3]
+Third-quarter volume was up 7% from a year earlier and fees were down 21%. The 10-Q attributes the fee decline to lower rates. On the third-quarter call the CFO said monetization depends on asset mix, supply and demand, and the timing and structure of new partnerships, and "will fluctuate from time to time". The CFO added that take rates were strong so far in the fourth quarter. That comment covered the whole platform, including home equity and small-business loans. The loan-transfer note in the 2026 annual report can check only the personal loan part. Fees in the table include newly recognized servicing assets, the amount transferred includes accrued interest, and Q4 2025 is the full year less nine months. [2,3,4,7,9,11]
 
 ### SoFi is keeping a larger share of its personal loans
 
-Personal loan originations were $12.6B in the third quarter, up 69%. About $9.0B stayed on SoFi's balance sheet, so the retained share rose from about 55% a year earlier to about 72%. Nearly all of the roughly $5.1B increase was retained. Student loan originations were $2.9B, up 96%, and home loans were $1.36B. [1,2]
+Personal loan originations were $12.6B in the third quarter, up 69%. About $9.0B did not go to third parties through the platform, a share that rose from about 55% a year earlier to about 72%. Nearly all of the roughly $5.1B increase falls in that group. This is before whole-loan sales and repayments; SoFi also sold about $175M of whole personal loans in the third quarter of 2025. Student loan originations were $2.9B, up 96%, and home loans were $1.36B. [1,2,34]
 
 In January the CFO explained that loans kept on the balance sheet earn the highest total return. In April the CEO said the platform mostly takes loans SoFi would not otherwise have held. [28,29] That holds together as long as capital is cheap. With the share price down from the December 2025 offering price of $27.50 to $12.98, raising more equity now costs existing holders much more.
 
@@ -110,7 +110,7 @@ SoFi has the lowest current return and the highest multiple in the table. There 
 | Tangible book value per share, period end | $3.47 | $3.61 | $4.47 | $7.01 | $7.48 |
 | CET1, period end | 20.3% | 15.0% | 16.0% | 22.8% | 16.9% |
 
-FY2024 net income includes a $258.4M release of a deferred tax valuation allowance; adjusted net income was $227.2M. The FY2025 tax rate was only 8.5%, and it reached 24.2% in the third quarter of 2026. Pre-tax income is the cleaner measure. It rose from $340.5M to $721.7M in the first nine months, up 112%. This is the strongest number on the bull side. [1,4,5,32]
+FY2024 net income includes a $258.4M release of a deferred tax valuation allowance; adjusted net income was $227.2M. The FY2025 tax rate was only 8.5%, and it reached 24.2% in the third quarter of 2026. Pre-tax income is the cleaner measure. It rose from $340.5M to $721.7M in the first nine months, up 112%. This is the strongest number on the bull side. [1,4,5,31,32]
 
 ### How fast capital is being used
 
@@ -143,13 +143,13 @@ The reported annualized net charge-off rate on personal loans is 2.26%. It leave
 | Net charge-offs plus delinquent principal sold ($M) | 227.3 | 239.2 | 259.7 | 260.7 | 264.0 |
 | Same amount over the average balance two quarters earlier | 4.90% | 5.15% | 5.02% | 4.94% | 4.58% |
 
-The third quarter reconciles. Net charge-offs of $174.0M plus $90.0M of delinquent principal sold, annualized over the average balance, is 3.42%. A new loan is charged off only after 120 days of missed payments, so a 46% increase in balances enlarges the denominator first. Measured against the balance two quarters earlier, the improvement shrinks from about 0.8 percentage points on the company's basis to about 0.3. Credit is improving, though more slowly than the headline suggests.
+The third quarter reconciles. Net charge-offs of $174.0M plus $90.0M of delinquent principal sold, annualized over the average balance, is 3.42%. A new loan is charged off only after 120 days of missed payments, so a 46% increase in balances enlarges the denominator first. On this simple measure of net charge-offs plus principal sold, the rate fell about 0.88 percentage points from a year earlier on current balances, and about 0.33 points on balances two quarters earlier. That is consistent with improving credit but does not separate the effects of loan age and recoveries. The company's estimate includes recoveries, and our trigger uses the company's figure.
 
-Personal loan principal 90 or more days past due rose from $104.0M at the end of June to $130.7M at the end of September, up 26% in one quarter while balances grew 18%. As a share of principal it moved from 0.40% to 0.42%. The vintage data are more encouraging. Loans from the fourth quarter of 2022 to the fourth quarter of 2025 have lost 4.71% cumulatively with 33% of principal still outstanding. The 2017 vintage had lost 6.62% at the same point. The company keeps its assumption of a 7% to 8% maximum cumulative loss. [1,2,5,6,10]
+Personal loan principal 90 or more days past due rose from $104.0M at the end of June to $130.7M at the end of September, up 26% in one quarter while balances grew 18%. As a share of principal it moved from 0.40% to 0.42%. The vintage data are more encouraging. Loans from the fourth quarter of 2022 to the fourth quarter of 2025 have lost 4.71% cumulatively with 33% of principal still outstanding. The 2017 vintage had lost 6.62% at the same point. The company keeps its assumption of a 7% to 8% maximum cumulative loss. [1,2,5,6,7,8,10]
 
 ### What sets the price of loans held at fair value
 
-Personal and student loans are carried at fair value, about $50.7B in total. There were no whole-loan sales of performing personal or student loans in the first nine months of 2026. A year earlier there were $1,488.9M of personal and $405.5M of student loan sales. The marks therefore lack a cash sale of the company's own comparable loans this year. Platform transfers and securitization spreads offer indirect support, but those loans were originated for the buyers. [2]
+Personal and student loans are carried at fair value, about $50.7B in total. SoFi sold no performing whole loans from its own personal or student books in the first nine months of 2026. A year earlier it did, for cash proceeds of $1,488.9M and $405.5M. The marks therefore lack a cash sale of the company's own comparable loans this year. Platform transfers and securitization spreads offer indirect support, but those loans were originated for the buyers. [2]
 
 | Valuation input | Q3 2025 | Q4 2025 | Q2 2026 | Q3 2026 |
 |---|---:|---:|---:|---:|
@@ -162,7 +162,7 @@ Personal and student loans are carried at fair value, about $50.7B in total. The
 
 The implied spread is our calculation: the discount rate less the benchmark the company discloses. It narrowed over the year, which raises the marks. The default assumption rose over the same period, which lowers them. The third-quarter release attributes the higher discount rate to benchmarks and does not mention the narrower spread. Spreads on third-party securitizations also narrowed, from 86 to 91 basis points in Q2 to 83 basis points. The direction therefore has market support, but the size cannot be verified from public documents. [1,5,6]
 
-The interest rate swaps SoFi uses would not help if spreads widen, because they hedge the benchmark. Scaling the rate-sensitivity table in the 10-Q, a 25 basis point widening would lower fair values by about $308M, or about 41 basis points of CET1. A 50 basis point widening would lower them by about $615M. Third-quarter pre-tax income was $317.8M. The table includes about $4.7B of available-for-sale securities whose price changes bypass the income statement, so the hit to pre-tax income would be somewhat smaller. These are our estimates. The company does not disclose spread sensitivity.
+The interest rate swaps SoFi uses would not help if spreads widen, because they hedge the benchmark. The company does not disclose spread sensitivity. The 10-Q gives only the effect of a 100 basis point rise in benchmark rates, a $1,230.3M fall in the fair value of the assets covered. Besides loans, those assets include servicing rights, securitization investments and about $4.7B of available-for-sale securities, whose price changes bypass the income statement. The bear case in Section 8 uses half that figure, $615M, as an assumed valuation loss. It is a stress amount on the severe side and does not measure the effect of spreads. Third-quarter pre-tax income was $317.8M. [1,2]
 
 Hedge gains of $734.2M in the third quarter, including $684.2M from swaps, offset most of the more than $800M of fair value losses on loans. The CFO said the hedges covered the move in benchmark rates and the rest came from inputs they are not designed to cover. [3] The disclosed $1,230.3M decline in fair value for a 100 basis point rise in rates covers only assets as the filing words it, so it should not be read as a net loss. A 10% relative increase in credit losses would cost $257.7M before tax. [2]
 
@@ -175,7 +175,7 @@ Hedge gains of $734.2M in the third quarter, including $684.2M from swaps, offse
 | Brokered share | 3.7% | 3.1% | 10.0% | 15.2% |
 | Other deposits | 36,103 | 38,999 | 41,010 | 43,516 |
 
-Deposits grew $5.8B in the third quarter and 57% of that was brokered. The earnings release says growth included "strong growth in member deposits"; the brokered figure is in a footnote to the deposit note in the 10-Q. On the call the CEO said it is "actually cheaper" to fund the business with brokered deposits than with SoFi Money deposits, and described the member rate as an acquisition tool. The CFO said the choice weighs the marginal cost of new funding against repricing the whole member deposit base. Neither gave a figure. Average costs in the 10-Q show the other side: 3.93% for time deposits and 3.12% for savings. Of the time deposits, $4,238.4M matures in the rest of 2026 and must be renewed at rates that reflect the hikes. [2,3,7,9]
+Deposits grew $5.8B in the third quarter and 57% of that was brokered. The earnings release says growth included "strong growth in member deposits"; the brokered figure is in a footnote to the deposit note in the 10-Q. On the call the CEO said it is "actually cheaper" to fund the business with brokered deposits than with SoFi Money deposits, and described the member rate as an acquisition tool. The CFO said the choice weighs the marginal cost of new funding against repricing the whole member deposit base. Neither gave a figure. Average costs in the 10-Q show the other side: 3.93% for time deposits and 3.12% for savings. At the end of September, $4,238.4M of time deposits was due to mature by year-end. The cost of renewing or replacing it depends on market rates at the time. [2,3,7,9]
 
 The company describes its balance sheet as "liability sensitive". A 100 basis point rise in rates would cut net interest income over the next twelve months by $197.5M, against $92.6M at the start of the year. The Federal Reserve raised rates in September and December to a range of 4.00% to 4.25%, and the December projections put the median at 4.6% for the end of 2027. SoFi's 2027 guidance already assumes two hikes. [2,3,17,18]
 
@@ -198,11 +198,11 @@ A goodwill impairment would not reduce tangible book value but would hit GAAP ea
 
 Muddy Waters published a short report on 2026-03-17. It alleged at least $312M of unrecorded borrowing, a personal loan charge-off rate of about 6.1%, and 2025 adjusted EBITDA of $103M instead of $1,054M. The firm was short at the time and said it would cover most of its position after publishing. SoFi replied the same day that the report was "factually inaccurate and misleading" and said it would explore legal action. It did not answer point by point. The legal note in the Q3 10-Q lists one proposed class action, over a customer cash sweep program. It discloses no lawsuit, restatement or regulatory inquiry related to the short report. We did not search court dockets. [2,14,15]
 
-We can check only one item. Part of the charge-off difference comes from sales of delinquent loans, and SoFi itself gives a figure with those added back. The report's higher estimate also counts losses in off-balance-sheet entities, so the two are measured differently. The unrecorded borrowing claim turns on transaction documents, and public information is not enough to settle it. This is one reason conviction stays low.
+We can check only part of this. After the March 17 response, the CFO answered the borrowing claim directly on the April 29 call. The CFO said SoFi sold a secured loan to JPMorgan through a special purpose entity in September 2024, that JPMorgan controlled the entity at the time, and that SoFi derecognized the loan after obtaining an independent true-sale opinion. The 10-Q for that quarter reports a secured loan sold at par with $312.5M of principal and accrued interest. The company also said capitalized marketing costs reduce EBITDA as they are amortized. We have not seen the agreement or the legal opinion and cannot judge the accounting independently. On charge-offs, the short seller's 6.1% is an estimate for all of 2025 and includes losses in off-balance-sheet entities, so it should not be compared directly with 3.4% for the third quarter. [14,28,33]
 
 ## 4. Management and governance <!-- report-module:management -->
 
-Anthony Noto has been CEO since 2018 and Christopher Lapointe CFO since 2020. Revenue and adjusted EBITDA have beaten the initial annual guidance every year since FY2023. Against the 2026 targets set in January 2024, revenue should finish about 24% above the top of the range. Adjusted EPS of about $0.61 falls in the lower half of $0.55 to $0.80, a target set on a GAAP basis. Technology Platform revenue is about half of what was implied then. Execution has been good, and most of the excess came from lending. [1,4,31]
+Anthony Noto has been CEO since 2018 and Christopher Lapointe CFO since 2020, counting time before the listing. Revenue and adjusted EBITDA have beaten the initial annual guidance every year since FY2023. For 2024 we use the implied initial revenue range that the company confirmed in its first-quarter release. Against the 2026 targets set in January 2024, revenue should finish about 24% above the top of the range. Adjusted EPS of about $0.61 falls in the lower half of $0.55 to $0.80, a target set on a GAAP basis. Technology Platform revenue is about half of what was implied then. Execution has been good, and most of the excess came from lending. [1,4,12,31]
 
 | Capital event | Shares | Price | Compared with $12.98 |
 |---|---:|---:|---:|
@@ -235,19 +235,19 @@ Other governance points:
 
 **Guidance for 2027 came a quarter early.** It calls for adjusted net revenue of about $6.4B, up 27%, adjusted net income of about $1.28B and EPS of about $0.90, assuming two rate hikes and a 24% tax rate. At $12.98 that is 14.4 times earnings. Consolidated revenue and adjusted EBITDA have beaten initial guidance every year since FY2023. [1,3,31]
 
-**Slower loan growth would free up capital.** Management says more of 2027 growth will come from home loans and student loan refinancing, and that personal loans will not repeat their 2026 increase. Home loans are usually sold: $1.43B in the third quarter, at 103.6% of principal. In the base case of Section 8, CET1 is about 14.3% at the end of 2028 and worries about another offering would fade. Faster growth in the bull case takes it to about 13.6%.
+**Slower loan growth would free up capital.** Management says more of 2027 growth will come from home loans and student loan refinancing, and that personal loans will not repeat their 2026 increase. Home loans are usually sold: $1.43B in the third quarter, at 103.6% of principal. In the base case of Section 8, CET1 is about 14.3% at the end of 2028 and worries about another offering would ease. Faster growth in the bull case takes it to about 13.6%.
 
 **Some of the risk is in the price.** The stock is 55.7% below its 2026 closing high of $29.28 on January 5 and 59.7% below its record close in November 2025. From the day before the third-quarter report to December 22, SoFi fell 10.2% and the KRE regional bank ETF fell 16.7%. [16,27]
 
-The bull case needs three results together. Net income reaches about $1.75B in 2028, or EPS of about $1.23. The platform fee rate returns to around 4% while the personal loan loss rate with sales added back stays at or below 3.8%. And long-run ROTCE credibly heads toward 17%.
+The bull case needs three results together. Net income reaches about $1.75B in 2028, or EPS of about $1.25. The platform fee rate returns to around 4% while the personal loan loss rate with sales added back stays at or below 3.8%. And long-run ROTCE credibly heads toward 17%.
 
 ## 6. Bear case <!-- report-module:bullBear -->
 
 **Growth in 2026 borrowed from capital and from the denominator.** Risk-weighted assets grew faster than revenue, so each unit of capital produced less. Once loan balances stop growing quickly, the loss rate loses the help of the denominator and net interest income slows. Fourth-quarter guidance already shows signs of this. Revenue of about $1.375B is roughly level with the third quarter, and Lending at about $785M would be down 2.8%. Nobody asked why on the call and the company did not explain. [3]
 
-**Fair value can erase earnings in a single quarter.** A 50 basis point widening in spreads would cost about $466M after tax. A 10% rise in loss rates would cost a further $195M. If both happened, the $1.28B net income guidance for 2027 would fall to about $0.62B, before any effect from funding costs or slower business.
+**Fair value losses could erase about half a year of earnings.** Assume a $615M pre-tax valuation loss plus the $258M cost of a 10% relative rise in loss rates, with no overlap and both booked in 2027. At a 24% tax rate, the $1.28B net income guidance for 2027 would fall to about $0.62B, before any effect from funding costs or slower business.
 
-**Funding is changing.** New money increasingly comes from brokered deposits. SoFi's time deposits are short: $4.24B of $7.65B matures by the end of 2026 and must be renewed at market rates. The savings rate is SoFi's to set. [2]
+**Funding is changing.** New money increasingly comes from brokered deposits. SoFi's time deposits are short: $4.24B of $7.65B matures by the end of 2026, and the cost of renewing or replacing it depends on market rates at the time. The savings rate is SoFi's to set. [2]
 
 **Policy risk is in the tail but would hit directly.** Senator Warren, who is due to chair the Senate Banking Committee, plans to propose a cap on credit card rates, and President Trump has said he would support one. The public proposals cover credit cards. We found no text covering personal loans. If the scope widened to installment loans, SoFi's personal loans, with an average coupon of 12.78%, would be affected directly. If a cap covered only cards, banks might cut card limits and send borrowers to personal loans. It would also weaken the pitch of replacing expensive card debt with a cheaper loan. [21]
 
@@ -261,11 +261,13 @@ If SoFi resumed selling performing personal loans in the first half of 2027 at c
 |---|---|---|---|
 | Can capital fund itself? | Total capital 17.0%; risk-weighted assets +$7.5B in Q3 | Below 15.5% at the end of 2026, or below 14.5% at the end of Q1 2027, or a common stock offering | Q4 report in late January 2027, Q1 report in late April |
 | Is the credit improvement real? | About 3.4% with sales added back | Back to 4.2% or more in any quarter | Quarterly release |
-| Are the loan marks credible? | No performing whole-loan sale; 0.81% spread | A sale of performing personal loans more than 1 percentage point below the company's latest mark | Loan note in each 10-Q |
+| Are the loan marks credible? | No performing whole-loan sale; 0.81% spread | A whole-loan sale of performing personal loans more than 1.00 percentage point below the company's latest mark | Loan note in each 10-Q |
 | Can platform fees recover? | Personal loan fee rate 3.35% | Below 3.0% | 2026 annual report and Q1 2027 10-Q |
-| Is 2027 guidance solid? | Revenue about $6.4B, net income about $1.28B | Net income guidance cut below $1.15B | Q4 report and each quarterly update |
+| Is 2027 guidance solid? | Revenue about $6.4B, net income about $1.28B | Adjusted net income guidance cut below $1.15B | Q4 report and each quarterly update |
 
-We set these thresholds. If two of the five are triggered by the Q1 2027 report, we drop the assumption that internally generated capital can support growth and rebuild the valuation on the bear case. The capital lines come from growth in risk-weighted assets. At the third-quarter pace of $7.5B, total capital would be about 15.6% at the end of 2026 and about 14.5% at the end of Q1 2027. At the nine-month average of $6.3B it would be about 15.9% and 15.0%, and at $4.5B about 16.4% and 15.8%. Conversely, if total capital at the end of Q1 is at least 15.8%, the platform fee rate is at least 3.5% and the loss rate with sales added back is no higher than 3.6%, the concern that growth consumes too much capital is much weaker, and the long-run return in the base case needs to rise.
+We set these thresholds. The count runs from initiation through the day the Q1 2027 10-Q is published, inclusive, and adds up distinct tests. If two of the five are triggered, we drop the assumption that internally generated capital can support growth, rebuild the valuation on the bear case and downgrade. A downgrade takes priority over an upgrade. The sale price test looks only at comparable whole-loan sales of performing personal loans, measured against the company's latest disclosed mark excluding accrued interest. The loss rate is the company's estimate, which includes recoveries. Tests with no disclosure or no sale are marked pending.
+
+The capital lines are tested on reported total capital divided by risk-weighted assets, without rounding. They assume total capital grows by $342M in Q4 2026 and $395M in Q1 2027. If risk-weighted assets grow at the third-quarter pace of $7.5B, total capital would be about 15.6% at the end of 2026 and about 14.5% at the end of Q1 2027. At the nine-month average of $6.3B it would be about 15.9% and 15.0%, and at $4.5B about 16.3% and 15.8%. Conversely, if total capital at the end of Q1 is at least 15.8%, the platform fee rate is at least 3.5% and the loss rate with sales added back is no higher than 3.6%, the concern that growth consumes too much capital is much weaker, and the long-run return in the base case needs to rise.
 
 Gaps in disclosure also matter. The company does not give spread sensitivity, the total or maturity schedule of outstanding platform commitments, non-brokered wholesale deposits, or its 2027 assumptions for originations and share count. The segment growth rates in the 2027 guidance add up to about $6.7B, some $0.3B above the total. The CFO's explanation was a "slight uptick" in the corporate line. On the 1,331.4M adjusted diluted shares of the third quarter, $1.28B of net income would be about $0.96 per share. The guided $0.90 implies about 1,422M shares. The company has not explained the difference, and it is not evidence of a planned offering. [1,3]
 
@@ -287,7 +289,7 @@ Today's 1.74 times corresponds to long-run ROTCE of about 15.4%. The third quart
 
 ### Three cases to 2028-12-31
 
-The holding period is 2.03 years. The starting point is September tangible book value of $9,705M and 1,296.6M shares. Each year adds net income and stock compensation. Net income for Q4 2026 is $270M ($230M in the bear case). Stock compensation is $72M in that quarter and $290M to $320M a year after that. Common shares reach 1,363M, 1,369M and 1,379M at the end of 2028, or 1,398M, 1,375M and 1,379M with net dilution from options and convertible notes. Value per share is the multiple times total tangible book value, divided by diluted shares, so it is slightly below the product of the two columns in the table. The model leaves out other comprehensive income, which cut book value by $112.8M in the third quarter, so the result is generous if rates keep rising.
+The holding period is 2.03 years. The starting point is September tangible book value of $9,705M and 1,296.6M shares. Each year adds net income and stock compensation. Net income for Q4 2026 is $270M ($230M in the bear case). Stock compensation is $72M in that quarter. For 2027 and 2028 it is $300M/$320M, $300M/$310M and $290M/$290M in the bull, base and bear cases. Common shares reach 1,363M, 1,369M and 1,379M at the end of 2028, or 1,398M, 1,375M and 1,379M with net dilution from options and convertible notes. At an exit price P, net dilution in millions of shares is 13.332×max(1−7.98/P, 0) plus 91.260×max(1−14.54/P, 0), assuming these instruments are still outstanding and are not in the common share count. The sensitivity table recalculates dilution on every row, and 2028 EPS uses the same end-period diluted shares. Value per share is the multiple times total tangible book value, divided by diluted shares, so it is slightly below the product of the two columns in the table. The model leaves out other comprehensive income, which cut book value by $112.8M in the third quarter, so the result is generous if rates keep rising.
 
 | Case | 2027 / 2028 net income | 2028 ROTCE | Long-run ROTCE / growth → multiple | Tangible book per share, end 2028 (before dilution) | Value per share / annualized return | Weight |
 |---|---:|---:|---:|---:|---:|---:|
@@ -299,9 +301,9 @@ The weighted value is $13.69, 5.5% above today's price, or about +2.7% annualize
 
 **All three cases assume returns keep rising after 2028.** Long-run ROTCE is about 2 to 3 percentage points above the 2028 level. The reasons are a lower capital ratio, new business costs spread over more revenue and, in the bear case, credit losses returning to normal. None of this has been shown yet. If the market paid only for 2028 ROTCE, the cases would be worth $15.06, $11.02 and $4.14, for a weighted value of about $9.76, or about −13.1% a year.
 
-We checked capital in all three cases. Risk-weighted assets at the end of 2028 are set at $100B, $92B and $76B, which gives CET1 of about 13.6%, 14.3% and 15.6%. None needs new shares by the end of 2028. The bull case, though, ends near the 13.5% the CFO used to work out capacity, so later growth would have to come from current earnings. Revenue in 2028 is assumed at $8.1B, $7.5B and $6.4B, or about $9.0 for each $100 of average risk-weighted assets, below today's $10.5. The base case means risk-weighted assets grow only about $4.0B a quarter on average, more than a third slower than in the first nine months of 2026. If SoFi cannot do that, fundraising enters the valuation.
+We checked capital in all three cases. Risk-weighted assets at the end of 2028 are set at $100B, $92B and $76B, which gives CET1 of about 13.6%, 14.3% and 15.5%. None of the cases assumes a share issue, but an end-period ratio cannot rule out a funding need along the way or at the bank. The CFO's capacity example used a total capital ratio of 13.5%. The bull case ends close to that level, so later growth would have to come from current earnings. Revenue in 2028 is assumed at $8.1B, $7.5B and $6.4B, or about $9.0 for each $100 of average risk-weighted assets, below today's $10.5. The base case means risk-weighted assets grow only about $4.0B a quarter on average, more than a third slower than in the first nine months of 2026. If SoFi cannot do that, fundraising enters the valuation.
 
-Net income in the bear case has a source. Start from the $1.28B guided for 2027, subtract $466M for a 50 basis point spread widening and $195M for a 10% rise in loss rates, and the result is about $620M. The $780M for 2028 assumes the spread loss does not repeat, but revenue stays at the $6.4B guided for 2027 and the net margin is about 12%, against 20% in guidance. We weight the cases 20/50/30, with more on the downside than the upside. Earnings are very sensitive to spreads and loss rates, and the recent evidence on both funding and platform fees has weakened.
+Net income in the bear case is a stress assumption. Start from the $1.28B guided for 2027 and subtract the assumed $615M valuation loss and the $258M credit loss, taxed at 24%. The result is about $620M. The $780M for 2028 assumes the valuation loss does not repeat, but revenue stays at the $6.4B guided for 2027 and the net margin is about 12%, against 20% in guidance. We weight the cases 20/50/30, with more on the downside than the upside. Changes in loan values and loss rates can move earnings a lot, and the recent evidence on both funding and platform fees has weakened.
 
 ### Which assumptions change the answer
 
@@ -315,15 +317,15 @@ Net income in the bear case has a source. Start from the $1.28B guided for 2027,
 | 2028 net income $1,700M | $14.81 | +6.7% |
 | $1.5B offering at a net price of $12.35 | $14.87 | +7.0% |
 
-With the multiple held fixed, a few hundred million dollars of earnings changes book value little. In practice weaker earnings would also lower the multiple. At an unchanged 13.8 times earnings, 2028 net income of $1,200M would mean about $11.9 a share, not the $14.28 in the table. An 8% return needs about 1.57 times, or long-run ROTCE of about 14.4%. Breaking even needs about 1.34 times, or about 13.0%.
+With the multiple held fixed, a few hundred million dollars of earnings changes book value little. In practice weaker earnings would also lower the multiple. At an unchanged 13.6 times earnings, 2028 net income of $1,200M would mean about $11.9 a share, not the $14.28 in the table. An 8% return needs about 1.57 times, or long-run ROTCE of about 14.4%. Breaking even needs about 1.34 times, or about 13.0%.
 
-The offering row looks favorable because selling shares above book raises tangible book value per share. But 2028 EPS would fall from about $1.05 to about $0.97, and returns would be lower. If an offering followed a deterioration in credit, at a price below book, the conclusion would reverse. That is why we treat an offering as a trigger rather than a neutral event.
+The offering row looks favorable because selling shares above book raises tangible book value per share. But 2028 EPS would fall from about $1.07 to about $0.98, and returns would be lower. If an offering followed a deterioration in credit, at a price below book, the conclusion would reverse. That is why we treat an offering as a trigger rather than a neutral event.
 
 | Weights (bull / base / bear) | Weighted value | Annualized return |
 |---|---:|---:|
 | 20 / 50 / 30, used here | $13.69 | +2.7% |
 | 30 / 40 / 30 | $14.29 | +4.9% |
-| 30 / 50 / 20 | $14.98 | +7.4% |
+| 30 / 50 / 20 | $14.98 | +7.3% |
 | 20 / 40 / 40 | $13.00 | +0.1% |
 
 All four sets fall below 8%, though not by much: 35/45/20 would give about +8.4%, and 15/45/40 about −1.1%. The cost of equity matters more. At 10% the weighted return is about +11.7% a year, and at 12% about −4.6%.
@@ -334,7 +336,7 @@ Guidance for 2027 implies about 1,422M shares, more than the 1,375M in our base 
 
 ### Cross-check on earnings
 
-The base case value of $14.57 is 13.8 times 2028 EPS of about $1.05. On annualized third-quarter GAAP EPS, the five other lenders in the table trade at about 6 to 8 times earnings and SoFi at 18.0 times. Even on the company's $0.90 EPS guidance for 2027, SoFi trades at 14.4 times. Applying 6 to 8 times to $0.90 gives only $5.4 to $7.2. Today's price still carries a clear growth premium. [1,16,20]
+The base case value of $14.57 is 13.6 times 2028 EPS of about $1.07. On annualized third-quarter GAAP EPS, the five other lenders in the table trade at about 6 to 8 times earnings and SoFi at 18.0 times. Even on the company's $0.90 EPS guidance for 2027, SoFi trades at 14.4 times. Applying 6 to 8 times to $0.90 gives only $5.4 to $7.2. Today's price still carries a clear growth premium. [1,16,20]
 
 In January the company set medium-term targets of at least 30% compound revenue growth and 38% to 42% compound adjusted EPS growth from 2025 to 2028. That means 2028 revenue of about $7.89B and EPS of $1.02 to $1.12. None of the three quarterly releases in 2026 has restated the target. [5,29]
 
@@ -344,8 +346,8 @@ In January the company set medium-term targets of at least 30% compound revenue 
 |---|---|---|
 | 2027-01-18 | GENIUS Act and OCC rule take effect | The SoFiUSD stablecoin must move to an approved subsidiary or obtain a waiver. Only $73.5M was outstanding at the end of September, so the effect on earnings is small [2,22] |
 | 2027-01-26 to 27 | Federal Reserve meeting | Whether hikes run ahead of the two SoFi assumed for the year |
-| Late January 2027, not announced | Q4 2026 results | Capital ratio, brokered deposits, Q4 revenue of about $1.375B, 2027 guidance |
-| February 2027, not announced | 2026 annual report | Goodwill test, platform fee rate, whole-loan sales |
+| Late January 2027, not announced | Q4 2026 results | Capital ratio, total deposits, Q4 revenue of about $1.375B, 2027 guidance |
+| February 2027, not announced | 2026 annual report | Goodwill test, platform fee rate, brokered deposits, whole-loan sales |
 | March to April 2027 | Two-year platform agreements reach two years | The Blue Owl agreement (up to $5B, announced 2025-03-13) and a $1.2B agreement linked to a Fortress and Edge Focus venture (announced 2025-04-17) both run two years; actual expiry dates are not disclosed [24] |
 | Late April 2027, not announced | Q1 2027 results | Main test window for Section 7; the lost technology client drops out of the comparison |
 
@@ -355,7 +357,8 @@ In January the company set medium-term targets of at least 30% compound revenue 
 |---|---:|---:|
 | Holding company total capital ratio | 17.0% | <15.5% at the end of 2026, or <14.5% at the end of Q1 2027, or a common stock offering |
 | Personal loan loss rate with sales added back | about 3.4% | ≥4.2% |
-| Personal loan implied spread / whole-loan sale | 0.81% / none | Spread ≤0.60%, or a sale more than 1 percentage point below the latest mark |
+| Sale price of performing personal whole loans | No sale | More than 1.00 percentage point below the latest mark |
+| Personal loan implied spread (warning) | 0.81% | ≤0.60% |
 | Personal loan platform fee rate | 3.35% | <3.0% |
 | Brokered share of deposits | 15.2% | >20% |
 | 2027 adjusted net income guidance | about $1.28B | <$1.15B |
@@ -366,9 +369,9 @@ The implied spread, brokered deposit, Technology Platform and rate cap lines are
 
 ## 10. Conclusion <!-- report-module:conclusion -->
 
-SoFi has shown it can lend quickly and that losses are improving. It has not yet shown that its own earnings can pay for this pace of growth. Today's price needs long-run ROTCE of about 15%, and it is about 10% now. If 2027 growth shifts to loans that can be sold and to fee businesses, that gap can narrow. If it keeps relying on retained personal loans and brokered deposits, the capital ratio will reach its floor first.
+SoFi has shown it can lend quickly, and its loss figures are improving. It has not yet shown that its own earnings can pay for this pace of growth. Today's price needs long-run ROTCE of about 15%, and it is about 10% now. If 2027 growth shifts to loans that can be sold and to fee businesses, that gap can narrow. If it keeps relying on retained personal loans and brokered deposits, the capital ratio will reach its floor first.
 
-Our view is **cautious, low conviction**. There are two routes to neutral watch. The first needs all four of these in the Q1 2027 report: a total capital ratio of at least 15.8% with no common stock offering, a personal loan platform fee rate of at least 3.5%, a loss rate with sales added back of no more than 3.6%, and 2027 net income guidance of at least $1.28B. The second is a regular-session close at or below $11.70 with none of the Section 7 triggers hit. Either way we would rebuild the cases, and we would consider constructive only if the weighted return reached 8% a year. Two of the five triggers in Section 7 would lead to a downgrade to avoid.
+Our view is **cautious, low conviction**. There are two routes to neutral watch. The first needs all four of these in the Q1 2027 report: a total capital ratio of at least 15.8% with no common stock offering, a personal loan platform fee rate of at least 3.5%, a loss rate with sales added back of no more than 3.6%, and 2027 net income guidance of at least $1.28B. The second is a regular-session close at or below $11.70 with none of the Section 7 triggers hit. Either way we would rebuild the cases, and we would consider constructive only if the weighted return reached 8% a year. Two of the five triggers in Section 7 would lead to a downgrade to avoid. The count runs through the Q1 2027 10-Q and takes priority over an upgrade.
 
 **When we would stop coverage.** We would write up the conclusion and close coverage if the company were acquired or taken private. We would do the same if it stopped disclosing personal loan charge-offs, fair value inputs and platform fees for four straight quarters, which would make the capital and credit tests impossible. A lower rating is not in itself a reason to stop. Two quarters of restored comparable disclosure, or a new common stock issue, would reopen the work.
 
@@ -406,5 +409,7 @@ Figures described as our estimates are calculated from the sources. Quarterly ch
 28. [Q1 2026 call transcript, published by the company](https://s27.q4cdn.com/749715820/files/doc_financials/2026/q1/SoFi-Q1-2026-Transcript-docx.pdf)
 29. [Q4 2025 call transcript, published by the company](https://s27.q4cdn.com/749715820/files/doc_financials/2025/q4/SoFi-Q4-FY-2025-Earnings-Conference-Call-Transcript.pdf)
 30. [Q3 2025 call transcript, published by the company](https://s27.q4cdn.com/749715820/files/doc_financials/2025/q3/SoFi-Q3-2025-Earnings-Transcript_FINAL.pdf)
-31. Initial annual guidance and the 2026 targets: [Q4 2022 release](https://www.sec.gov/Archives/edgar/data/1818874/000181887423000005/q42022earningsrelease.htm), [Q4 2023 release](https://www.sec.gov/Archives/edgar/data/1818874/000181887424000004/q42023earningsrelease.htm), [Q4 2024 release](https://www.sec.gov/Archives/edgar/data/1818874/000181887425000006/q42024earningsrelease.htm)
+31. Initial annual guidance and the 2026 targets: [Q4 2022 release](https://www.sec.gov/Archives/edgar/data/1818874/000181887423000005/q42022earningsrelease.htm), [Q4 2023 release](https://www.sec.gov/Archives/edgar/data/1818874/000181887424000004/q42023earningsrelease.htm), [Q1 2024 release](https://www.sec.gov/Archives/edgar/data/1818874/000181887424000115/q12024earningsrelease.htm), [Q4 2024 release](https://www.sec.gov/Archives/edgar/data/1818874/000181887425000006/q42024earningsrelease.htm)
 32. Earlier years: [FY2022 10-K](https://www.sec.gov/Archives/edgar/data/1818874/000181887423000018/sofi-20221231.htm), [FY2023 10-K](https://www.sec.gov/Archives/edgar/data/1818874/000181887424000026/sofi-20231231.htm)
+33. [Q3 2024 10-Q](https://www.sec.gov/Archives/edgar/data/1818874/000181887424000233/sofi-20240930.htm), Note 4, sale of a secured loan
+34. [Q3 2025 earnings release](https://www.sec.gov/Archives/edgar/data/1818874/000181887425000204/a2025q3earningsrelease.htm)

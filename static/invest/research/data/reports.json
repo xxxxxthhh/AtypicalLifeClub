@@ -15182,14 +15182,14 @@
     "highlights": [
       "资本：总资本充足率 17.0%，风险加权资产前九个月每季平均增加约 $6.3B；公司称 2027 年指引不需要增发",
       "轻资本业务：个人贷款平台费率一年内从 4.51% 降到 3.35%（推算）",
-      "信用：加回逾期贷款出售后的核销率约 3.4%，一年前 4.2%；用两季前余额作分母，改善约 0.3 个百分点",
+      "信用：公司估计加回逾期贷款出售后的核销率约 3.4%，一年前 4.2%；用简化口径和两季前余额作分母，同比只降约 0.33 个百分点",
       "资金：经纪存款占比两季内从 3.1% 升到 15.2%",
       "估值：现价隐含长期 ROTCE 约 15.4%；取得 8% 年化需要 2028 年末股价 $15.17"
     ],
     "highlightsEn": [
       "Capital: total capital ratio of 17.0%, with risk-weighted assets up about $6.3B a quarter over nine months; the company says 2027 guidance needs no share issue",
       "Capital-light business: the personal loan platform fee rate fell from 4.51% to 3.35% in a year (derived)",
-      "Credit: the loss rate with delinquent sales added back is about 3.4%, against 4.2% a year ago; measured on balances two quarters earlier, the improvement is about 0.3 percentage points",
+      "Credit: the company's loss rate estimate with delinquent sales added back is about 3.4%, against 4.2% a year ago; a simpler measure on balances two quarters earlier fell only about 0.33 percentage points",
       "Funding: the brokered share of deposits rose from 3.1% to 15.2% in two quarters",
       "Valuation: the price implies long-run ROTCE of about 15.4%; an 8% annualized return needs $15.17 at the end of 2028"
     ],
@@ -15217,8 +15217,8 @@
           "en": "Holding company total capital ratio"
         },
         "trigger": {
-          "zh": "2026 年末低于 15.5%，或 2027 年一季末低于 14.5%，或宣布发行普通股",
-          "en": "Below 15.5% at the end of 2026, or below 14.5% at the end of Q1 2027, or a common stock offering is announced"
+          "zh": "2026 年末低于 15.5%，或 2027 年一季末低于 14.5%，或宣布发行普通股（总资本除以风险加权资产，不取整）",
+          "en": "Below 15.5% at the end of 2026, or below 14.5% at the end of Q1 2027, or a common stock offering is announced (total capital divided by risk-weighted assets, unrounded)"
         },
         "latest": {
           "zh": "2026-09-30：总资本 17.0%，CET1 16.9%（2025 年末 22.8%）。风险加权资产 $56.2B，前九个月每季平均增加约 $6.3B（推算）。https://www.sec.gov/Archives/edgar/data/1818874/000181887426000070/sofi-20260930.htm",
@@ -15239,12 +15239,12 @@
           "en": "Personal loan loss rate with delinquent sales added back"
         },
         "trigger": {
-          "zh": "任一季度达到 4.2% 或以上",
-          "en": "4.2% or more in any quarter"
+          "zh": "公司估计（含回收）在任一季度达到 4.2% 或以上",
+          "en": "The company's estimate, which includes recoveries, is 4.2% or more in any quarter"
         },
         "latest": {
-          "zh": "2026 Q3：公司估计约 3.4%（Q2 3.7%，上年同期 4.2%）。披露的净核销率 2.26%。90 天以上逾期本金 $130.7M，环比 +26%。https://www.sec.gov/Archives/edgar/data/1818874/000181887426000065/a2026q3earningsrelease.htm",
-          "en": "Q3 2026: company estimate of about 3.4% (Q2 3.7%; 4.2% a year earlier). The reported net charge-off rate was 2.26%. Principal 90 or more days past due was $130.7M, up 26% from Q2. https://www.sec.gov/Archives/edgar/data/1818874/000181887426000065/a2026q3earningsrelease.htm"
+          "zh": "2026 Q3：公司估计约 3.4%（Q2 3.7%，上年同期 4.2%）。披露的净核销率 2.26%。https://www.sec.gov/Archives/edgar/data/1818874/000181887426000065/a2026q3earningsrelease.htm",
+          "en": "Q3 2026: company estimate of about 3.4% (Q2 3.7%; 4.2% a year earlier). The reported net charge-off rate was 2.26%. https://www.sec.gov/Archives/edgar/data/1818874/000181887426000065/a2026q3earningsrelease.htm"
         },
         "nextCheck": "四季报 / Q4 results",
         "nextCheckDate": "2027-01",
@@ -15253,26 +15253,48 @@
         "readingNote": "低于触发线。 / Below the trigger."
       },
       {
-        "id": "loan-marks",
+        "id": "loan-sale-price",
         "thesis": "bear",
         "theme": "pricing",
         "metric": {
-          "zh": "个人贷款公允价值输入与整贷成交",
-          "en": "Personal loan fair value inputs and whole-loan sales"
+          "zh": "正常个人贷款整贷成交价",
+          "en": "Sale price of performing personal whole loans"
         },
         "trigger": {
-          "zh": "个人贷款隐含利差（折现率减基准利率）降到 0.60% 或以下，或正常个人贷款成交价比公司最近账面价格低 1 个百分点以上",
-          "en": "The implied spread on personal loans (discount rate less benchmark) falls to 0.60% or below, or performing personal loans sell more than 1 percentage point below the company's latest mark"
+          "zh": "可比的正常个人贷款整贷成交价，比公司最近披露的不含应计利息账面价格低超过 1.00 个百分点",
+          "en": "A comparable whole-loan sale of performing personal loans at more than 1.00 percentage point below the company's latest disclosed mark excluding accrued interest"
         },
         "latest": {
-          "zh": "2026-09-30：账面价格为本金的 103.31%，隐含利差 0.81%（推算；上年同期 1.16%）。前九个月没有正常个人或学生贷款整贷出售。https://www.sec.gov/Archives/edgar/data/1818874/000181887426000070/sofi-20260930.htm",
-          "en": "2026-09-30: marked at 103.31% of principal with an implied spread of 0.81% (derived; 1.16% a year earlier). No performing personal or student whole loans were sold in the nine months. https://www.sec.gov/Archives/edgar/data/1818874/000181887426000070/sofi-20260930.htm"
+          "zh": "2026-09-30：账面价格为本金的 103.31%。前九个月自持的正常个人和学生贷款没有整贷出售。https://www.sec.gov/Archives/edgar/data/1818874/000181887426000070/sofi-20260930.htm",
+          "en": "2026-09-30: marked at 103.31% of principal. No performing whole loans from the company's own personal or student books were sold in the nine months. https://www.sec.gov/Archives/edgar/data/1818874/000181887426000070/sofi-20260930.htm"
         },
         "nextCheck": "四季报与 2026 年报 / Q4 results and the 2026 annual report",
         "nextCheckDate": "2027-01",
         "reading": "within",
         "readingAsOf": "2026-11-05",
-        "readingNote": "利差仍高于 0.60%，没有成交可供检验。 / The spread is above 0.60%, and there is no sale to test."
+        "readingNote": "没有成交，待核。 / No sale yet, pending."
+      },
+      {
+        "id": "implied-spread",
+        "thesis": "bear",
+        "theme": "pricing",
+        "metric": {
+          "zh": "个人贷款隐含利差（预警，不计入立场触发）",
+          "en": "Personal loan implied spread (warning only, not a stance trigger)"
+        },
+        "trigger": {
+          "zh": "折现率减基准利率降到 0.60% 或以下",
+          "en": "Discount rate less benchmark falls to 0.60% or below"
+        },
+        "latest": {
+          "zh": "2026-09-30：0.81%（推算；上年同期 1.16%）。https://www.sec.gov/Archives/edgar/data/1818874/000181887426000070/sofi-20260930.htm",
+          "en": "2026-09-30: 0.81% (derived; 1.16% a year earlier). https://www.sec.gov/Archives/edgar/data/1818874/000181887426000070/sofi-20260930.htm"
+        },
+        "nextCheck": "四季报与 2026 年报 / Q4 results and the 2026 annual report",
+        "nextCheckDate": "2027-01",
+        "reading": "within",
+        "readingAsOf": "2026-11-05",
+        "readingNote": "高于预警线。 / Above the warning line."
       },
       {
         "id": "platform-fee-rate",
@@ -15309,7 +15331,7 @@
           "en": "Above 20%"
         },
         "latest": {
-          "zh": "2026-09-30：$7,809M，占 15.2%；6 月末 10.0%，3 月末 3.1%。定期存款中 $4,238.4M 在 2026 年剩余时间到期。https://www.sec.gov/Archives/edgar/data/1818874/000181887426000070/sofi-20260930.htm",
+          "zh": "2026-09-30：$7,809M，占 15.2%；6 月末 10.0%，3 月末 3.1%。9 月末定期存款中 $4,238.4M 在 2026 年内到期。https://www.sec.gov/Archives/edgar/data/1818874/000181887426000070/sofi-20260930.htm",
           "en": "2026-09-30: $7,809M, or 15.2%, against 10.0% in June and 3.1% in March. $4,238.4M of time deposits mature in the rest of 2026. https://www.sec.gov/Archives/edgar/data/1818874/000181887426000070/sofi-20260930.htm"
         },
         "nextCheck": "2026 年报 / 2026 annual report",
@@ -15395,18 +15417,19 @@
         "en": "Rebuild the cases and consider neutral watch if either holds: (a) the Q1 2027 report shows a total capital ratio of at least 15.8% with no common stock offering, a personal loan platform fee rate of at least 3.5%, a loss rate with sales added back of no more than 3.6%, and 2027 adjusted net income guidance of at least $1.28B; (b) a regular-session close at or below $11.70 with none of the five Section 7 triggers hit.",
         "monitoringIds": [
           "capital-ratio",
-          "platform-fee-rate",
           "personal-credit",
+          "loan-sale-price",
+          "platform-fee-rate",
           "guidance-2027"
         ]
       },
       "downgrade": {
-        "zh": "以下五项有两项成立则下调至回避：2026 年末总资本低于 15.5%，或 2027 年一季末低于 14.5%，或宣布发行普通股；加回后核销率达到 4.2%；正常个人贷款成交价比最近账面价格低 1 个百分点以上；个人贷款平台费率低于 3.0%；2027 年净利润指引低于 $1.15B。",
-        "en": "Downgrade to bearish-avoid when two of these five hold: total capital below 15.5% at the end of 2026 or below 14.5% at the end of Q1 2027, or a common stock offering; a loss rate with sales added back of 4.2% or more; performing personal loans sold more than 1 percentage point below the latest mark; a personal loan platform fee rate below 3.0%; 2027 net income guidance below $1.15B.",
+        "zh": "自首次覆盖至 2027 年一季 10-Q 披露为止（含当日），以下五项累计有两项成立则下调至回避，并优先于上调：2026 年末总资本低于 15.5%，或 2027 年一季末低于 14.5%，或宣布发行普通股；公司估计的加回后核销率达到 4.2%；正常个人贷款整贷成交价比最近账面价格低超过 1.00 个百分点；个人贷款平台费率低于 3.0%；2027 年调整后净利润指引低于 $1.15B。未披露或无成交的项目记为待核。",
+        "en": "From initiation through the day the Q1 2027 10-Q is published, inclusive, downgrade to bearish-avoid when two of these five hold; this takes priority over an upgrade. Total capital below 15.5% at the end of 2026 or below 14.5% at the end of Q1 2027, or a common stock offering; the company's loss rate estimate with sales added back at 4.2% or more; performing personal whole loans sold more than 1.00 percentage point below the latest mark; a personal loan platform fee rate below 3.0%; 2027 adjusted net income guidance below $1.15B. Tests with no disclosure or no sale are pending.",
         "monitoringIds": [
           "capital-ratio",
           "personal-credit",
-          "loan-marks",
+          "loan-sale-price",
           "platform-fee-rate",
           "guidance-2027"
         ]
