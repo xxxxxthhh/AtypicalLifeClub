@@ -9295,5 +9295,28 @@
     "monitoringRefs": [
       "applovin-2026:litigation-unity-dispute"
     ]
+  },
+  {
+    "id": "kioxia-provisional-parent-accounts-20261218",
+    "date": "2026-12-18",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "铠侠批准母公司临时决算",
+      "en": "Kioxia approves provisional parent-company accounts"
+    },
+    "detail": {
+      "zh": "铠侠董事会批准截至 11 月 30 日的母公司临时决算。4 至 11 月单体利润为 2.275321 万亿日元，公司称期间损益计入可分配额，集团本财年合并业绩不受影响。实际回购及 ADS 发行条款仍待披露。 https://ssl4.eir-parts.net/doc/285A/tdnet/2931391/00.pdf https://ssl4.eir-parts.net/doc/285A/tdnet/2926372/00.pdf",
+      "en": "Kioxia approved the provisional parent-company close as of November 30. April–November parent-only profit was ¥2.275321 trillion. The company says profit or loss for the period is included in its distributable amount, with no effect on this fiscal year’s consolidated results. Repurchase execution and the terms of an ADS offering await disclosure. https://ssl4.eir-parts.net/doc/285A/tdnet/2931391/00.pdf https://ssl4.eir-parts.net/doc/285A/tdnet/2926372/00.pdf"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "285A.T"
+    ],
+    "reportIds": [
+      "kioxia-2026"
+    ],
+    "monitoringRefs": [
+      "kioxia-2026:capital-returns-execution"
+    ]
   }
 ]
