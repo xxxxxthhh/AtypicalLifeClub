@@ -1,7 +1,7 @@
 # Marvell Technology (MRVL) Deep Research Report
 
 Coverage date: 2026-07-04
-Last updated: 2026-12-05
+Last updated: 2026-12-22
 Ticker: NASDAQ: MRVL
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
@@ -196,6 +196,8 @@ The following is valuation context, not a recommendation. **Re-adjudicated 2026-
 MRVL's valuation is a bet on future revenue slope. It does not have Broadcom's VMware cash flow or NVIDIA's current profit pool. It is more like a high-upside AI architecture option whose option premium is already expensive.
 
 ## 9. Catalysts & Timeline
+
+> **2026-12-22 Marvell and Lumentum schedule merger votes for February 9, 2027**. On December 22 Marvell filed the definitive joint proxy statement and prospectus, and Lumentum filed its definitive proxy statement. Each company scheduled a special stockholder meeting for February 9, 2027 at 10 a.m. Pacific Time to consider its merger-related proposals. Both filings give the fixed exchange ratio of 4.500 Marvell common shares per Lumentum common share. The definitive filings set a date for the stockholder votes. Closing remains subject to stockholder and regulatory approvals and other conditions. Shipments, pricing and customer purchases in optical interconnects still require operating evidence. The published stance and conviction are unchanged. The valuation figures reflect the historical report date. [Filing 1](https://www.sec.gov/Archives/edgar/data/1835632/000110465926140110/tm2630233-11_424b3.htm) · [Filing 2](https://www.sec.gov/Archives/edgar/data/1633978/000110465926140133/tm2632407-1_defm14a.htm)
 
 | Catalyst | Timing | Impact |
 |----------|--------|--------|
