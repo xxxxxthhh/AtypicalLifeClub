@@ -1,7 +1,7 @@
 # Constellation Energy Deep Research Report - Nuclear and Calpine Integrated Power Anchor for AI
 
 Coverage date: 2026-07-04
-Last updated: 2026-12-05
+Last updated: 2026-12-22
 Ticker: NASDAQ: CEG
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
@@ -160,6 +160,8 @@ Valuation is used as risk context, not as a recommendation. The current $263.56 
 The key valuation question is whether the next evidence set increases the EPS and capacity-value denominator faster than the market increases the multiple.
 
 ## 9. Catalysts And Monitoring
+
+> **2026-12-22 PJM capacity auction update**. Constellation’s December 22 Form 8-K reports that all of its PJM plants cleared the 2029/30 Base Residual Auction, totaling 18,625 MW, including 15,650 MW of nuclear and 2,975 MW of fossil and other capacity. The zone table shows about $338 per MW-day. Results take effect June 1, 2029. The filing establishes a forward capacity result for the company’s PJM fleet. Constellation says nuclear capacity revenue is included in the gross-receipts calculation for the Production Tax Credit. The separately monitored one-time reliability backstop procurement still needs its own evidence. The published stance and conviction are unchanged. The valuation figures reflect the historical report date. [Source 1](https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/ceg-20261222.htm)
 
 | Monitor | Latest reading | Trigger | Next check |
 | --- | --- | --- | --- |

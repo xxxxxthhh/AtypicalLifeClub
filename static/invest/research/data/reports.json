@@ -8161,7 +8161,7 @@
     ],
     "category": "tech",
     "date": "2026-07-04",
-    "lastUpdate": "2026-12-05",
+    "lastUpdate": "2026-12-22",
     "file": "/invest/research/reports/view.html?id=constellation-energy-2026",
     "markdownFiles": {
       "zh": "/invest/research/Constellation_Energy_深度研究报告_2026-07.md",
@@ -8248,14 +8248,14 @@
           "en": "PJM's accelerated data-center capacity procurement in Sep 2026 drives a clear rise or fade in capacity prices"
         },
         "latest": {
-          "zh": "Q3 2026 10-Q：PJM 一次性可靠性兜底采购经 FERC 于 2026 年 9 月接受但暂缓至 2027-02-28 生效；PJM 于 2026-10-29 重新提交，拟 2027-03-01 至 03-28 开放、2027-05-10 公布结果（负荷预测 2027-04-28 定稿），属提案；FERC 基本驳回 PJM 的 Interim Resource Adequacy Service 方案。2028/29 与 2029/30 BRA 价格上下限（约 $325／$175 每 MW-日）延长已于 2026 年 4 月获准。",
-          "en": "Q3 2026 10-Q: PJM's one-time reliability backstop procurement was accepted by FERC in September 2026 but suspended to take effect on 2027-02-28; PJM refiled on 2026-10-29, proposing that it open 2027-03-01 to 03-28 with results on 2027-05-10 (load forecast finalized 2027-04-28) - a proposal; FERC largely rejected PJM's Interim Resource Adequacy Service proposal. The extension of the 2028/29 and 2029/30 BRA price collar (about $325 / $175 per MW-day) was accepted in April 2026."
+          "zh": "Constellation 12 月 22 日提交的 8-K 披露，2029/30 交付年 PJM 基础剩余拍卖中，公司位于 PJM 的电厂全部中标，合计 18,625 MW，其中核电 15,650 MW、化石及其他电源 2,975 MW。分区表所列中标价格约为 338 美元／MW-日，结果自 2029 年 6 月 1 日生效。 该结果给出了公司 PJM 容量的远期清算读数。公司称核电容量收入计入生产税收抵免的总收入计算。原监测条件所指的 PJM 一次性可靠性兜底采购仍待单独核查。 此前读数：Q3 2026 10-Q：PJM 一次性可靠性兜底采购经 FERC 于 2026 年 9 月接受但暂缓至 2027-02-28 生效；PJM 于 2026-10-29 重新提交，拟 2027-03-01 至 03-28 开放、2027-05-10 公布结果（负荷预测 2027-04-28 定稿），属提案；FERC 基本驳回 PJM 的 Interim Resource Adequacy Service 方案。2028/29 与 2029/30 BRA 价格上下限（约 $325／$175 每 MW-日）延长已于 2026 年 4 月获准。",
+          "en": "Constellation’s December 22 Form 8-K reports that all of its PJM plants cleared the 2029/30 Base Residual Auction, totaling 18,625 MW, including 15,650 MW of nuclear and 2,975 MW of fossil and other capacity. The zone table shows about $338 per MW-day. Results take effect June 1, 2029. The filing establishes a forward capacity result for the company’s PJM fleet. Constellation says nuclear capacity revenue is included in the gross-receipts calculation for the Production Tax Credit. The separately monitored one-time reliability backstop procurement still needs its own evidence. Earlier reading: Q3 2026 10-Q: PJM's one-time reliability backstop procurement was accepted by FERC in September 2026 but suspended to take effect on 2027-02-28; PJM refiled on 2026-10-29, proposing that it open 2027-03-01 to 03-28 with results on 2027-05-10 (load forecast finalized 2027-04-28) - a proposal; FERC largely rejected PJM's Interim Resource Adequacy Service proposal. The extension of the 2028/29 and 2029/30 BRA price collar (about $325 / $175 per MW-day) was accepted in April 2026."
         },
         "nextCheck": "PJM 容量拍卖/采购结果",
         "nextCheckDate": "2026-09",
         "reading": "unclear",
-        "readingAsOf": "2026-11-09",
-        "readingNote": "原定 2026-09 的数据中心容量采购未产生价格结果，被推迟到 2027 年提案窗口，无法判断容量价格上行或回落，评不明。日期未改：新时间表仍是提案。 / The data-center capacity procurement expected for 2026-09 produced no price result and moved to a proposed 2027 window, so neither a rise nor a fall in capacity prices can be judged; unclear. The date is not changed because the new timetable is still a proposal."
+        "readingAsOf": "2026-12-22",
+        "readingNote": "2029/30 基础剩余拍卖是常规远期拍卖。原触发条件所指的数据中心容量加速采购（一次性可靠性兜底采购）尚无价格结果，无法判断容量价格是否因该采购上行或回落，评不明。原定日期 2026-09 未改：兜底采购的新时间表仍是提案。 / The 2029/30 Base Residual Auction is a regular forward auction. The accelerated data-center capacity procurement named in the trigger (the one-time reliability backstop) has no price result yet, so whether it drives capacity prices up or down cannot be judged; unclear. The 2026-09 date is unchanged because the new backstop timetable is still a proposal."
       },
       {
         "id": "debt-capex-discipline",
