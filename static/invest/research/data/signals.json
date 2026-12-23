@@ -1,5 +1,147 @@
 [
   {
+    "id": "cameco-ap1000-direct-final-rule-withdrawal-20261204",
+    "date": "2026-12-04",
+    "scope": "report-monitoring",
+    "title": {
+      "en": "NRC withdraws the direct final AP1000 renewal rule",
+      "zh": "美国 NRC 撤回 AP1000 认证续期直接最终规则"
+    },
+    "detail": {
+      "en": "The NRC withdrew its October 14 direct final rule renewing AP1000 design certification and incorporating Revision 20, effective December 4, 2026, after receiving a significant adverse comment. The NRC said it would address the comment in a subsequent final rule under the companion proposal. This affects the renewal procedure. Separately, the Department of Energy’s June conditional financing commitment still requires definitive documents and satisfaction of conditions before funding. https://www.federalregister.gov/documents/full_text/xml/2026/12/04/2026-24698.xml https://www.energy.gov/articles/department-energy-announces-american-nuclear-supply-chain-loans",
+      "zh": "美国 NRC 收到重大反对意见后，于 2026 年 12 月 4 日撤回 10 月 14 日发布的直接最终规则。该规则原拟续期 AP1000 设计认证并纳入第 20 版设计控制文件。NRC 表示将通过配套提案的后续最终规则回应意见。这项变化涉及认证续期程序。美国能源部 6 月给出的附条件融资承诺仍须签署最终文件并满足条件后才会拨款。 https://www.federalregister.gov/documents/full_text/xml/2026/12/04/2026-24698.xml https://www.energy.gov/articles/department-energy-announces-american-nuclear-supply-chain-loans"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "CCJ"
+    ],
+    "reportIds": [
+      "cameco-2026"
+    ],
+    "monitoringRefs": [
+      "cameco-2026:westinghouse-doe-conversion"
+    ]
+  },
+  {
+    "id": "applovin-nevada-reincorporation-20261218",
+    "date": "2026-12-18",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "AppLovin 迁册内华达州生效",
+      "en": "AppLovin’s Nevada reincorporation takes effect"
+    },
+    "detail": {
+      "zh": "AppLovin 于 12 月 18 日迁册内华达州，原 A 类和 B 类股一比一转换，A 类股继续以 APP 交易。新章程细则为部分派生诉讼及内部事务相关索赔指定法院。Brownback 和 Unity 的实际程序变化仍待案件原始记录确认，Criteo 自身拟迁册美国另有交易条件。 https://www.sec.gov/Archives/edgar/data/1751008/000175100826000082/app-20261218.htm https://www.sec.gov/Archives/edgar/data/1751008/000175100826000082/exhibit32-bylawsofapplovin.htm https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026d8k.htm",
+      "en": "AppLovin reincorporated in Nevada on December 18. Existing Class A and B shares converted one-for-one and Class A continues to trade as APP. The new bylaws designate forums for certain derivative and internal-affairs claims. Any procedural effect on Brownback or Unity requires case records. Criteo’s proposed U.S. redomiciliation has its own transaction conditions. https://www.sec.gov/Archives/edgar/data/1751008/000175100826000082/app-20261218.htm https://www.sec.gov/Archives/edgar/data/1751008/000175100826000082/exhibit32-bylawsofapplovin.htm https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026d8k.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "APP"
+    ],
+    "reportIds": [
+      "applovin-2026"
+    ],
+    "monitoringRefs": [
+      "applovin-2026:litigation-unity-dispute"
+    ]
+  },
+  {
+    "id": "kioxia-provisional-parent-accounts-20261218",
+    "date": "2026-12-18",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "铠侠批准母公司临时决算",
+      "en": "Kioxia approves provisional parent-company accounts"
+    },
+    "detail": {
+      "zh": "铠侠董事会批准截至 11 月 30 日的母公司临时决算。4 至 11 月单体利润为 2.275321 万亿日元，公司称期间损益计入可分配额，集团本财年合并业绩不受影响。实际回购及 ADS 发行条款仍待披露。 https://ssl4.eir-parts.net/doc/285A/tdnet/2931391/00.pdf https://ssl4.eir-parts.net/doc/285A/tdnet/2926372/00.pdf",
+      "en": "Kioxia approved the provisional parent-company close as of November 30. April–November parent-only profit was ¥2.275321 trillion. The company says profit or loss for the period is included in its distributable amount, with no effect on this fiscal year’s consolidated results. Repurchase execution and the terms of an ADS offering await disclosure. https://ssl4.eir-parts.net/doc/285A/tdnet/2931391/00.pdf https://ssl4.eir-parts.net/doc/285A/tdnet/2926372/00.pdf"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "285A.T"
+    ],
+    "reportIds": [
+      "kioxia-2026"
+    ],
+    "monitoringRefs": [
+      "kioxia-2026:capital-returns-execution"
+    ]
+  },
+  {
+    "id": "tsmc-november-capital-appropriation-breakdown-20261223",
+    "date": "2026-12-23",
+    "scope": "report-monitoring",
+    "title": {
+      "en": "TSMC discloses November capital appropriation breakdown",
+      "zh": "台积电披露 11 月资本拨款分项"
+    },
+    "detail": {
+      "en": "TSMC’s December 23 Form 6-K gives the breakdown of November board-approved capital appropriations. It lists US$19.442 billion for advanced-technology equipment, US$4.626 billion for equipment covering advanced packaging, mature and/or specialty capacity, US$6.051 billion for R&D and sustaining equipment, and US$10.807 billion for real estate and capitalized leases. The line items total US$40.926 billion at the filing’s precision, consistent with the approximately US$40.9267 billion November 10 approval. The US$4.626 billion line pools multiple purposes. It gives no standalone CoWoS or 3DFabric allocation, realized spending, output or customer delivery schedule. The disclosure adds allocation detail to an already announced approval. Evidence for the original packaging bottleneck trigger is still incomplete. https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm https://www.sec.gov/Archives/edgar/data/1046179/000104617926000797/tsm-boardx202611xx.htm",
+      "zh": "台积电于 12 月 23 日提交的 6-K 列出 11 月董事会批准的资本拨款明细。先进制程设备为 194.42 亿美元，先进封装、成熟及／或特殊制程设备合计 46.26 亿美元，研发与维持性设备 60.51 亿美元，房地产及资本化租赁资产 108.07 亿美元。按申报披露精度合计 409.26 亿美元，与 11 月 10 日披露的约 409.267 亿美元一致。46.26 亿美元涵盖多种用途，原文没有提供 CoWoS 或 3DFabric 单列金额、实际支出、产出或客户交付时间。 该申报补充了此前资本拨款的用途分项。原先进封装瓶颈触发条件仍待核实。 https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm https://www.sec.gov/Archives/edgar/data/1046179/000104617926000797/tsm-boardx202611xx.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "TSM"
+    ],
+    "reportIds": [
+      "tsmc-2026"
+    ],
+    "monitoringRefs": [
+      "tsmc-2026:cowos-3dfabric-capacity"
+    ]
+  },
+  {
+    "id": "vistra-pjm-2029-30-auction-20261222",
+    "date": "2026-12-22",
+    "scope": "chain",
+    "title": {
+      "zh": "Vistra 披露 PJM 拍卖中标约 12,529 MW",
+      "en": "Vistra reports about 12,529 MW cleared in PJM auction"
+    },
+    "detail": {
+      "en": "Vistra’s December 22 Form 8-K reports 12,528.90 MW cleared for PJM delivery year 2029/30 at a weighted $337.83 per MW-day. Against the prior delivery year’s 10,924 MW and $325.00 per MW-day reported in its Q3 Form 10-Q, cleared volume rose about 14.7% and the clearing price rose about 3.9%. These results cover different forward PJM delivery years. The fleets also differ: Vistra closed the Cogentrix acquisition on October 30, 2026, after the July 2028/29 results, adding plants that include three combined-cycle and two combustion-turbine facilities in PJM. The December 8-K does not separate their cleared volume, so the 14.7% increase is not like-for-like growth. The contribution of data-center load to pricing, the Texas capacity premium and the gas-specific split remain unresolved, leaving the overall trigger reading unclear. https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/ef20088413_8k.htm https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm",
+      "zh": "Vistra 12 月 22 日提交的 8-K 披露，2029/30 交付年 PJM 容量拍卖中标 12,528.90 MW，加权清算价为 337.83 美元／MW-日。相较公司 Q3 10-Q 披露的 2028/29 交付年 10,924 MW 和 325.00 美元／MW-日，中标容量增加约 14.7%，清算价上升约 3.9%。 这是两个不同远期交付年的 PJM 容量读数。两次机组范围也不同：Vistra 于 2026 年 10 月 30 日完成 Cogentrix 收购（晚于 7 月公布的 2028/29 结果），新增资产包括位于 PJM 的三座联合循环和两座燃气轮机电厂。12 月的 8-K 未单列这些机组的中标量，因此 14.7% 的增幅并非同口径增长。数据中心负荷对价格的独立贡献、Texas 容量溢价和燃气分项仍待核实，整体触发读数维持不明。 https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/ef20088413_8k.htm https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm"
+    },
+    "crossChecks": [
+      "merchant-power-capacity"
+    ],
+    "tickers": [
+      "VST"
+    ],
+    "reportIds": [
+      "vistra-2026"
+    ],
+    "monitoringRefs": [
+      "vistra-2026:gas-capacity-market"
+    ]
+  },
+  {
+    "id": "constellation-pjm-2029-30-auction-20261222",
+    "date": "2026-12-22",
+    "scope": "chain",
+    "title": {
+      "zh": "Constellation 披露 PJM 拍卖中标 18,625 MW",
+      "en": "Constellation reports 18,625 MW cleared in PJM auction"
+    },
+    "detail": {
+      "en": "Constellation’s December 22 Form 8-K reports that all of its PJM plants cleared the 2029/30 Base Residual Auction, totaling 18,625 MW, including 15,650 MW of nuclear and 2,975 MW of fossil and other capacity. The zone table shows about $338 per MW-day. Results take effect June 1, 2029. The filing establishes a forward capacity result for the company’s PJM fleet. Constellation says nuclear capacity revenue is included in the gross-receipts calculation for the Production Tax Credit. The separately monitored one-time reliability backstop procurement still needs its own evidence. https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/ceg-20261222.htm",
+      "zh": "Constellation 12 月 22 日提交的 8-K 披露，2029/30 交付年 PJM 基础剩余拍卖中，公司位于 PJM 的电厂全部中标，合计 18,625 MW，其中核电 15,650 MW、化石及其他电源 2,975 MW。分区表所列中标价格约为 338 美元／MW-日，结果自 2029 年 6 月 1 日生效。 该结果给出了公司 PJM 容量的远期清算读数。公司称核电容量收入计入生产税收抵免的总收入计算。原监测条件所指的 PJM 一次性可靠性兜底采购仍待单独核查。 https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/ceg-20261222.htm"
+    },
+    "crossChecks": [
+      "merchant-power-capacity"
+    ],
+    "tickers": [
+      "CEG"
+    ],
+    "reportIds": [
+      "constellation-energy-2026"
+    ],
+    "monitoringRefs": [
+      "constellation-energy-2026:pjm-capacity-pricing"
+    ]
+  },
+  {
     "id": "sk-hynix-treasury-share-purchases-20261221",
     "date": "2026-12-21",
     "scope": "report-monitoring",
@@ -340,15 +482,9 @@
       "en": "Salesforce's December 3 Form 10-Q shows FY2027 Q3 GAAP operating margin of 22.8% ($2.657B ÷ $11.630B), versus 21.3% a year earlier ($2.188B ÷ $10.259B), up about 1.5 percentage points. Margin expanded year over year, so the combined trigger remains within bounds for the quarter. Check the next quarterly results for continued margin expansion. Source: https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm"
     },
     "crossChecks": [],
-    "tickers": [
-      "CRM"
-    ],
-    "reportIds": [
-      "salesforce-2026"
-    ],
-    "monitoringRefs": [
-      "salesforce-2026:valuation-expectation-gap"
-    ]
+    "tickers": ["CRM"],
+    "reportIds": ["salesforce-2026"],
+    "monitoringRefs": ["salesforce-2026:valuation-expectation-gap"]
   },
   {
     "id": "nrg-gas-asset-sale-hsr-early-termination-20261203",
@@ -409,15 +545,9 @@
       "en": "The September quarter Form 10-Q reports revenue by customer facility location: China $2.886B (+67.6% sequentially), Korea $1.634B (+24.2%), Taiwan $1.482B (−18.1%), and Korea and Taiwan combined $3.116B (−0.3%). June-quarter bases use FY2026 less the first nine months. On October 21, management expected a significantly lower China revenue share for December. At the December 1 UBS conference, the CFO did not confirm the analyst’s estimated China revenue decline. The September filing reiterates the adverse effects of existing export licensing requirements without quantifying a new quarterly impact. Korea and Taiwan’s regional totals do not isolate HBM or advanced-logic demand or quantify its offset. Sources: https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm · https://www.sec.gov/Archives/edgar/data/707549/000070754926000037/lrcx-20260628.htm · https://www.sec.gov/Archives/edgar/data/707549/000070754926000022/lrcx-20260329.htm · https://investor.lamresearch.com/content/dam/investor/image/LRCX-USQ_Transcript_2026-10-21.pdf · https://investor.lamresearch.com/content/dam/investor/image/LRCX-USQ_Transcript_2026-12-01.pdf"
     },
     "crossChecks": [],
-    "tickers": [
-      "LRCX"
-    ],
-    "reportIds": [
-      "lam-research-2026"
-    ],
-    "monitoringRefs": [
-      "lam-research-2026:china-korea-taiwan-mix"
-    ]
+    "tickers": ["LRCX"],
+    "reportIds": ["lam-research-2026"],
+    "monitoringRefs": ["lam-research-2026:china-korea-taiwan-mix"]
   },
   {
     "id": "constellation-calpine-pjm-divestiture-close-20261125",
@@ -432,15 +562,9 @@
       "en": "On November 25, Constellation confirmed it had sold roughly 4.4 GW of predominantly gas-fired PJM generation assets across five facilities in Delaware and Pennsylvania to LS Power. The company said the sale completed the required Calpine acquisition divestitures. The release did not disclose consideration or net proceeds. The effect on net debt and free cash flow awaits a subsequent filing. Source: https://www.constellationenergy.com/news/2026/11/constellation-completes-divestiture-of-legacy-calpine-pjm-generation-assets-to-ls-power.html"
     },
     "crossChecks": [],
-    "tickers": [
-      "CEG"
-    ],
-    "reportIds": [
-      "constellation-energy-2026"
-    ],
-    "monitoringRefs": [
-      "constellation-energy-2026:debt-capex-discipline"
-    ]
+    "tickers": ["CEG"],
+    "reportIds": ["constellation-energy-2026"],
+    "monitoringRefs": ["constellation-energy-2026:debt-capex-discipline"]
   },
   {
     "id": "tsmc-customer-concentration-20261113",
@@ -455,15 +579,9 @@
       "en": "The FY2025 Form 20-F puts the ten largest customers at 78% of net revenue versus 76% in FY2024. The largest two accounted for 19% and 17% versus 22% and 12%. At September 2026, the top ten accounted for 87% of receivables, versus 85% a year earlier and 84% at December 2025. Revenue and receivables measure different things. The filings leave customer identities, schedule changes and resulting advanced-node utilization unverified. Sources: https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm · https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
     },
     "crossChecks": [],
-    "tickers": [
-      "TSM"
-    ],
-    "reportIds": [
-      "tsmc-2026"
-    ],
-    "monitoringRefs": [
-      "tsmc-2026:customer-concentration"
-    ]
+    "tickers": ["TSM"],
+    "reportIds": ["tsmc-2026"],
+    "monitoringRefs": ["tsmc-2026:customer-concentration"]
   },
   {
     "id": "tsmc-overseas-fab-margin-context-20261113",
@@ -478,15 +596,9 @@
       "en": "TSMC's Q3 financial statements show NT$992.38 billion gross profit and NT$1,494.24 billion net revenue, implying 66.4% gross margin. Note 28 describes overseas fab subsidies. The quarter was above 60% on a consolidated basis. Site-level ramp cost pass-through and structural margin remain unverified. Source: https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/a2026q3consolidatedreport-.htm"
     },
     "crossChecks": [],
-    "tickers": [
-      "TSM"
-    ],
-    "reportIds": [
-      "tsmc-2026"
-    ],
-    "monitoringRefs": [
-      "tsmc-2026:overseas-fab-margin-drag"
-    ]
+    "tickers": ["TSM"],
+    "reportIds": ["tsmc-2026"],
+    "monitoringRefs": ["tsmc-2026:overseas-fab-margin-drag"]
   },
   {
     "id": "nrg-buyback-execution-and-authorization-20261109",
@@ -6724,15 +6836,9 @@
       "en": "At US$160/lb spot, the Q3 MD&A lowers the 2029 and 2030 realization estimates from US$101 and US$106/lb in Q2 to US$98 and US$104/lb, meeting the original monitoring condition. Cameco attributes this primarily to a pricing-method correction for one contract and says it does not indicate a significant portfolio change. The derived gaps between the quarterly realized price and the quarter-end long-term indicator were US$25.29, US$27.71 and US$30.72/lb across Q1–Q3. Convergence across delivery years remains open. Sources: https://www.cameco.com/sites/default/files/documents/2026-Q1-MD%26A-FS-Notes.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf"
     },
     "crossChecks": [],
-    "tickers": [
-      "CCJ"
-    ],
-    "reportIds": [
-      "cameco-2026"
-    ],
-    "monitoringRefs": [
-      "cameco-2026:realized-vs-market-price-gap"
-    ]
+    "tickers": ["CCJ"],
+    "reportIds": ["cameco-2026"],
+    "monitoringRefs": ["cameco-2026:realized-vs-market-price-gap"]
   },
   {
     "id": "cameco-key-lake-outage-schedule-20261030",
@@ -6885,15 +6991,9 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": [
-      "EQIX"
-    ],
-    "reportIds": [
-      "eqix-2026"
-    ],
-    "monitoringRefs": [
-      "eqix-2026:mrr-cabinet-yield"
-    ]
+    "tickers": ["EQIX"],
+    "reportIds": ["eqix-2026"],
+    "monitoringRefs": ["eqix-2026:mrr-cabinet-yield"]
   },
   {
     "id": "equinix-q3-2026-xscale-portfolio-capacity-20261028",
@@ -6908,15 +7008,9 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": [
-      "EQIX"
-    ],
-    "reportIds": [
-      "eqix-2026"
-    ],
-    "monitoringRefs": [
-      "eqix-2026:xscale-jv-economics"
-    ]
+    "tickers": ["EQIX"],
+    "reportIds": ["eqix-2026"],
+    "monitoringRefs": ["eqix-2026:xscale-jv-economics"]
   },
   {
     "id": "gevernova-q3-2026-wind-loss-guide-20261028",
@@ -6931,15 +7025,9 @@
     },
     "crossChecks": [],
     "scope": "report-monitoring",
-    "tickers": [
-      "GEV"
-    ],
-    "reportIds": [
-      "gevernova-2026"
-    ],
-    "monitoringRefs": [
-      "gevernova-2026:valuation-wind-drag"
-    ]
+    "tickers": ["GEV"],
+    "reportIds": ["gevernova-2026"],
+    "monitoringRefs": ["gevernova-2026:valuation-wind-drag"]
   },
   {
     "id": "innolight-q3-2026-margin-commentary-20261112",
@@ -7580,15 +7668,9 @@
       "en": "Exhibit 99.2 to the November 12 Form 6-K reports that anonymous Customers E, D and C accounted for 33%, 22% and 15% of Q3 revenue. The reported whole percentages sum to 55% for the largest two and 70% for all three. The filing omits customer names, leaving Microsoft and Meta's combined share and trend unresolved. The original trigger remains unclear. https://www.sec.gov/Archives/edgar/data/1513845/000110465926126238/nbis-ex99d2.htm"
     },
     "crossChecks": [],
-    "tickers": [
-      "NBIS"
-    ],
-    "reportIds": [
-      "nebius-2026"
-    ],
-    "monitoringRefs": [
-      "nebius-2026:concentration-convergence"
-    ]
+    "tickers": ["NBIS"],
+    "reportIds": ["nebius-2026"],
+    "monitoringRefs": ["nebius-2026:concentration-convergence"]
   },
   {
     "id": "nebius-q3-arr-rpo-timing-20261112",
@@ -7603,15 +7685,9 @@
       "en": "The November 12 shareholder letter reports $6.4B of September-end ARR versus $3.0B in June, and $38.7B of RPO versus $37.5B. Management previously guided to $7B–$9B of December ARR and now expects to exceed $7B in February. ARR annualizes one month's revenue and ending RPO measures unsatisfied obligations. Comparable utilization and conversion rates are still needed for both companies, so the trigger remains unclear. https://www.sec.gov/Archives/edgar/data/1513845/000110465926126008/tm2629571d1_ex99-2.htm"
     },
     "crossChecks": [],
-    "tickers": [
-      "NBIS"
-    ],
-    "reportIds": [
-      "nebius-2026"
-    ],
-    "monitoringRefs": [
-      "nebius-2026:model-vs-balance-sheet"
-    ]
+    "tickers": ["NBIS"],
+    "reportIds": ["nebius-2026"],
+    "monitoringRefs": ["nebius-2026:model-vs-balance-sheet"]
   },
   {
     "id": "oklo-nrc-licensing-q3-filing-20261106",
@@ -8132,15 +8208,9 @@
       "en": "On December 1, Amazon said Trainium powers most Amazon Bedrock traffic and Anthropic's Claude models run on more than one million Trainium2 chips. OpenAI committed to 2 GW of Trainium capacity starting in 2027. Bedrock usage is insufficient to assess merchant GPU share across AWS, and the 2 GW remains a future commitment. The original trigger still requires comparable deployment milestones, AWS accelerator mix, and fulfillment disclosures. Source: https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"
     },
     "crossChecks": [],
-    "tickers": [
-      "AMZN"
-    ],
-    "reportIds": [
-      "amzn-2026"
-    ],
-    "monitoringRefs": [
-      "amzn-2026:trainium-merchant-silicon-substitution"
-    ]
+    "tickers": ["AMZN"],
+    "reportIds": ["amzn-2026"],
+    "monitoringRefs": ["amzn-2026:trainium-merchant-silicon-substitution"]
   },
   {
     "id": "alphabet-q3-2026-ai-mode-monetization-20261028",
@@ -8155,15 +8225,9 @@
       "en": "Q3 Search & other revenue rose 11.99% year over year to US$63.350 billion, above the roughly 10% threshold. On the earnings call, Google's Chief Business Officer attributed part of the deceleration from Q2 to lower monetization as AI Mode queries grew, with foreign exchange the largest driver. The call and Form 10-Q provide no like-for-like revenue per query for AI Mode or AI Overviews versus classic Search, leaving the full trigger unresolved. Sources: https://s206.q4cdn.com/479360582/files/doc_events/2026/Oct/28/2026_Q3_Earnings_Transcript.pdf · https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
     },
     "crossChecks": [],
-    "tickers": [
-      "GOOG"
-    ],
-    "reportIds": [
-      "alphabet-2026"
-    ],
-    "monitoringRefs": [
-      "alphabet-2026:search-vs-ai-answers"
-    ]
+    "tickers": ["GOOG"],
+    "reportIds": ["alphabet-2026"],
+    "monitoringRefs": ["alphabet-2026:search-vs-ai-answers"]
   },
   {
     "id": "bloom-energy-q3-2026-product-gross-margin-20261022",
@@ -8178,15 +8242,9 @@
       "en": "The October 22 release puts Q3 product gross margin at 37.9% GAAP and 38.4% non-GAAP, up from 36.5% and 37.2% in Q2. Q3 non-GAAP gross margin of 34.5% is company-wide. Operating cash flow moved from a $226.432M inflow to a $27.147M outflow. Follow up on new orders, actual output and deliveries, and collections against documented expectations. Sources: https://www.bloomenergy.com/news/bloom-energy-reports-record-third-quarter-2026-financial-results-and-raises-full-year-2026-guidance/ · https://www.sec.gov/Archives/edgar/data/1664703/000162828026050150/ex991_q226financialresults.htm"
     },
     "crossChecks": [],
-    "tickers": [
-      "BE"
-    ],
-    "reportIds": [
-      "bloom-energy-2026"
-    ],
-    "monitoringRefs": [
-      "bloom-energy-2026:valuation-execution-stack"
-    ]
+    "tickers": ["BE"],
+    "reportIds": ["bloom-energy-2026"],
+    "monitoringRefs": ["bloom-energy-2026:valuation-execution-stack"]
   },
   {
     "id": "synopsys-ansys-revenue-bridge-and-multiphysics-fusion-2026-08",
@@ -8225,15 +8283,9 @@
       "en": "The Q3 10-Q refreshes the evidence for the customer-warrant monitor. The structured grade still cites the Q2 adjudication. The equity statement records $18.084M of contra-revenue, equal to 3.09% of $584.899M reported revenue or 3.00% before the reduction. Note 9 reports warrants covering 1,866,936 vested and exercisable shares and 27,272 shares probable of vesting at September 30, with no exercise by the Holder. The February purchase-linked warrant went to the same Holder. The filing provides no confirmation of issuance to a second customer. Source: https://www.sec.gov/Archives/edgar/data/1736297/000173629726000045/alab-20260930.htm"
     },
     "crossChecks": [],
-    "tickers": [
-      "ALAB"
-    ],
-    "reportIds": [
-      "alab-2026"
-    ],
-    "monitoringRefs": [
-      "alab-2026:customer-warrant-contra-revenue"
-    ]
+    "tickers": ["ALAB"],
+    "reportIds": ["alab-2026"],
+    "monitoringRefs": ["alab-2026:customer-warrant-contra-revenue"]
   },
   {
     "id": "digital-realty-q3-2026-commencement-lag-trigger",
@@ -8248,15 +8300,9 @@
       "en": "Digital Realty’s Q2 and Q3 filings show the weighted-average lag from signing to contractual commencement increased by eight months, from nine to 17. Q3 commencements were $207 million and quarter-end backlog was $1.846 billion at Digital Realty’s share. Progress against the acquisition-adjusted schedule remains unverified. Sources: https://www.sec.gov/Archives/edgar/data/1297996/000110465926086270/0001104659-26-086270.txt · https://www.sec.gov/Archives/edgar/data/1297996/000110465926120212/0001104659-26-120212.txt"
     },
     "crossChecks": [],
-    "tickers": [
-      "DLR"
-    ],
-    "reportIds": [
-      "digital-realty-2026"
-    ],
-    "monitoringRefs": [
-      "digital-realty-2026:backlog-commencement-lag"
-    ]
+    "tickers": ["DLR"],
+    "reportIds": ["digital-realty-2026"],
+    "monitoringRefs": ["digital-realty-2026:backlog-commencement-lag"]
   },
   {
     "id": "tsmc-board-packaging-appropriations-20261110",
@@ -8271,15 +8317,9 @@
       "en": "TSMC’s November 10 Form 6-K reports approximately US$40.9267 billion in capital appropriations across several purposes, including installation and upgrade of advanced packaging, mature and/or specialty technology capacity. The filing gives no packaging allocation, CoWoS/3DFabric production start, customer delivery information or evidence on HBM, substrates or end demand. Whether packaging still constrains deliveries or the bottleneck has moved remains unclear. Source: https://www.sec.gov/Archives/edgar/data/1046179/000104617926000797/tsm-boardx202611xx.htm"
     },
     "crossChecks": [],
-    "tickers": [
-      "TSM"
-    ],
-    "reportIds": [
-      "tsmc-2026"
-    ],
-    "monitoringRefs": [
-      "tsmc-2026:cowos-3dfabric-capacity"
-    ]
+    "tickers": ["TSM"],
+    "reportIds": ["tsmc-2026"],
+    "monitoringRefs": ["tsmc-2026:cowos-3dfabric-capacity"]
   },
   {
     "id": "salesforce-listen-labs-cresta-acquisitions-20261203",
@@ -8294,15 +8334,9 @@
       "en": "In Note 13 of the FY2027 Q3 Form 10-Q filed December 3, Salesforce disclosed that it completed the Listen Labs acquisition in November using balance-sheet cash, with preliminary consideration of approximately $1.9 billion. The separate agreement to buy Cresta for about $2.7 billion in cash is subject to customary adjustments and closing conditions. Salesforce expects Cresta to close in FY2028 Q1. Both events occurred after the October 31 quarter-end. Verify the effect on cash and leverage in a subsequent filing. https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm"
     },
     "crossChecks": [],
-    "tickers": [
-      "CRM"
-    ],
-    "reportIds": [
-      "salesforce-2026"
-    ],
-    "monitoringRefs": [
-      "salesforce-2026:leverage-and-fcf-durability"
-    ]
+    "tickers": ["CRM"],
+    "reportIds": ["salesforce-2026"],
+    "monitoringRefs": ["salesforce-2026:leverage-and-fcf-durability"]
   },
   {
     "id": "alphabet-mode-b-q3-funding-valuation-20261127",
@@ -8344,15 +8378,9 @@
       "en": "The Q3 Form 10-Q filed November 12 discloses that AXT closed the purchase of 5,135,475 Tongmei shares on October 29 for RMB 40,621,600 (about $6.1 million). No legacy investor elected redemption at the original price. Twelve of thirteen surrendered future redemption rights and retained their shares. The remaining investor exited under its internal rules through a partial transfer to a third party and a repurchase of the balance by Tongmei. The separate October 27 placement had not closed as of the filing. The 73.40% ownership estimate assumes maximum subscription. Check for the minimum closing or extension, any redemption notice under the new agreements and actual ownership against the 65% threshold. https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm"
     },
     "crossChecks": [],
-    "tickers": [
-      "AXTI"
-    ],
-    "reportIds": [
-      "axti-2026"
-    ],
-    "monitoringRefs": [
-      "axti-2026:tongmei-minority-listing"
-    ]
+    "tickers": ["AXTI"],
+    "reportIds": ["axti-2026"],
+    "monitoringRefs": ["axti-2026:tongmei-minority-listing"]
   },
   {
     "id": "axti-q3-export-permits-geography-20261112",
@@ -8367,15 +8395,9 @@
       "en": "The Q3 10-Q reports European revenue of $14.823M, mainly reflecting additional InP and GaAs export approvals, and Japan revenue of $0.535M, mainly reflecting InP export restrictions and lower GaAs demand. Regional totals cover all products. Individual Japanese permit status remains open. https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm"
     },
     "crossChecks": [],
-    "tickers": [
-      "AXTI"
-    ],
-    "reportIds": [
-      "axti-2026"
-    ],
-    "monitoringRefs": [
-      "axti-2026:export-permits"
-    ]
+    "tickers": ["AXTI"],
+    "reportIds": ["axti-2026"],
+    "monitoringRefs": ["axti-2026:export-permits"]
   },
   {
     "id": "minimax-issued-shares-and-bond-20261203",
@@ -8390,15 +8412,9 @@
       "en": "The September return records 3,244,875 Class A shares issued under the post-IPO incentive plan, about 0.93% of pre-issuance shares. A separate September 29 announcement disclosed 2,092,198 awards subject to acceptance and vesting. The November return filed December 3 lists 352,480,183 issued shares, unchanged from October. The HK$6.5B bond generated no conversion shares in November and still represented 19,402,985 potential shares. The materiality of cumulative realized dilution, additional financing and comparable unit economics remain open. https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1002/2026100200077.pdf https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0929/2026092901775.pdf https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1203/2026120301068.pdf"
     },
     "crossChecks": [],
-    "tickers": [
-      "0100.HK"
-    ],
-    "reportIds": [
-      "minimax-2026"
-    ],
-    "monitoringRefs": [
-      "minimax-2026:funding-dilution"
-    ]
+    "tickers": ["0100.HK"],
+    "reportIds": ["minimax-2026"],
+    "monitoringRefs": ["minimax-2026:funding-dilution"]
   },
   {
     "id": "synopsys-fy2026-fcf-and-segment-disclosure-20261208",
@@ -8768,15 +8784,9 @@
       "en": "Broadcom's April 6 Form 8-K, Item 8.01, discloses a long-term agreement to develop and supply custom TPUs for Google and a supply assurance agreement for next-generation AI-rack components through up to 2031. Under the expanded three-party collaboration, Anthropic is expected to access approximately 3.5 GW of next-generation TPU compute through Broadcom starting in 2027, with usage contingent on Anthropic's continued commercial success. The filing confirms the scope of the agreements. Delivery progress, individual customer concentration and market backlog estimates remain unverified, so the monitor remains unclear. https://www.sec.gov/Archives/edgar/data/1730168/000119312526144028/d87999d8k.htm"
     },
     "crossChecks": [],
-    "tickers": [
-      "AVGO"
-    ],
-    "reportIds": [
-      "broadcom-2026"
-    ],
-    "monitoringRefs": [
-      "broadcom-2026:xpu-customer-concentration"
-    ]
+    "tickers": ["AVGO"],
+    "reportIds": ["broadcom-2026"],
+    "monitoringRefs": ["broadcom-2026:xpu-customer-concentration"]
   },
   {
     "id": "anthropic-initial-20261119",
@@ -9217,15 +9227,9 @@
       "en": "Note 12 of the September 30 interim report disclosed ongoing alleged intellectual-property infringement cases involving some subsidiaries as of June 30. The directors could not predict the likelihood of prevailing or the amount of potential damages, and no provision was recorded for those cases. The note did not identify Hailuo or establish an injunction, material damages, or a key-market distribution restriction. https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0930/2026093002173.pdf"
     },
     "crossChecks": [],
-    "tickers": [
-      "0100.HK"
-    ],
-    "reportIds": [
-      "minimax-2026"
-    ],
-    "monitoringRefs": [
-      "minimax-2026:ip-regulatory-exposure"
-    ]
+    "tickers": ["0100.HK"],
+    "reportIds": ["minimax-2026"],
+    "monitoringRefs": ["minimax-2026:ip-regulatory-exposure"]
   },
   {
     "id": "oracle-fy2027-q2-10q-oci-segment-disclosure-20261215",
@@ -9240,156 +9244,8 @@
       "en": "Note 10 of the FY2027 Q2 Form 10-Q lists $10.037B of OCI revenue against $4.079B a year earlier, up 146.1% on recomputation. The combined cloud and software segment margin was 53.9% ($10.765B divided by $19.965B), versus 59.0% ($8.177B divided by $13.854B). The filing leaves comparable OCI-specific gross margin and ROIC undisclosed, so the joint trigger remains unresolved. https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
     },
     "crossChecks": [],
-    "tickers": [
-      "ORCL"
-    ],
-    "reportIds": [
-      "oracle-2026"
-    ],
-    "monitoringRefs": [
-      "oracle-2026:oci-growth-margin"
-    ]
-  },
-  {
-    "id": "cameco-ap1000-direct-final-rule-withdrawal-20261204",
-    "date": "2026-12-04",
-    "scope": "report-monitoring",
-    "title": {
-      "en": "NRC withdraws the direct final AP1000 renewal rule",
-      "zh": "美国 NRC 撤回 AP1000 认证续期直接最终规则"
-    },
-    "detail": {
-      "en": "The NRC withdrew its October 14 direct final rule renewing AP1000 design certification and incorporating Revision 20, effective December 4, 2026, after receiving a significant adverse comment. The NRC said it would address the comment in a subsequent final rule under the companion proposal. This affects the renewal procedure. Separately, the Department of Energy’s June conditional financing commitment still requires definitive documents and satisfaction of conditions before funding. https://www.federalregister.gov/documents/full_text/xml/2026/12/04/2026-24698.xml https://www.energy.gov/articles/department-energy-announces-american-nuclear-supply-chain-loans",
-      "zh": "美国 NRC 收到重大反对意见后，于 2026 年 12 月 4 日撤回 10 月 14 日发布的直接最终规则。该规则原拟续期 AP1000 设计认证并纳入第 20 版设计控制文件。NRC 表示将通过配套提案的后续最终规则回应意见。这项变化涉及认证续期程序。美国能源部 6 月给出的附条件融资承诺仍须签署最终文件并满足条件后才会拨款。 https://www.federalregister.gov/documents/full_text/xml/2026/12/04/2026-24698.xml https://www.energy.gov/articles/department-energy-announces-american-nuclear-supply-chain-loans"
-    },
-    "crossChecks": [],
-    "tickers": [
-      "CCJ"
-    ],
-    "reportIds": [
-      "cameco-2026"
-    ],
-    "monitoringRefs": [
-      "cameco-2026:westinghouse-doe-conversion"
-    ]
-  },
-  {
-    "id": "applovin-nevada-reincorporation-20261218",
-    "date": "2026-12-18",
-    "scope": "report-monitoring",
-    "title": {
-      "zh": "AppLovin 迁册内华达州生效",
-      "en": "AppLovin’s Nevada reincorporation takes effect"
-    },
-    "detail": {
-      "zh": "AppLovin 于 12 月 18 日迁册内华达州，原 A 类和 B 类股一比一转换，A 类股继续以 APP 交易。新章程细则为部分派生诉讼及内部事务相关索赔指定法院。Brownback 和 Unity 的实际程序变化仍待案件原始记录确认，Criteo 自身拟迁册美国另有交易条件。 https://www.sec.gov/Archives/edgar/data/1751008/000175100826000082/app-20261218.htm https://www.sec.gov/Archives/edgar/data/1751008/000175100826000082/exhibit32-bylawsofapplovin.htm https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026d8k.htm",
-      "en": "AppLovin reincorporated in Nevada on December 18. Existing Class A and B shares converted one-for-one and Class A continues to trade as APP. The new bylaws designate forums for certain derivative and internal-affairs claims. Any procedural effect on Brownback or Unity requires case records. Criteo’s proposed U.S. redomiciliation has its own transaction conditions. https://www.sec.gov/Archives/edgar/data/1751008/000175100826000082/app-20261218.htm https://www.sec.gov/Archives/edgar/data/1751008/000175100826000082/exhibit32-bylawsofapplovin.htm https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026d8k.htm"
-    },
-    "crossChecks": [],
-    "tickers": [
-      "APP"
-    ],
-    "reportIds": [
-      "applovin-2026"
-    ],
-    "monitoringRefs": [
-      "applovin-2026:litigation-unity-dispute"
-    ]
-  },
-  {
-    "id": "kioxia-provisional-parent-accounts-20261218",
-    "date": "2026-12-18",
-    "scope": "report-monitoring",
-    "title": {
-      "zh": "铠侠批准母公司临时决算",
-      "en": "Kioxia approves provisional parent-company accounts"
-    },
-    "detail": {
-      "zh": "铠侠董事会批准截至 11 月 30 日的母公司临时决算。4 至 11 月单体利润为 2.275321 万亿日元，公司称期间损益计入可分配额，集团本财年合并业绩不受影响。实际回购及 ADS 发行条款仍待披露。 https://ssl4.eir-parts.net/doc/285A/tdnet/2931391/00.pdf https://ssl4.eir-parts.net/doc/285A/tdnet/2926372/00.pdf",
-      "en": "Kioxia approved the provisional parent-company close as of November 30. April–November parent-only profit was ¥2.275321 trillion. The company says profit or loss for the period is included in its distributable amount, with no effect on this fiscal year’s consolidated results. Repurchase execution and the terms of an ADS offering await disclosure. https://ssl4.eir-parts.net/doc/285A/tdnet/2931391/00.pdf https://ssl4.eir-parts.net/doc/285A/tdnet/2926372/00.pdf"
-    },
-    "crossChecks": [],
-    "tickers": [
-      "285A.T"
-    ],
-    "reportIds": [
-      "kioxia-2026"
-    ],
-    "monitoringRefs": [
-      "kioxia-2026:capital-returns-execution"
-    ]
-  },
-  {
-    "id": "tsmc-november-capital-appropriation-breakdown-20261223",
-    "date": "2026-12-23",
-    "scope": "report-monitoring",
-    "title": {
-      "en": "TSMC discloses November capital appropriation breakdown",
-      "zh": "台积电披露 11 月资本拨款分项"
-    },
-    "detail": {
-      "en": "TSMC’s December 23 Form 6-K gives the breakdown of November board-approved capital appropriations. It lists US$19.442 billion for advanced-technology equipment, US$4.626 billion for equipment covering advanced packaging, mature and/or specialty capacity, US$6.051 billion for R&D and sustaining equipment, and US$10.807 billion for real estate and capitalized leases. The line items total US$40.926 billion at the filing’s precision, consistent with the approximately US$40.9267 billion November 10 approval. The US$4.626 billion line pools multiple purposes. It gives no standalone CoWoS or 3DFabric allocation, realized spending, output or customer delivery schedule. The disclosure adds allocation detail to an already announced approval. Evidence for the original packaging bottleneck trigger is still incomplete. https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm https://www.sec.gov/Archives/edgar/data/1046179/000104617926000797/tsm-boardx202611xx.htm",
-      "zh": "台积电于 12 月 23 日提交的 6-K 列出 11 月董事会批准的资本拨款明细。先进制程设备为 194.42 亿美元，先进封装、成熟及／或特殊制程设备合计 46.26 亿美元，研发与维持性设备 60.51 亿美元，房地产及资本化租赁资产 108.07 亿美元。按申报披露精度合计 409.26 亿美元，与 11 月 10 日披露的约 409.267 亿美元一致。46.26 亿美元涵盖多种用途，原文没有提供 CoWoS 或 3DFabric 单列金额、实际支出、产出或客户交付时间。 该申报补充了此前资本拨款的用途分项。原先进封装瓶颈触发条件仍待核实。 https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm https://www.sec.gov/Archives/edgar/data/1046179/000104617926000797/tsm-boardx202611xx.htm"
-    },
-    "crossChecks": [],
-    "tickers": [
-      "TSM"
-    ],
-    "reportIds": [
-      "tsmc-2026"
-    ],
-    "monitoringRefs": [
-      "tsmc-2026:cowos-3dfabric-capacity"
-    ]
-  },
-  {
-    "id": "vistra-pjm-2029-30-auction-20261222",
-    "date": "2026-12-22",
-    "scope": "chain",
-    "title": {
-      "zh": "Vistra 披露 PJM 拍卖中标约 12,529 MW",
-      "en": "Vistra reports about 12,529 MW cleared in PJM auction"
-    },
-    "detail": {
-      "en": "Vistra’s December 22 Form 8-K reports 12,528.90 MW cleared for PJM delivery year 2029/30 at a weighted $337.83 per MW-day. Against the prior delivery year’s 10,924 MW and $325.00 per MW-day reported in its Q3 Form 10-Q, cleared volume rose about 14.7% and the clearing price rose about 3.9%. These results cover different forward PJM delivery years. The fleets also differ: Vistra closed the Cogentrix acquisition on October 30, 2026, after the July 2028/29 results, adding plants that include three combined-cycle and two combustion-turbine facilities in PJM. The December 8-K does not separate their cleared volume, so the 14.7% increase is not like-for-like growth. The contribution of data-center load to pricing, the Texas capacity premium and the gas-specific split remain unresolved, leaving the overall trigger reading unclear. https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/ef20088413_8k.htm https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm",
-      "zh": "Vistra 12 月 22 日提交的 8-K 披露，2029/30 交付年 PJM 容量拍卖中标 12,528.90 MW，加权清算价为 337.83 美元／MW-日。相较公司 Q3 10-Q 披露的 2028/29 交付年 10,924 MW 和 325.00 美元／MW-日，中标容量增加约 14.7%，清算价上升约 3.9%。 这是两个不同远期交付年的 PJM 容量读数。两次机组范围也不同：Vistra 于 2026 年 10 月 30 日完成 Cogentrix 收购（晚于 7 月公布的 2028/29 结果），新增资产包括位于 PJM 的三座联合循环和两座燃气轮机电厂。12 月的 8-K 未单列这些机组的中标量，因此 14.7% 的增幅并非同口径增长。数据中心负荷对价格的独立贡献、Texas 容量溢价和燃气分项仍待核实，整体触发读数维持不明。 https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/ef20088413_8k.htm https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm"
-    },
-    "crossChecks": [
-      "merchant-power-capacity"
-    ],
-    "tickers": [
-      "VST"
-    ],
-    "reportIds": [
-      "vistra-2026"
-    ],
-    "monitoringRefs": [
-      "vistra-2026:gas-capacity-market"
-    ]
-  },
-  {
-    "id": "constellation-pjm-2029-30-auction-20261222",
-    "date": "2026-12-22",
-    "scope": "chain",
-    "title": {
-      "zh": "Constellation 披露 PJM 拍卖中标 18,625 MW",
-      "en": "Constellation reports 18,625 MW cleared in PJM auction"
-    },
-    "detail": {
-      "en": "Constellation’s December 22 Form 8-K reports that all of its PJM plants cleared the 2029/30 Base Residual Auction, totaling 18,625 MW, including 15,650 MW of nuclear and 2,975 MW of fossil and other capacity. The zone table shows about $338 per MW-day. Results take effect June 1, 2029. The filing establishes a forward capacity result for the company’s PJM fleet. Constellation says nuclear capacity revenue is included in the gross-receipts calculation for the Production Tax Credit. The separately monitored one-time reliability backstop procurement still needs its own evidence. https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/ceg-20261222.htm",
-      "zh": "Constellation 12 月 22 日提交的 8-K 披露，2029/30 交付年 PJM 基础剩余拍卖中，公司位于 PJM 的电厂全部中标，合计 18,625 MW，其中核电 15,650 MW、化石及其他电源 2,975 MW。分区表所列中标价格约为 338 美元／MW-日，结果自 2029 年 6 月 1 日生效。 该结果给出了公司 PJM 容量的远期清算读数。公司称核电容量收入计入生产税收抵免的总收入计算。原监测条件所指的 PJM 一次性可靠性兜底采购仍待单独核查。 https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/ceg-20261222.htm"
-    },
-    "crossChecks": [
-      "merchant-power-capacity"
-    ],
-    "tickers": [
-      "CEG"
-    ],
-    "reportIds": [
-      "constellation-energy-2026"
-    ],
-    "monitoringRefs": [
-      "constellation-energy-2026:pjm-capacity-pricing"
-    ]
+    "tickers": ["ORCL"],
+    "reportIds": ["oracle-2026"],
+    "monitoringRefs": ["oracle-2026:oci-growth-margin"]
   }
 ]
