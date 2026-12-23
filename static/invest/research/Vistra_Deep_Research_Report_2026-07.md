@@ -1,7 +1,7 @@
 # Vistra (VST) Deep Research Report
 
 Coverage date: 2026-07-04
-Last updated: 2026-12-21
+Last updated: 2026-12-22
 Ticker: NYSE: VST
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
@@ -151,6 +151,8 @@ Historical valuation basis: Valuation is context, not a recommendation. Re-ancho
 Historical valuation basis: **What's priced in & the expectation gap (re-derived 2026-07-31 at the 2026-07-30 close):** At $148.62, about 22.6x TTM GAAP P/E, about 3.6x EV/TTM sales, and about $19.3B net debt, the market already prices some of the Meta nuclear PPA, Cogentrix gas capacity, and PJM/Texas capacity-scarcity story. Our base case recognizes that VST has more operating leverage than CEG, but also that net debt, gas/regulatory exposure, and capacity pricing make the bear path faster. The 30% bull / 40% base / 30% bear grid is not bearish on the assets; it shows a mildly negative expectation gap.
 
 ## 9. Catalysts And Monitoring
+
+> **2026-12-22 PJM capacity auction update**. Vistra’s December 22 Form 8-K reports 12,528.90 MW cleared for PJM delivery year 2029/30 at a weighted $337.83 per MW-day. Against the prior delivery year’s 10,924 MW and $325.00 per MW-day reported in its Q3 Form 10-Q, cleared volume rose about 14.7% and the clearing price rose about 3.9%. These results cover different forward PJM delivery years. The fleets also differ: Vistra closed the Cogentrix acquisition on October 30, 2026, after the July 2028/29 results, adding plants that include three combined-cycle and two combustion-turbine facilities in PJM. The December 8-K does not separate their cleared volume, so the 14.7% increase is not like-for-like growth. The contribution of data-center load to pricing, the Texas capacity premium and the gas-specific split remain unresolved, leaving the overall trigger reading unclear. The published stance and conviction are unchanged. The valuation figures reflect the historical report date. [Source 1](https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/ef20088413_8k.htm) · [Source 2](https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm)
 
 VST needs a stricter dashboard than CEG because the upside and downside both move faster. The next review should stay cautious unless contract, capacity, and leverage data all improve together.
 

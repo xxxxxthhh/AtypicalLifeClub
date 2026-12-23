@@ -8336,7 +8336,7 @@
     ],
     "category": "tech",
     "date": "2026-07-04",
-    "lastUpdate": "2026-12-21",
+    "lastUpdate": "2026-12-22",
     "file": "/invest/research/reports/view.html?id=vistra-2026",
     "markdownFiles": {
       "zh": "/invest/research/Vistra_深度研究报告_2026-07.md",
@@ -8425,14 +8425,14 @@
           "en": "PJM/Texas data-center load pushes capacity prices or dispatchable generation value higher, or the capacity premium fades quickly"
         },
         "latest": {
-          "zh": "Vistra 2026-11-09 提交的 Q3 10-Q 列示，2028/29 交付年 PJM 竞拍以 $325.00/MW-day 清算，公司中标 10,924 MW。2025-12-17 的 8-K 披露，2027/28 交付年中标约 10,566 MW，加权清算价 $333.44/MW-day。两轮清算价格下降约 2.5%，中标容量增加约 3.4%。Q3 10-Q 将 East 较高的已实现容量价格和 Texas 较高的已实现电能利润列为前九个月收入减燃料成本改善的不同因素。竞拍价格属于不同远期交付年，这些披露无法分离数据中心负荷对价格的贡献，也未量化 Texas 对应的容量溢价，整体触发读数为不明。",
-          "en": "Vistra's Q3 Form 10-Q, filed 2026-11-09, shows 10,924 MW cleared for PJM delivery year 2028/29 at $325.00/MW-day. Its 2025-12-17 Form 8-K reported about 10,566 MW cleared for 2027/28 at a weighted average of $333.44/MW-day. The clearing price fell about 2.5% and cleared volume rose about 3.4%. The Q3 Form 10-Q separately lists higher realized East capacity prices and higher realized Texas energy margins among the drivers of improved nine-month revenue net of fuel. The auctions cover different forward delivery years. The disclosures do not isolate data-center demand's effect on prices or quantify a comparable Texas capacity premium, leaving the overall trigger reading unclear."
+          "zh": "Vistra 12 月 22 日提交的 8-K 披露，2029/30 交付年 PJM 容量拍卖中标 12,528.90 MW，加权清算价为 337.83 美元／MW-日。相较公司 Q3 10-Q 披露的 2028/29 交付年 10,924 MW 和 325.00 美元／MW-日，中标容量增加约 14.7%，清算价上升约 3.9%。 这是两个不同远期交付年的 PJM 容量读数。两次机组范围也不同：Vistra 于 2026 年 10 月 30 日完成 Cogentrix 收购（晚于 7 月公布的 2028/29 结果），新增资产包括位于 PJM 的三座联合循环和两座燃气轮机电厂。12 月的 8-K 未单列这些机组的中标量，因此 14.7% 的增幅并非同口径增长。数据中心负荷对价格的独立贡献、Texas 容量溢价和燃气分项仍待核实，整体触发读数维持不明。 此前读数：Vistra 2026-11-09 提交的 Q3 10-Q 列示，2028/29 交付年 PJM 竞拍以 $325.00/MW-day 清算，公司中标 10,924 MW。2025-12-17 的 8-K 披露，2027/28 交付年中标约 10,566 MW，加权清算价 $333.44/MW-day。两轮清算价格下降约 2.5%，中标容量增加约 3.4%。Q3 10-Q 将 East 较高的已实现容量价格和 Texas 较高的已实现电能利润列为前九个月收入减燃料成本改善的不同因素。竞拍价格属于不同远期交付年，这些披露无法分离数据中心负荷对价格的贡献，也未量化 Texas 对应的容量溢价，整体触发读数为不明。",
+          "en": "Vistra’s December 22 Form 8-K reports 12,528.90 MW cleared for PJM delivery year 2029/30 at a weighted $337.83 per MW-day. Against the prior delivery year’s 10,924 MW and $325.00 per MW-day reported in its Q3 Form 10-Q, cleared volume rose about 14.7% and the clearing price rose about 3.9%. These results cover different forward PJM delivery years. The fleets also differ: Vistra closed the Cogentrix acquisition on October 30, 2026, after the July 2028/29 results, adding plants that include three combined-cycle and two combustion-turbine facilities in PJM. The December 8-K does not separate their cleared volume, so the 14.7% increase is not like-for-like growth. The contribution of data-center load to pricing, the Texas capacity premium and the gas-specific split remain unresolved, leaving the overall trigger reading unclear. Earlier reading: Vistra's Q3 Form 10-Q, filed 2026-11-09, shows 10,924 MW cleared for PJM delivery year 2028/29 at $325.00/MW-day. Its 2025-12-17 Form 8-K reported about 10,566 MW cleared for 2027/28 at a weighted average of $333.44/MW-day. The clearing price fell about 2.5% and cleared volume rose about 3.4%. The Q3 Form 10-Q separately lists higher realized East capacity prices and higher realized Texas energy margins among the drivers of improved nine-month revenue net of fuel. The auctions cover different forward delivery years. The disclosures do not isolate data-center demand's effect on prices or quantify a comparable Texas capacity premium, leaving the overall trigger reading unclear."
         },
         "nextCheck": "PJM/Texas 容量价格",
         "nextCheckDate": "2026-09",
         "reading": "unclear",
-        "readingAsOf": "2026-11-09",
-        "readingNote": "两轮 PJM 清算价下降约 2.5%，无法由此确认数据中心需求归因或整体容量溢价走势。 / The PJM clearing price fell about 2.5% across the two auctions. Demand attribution and the broader capacity premium remain unverified."
+        "readingAsOf": "2026-12-22",
+        "readingNote": "这是两个不同远期交付年的 PJM 容量读数。两次机组范围也不同：Vistra 于 2026 年 10 月 30 日完成 Cogentrix 收购（晚于 7 月公布的 2028/29 结果），新增资产包括位于 PJM 的三座联合循环和两座燃气轮机电厂。12 月的 8-K 未单列这些机组的中标量，因此 14.7% 的增幅并非同口径增长。数据中心负荷对价格的独立贡献、Texas 容量溢价和燃气分项仍待核实，整体触发读数维持不明。 / These results cover different forward PJM delivery years. The fleets also differ: Vistra closed the Cogentrix acquisition on October 30, 2026, after the July 2028/29 results, adding plants that include three combined-cycle and two combustion-turbine facilities in PJM. The December 8-K does not separate their cleared volume, so the 14.7% increase is not like-for-like growth. The contribution of data-center load to pricing, the Texas capacity premium and the gas-specific split remain unresolved, leaving the overall trigger reading unclear."
       },
       {
         "id": "leverage-fcf-discipline",
