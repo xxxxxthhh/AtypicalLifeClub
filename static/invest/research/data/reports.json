@@ -15270,9 +15270,9 @@
         },
         "nextCheck": "四季报与 2026 年报 / Q4 results and the 2026 annual report",
         "nextCheckDate": "2027-01",
-        "reading": "within",
+        "reading": "unclear",
         "readingAsOf": "2026-11-05",
-        "readingNote": "没有成交，待核。 / No sale yet, pending."
+        "readingNote": "尚无可比成交，待核，不计入已触发项。 / No comparable sale yet; pending, and not counted as a breach."
       },
       {
         "id": "implied-spread",
@@ -15413,8 +15413,8 @@
     },
     "stanceTriggers": {
       "upgrade": {
-        "zh": "任一成立则重做情景并考虑上调至中性观察：（a）2027 年一季报同时满足总资本充足率不低于 15.8% 且未增发普通股、个人贷款平台费率不低于 3.5%、加回后核销率不高于 3.6%、2027 年调整后净利润指引不低于 $1.28B；（b）常规收盘价不高于 $11.70，且报告第 7 节五项均未触发。",
-        "en": "Rebuild the cases and consider neutral watch if either holds: (a) the Q1 2027 report shows a total capital ratio of at least 15.8% with no common stock offering, a personal loan platform fee rate of at least 3.5%, a loss rate with sales added back of no more than 3.6%, and 2027 adjusted net income guidance of at least $1.28B; (b) a regular-session close at or below $11.70 with none of the five Section 7 triggers hit.",
+        "zh": "任一成立则重做情景并考虑上调至中性观察：（a）2027 年一季报同时满足总资本充足率不低于 15.8% 且未宣布增发普通股、个人贷款平台费率不低于 3.5%、加回后核销率不高于 3.6%、2027 年调整后净利润指引不低于 $1.28B；（b）常规收盘价不高于 $11.70，且报告第 7 节五项均未触发。",
+        "en": "Rebuild the cases and consider neutral watch if either holds: (a) the Q1 2027 report shows a total capital ratio of at least 15.8% with no announced common stock offering, a personal loan platform fee rate of at least 3.5%, a loss rate with sales added back of no more than 3.6%, and 2027 adjusted net income guidance of at least $1.28B; (b) a regular-session close at or below $11.70 with none of the five Section 7 triggers hit.",
         "monitoringIds": [
           "capital-ratio",
           "personal-credit",
@@ -15424,8 +15424,8 @@
         ]
       },
       "downgrade": {
-        "zh": "自首次覆盖至 2027 年一季 10-Q 披露为止（含当日），以下五项累计有两项成立则下调至回避，并优先于上调：2026 年末总资本低于 15.5%，或 2027 年一季末低于 14.5%，或宣布发行普通股；公司估计的加回后核销率达到 4.2%；正常个人贷款整贷成交价比最近账面价格低超过 1.00 个百分点；个人贷款平台费率低于 3.0%；2027 年调整后净利润指引低于 $1.15B。未披露或无成交的项目记为待核。",
-        "en": "From initiation through the day the Q1 2027 10-Q is published, inclusive, downgrade to bearish-avoid when two of these five hold; this takes priority over an upgrade. Total capital below 15.5% at the end of 2026 or below 14.5% at the end of Q1 2027, or a common stock offering; the company's loss rate estimate with sales added back at 4.2% or more; performing personal whole loans sold more than 1.00 percentage point below the latest mark; a personal loan platform fee rate below 3.0%; 2027 adjusted net income guidance below $1.15B. Tests with no disclosure or no sale are pending.",
+        "zh": "自首次覆盖至 2027 年一季 10-Q 披露为止（含当日），以下五项累计触发两个不同项目（无须同季）则下调至回避，并优先于上调：2026 年末总资本低于 15.5%，或 2027 年一季末低于 14.5%，或宣布发行普通股；公司估计的加回后核销率达到 4.2%；正常个人贷款整贷成交价比最近账面价格低超过 1.00 个百分点；个人贷款平台费率低于 3.0%；2027 年调整后净利润指引低于 $1.15B。未披露或无成交的项目记为待核。",
+        "en": "From initiation through the day the Q1 2027 10-Q is published, inclusive, downgrade to bearish-avoid once two distinct tests of these five have been triggered, even in different quarters; this takes priority over an upgrade. Total capital below 15.5% at the end of 2026 or below 14.5% at the end of Q1 2027, or a common stock offering is announced; the company's loss rate estimate with sales added back at 4.2% or more; performing personal whole loans sold more than 1.00 percentage point below the latest mark; a personal loan platform fee rate below 3.0%; 2027 adjusted net income guidance below $1.15B. Tests with no disclosure or no sale are pending.",
         "monitoringIds": [
           "capital-ratio",
           "personal-credit",
