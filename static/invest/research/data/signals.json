@@ -9366,5 +9366,30 @@
     "monitoringRefs": [
       "vistra-2026:gas-capacity-market"
     ]
+  },
+  {
+    "id": "constellation-pjm-2029-30-auction-20261222",
+    "date": "2026-12-22",
+    "scope": "chain",
+    "title": {
+      "zh": "Constellation 披露 PJM 拍卖中标 18,625 MW",
+      "en": "Constellation reports 18,625 MW cleared in PJM auction"
+    },
+    "detail": {
+      "en": "Constellation’s December 22 Form 8-K reports that all of its PJM plants cleared the 2029/30 Base Residual Auction, totaling 18,625 MW, including 15,650 MW of nuclear and 2,975 MW of fossil and other capacity. The zone table shows about $338 per MW-day. Results take effect June 1, 2029. The filing establishes a forward capacity result for the company’s PJM fleet. Constellation says nuclear capacity revenue is included in the gross-receipts calculation for the Production Tax Credit. The separately monitored one-time reliability backstop procurement still needs its own evidence. https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/ceg-20261222.htm",
+      "zh": "Constellation 12 月 22 日提交的 8-K 披露，2029/30 交付年 PJM 基础剩余拍卖中，公司位于 PJM 的电厂全部中标，合计 18,625 MW，其中核电 15,650 MW、化石及其他电源 2,975 MW。分区表所列中标价格约为 338 美元／MW-日，结果自 2029 年 6 月 1 日生效。 该结果给出了公司 PJM 容量的远期清算读数。公司称核电容量收入计入生产税收抵免的总收入计算。原监测条件所指的 PJM 一次性可靠性兜底采购仍待单独核查。 https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/ceg-20261222.htm"
+    },
+    "crossChecks": [
+      "merchant-power-capacity"
+    ],
+    "tickers": [
+      "CEG"
+    ],
+    "reportIds": [
+      "constellation-energy-2026"
+    ],
+    "monitoringRefs": [
+      "constellation-energy-2026:pjm-capacity-pricing"
+    ]
   }
 ]
