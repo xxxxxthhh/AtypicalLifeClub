@@ -255,6 +255,10 @@ Cloudflare Pages 连接 GitHub 仓库，push 后自动构建：
 
 主题文档：[PaperMod](https://adityatelange.github.io/hugo-PaperMod/)
 
+## 📊 数据提供方
+
+[Equibles](https://equibles.com): stock market data API
+
 ## 📄 License
 
 MIT
