@@ -15156,5 +15156,278 @@
       "zh": "若交割文件确认 AEP 已全面转出承担大负荷接电与成本回收的相关业务，或连续四个财报季度都无法从公司与监管资料还原签约类别、接电进度和工商业电量，且两种情形均已有其他公用事业或监管数据完整替代这一核验、也无存量成本追索及独立投资问题，则记录结果后停追。若新项目重新带来重大成本风险，或恢复两个季度可比披露且能补充其他来源，再立项。",
       "en": "Review closure after a completed transfer of all relevant large-load connection and recovery businesses, or four consecutive reporting quarters in which company and regulatory records cannot reconstruct contract mix, connection progress and commercial/industrial volume. In either case, require a complete substitute from another utility or regulator and no unresolved recovery exposure or independent investment question. Document the outcome. Reopen for material new project exposure or two restored quarters of comparable disclosure that add distinct evidence."
     }
+  },
+  {
+    "id": "sofi-2026",
+    "company": "SoFi Technologies",
+    "ticker": "NASDAQ: SOFI",
+    "priceSymbol": "SOFI",
+    "title": "SoFi 深度研究报告 - 44% 的增长要用多少资本来换",
+    "titleEn": "SoFi Deep Research Report - How Much Capital 44% Growth Takes",
+    "summary": "2026 年前九个月，SoFi 的风险加权资产增加 51%，CET1 从 22.8% 降到 16.9%，期间没有出售正常个人或学生贷款整贷。第三季调整后净收入 $1,371.1M，同比 +44%，77% 的增量来自贷款分部。以 $12.98 计为有形账面价值的 1.74 倍，年化 ROTCE 约 10%。三档情景加权年化约 2.7%，谨慎、低确信。",
+    "summaryEn": "In the first nine months of 2026 SoFi's risk-weighted assets rose 51% and CET1 fell from 22.8% to 16.9%, with no performing personal or student whole-loan sales. Q3 adjusted net revenue was $1,371.1M, up 44%, and Lending supplied 77% of the increase. At $12.98 the stock trades at 1.74 times tangible book value on annualized ROTCE of about 10%. Three weighted cases give about 2.7% a year: cautious, low conviction.",
+    "tags": [
+      "数字银行",
+      "消费信贷",
+      "金融科技"
+    ],
+    "category": "tech",
+    "date": "2026-12-23",
+    "lastUpdate": "2026-12-23",
+    "file": "/invest/research/reports/view.html?id=sofi-2026",
+    "markdownFiles": {
+      "zh": "/invest/research/SoFi_Technologies_深度研究报告_2026-12.md",
+      "en": "/invest/research/SoFi_Technologies_Deep_Research_Report_2026-12.md"
+    },
+    "highlights": [
+      "资本：总资本充足率 17.0%，风险加权资产前九个月每季平均增加约 $6.3B；公司称 2027 年指引不需要增发",
+      "轻资本业务：个人贷款平台费率一年内从 4.51% 降到 3.35%（推算）",
+      "信用：加回逾期贷款出售后的核销率约 3.4%，一年前 4.2%；用两季前余额作分母，改善约 0.3 个百分点",
+      "资金：经纪存款占比两季内从 3.1% 升到 15.2%",
+      "估值：现价隐含长期 ROTCE 约 15.4%；取得 8% 年化需要 2028 年末股价 $15.17"
+    ],
+    "highlightsEn": [
+      "Capital: total capital ratio of 17.0%, with risk-weighted assets up about $6.3B a quarter over nine months; the company says 2027 guidance needs no share issue",
+      "Capital-light business: the personal loan platform fee rate fell from 4.51% to 3.35% in a year (derived)",
+      "Credit: the loss rate with delinquent sales added back is about 3.4%, against 4.2% a year ago; measured on balances two quarters earlier, the improvement is about 0.3 percentage points",
+      "Funding: the brokered share of deposits rose from 3.1% to 15.2% in two quarters",
+      "Valuation: the price implies long-run ROTCE of about 15.4%; an 8% annualized return needs $15.17 at the end of 2028"
+    ],
+    "period": "2026H2",
+    "versionType": "initial",
+    "versionLabel": "2026H2 Initial Full Coverage",
+    "moduleContract": "heading-comment-v1",
+    "isCurrent": true,
+    "coverageTier": "full",
+    "stance": "cautious",
+    "conviction": "low",
+    "priceAsOf": "2026-12-22",
+    "reportedPeriod": "Q3 2026",
+    "related": [
+      "coinbase-2026",
+      "paypal-2026"
+    ],
+    "monitoring": [
+      {
+        "id": "capital-ratio",
+        "thesis": "either",
+        "theme": "leverage-solvency",
+        "metric": {
+          "zh": "控股公司总资本充足率",
+          "en": "Holding company total capital ratio"
+        },
+        "trigger": {
+          "zh": "2026 年末低于 15.5%，或 2027 年一季末低于 14.5%，或宣布发行普通股",
+          "en": "Below 15.5% at the end of 2026, or below 14.5% at the end of Q1 2027, or a common stock offering is announced"
+        },
+        "latest": {
+          "zh": "2026-09-30：总资本 17.0%，CET1 16.9%（2025 年末 22.8%）。风险加权资产 $56.2B，前九个月每季平均增加约 $6.3B（推算）。https://www.sec.gov/Archives/edgar/data/1818874/000181887426000070/sofi-20260930.htm",
+          "en": "2026-09-30: total capital 17.0%, CET1 16.9% (22.8% at the end of 2025). Risk-weighted assets were $56.2B, up about $6.3B a quarter over nine months (derived). https://www.sec.gov/Archives/edgar/data/1818874/000181887426000070/sofi-20260930.htm"
+        },
+        "nextCheck": "四季报，2027 年 1 月下旬，未公布 / Q4 results, late January 2027, not announced",
+        "nextCheckDate": "2027-01",
+        "reading": "within",
+        "readingAsOf": "2026-11-05",
+        "readingNote": "未到检验日；目前高于两条线。 / The test dates have not arrived; the ratio is above both lines."
+      },
+      {
+        "id": "personal-credit",
+        "thesis": "either",
+        "theme": "execution",
+        "metric": {
+          "zh": "个人贷款加回逾期贷款出售后的核销率",
+          "en": "Personal loan loss rate with delinquent sales added back"
+        },
+        "trigger": {
+          "zh": "任一季度达到 4.2% 或以上",
+          "en": "4.2% or more in any quarter"
+        },
+        "latest": {
+          "zh": "2026 Q3：公司估计约 3.4%（Q2 3.7%，上年同期 4.2%）。披露的净核销率 2.26%。90 天以上逾期本金 $130.7M，环比 +26%。https://www.sec.gov/Archives/edgar/data/1818874/000181887426000065/a2026q3earningsrelease.htm",
+          "en": "Q3 2026: company estimate of about 3.4% (Q2 3.7%; 4.2% a year earlier). The reported net charge-off rate was 2.26%. Principal 90 or more days past due was $130.7M, up 26% from Q2. https://www.sec.gov/Archives/edgar/data/1818874/000181887426000065/a2026q3earningsrelease.htm"
+        },
+        "nextCheck": "四季报 / Q4 results",
+        "nextCheckDate": "2027-01",
+        "reading": "within",
+        "readingAsOf": "2026-10-27",
+        "readingNote": "低于触发线。 / Below the trigger."
+      },
+      {
+        "id": "loan-marks",
+        "thesis": "bear",
+        "theme": "pricing",
+        "metric": {
+          "zh": "个人贷款公允价值输入与整贷成交",
+          "en": "Personal loan fair value inputs and whole-loan sales"
+        },
+        "trigger": {
+          "zh": "个人贷款隐含利差（折现率减基准利率）降到 0.60% 或以下，或正常个人贷款成交价比公司最近账面价格低 1 个百分点以上",
+          "en": "The implied spread on personal loans (discount rate less benchmark) falls to 0.60% or below, or performing personal loans sell more than 1 percentage point below the company's latest mark"
+        },
+        "latest": {
+          "zh": "2026-09-30：账面价格为本金的 103.31%，隐含利差 0.81%（推算；上年同期 1.16%）。前九个月没有正常个人或学生贷款整贷出售。https://www.sec.gov/Archives/edgar/data/1818874/000181887426000070/sofi-20260930.htm",
+          "en": "2026-09-30: marked at 103.31% of principal with an implied spread of 0.81% (derived; 1.16% a year earlier). No performing personal or student whole loans were sold in the nine months. https://www.sec.gov/Archives/edgar/data/1818874/000181887426000070/sofi-20260930.htm"
+        },
+        "nextCheck": "四季报与 2026 年报 / Q4 results and the 2026 annual report",
+        "nextCheckDate": "2027-01",
+        "reading": "within",
+        "readingAsOf": "2026-11-05",
+        "readingNote": "利差仍高于 0.60%，没有成交可供检验。 / The spread is above 0.60%, and there is no sale to test."
+      },
+      {
+        "id": "platform-fee-rate",
+        "thesis": "either",
+        "theme": "pricing",
+        "metric": {
+          "zh": "个人贷款平台费率",
+          "en": "Personal loan platform fee rate"
+        },
+        "trigger": {
+          "zh": "平台费除以转出贷款账面值，单季低于 3.0%",
+          "en": "Platform fees divided by the carrying amount of loans transferred fall below 3.0% in a quarter"
+        },
+        "latest": {
+          "zh": "2026 Q3：3.35%（推算，$115.9M ÷ $3,461.4M）；Q2 3.55%，上年同期 4.51%。https://www.sec.gov/Archives/edgar/data/1818874/000181887426000070/sofi-20260930.htm",
+          "en": "Q3 2026: 3.35% (derived, $115.9M ÷ $3,461.4M); 3.55% in Q2 and 4.51% a year earlier. https://www.sec.gov/Archives/edgar/data/1818874/000181887426000070/sofi-20260930.htm"
+        },
+        "nextCheck": "2026 年报，2027 年 2 月，未公布 / 2026 annual report, February 2027, not announced",
+        "nextCheckDate": "2027-02",
+        "reading": "within",
+        "readingAsOf": "2026-11-05",
+        "readingNote": "连续三季下降，但未到触发线。 / Down three quarters in a row, but above the trigger."
+      },
+      {
+        "id": "brokered-deposits",
+        "thesis": "bear",
+        "theme": "leverage-solvency",
+        "metric": {
+          "zh": "经纪存款占总存款比例",
+          "en": "Brokered share of total deposits"
+        },
+        "trigger": {
+          "zh": "超过 20%",
+          "en": "Above 20%"
+        },
+        "latest": {
+          "zh": "2026-09-30：$7,809M，占 15.2%；6 月末 10.0%，3 月末 3.1%。定期存款中 $4,238.4M 在 2026 年剩余时间到期。https://www.sec.gov/Archives/edgar/data/1818874/000181887426000070/sofi-20260930.htm",
+          "en": "2026-09-30: $7,809M, or 15.2%, against 10.0% in June and 3.1% in March. $4,238.4M of time deposits mature in the rest of 2026. https://www.sec.gov/Archives/edgar/data/1818874/000181887426000070/sofi-20260930.htm"
+        },
+        "nextCheck": "2026 年报 / 2026 annual report",
+        "nextCheckDate": "2027-02",
+        "reading": "within",
+        "readingAsOf": "2026-11-05",
+        "readingNote": "低于触发线，但两季内快速上升。 / Below the trigger, but rising quickly over two quarters."
+      },
+      {
+        "id": "guidance-2027",
+        "thesis": "either",
+        "theme": "demand",
+        "metric": {
+          "zh": "2026 年四季度与 2027 年指引",
+          "en": "Q4 2026 delivery and 2027 guidance"
+        },
+        "trigger": {
+          "zh": "2027 年调整后净利润指引下调至 $1.15B 以下",
+          "en": "2027 adjusted net income guidance is cut below $1.15B"
+        },
+        "latest": {
+          "zh": "2026-10-27：2027 年调整后净收入约 $6.4B、调整后净利润约 $1.28B、EPS 约 $0.90。2026 年收入指引约 $5.04B，四季度隐含约 $1.375B，环比基本持平。https://www.sec.gov/Archives/edgar/data/1818874/000181887426000065/a2026q3earningsrelease.htm",
+          "en": "2026-10-27: 2027 adjusted net revenue of about $6.4B, adjusted net income of about $1.28B and EPS of about $0.90. The 2026 revenue guide of about $5.04B implies about $1.375B in Q4, roughly level with Q3. https://www.sec.gov/Archives/edgar/data/1818874/000181887426000065/a2026q3earningsrelease.htm"
+        },
+        "nextCheck": "四季报 / Q4 results",
+        "nextCheckDate": "2027-01",
+        "reading": "within",
+        "readingAsOf": "2026-10-27",
+        "readingNote": "首次给出的指引未变。 / The initial guidance is unchanged."
+      },
+      {
+        "id": "tech-platform-external",
+        "thesis": "bear",
+        "theme": "concentration",
+        "metric": {
+          "zh": "技术平台对外收入与商誉",
+          "en": "Technology Platform external revenue and goodwill"
+        },
+        "trigger": {
+          "zh": "单季对外收入低于 $50M，或确认商誉减值",
+          "en": "External revenue below $50M in a quarter, or a goodwill impairment"
+        },
+        "latest": {
+          "zh": "2026 Q3：分部收入 $87.4M，其中内部收费 $32.3M，对外 $55.0M（推算）。分部商誉 $1,364.5M，10 月 1 日年度测试结果尚未披露。https://www.sec.gov/Archives/edgar/data/1818874/000181887426000070/sofi-20260930.htm",
+          "en": "Q3 2026: segment revenue was $87.4M, of which $32.3M was internal, leaving $55.0M external (derived). Segment goodwill is $1,364.5M, and the October 1 annual test has not been reported. https://www.sec.gov/Archives/edgar/data/1818874/000181887426000070/sofi-20260930.htm"
+        },
+        "nextCheck": "2026 年报 / 2026 annual report",
+        "nextCheckDate": "2027-02",
+        "reading": "within",
+        "readingAsOf": "2026-11-05",
+        "readingNote": "高于触发线；减值测试结果未知。 / Above the trigger; the impairment test result is not known."
+      },
+      {
+        "id": "rate-cap",
+        "thesis": "bear",
+        "theme": "regulatory",
+        "metric": {
+          "zh": "利率上限立法范围",
+          "en": "Scope of interest rate cap legislation"
+        },
+        "trigger": {
+          "zh": "覆盖个人贷款的利率上限条文通过国会任一委员会",
+          "en": "A rate cap covering personal loans passes any congressional committee"
+        },
+        "latest": {
+          "zh": "2026-12-14：据美联社，公开提案针对信用卡，参议院银行委员会候任主席 Warren 计划提出法案。没有查到覆盖个人贷款的条文。 https://www.euronews.com/2026/12/14/banks-scramble-to-block-credit-card-rate-cap-as-washington-eyes-crackdown",
+          "en": "2026-12-14: AP reports that public proposals cover credit cards and that Senator Warren, incoming Senate Banking chair, plans a bill. We found no text covering personal loans. https://www.euronews.com/2026/12/14/banks-scramble-to-block-credit-card-rate-cap-as-washington-eyes-crackdown"
+        },
+        "nextCheck": "新一届国会，2027 年一季度 / New Congress, Q1 2027",
+        "nextCheckDate": "2027-03",
+        "reading": "within",
+        "readingAsOf": "2026-12-14",
+        "readingNote": "仅见信用卡提案。 / Credit card proposals only."
+      }
+    ],
+    "stanceRationale": {
+      "zh": "以 2026-12-22 的 $12.98 计，SoFi 为有形账面价值的 1.74 倍，第三季年化 ROTCE 约 10%。现价对应约 15.4% 的长期 ROTCE（股权成本 11%、增速 5%）。牛、基准、熊按 20/50/30 加权，至 2028-12-31 的年化回报约 2.7%，低于 8% 门槛，八成权重落在门槛以下的两档。三档都假设 2028 年后回报率继续上升，若只按 2028 年 ROTCE 定价，年化约 −13.1%，故定为谨慎。加权回报仍为正，且对退出倍数和股权成本很敏感，确信度为低。",
+      "en": "At the 2026-12-22 close of $12.98 SoFi trades at 1.74 times tangible book value on annualized Q3 ROTCE of about 10%. That price corresponds to long-run ROTCE of about 15.4% at an 11% cost of equity and 5% growth. Bull, base and bear cases weighted 20/50/30 give about 2.7% annualized to 2028-12-31, below the 8% hurdle, and the two cases that miss it carry 80% of the weight. All three assume returns keep rising after 2028; priced on 2028 ROTCE alone the result is about −13.1% a year, hence cautious. The weighted return is still positive and depends heavily on the exit multiple and cost of equity, so conviction is low."
+    },
+    "stanceTriggers": {
+      "upgrade": {
+        "zh": "任一成立则重做情景并考虑上调至中性观察：（a）2027 年一季报同时满足总资本充足率不低于 15.8% 且未增发普通股、个人贷款平台费率不低于 3.5%、加回后核销率不高于 3.6%、2027 年调整后净利润指引不低于 $1.28B；（b）常规收盘价不高于 $11.70，且报告第 7 节五项均未触发。",
+        "en": "Rebuild the cases and consider neutral watch if either holds: (a) the Q1 2027 report shows a total capital ratio of at least 15.8% with no common stock offering, a personal loan platform fee rate of at least 3.5%, a loss rate with sales added back of no more than 3.6%, and 2027 adjusted net income guidance of at least $1.28B; (b) a regular-session close at or below $11.70 with none of the five Section 7 triggers hit.",
+        "monitoringIds": [
+          "capital-ratio",
+          "platform-fee-rate",
+          "personal-credit",
+          "guidance-2027"
+        ]
+      },
+      "downgrade": {
+        "zh": "以下五项有两项成立则下调至回避：2026 年末总资本低于 15.5%，或 2027 年一季末低于 14.5%，或宣布发行普通股；加回后核销率达到 4.2%；正常个人贷款成交价比最近账面价格低 1 个百分点以上；个人贷款平台费率低于 3.0%；2027 年净利润指引低于 $1.15B。",
+        "en": "Downgrade to bearish-avoid when two of these five hold: total capital below 15.5% at the end of 2026 or below 14.5% at the end of Q1 2027, or a common stock offering; a loss rate with sales added back of 4.2% or more; performing personal loans sold more than 1 percentage point below the latest mark; a personal loan platform fee rate below 3.0%; 2027 net income guidance below $1.15B.",
+        "monitoringIds": [
+          "capital-ratio",
+          "personal-credit",
+          "loan-marks",
+          "platform-fee-rate",
+          "guidance-2027"
+        ]
+      }
+    },
+    "stanceHistory": [
+      {
+        "date": "2026-12-23",
+        "priceAsOf": "2026-12-22",
+        "price": 12.98,
+        "stance": "cautious",
+        "conviction": "low",
+        "note": {
+          "zh": "首次覆盖。以 2026-12-22 的 $12.98 计，SoFi 为有形账面价值的 1.74 倍，第三季年化 ROTCE 约 10%。现价对应约 15.4% 的长期 ROTCE（股权成本 11%、增速 5%）。牛、基准、熊按 20/50/30 加权，至 2028-12-31 的年化回报约 2.7%，低于 8% 门槛，八成权重落在门槛以下的两档。三档都假设 2028 年后回报率继续上升，若只按 2028 年 ROTCE 定价，年化约 −13.1%，故定为谨慎。加权回报仍为正，且对退出倍数和股权成本很敏感，确信度为低。",
+          "en": "Initial coverage. At the 2026-12-22 close of $12.98 SoFi trades at 1.74 times tangible book value on annualized Q3 ROTCE of about 10%. That price corresponds to long-run ROTCE of about 15.4% at an 11% cost of equity and 5% growth. Bull, base and bear cases weighted 20/50/30 give about 2.7% annualized to 2028-12-31, below the 8% hurdle, and the two cases that miss it carry 80% of the weight. All three assume returns keep rising after 2028; priced on 2028 ROTCE alone the result is about −13.1% a year, hence cautious. The weighted return is still positive and depends heavily on the exit multiple and cost of equity, so conviction is low."
+        }
+      }
+    ],
+    "coverageExit": {
+      "zh": "若公司被收购或私有化完成，或连续四季不再披露个人贷款核销、贷款公允价值输入和平台费，使资本与信用检验无法进行，则写明结论后终止。评级下调不构成停止理由。恢复两季可比披露，或出现新的普通股发行，即重新立项。",
+      "en": "Close coverage with a written conclusion if the company is acquired or taken private, or if it stops disclosing personal loan charge-offs, fair value inputs and platform fees for four straight quarters so the capital and credit tests cannot be run. A lower rating is not a reason to stop. Reopen on two quarters of restored comparable disclosure or a new common stock issue."
+    }
   }
 ]

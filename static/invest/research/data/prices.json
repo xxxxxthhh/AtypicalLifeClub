@@ -902,6 +902,18 @@
       "lastClose": 124.05,
       "changePct": 2.4,
       "currency": "USD"
+    },
+    {
+      "reportId": "sofi-2026",
+      "symbol": "SOFI",
+      "status": "carried-forward",
+      "attemptedAt": "2026-12-23",
+      "baseDate": "2026-12-22",
+      "basePrice": 12.98,
+      "lastDate": "2026-12-22",
+      "lastClose": 12.98,
+      "changePct": 0.0,
+      "currency": "USD"
     }
   ]
 }

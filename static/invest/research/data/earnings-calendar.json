@@ -961,6 +961,17 @@
         "sourceType": "issuer-ir",
         "verifiedAt": "2026-12-21"
       }
+    },
+    {
+      "reportId": "sofi-2026",
+      "company": "SoFi Technologies",
+      "expectedDate": "2027-01",
+      "precision": "month",
+      "status": "estimated",
+      "session": "not-applicable",
+      "sourceUrl": "https://www.wallstreethorizon.com/sofi-earnings-calendar",
+      "sourceType": "monitoring",
+      "verifiedAt": "2026-12-23"
     }
   ]
 }
