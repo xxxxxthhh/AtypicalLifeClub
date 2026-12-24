@@ -1,13 +1,17 @@
 # NRG Energy Deep Research Report - Does AI Power Demand Reach Merchant Gas and Retail Power?
 
 Coverage date: 2026-07-05
-Last updated: 2026-12-05
+Last updated: 2026-12-24
 Ticker: NYSE: NRG
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive Summary
+
+> **2026-12-23 · NRG clears 6,203 MW in PJM's 2029–2030 capacity auction**
+>
+> NRG disclosed in its December 23 Form 8-K that its generation assets cleared 6,203 MW in PJM's 2029–2030 delivery year at an average of $338 per MW-day. The auction establishes a price and quantity to track against future capacity revenue. Realized revenue and evidence of Texas power scarcity remain separate questions. Compare capacity revenue and period-over-period attribution in subsequent filings for the delivery year. The report retains the 2026-07-30 historical valuation basis. The published stance and conviction are unchanged. [Primary source 1](https://www.sec.gov/Archives/edgar/data/1013871/000110465926140294/tm2632522d1_8k.htm)
 
 > **2026-12-03 · HSR waiting period ends early for NRG gas asset sale** NRG disclosed in its December 4 Form 8-K that it received notice on December 3 of early termination of the HSR waiting period. The sale to an LS Power affiliate covers six gas-fired generation assets totaling about 4.9 GW. Other closing conditions and regulatory approvals remain outstanding, and NRG expects to close in Q2 2027. The same Form 8-K disclosed a customer-data incident still under investigation. NRG stated that its generating facilities and ability to serve customers were unaffected. As of the filing date it did not expect a material impact on operations, financial condition or results. One closing condition has been satisfied. Actual proceeds, debt reduction and comparable net leverage still need confirmation, leaving the monitoring reading unclear. Check subsequent regulatory approvals, the closing filing and actual debt reduction. The report retains the historical valuation basis of 2026-07-30 and its published stance and conviction. [December 4 Form 8-K](https://www.sec.gov/Archives/edgar/data/1013871/000110465926134787/tm2631255d1_8k.htm)
 
