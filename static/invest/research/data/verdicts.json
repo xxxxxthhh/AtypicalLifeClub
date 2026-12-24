@@ -765,7 +765,7 @@
       "stanceDate": "2026-12-24",
       "priceAtStance": 67.7,
       "benchmarkSymbol": "URA",
-      "monitoringOverdue": true,
+      "monitoringOverdue": false,
       "status": "pending",
       "daysHeld": 0,
       "stale": false

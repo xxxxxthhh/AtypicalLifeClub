@@ -20,8 +20,8 @@
         "en": "Valuation was rebuilt at the December 23 close of $98.23 using Q3 revenue, cash and share count. The weighted value is $201.02 per share, about +42.5% annualized. The stance moves from cautious to neutral-watch, and conviction stays low."
       },
       "meaning": {
-        "zh": "即使把权重大幅移向熊市，加权年化仍约 +18.1%。但熊市情景仍有约 21.6% 的累计下行，比特币 12 月均价也已低于 $60,000，所以没有转为偏多。",
-        "en": "Even with weights shifted heavily to the bear case, the weighted return is about +18.1% a year. The bear case still loses about 21.6% in total and Bitcoin has averaged below $60,000 in December, so the stance does not become constructive."
+        "zh": "即使把权重大幅移向熊市，加权年化仍约 +18.1%。但熊市情景仍有约 21.6% 的累计下行，比特币 12 月前 23 天的均价也低于 $60,000，所以没有转为偏多。",
+        "en": "Even with weights shifted heavily to the bear case, the weighted return is about +18.1% a year. The bear case still loses about 21.6% in total and Bitcoin averaged below $60,000 over December 1–23, so the stance does not become constructive."
       },
       "next": {
         "zh": "1 月底核对比特币 12 月与 1 月均价；Q4 财报核对订阅与服务收入是否落在 $550–630M 指引内。",
@@ -46,8 +46,8 @@
         "en": "Valuation was rebuilt at the December 23 close of $207.83, about 58.7 times the midpoint of FY2026 revenue guidance. The weighted year-end 2027 value is $161.57, 22.3% below the close. The stance moves from cautious to bearish-avoid with medium conviction."
       },
       "meaning": {
-        "zh": "Q3 收入增长 96%，经营没有变弱。美国商业剩余合同价值增速连续两季低于收入，满足已发布的下调条件，而牛市情景也只有约 11% 的上行。",
-        "en": "Q3 revenue grew 96% and operations have not weakened. US commercial remaining deal value grew more slowly than revenue for two quarters, which meets the published downgrade condition, and even the bull case offers only about 11% upside."
+        "zh": "Q3 收入增长 96%，经营没有变弱。美国商业剩余合同价值增速连续两季低于收入，满足原监测条件中的一项。主要问题仍是估值，牛市情景也只有约 11% 的上行。",
+        "en": "Q3 revenue grew 96% and operations have not weakened. US commercial remaining deal value grew more slowly than revenue for two quarters, which meets one of the original monitoring conditions. Valuation is still the main problem: even the bull case offers only about 11% upside."
       },
       "next": {
         "zh": "等待 Q4 财报给出 FY2027 收入指引，并核对合同增速是否重新快于收入。",
