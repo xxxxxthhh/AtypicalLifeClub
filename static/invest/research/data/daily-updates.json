@@ -3,6 +3,58 @@
   "mode": "live",
   "entries": [
     {
+      "reportId": "neov-2026",
+      "signalId": "neov-authorized-share-amendment-20261223",
+      "type": "facts",
+      "evidenceDate": "2026-12-23",
+      "title": {
+        "en": "NeoVolta raises authorized common shares to 150 million",
+        "zh": "NeoVolta 普通股授权上限提高至 1.5 亿股"
+      },
+      "change": {
+        "en": "NeoVolta shareholders approved an increase in authorized common shares from 100 million to 150 million on December 22. The company filed the charter amendment in Nevada on December 23, and it took effect that day. The annual meeting proposal for the 2026 Stock Plan failed. A preliminary proxy filed on December 23 states that the registered direct offering closed on December 16 with gross proceeds of about $15.0 million before fees and expenses. Issuing up to 8,875,737 shares on exercise of the accompanying warrants still requires stockholder approval at a special meeting. The filing reports 60,248,740 shares outstanding at the record date, which precedes the closing.",
+        "zh": "NeoVolta 股东于 12 月 22 日批准将普通股授权上限从 1 亿股增至 1.5 亿股。公司于 12 月 23 日向内华达州提交章程修订并于当日生效。年度股东大会上的 2026 年股票计划提案未获通过。12 月 23 日提交的初步委托书载明，注册直接发行已于 12 月 16 日交割，扣除费用前的募资毛额约 1,500 万美元。随附权证行权对应的至多 8,875,737 股发行，仍需特别股东会批准。该文件所列在外股数 60,248,740 股为交割前登记日口径。"
+      },
+      "meaning": {
+        "en": "The offering has closed, so its gross proceeds and share issuance are no longer pending. The authorization adds legal capacity for 50 million shares. Net cash received, post-closing shares outstanding, unrestricted cash and runway remain open.",
+        "zh": "发行已经交割，募资毛额与新股发行不再是待定事项。授权修订增加了 5,000 万股的法定发行空间。到账净额、交割后股本、不受限现金和现金跑道仍待核实。"
+      },
+      "next": {
+        "en": "Use subsequent filings to verify net proceeds, period-end shares outstanding, unrestricted cash and the special meeting result.",
+        "zh": "用后续申报核对募资净额、期末在外股数、不受限现金和特别股东会结果。"
+      },
+      "id": "research-5c531467bd31a28de6fd84040fc82e1fa978860ccd750a322dcc2a3f15778d1a",
+      "publishedDate": "2026-12-24",
+      "company": "NeoVolta",
+      "ticker": "NEOV"
+    },
+    {
+      "reportId": "nrg-2026",
+      "signalId": "nrg-pjm-2029-2030-auction-20261223",
+      "type": "facts",
+      "evidenceDate": "2026-12-23",
+      "title": {
+        "en": "NRG clears 6,203 MW in PJM's 2029–2030 capacity auction",
+        "zh": "NRG 在 PJM 2029–2030 年度容量拍卖中出清 6,203 MW"
+      },
+      "change": {
+        "en": "NRG disclosed in its December 23 Form 8-K that its generation assets cleared 6,203 MW in PJM's 2029–2030 delivery year at an average of $338 per MW-day.",
+        "zh": "NRG 在 12 月 23 日的 8-K 中披露，其发电资产在 PJM 2029–2030 交付年度出清 6,203 MW，平均出清价为每 MW·日 338 美元。"
+      },
+      "meaning": {
+        "en": "The auction establishes a price and quantity to track against future capacity revenue. Realized revenue and evidence of Texas power scarcity remain separate questions.",
+        "zh": "交付年度的容量出清为后续容量收入提供可跟踪的价格与规模。未来实际实现的收入和 Texas 电力稀缺性仍待分别核实。"
+      },
+      "next": {
+        "en": "Compare capacity revenue and period-over-period attribution in subsequent filings for the delivery year.",
+        "zh": "核对后续申报中该交付年度的实际容量收入与可比期间归因。"
+      },
+      "id": "research-87205940c31a3e20e9bf57665376ea8b44323a6a2ba8dd75911933407860f1b1",
+      "publishedDate": "2026-12-24",
+      "company": "NRG Energy",
+      "ticker": "NRG"
+    },
+    {
       "reportId": "applovin-2026",
       "signalId": "applovin-nevada-reincorporation-20261218",
       "type": "facts",
