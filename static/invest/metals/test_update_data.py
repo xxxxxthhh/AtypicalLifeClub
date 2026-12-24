@@ -623,6 +623,19 @@ class ExactSessionCloseTests(unittest.TestCase):
                                         history(("2026-12-15", 339.13)), side_effect=OSError)
         self.assertEqual(failed, ["GLD"], "one fresh session is not enough to publish past a missing close")
 
+    def test_a_recovered_close_counts_as_a_fresh_session(self):
+        rolling = self.three_sessions(("2026-12-16", 338.0, 3), ("2026-12-17", None, 4))
+        local, failed, _ = self.refresh(rolling, "2026-12-17 21:00", side_effect=[self.exact, OSError()])
+        self.assertEqual((local[1:], failed), ([("2026-12-15", 339.13), ("2026-12-16", 338.0)], []))
+
+    def test_a_long_window_of_nulls_asks_only_for_the_latest_gaps(self):
+        days = [f"2026-12-{d:02d}" for d in range(1, 19) if datetime(2026, 12, d).weekday() < 5]
+        rolling = chart_result("GLD", [("2026-11-30", 1.0, 1), *((d, None, 1) for d in days[:-2]),
+                                       (days[-2], 2.0, 1), (days[-1], 3.0, 1)])
+        rolling["meta"].update(self.wide["meta"])
+        _, failed, asked = self.refresh(rolling, "2026-12-18 21:00", history(("2026-11-30", 1.0)), side_effect=OSError)
+        self.assertEqual((failed, asked.call_count), ([], 10))
+
     def test_an_accepted_gap_is_still_filled_later(self):
         rolling = self.three_sessions(("2026-12-16", 336.0, 900), ("2026-12-17", 337.0, 800))
         stored = history(("2026-12-14", 335.36), ("2026-12-16", 336.0), ("2026-12-17", 337.0))
@@ -654,6 +667,8 @@ class ExactSessionCloseTests(unittest.TestCase):
         with patch.object(fetch_historical, "fetch_chart_result", side_effect=[short, short, OSError("reset")]) as asked:
             fetched = update_data.fetch_recent("GLD", ny("2026-12-16 21:00"), stored)
         self.assertEqual(asked.call_count, update_data.FETCH_ATTEMPTS)
+        with patch.object(fetch_historical, "fetch_chart_result", side_effect=[short, chart_result("GLD", [])]):
+            self.assertEqual(update_data.fetch_recent("GLD", ny("2026-12-16 21:00"), stored), fetched)
         self.assertEqual([(r["date"], r["close"]) for r in fetched],
                          [("2026-12-14", 335.36), ("2026-12-15", None), ("2026-12-16", 338.0)])
 

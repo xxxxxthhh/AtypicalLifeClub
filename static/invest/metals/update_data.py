@@ -350,7 +350,7 @@ def fetch_recent(symbol, observed_at, history):
                 if missing and attempt < FETCH_ATTEMPTS:
                     fallback = rows
                     raise ValueError(f"window omits stored weekday(s): {', '.join(missing)}")
-            return rows
+            return rows or fallback or rows
         except Exception as e:
             print(f"  ✗ {symbol}: attempt {attempt}/{FETCH_ATTEMPTS}: {e}")
         if attempt < FETCH_ATTEMPTS:

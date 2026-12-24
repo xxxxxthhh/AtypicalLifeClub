@@ -331,12 +331,17 @@ def fetch_daily_rows(symbol, days, observed_at=None, stored=None):
         if row["date"] > newest
     }
     trailing = set(unpublished)
-    for date in sorted((trailing | set(interior_gap_dates(result))) - priced):
+    gaps = sorted((trailing | set(interior_gap_dates(result))) - priced)
+    for date in gaps:
         row = {"date": date, "close": None, "volume": 0}
         required = date in trailing and not (symbol in ETFS and date in stored)
-        if required or (symbol in ETFS and stored and date not in stored):
+        # One request per gap: only the latest few, so a long catch-up window
+        # full of nulls cannot run the job into its time limit.
+        if required or (symbol in ETFS and stored and date not in stored and date in gaps[-10:]):
             try:
                 row = recover_etf_close(symbol, result, [date], tz)
+                if date > newest:
+                    fresh.add(date)
             except Exception as e:
                 if required and not (symbol in ETFS and stored and len(fresh) >= 2):
                     raise
