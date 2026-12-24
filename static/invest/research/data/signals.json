@@ -9374,5 +9374,30 @@
       "axti-2026:export-permits",
       "axti-2026:tongmei-minority-listing"
     ]
+  },
+  {
+    "id": "rklb-iridium-post-closing-mode-b-20261224",
+    "date": "2026-12-24",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Iridium 交割后重建：加权 $39.33、年化 -9.42%，Rocket Lab 维持谨慎",
+      "en": "Post-closing rebuild: weighted $39.33 and -9.42% annualized; Rocket Lab stays cautious"
+    },
+    "detail": {
+      "zh": "来源：交割 8-K（https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_8k.htm）、Iridium Q3 10-Q（https://www.sec.gov/Archives/edgar/data/1418819/000141881926000052/irdm-20260930.htm）、8 月备考报表（https://www.sec.gov/Archives/edgar/data/0001819994/000175392626001454/g085841_ex99-3.htm）、RKLB Q3 10-Q（https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm）。按已确认的每股 $27 现金加 0.4000 股与 10 月 13 日 106.158M 股推算，普通股现金约 $2.866B、合并新股约 42.463M；加 Aireon 相关借款与备考交割费用，已知用途约 $3.484B，低于 $3.550B 预算。以 2026-12-23 收盘 $57.40、约 722.887M 经济股数计，示意 EV 约 $42.020B。2030 值 $90.43／$37.22／$8.76，加权 $39.33、3.82 年年化 -9.42%；复核线改为 $23.00。立场维持谨慎／中确信。总现金支出、实际发行股数与合并现金未披露，最迟应在 2027-03-04 前的 8-K/A 中补充。",
+      "en": "Sources: the closing 8-K (https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_8k.htm), Iridium's Q3 10-Q (https://www.sec.gov/Archives/edgar/data/1418819/000141881926000052/irdm-20260930.htm), the August pro forma statements (https://www.sec.gov/Archives/edgar/data/0001819994/000175392626001454/g085841_ex99-3.htm) and RKLB's Q3 10-Q (https://www.sec.gov/Archives/edgar/data/1819994/000181999426000074/rklb-20260930.htm). Applying the confirmed $27 cash plus 0.4000 share to 106.158M shares on October 13 gives about $2.866B cash to common shares and about 42.463M new shares; with Aireon-related borrowings and pro forma closing costs, identified uses are about $3.484B, below the $3.550B budget. At the 2026-12-23 close of $57.40 and about 722.887M economic shares, illustrative EV is about $42.020B. 2030 values of $90.43/$37.22/$8.76 weight to $39.33, -9.42% annualized over 3.82 years; the review level moves to $23.00. The stance stays cautious / medium conviction. Total cash paid, shares actually issued and combined cash are undisclosed and should be supplied in an 8-K/A due by 2027-03-04."
+    },
+    "crossChecks": [],
+    "tickers": [
+      "RKLB"
+    ],
+    "reportIds": [
+      "rklb-2026"
+    ],
+    "monitoringRefs": [
+      "rklb-2026:neutron-execution",
+      "rklb-2026:iridium-financing-dilution",
+      "rklb-2026:valuation-hurdle-price"
+    ]
   }
 ]
