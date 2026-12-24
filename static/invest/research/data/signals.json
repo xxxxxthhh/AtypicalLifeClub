@@ -9323,6 +9323,59 @@
     ]
   },
   {
+    "id": "wdc-q1-fy2027-mode-b-20261224",
+    "date": "2026-12-24",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "WDC 近线出货与每 EB 收入续升，重锚后转为观望中性",
+      "en": "WDC nearline volume and revenue per exabyte keep rising; the re-anchor moves the stance to neutral-watch"
+    },
+    "detail": {
+      "zh": "来源：Q1 FY2027 10-Q、业绩演示与电话会，及 12 月两场投资者会议的第三方转写。Q1 近线 223 EB（同比 +21.9%、环比 +6.7%），每 EB 收入 $17.67 百万（环比 +8.9%）。两家客户分别占 14% 与 13%，归集口径已变。未找到剩余履约义务金额。44TB HAMR 认证预计 2027 年第一季度完成、上半年量产。赎回后的在外股数未见披露。按 2026-12-23 收盘 $362.62 重建网格，加权 $371.59、年化 +1.2%，立场由 cautious / medium 调整为 neutral-watch / low。 https://www.sec.gov/Archives/edgar/data/106040/000162828026066933/wdc-20261002.htm https://investor.wdc.com/static-files/0c54ec27-0e0d-46b1-a56b-2c72b02815ff https://www.benzinga.com/news/26/10/62548876/western-digital-q1-2027-earnings-call-transcript https://www.investing.com/news/transcripts/western-digital-at-ubs-tech-conference-ai-demand-keeps-storage-tight-93CH-5059519 https://www.investing.com/news/transcripts/western-digital-at-nasdaq-london-conference-demand-outlook-stays-strong-93CH-5074215",
+      "en": "Sources: the Q1 FY2027 10-Q, earnings presentation and call, and third-party transcripts of two December investor conferences. Q1 nearline shipments were 223 EB (+21.9% Y/Y, +6.7% Q/Q) and revenue per exabyte $17.67M (+8.9% Q/Q). Two customers were 14% and 13% of revenue on a changed attribution method. No remaining-performance-obligation amount was found. 44TB HAMR qualification is expected to finish in the first quarter of 2027 with volume in the first half. The post-redemption share count was not disclosed. The grid rebuilt at the 2026-12-23 close of $362.62 weights to $371.59, +1.2% annualized; the stance moves from cautious / medium to neutral-watch / low. https://www.sec.gov/Archives/edgar/data/106040/000162828026066933/wdc-20261002.htm https://investor.wdc.com/static-files/0c54ec27-0e0d-46b1-a56b-2c72b02815ff https://www.benzinga.com/news/26/10/62548876/western-digital-q1-2027-earnings-call-transcript https://www.investing.com/news/transcripts/western-digital-at-ubs-tech-conference-ai-demand-keeps-storage-tight-93CH-5059519 https://www.investing.com/news/transcripts/western-digital-at-nasdaq-london-conference-demand-outlook-stays-strong-93CH-5074215"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "WDC"
+    ],
+    "reportIds": [
+      "wdc-2026"
+    ],
+    "monitoringRefs": [
+      "wdc-2026:nearline-exabyte-growth",
+      "wdc-2026:blended-revenue-per-exabyte",
+      "wdc-2026:cloud-customer-concentration",
+      "wdc-2026:contract-visibility",
+      "wdc-2026:hamr-transition",
+      "wdc-2026:share-count-dilution"
+    ]
+  },
+  {
+    "id": "axti-tongmei-deadline-mode-b-20261224",
+    "date": "2026-12-24",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "通美私募期限已过、结果未见公告；重锚后维持观望中性",
+      "en": "The Tongmei placement deadline passed without an announced outcome; the stance is held after the re-anchor"
+    },
+    "detail": {
+      "zh": "来源：Q3 10-Q、公司申报列表（2026-12-21 版本）、12 月 2 日 UBS 会议的第三方报道与中国出口管制时间线。通美私募最低额须在 2026-12-20 前交割，截至 12 月 24 日未查到交割、延期或终止公告，8-K 披露期尚未走完。公司 12 月重申 2027 年产能再翻倍、在手订单超过 $5 亿。未见针对 InP 的新出口措施，两批暂停的管制公告将于 2027 年 1 月到期。按 2026-12-23 收盘 $36.60 重建网格，加权 $45.24、年化 +11.1%，立场维持 neutral-watch / low。 https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm https://www.stocktitan.net/sec-filings/AXTI/ https://za.investing.com/news/stock-market-news/axt-at-ubs-tech-conference-ai-demand-drives-margin-surge-93CH-4607342 https://cifer.pbcsf.tsinghua.edu.cn/info/1161/3631.htm",
+      "en": "Sources: the Q3 10-Q, the company's filing list (2026-12-21 copy), a third-party report on the December 2 UBS conference and a chronology of Chinese export controls. The Tongmei placement minimum had to close by 2026-12-20; no closing, extension or termination notice was found as of December 24, and the Form 8-K window has not fully run. In December the company restated its goal of doubling capacity again in 2027 and a backlog above $500M. No new InP-specific export measure was found, and two suspended sets of control notices expire in January 2027. The grid rebuilt at the 2026-12-23 close of $36.60 weights to $45.24, +11.1% annualized; the stance stays neutral-watch / low. https://www.sec.gov/Archives/edgar/data/1051627/000143774926036542/axti20261101_10q.htm https://www.stocktitan.net/sec-filings/AXTI/ https://za.investing.com/news/stock-market-news/axt-at-ubs-tech-conference-ai-demand-drives-margin-surge-93CH-4607342 https://cifer.pbcsf.tsinghua.edu.cn/info/1161/3631.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "AXTI"
+    ],
+    "reportIds": [
+      "axti-2026"
+    ],
+    "monitoringRefs": [
+      "axti-2026:inp-revenue-capacity",
+      "axti-2026:export-permits",
+      "axti-2026:tongmei-minority-listing"
+    ]
+  },
+  {
     "id": "rklb-iridium-post-closing-mode-b-20261224",
     "date": "2026-12-24",
     "scope": "report-monitoring",
