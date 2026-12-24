@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "id": "rklb-20261224",
+      "publishedDate": "2026-12-24",
+      "evidenceDate": "2026-12-24",
+      "type": "facts",
+      "reportId": "rklb-2026",
+      "signalId": "rklb-iridium-post-closing-mode-b-20261224",
+      "company": "Rocket Lab",
+      "ticker": "RKLB",
+      "title": {
+        "zh": "Iridium 交割后重算估值，维持谨慎",
+        "en": "Valuation rebuilt after the Iridium closing; cautious is held"
+      },
+      "change": {
+        "zh": "按已确认的每股对价推算，收购已知现金用途约 $3.48B，新增约 42.5M 股，$1.775B 贷款留存。以 12 月 23 日收盘价 $57.40 重建，加权价值 $39.33，年化约 -9.4%。",
+        "en": "On the confirmed per-share terms, identified acquisition cash uses are about $3.48B, with about 42.5M new shares and the $1.775B loan retained. Rebuilt at the December 23 close of $57.40, the weighted value is $39.33, about -9.4% annualized."
+      },
+      "meaning": {
+        "zh": "交割结果与此前假设接近，去掉了成交不确定性，但没有提高每股价值。交割后示意现金约 $1.15B，Neutron 再延期时缓冲更薄。",
+        "en": "Closing terms landed close to earlier assumptions, so completion risk is gone but per-share value is not higher. Illustrative cash of about $1.15B leaves a thinner buffer if Neutron slips again."
+      },
+      "next": {
+        "zh": "用 10-K 与最迟 2027 年 3 月 4 日的补充申报核对实际现金支出、发行股数与合并流动性。",
+        "en": "Use the 10-K and the supplementary filing due by March 4, 2027 to check actual cash paid, shares issued and combined liquidity."
+      }
+    },
+    {
       "reportId": "neov-2026",
       "signalId": "neov-authorized-share-amendment-20261223",
       "type": "facts",
