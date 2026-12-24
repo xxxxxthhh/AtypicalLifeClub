@@ -9442,5 +9442,28 @@
     "monitoringRefs": [
       "nrg-2026:ercot-pjm-capacity-pricing"
     ]
+  },
+  {
+    "id": "neov-authorized-share-amendment-20261223",
+    "date": "2026-12-23",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "NeoVolta 普通股授权上限提高至 1.5 亿股",
+      "en": "NeoVolta raises authorized common shares to 150 million"
+    },
+    "detail": {
+      "zh": "NeoVolta 股东于 12 月 22 日批准将普通股授权上限从 1 亿股增至 1.5 亿股。公司于 12 月 23 日向内华达州提交章程修订并于当日生效。年度股东大会上的 2026 年股票计划提案未获通过。12 月 23 日提交的初步委托书载明，注册直接发行已于 12 月 16 日交割，扣除费用前的募资毛额约 1,500 万美元。随附权证行权对应的至多 8,875,737 股发行，仍需特别股东会批准。该文件所列在外股数 60,248,740 股为交割前登记日口径。发行已经交割，募资毛额与新股发行不再是待定事项。授权修订增加了 5,000 万股的法定发行空间。到账净额、交割后股本、不受限现金和现金跑道仍待核实。用后续申报核对募资净额、期末在外股数、不受限现金和特别股东会结果。 https://www.sec.gov/Archives/edgar/data/1748137/000168316826009768/neovolta_8k.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826009768/neovolta_ex0301.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826009763/neovolta_pre14a.htm",
+      "en": "NeoVolta shareholders approved an increase in authorized common shares from 100 million to 150 million on December 22. The company filed the charter amendment in Nevada on December 23, and it took effect that day. The annual meeting proposal for the 2026 Stock Plan failed. A preliminary proxy filed on December 23 states that the registered direct offering closed on December 16 with gross proceeds of about $15.0 million before fees and expenses. Issuing up to 8,875,737 shares on exercise of the accompanying warrants still requires stockholder approval at a special meeting. The filing reports 60,248,740 shares outstanding at the record date, which precedes the closing. The offering has closed, so its gross proceeds and share issuance are no longer pending. The authorization adds legal capacity for 50 million shares. Net cash received, post-closing shares outstanding, unrestricted cash and runway remain open. Use subsequent filings to verify net proceeds, period-end shares outstanding, unrestricted cash and the special meeting result. https://www.sec.gov/Archives/edgar/data/1748137/000168316826009768/neovolta_8k.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826009768/neovolta_ex0301.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826009763/neovolta_pre14a.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "NEOV"
+    ],
+    "reportIds": [
+      "neov-2026"
+    ],
+    "monitoringRefs": [
+      "neov-2026:dilution-runway"
+    ]
   }
 ]
