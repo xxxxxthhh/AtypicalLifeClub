@@ -305,11 +305,14 @@ def fetch_recent(symbol, observed_at, history):
     """
     # A fresh request can recover a transient failure or an incomplete payload;
     # only a symbol that fails every attempt aborts the run.
+    fallback = None  # a usable window that only omits stored weekdays
+    stored = {row["date"] for row in history}
+    newest = max(stored, default="")
     for attempt in range(1, FETCH_ATTEMPTS + 1):
         try:
             rows = fetch_daily_rows(
                 symbol, window_days(history, observed_at), observed_at,
-                last_stored=history[-1]["date"] if history else None,
+                stored=stored,
             )
             if rows:
                 # A missing weekday could be a vendor omission. Reconciliation
@@ -322,11 +325,9 @@ def fetch_recent(symbol, observed_at, history):
                     and datetime.fromisoformat(row["date"]).weekday() < 5
                 ]
                 if missing:
-                    if attempt < FETCH_ATTEMPTS:
-                        raise ValueError(f"window omits stored weekday(s): {', '.join(missing)}")
-                    # Still omitted: keep the stored closes and carry on. Failing
-                    # here would freeze all 14 symbols, and a frozen history keeps
-                    # the hole inside every later window.
+                    # Keep the stored closes. Failing for good would freeze all 14
+                    # symbols, and a frozen history keeps the hole inside every
+                    # later window; the retry below only asks for a fuller one.
                     print(f"  ⚠ {symbol}: vendor omits stored {', '.join(missing)}; keeping them")
                     rows = sorted(
                         rows + [{"date": d, "close": None, "volume": 0} for d in missing],
@@ -334,19 +335,27 @@ def fetch_recent(symbol, observed_at, history):
                     )
                 # An in-progress bar can turn yesterday's missing ETF close into
                 # an interior null. Do not advance across it while it may still
-                # heal; once two later sessions are priced, accept the gap rather
-                # than block every symbol on a close that may never come.
+                # heal; once two later or two unstored sessions are priced, accept
+                # the gap rather than block every symbol on a close that may never
+                # come. Count dates: the vendor can list one session twice.
                 if symbol in ETFS:
+                    priced = {row["date"] for row in rows if row["close"] is not None}
+                    fresh = {date for date in priced if date > newest}
                     for row in rows:
-                        later = sum(r["date"] > row["date"] and r["close"] is not None for r in rows)
-                        if row["close"] is None and later < 2 and (not history or row["date"] > history[-1]["date"]):
+                        if row["close"] is not None or row["date"] <= newest:
+                            continue
+                        later = {date for date in priced if date > row["date"]}
+                        if len(later) < 2 and (not stored or len(fresh) < 2):
                             raise ValueError(f"new ETF session {row['date']} has no close")
+                if missing and attempt < FETCH_ATTEMPTS:
+                    fallback = rows
+                    raise ValueError(f"window omits stored weekday(s): {', '.join(missing)}")
             return rows
         except Exception as e:
             print(f"  ✗ {symbol}: attempt {attempt}/{FETCH_ATTEMPTS}: {e}")
         if attempt < FETCH_ATTEMPTS:
             time.sleep(FETCH_RETRY_DELAY * attempt)
-    return None
+    return fallback
 
 
 def window_is_plausible(history, rows):
@@ -372,8 +381,8 @@ def reconcile_window(history, rows):
     """Drop local rows the vendor does not have inside the range it just covered.
 
     Upserting alone can only ever add or correct, so a row that should never
-    have existed -- a Sunday bar, a session written twice under the wrong date --
-    survives forever.  The deletion is bounded by the vendor's own first and last
+    have existed -- a Sunday bar, say -- survives forever. fetch_recent() carries
+    every stored weekday the vendor omits, so in practice only weekend rows go.  The deletion is bounded by the vendor's own first and last
     returned dates: outside that closed interval we have no evidence, and in
     particular a completed bar we stored last night sits *after* the last date a
     mid-session run returns, so it is never at risk.

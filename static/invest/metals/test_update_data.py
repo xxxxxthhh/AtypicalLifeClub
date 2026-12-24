@@ -506,7 +506,7 @@ class ExactSessionCloseTests(unittest.TestCase):
         quote["close"] = [None, None]
         with self.assertRaises(fetch_historical.IncompleteChartResponse):
             self.fetch()
-        self.assertEqual(len(self.urls), 2)
+        self.assertEqual(len(self.urls), 3, "the first unrecoverable date already fails the symbol")
 
     def test_skips_the_open_session_and_refuses_to_repair_a_future(self):
         self.assertEqual(len(self.fetch(at=ny("2026-12-15 16:19"))), 1)
@@ -555,13 +555,13 @@ class ExactSessionCloseTests(unittest.TestCase):
         rolling["meta"].update(self.wide["meta"])
         return rolling
 
-    def refresh(self, rolling, observed, **exact):
-        local = history(("2026-12-14", 335.36))
+    def refresh(self, rolling, observed, local=None, symbol="GLD", **exact):
+        local = local or history(("2026-12-14", 335.36))
         with (
             patch.object(fetch_historical, "fetch_chart_result", return_value=rolling),
             patch.object(fetch_historical, "fetch_chart_period", **exact) as asked,
         ):
-            _, failed = update_data.update_section({"GLD": local}, ["GLD"], ny(observed))
+            _, failed = update_data.update_section({symbol: local}, [symbol], ny(observed))
         return [(row["date"], row["close"]) for row in local], failed, asked
 
     def test_recovers_the_null_after_the_next_session_has_started(self):
@@ -584,9 +584,78 @@ class ExactSessionCloseTests(unittest.TestCase):
         self.assertEqual((local, failed), ([("2026-12-14", 335.36), ("2026-12-15", 339.13)], []))
         asked.assert_not_called()
 
-    def test_recovers_a_half_day_stamped_at_its_own_bell(self):
-        self.exact["timestamp"] = [int(ny("2026-12-15 13:00").timestamp())]
-        self.assertEqual(self.fetch()[-1], {"date": "2026-12-15", "close": 339.13, "volume": 6445974})
+    def exact_at(self, stamp, close=339.13):
+        bar = deepcopy(self.exact)
+        bar["timestamp"] = [int(ny(stamp).timestamp())]
+        bar["indicators"]["quote"][0].update(close=[close])
+        return bar
+
+    def test_a_13_00_bar_is_final_only_on_a_scheduled_half_day(self):
+        with self.assertRaises(fetch_historical.IncompleteChartResponse):
+            self.fetch(self.exact_at("2026-12-15 13:00"))
+        for day, half in (("2026-12-24", True), ("2026-11-27", True), ("2025-07-03", True),
+                          ("2026-07-03", False), ("2026-11-20", False), ("2026-12-23", False)):
+            with self.subTest(day=day):
+                self.assertEqual(fetch_historical.is_half_day(datetime.fromisoformat(day).date()), half)
+        rolling = chart_result("GLD", [("2026-12-23", 341.0, 100), ("2026-12-24", None, 6445974)])
+        rolling["meta"].update(self.wide["meta"])
+        local, failed, _ = self.refresh(rolling, "2026-12-24 21:00", history(("2026-12-23", 341.0)),
+                                        return_value=self.exact_at("2026-12-24 13:00"))
+        self.assertEqual((local[-1], failed), (("2026-12-24", 339.13), []))
+
+    def test_two_missed_nights_are_both_asked_for_again(self):
+        rolling = self.three_sessions(("2026-12-16", None, 6445974))
+        bars = {15: self.exact, 16: self.exact_at("2026-12-16 16:00", 338.0)}
+        local, failed, asked = self.refresh(
+            rolling, "2026-12-16 21:00",
+            side_effect=lambda symbol, start, end: bars[datetime.fromtimestamp(start, NY).day])
+        self.assertEqual(failed, [])
+        self.assertEqual(local[1:], [("2026-12-15", 339.13), ("2026-12-16", 338.0)])
+        self.assertEqual(asked.call_count, 2)
+
+    def test_a_vendor_always_one_day_late_still_advances(self):
+        rolling = chart_result("GLD", [("2026-12-14", 335.36, 1), ("2026-12-15", 339.13, 2),
+                                       ("2026-12-16", 338.0, 3), ("2026-12-17", None, 4)])
+        rolling["meta"].update(self.wide["meta"])
+        local, failed, _ = self.refresh(rolling, "2026-12-17 21:00", side_effect=OSError)
+        self.assertEqual((local[-1], failed), (("2026-12-16", 338.0), []))
+        local, failed, _ = self.refresh(rolling, "2026-12-17 21:00",
+                                        history(("2026-12-15", 339.13)), side_effect=OSError)
+        self.assertEqual(failed, ["GLD"], "one fresh session is not enough to publish past a missing close")
+
+    def test_an_accepted_gap_is_still_filled_later(self):
+        rolling = self.three_sessions(("2026-12-16", 336.0, 900), ("2026-12-17", 337.0, 800))
+        stored = history(("2026-12-14", 335.36), ("2026-12-16", 336.0), ("2026-12-17", 337.0))
+        local, failed, _ = self.refresh(rolling, "2026-12-17 21:00", stored, return_value=self.exact)
+        self.assertEqual((local[1], len(local), failed), (("2026-12-15", 339.13), 4, []))
+
+    def test_one_session_listed_twice_does_not_count_as_two(self):
+        rolling = self.three_sessions(("2026-12-16", 336.0, 900), ("2026-12-16", 336.0, 900))
+        _, failed, _ = self.refresh(rolling, "2026-12-16 21:00", side_effect=OSError)
+        self.assertEqual(failed, ["GLD"])
+
+    def test_a_stored_close_the_vendor_blanks_again_is_not_a_failure(self):
+        stored = history(("2026-12-14", 335.36), ("2026-12-15", 339.13))
+        local, failed, asked = self.refresh(self.three_sessions(), "2026-12-16 11:00", stored, side_effect=OSError)
+        self.assertEqual((local[-1], failed), (("2026-12-15", 339.13), []))
+        asked.assert_not_called()
+
+    def test_a_futures_null_is_never_asked_from_the_exact_session(self):
+        rolling = chart_result("GC=F", [("2026-12-14", 1.0, 1), ("2026-12-15", None, 1), ("2026-12-16", 2.0, 1)])
+        local, failed, asked = self.refresh(rolling, "2026-12-16 21:00", history(("2026-12-14", 1.0)),
+                                            symbol="GC=F", return_value=self.exact)
+        self.assertEqual((local, failed), ([("2026-12-14", 1.0), ("2026-12-16", 2.0)], []))
+        asked.assert_not_called()
+
+    def test_an_omitted_weekday_is_retried_then_the_usable_window_survives_an_error(self):
+        short = chart_result("GLD", [("2026-12-14", 335.36, 1), ("2026-12-16", 338.0, 3)])
+        short["meta"].update(self.wide["meta"])
+        stored = history(("2026-12-14", 335.36), ("2026-12-15", 339.13))
+        with patch.object(fetch_historical, "fetch_chart_result", side_effect=[short, short, OSError("reset")]) as asked:
+            fetched = update_data.fetch_recent("GLD", ny("2026-12-16 21:00"), stored)
+        self.assertEqual(asked.call_count, update_data.FETCH_ATTEMPTS)
+        self.assertEqual([(r["date"], r["close"]) for r in fetched],
+                         [("2026-12-14", 335.36), ("2026-12-15", None), ("2026-12-16", 338.0)])
 
     def test_next_session_cannot_hide_an_unstored_etf_close(self):
         # A new finite quote makes Tuesday's null an interior gap even while

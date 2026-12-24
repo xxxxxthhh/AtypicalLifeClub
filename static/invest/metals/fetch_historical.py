@@ -242,6 +242,15 @@ def is_daily_etf_chart(result, symbol):
     )
 
 
+def is_half_day(day):
+    """NYSE's scheduled 13:00 closes; an unscheduled one fails closed."""
+    if (day.month, day.day) == (12, 24):
+        return True
+    if (day.month, day.day) == (7, 3):
+        return day.weekday() < 4  # a Friday July 3 is the observed holiday
+    return day.month == 11 and day.weekday() == 4 and 23 <= day.day <= 29
+
+
 def recover_etf_close(symbol, result, unpublished, tz):
     """Resolve one null session using the same vendor's exact-session daily bar."""
     error = IncompleteChartResponse(
@@ -267,13 +276,11 @@ def recover_etf_close(symbol, result, unpublished, tz):
 
     end = start + timedelta(days=1)
     daily = fetch_chart_period(symbol, int(start.timestamp()), int(end.timestamp()))
-    # 13:00 is the half-day bell. A 13:00 stamp on a full day is still refused
-    # below: its volume cannot match the rolling window's completed session.
-    bells = [
-        [int(datetime.combine(day, bell, tzinfo=tz).timestamp())]
-        for bell in (EQUITY_SESSION_CLOSE, EQUITY_HALF_DAY_CLOSE)
-    ]
-    if not is_daily_etf_chart(daily, symbol) or daily.get("timestamp") not in bells:
+    # On a full day a 13:00 stamp is a feed that froze mid-session: both replies
+    # then carry the same partial volume, so the volume check cannot catch it.
+    bell = EQUITY_HALF_DAY_CLOSE if is_half_day(day) else EQUITY_SESSION_CLOSE
+    bell_stamp = int(datetime.combine(day, bell, tzinfo=tz).timestamp())
+    if not is_daily_etf_chart(daily, symbol) or daily.get("timestamp") != [bell_stamp]:
         raise error
 
     quotes = (daily.get("indicators") or {}).get("quote") or []
@@ -292,7 +299,7 @@ def recover_etf_close(symbol, result, unpublished, tz):
     return {"date": day.isoformat(), "close": round(close, 4), "volume": volume}
 
 
-def fetch_daily_rows(symbol, days, observed_at=None, last_stored=None):
+def fetch_daily_rows(symbol, days, observed_at=None, stored=None):
     """Completed daily bars for `symbol` over the last `days` calendar days.
 
     A date the vendor lists inside its own range without a usable close comes
@@ -305,10 +312,11 @@ def fetch_daily_rows(symbol, days, observed_at=None, last_stored=None):
     work: Yahoo withdrew PL=F 2026-10-07 after publishing it, and one hole that
     never heals would block every symbol for as long as it stays in the window.
 
-    `last_stored` is the newest date already in history. An ETF null after it is
-    a close we never had -- the previous run failed, or ran mid-session once the
-    next bar had turned the null into an interior one -- so it is worth asking
-    the exact-session bar for. If that fails too, the null row stands.
+    `stored` holds the dates already in history. An ETF null on any other date is
+    a close we never had, so the exact-session bar is asked for it on every run
+    until it arrives. A trailing null that stays empty fails the symbol, unless
+    two newer sessions are ready to publish: a vendor that is always a day late
+    must not hold back closes it has already given us.
     """
     result = fetch_chart_result(symbol, days)
     observed_at = observed_at or datetime.now(timezone.utc)
@@ -316,18 +324,24 @@ def fetch_daily_rows(symbol, days, observed_at=None, last_stored=None):
     unpublished = closed_sessions_without_close(symbol, result, observed_at, tz)
     rows = parse_chart_rows(result)
     priced = {row["date"] for row in rows}
-    for date in interior_gap_dates(result):
-        if date in priced:  # the same session listed twice, once with its close
-            continue
+    stored = stored or set()
+    newest = max(stored, default="")
+    fresh = {
+        row["date"] for row in completed_rows(symbol, rows, observed_at, tz)
+        if row["date"] > newest
+    }
+    trailing = set(unpublished)
+    for date in sorted((trailing | set(interior_gap_dates(result))) - priced):
         row = {"date": date, "close": None, "volume": 0}
-        if symbol in ETFS and last_stored and date > last_stored:
+        required = date in trailing and not (symbol in ETFS and date in stored)
+        if required or (symbol in ETFS and stored and date not in stored):
             try:
                 row = recover_etf_close(symbol, result, [date], tz)
             except Exception as e:
-                print(f"  ! {symbol}: {date} still has no close: {e}")
+                if required and not (symbol in ETFS and stored and len(fresh) >= 2):
+                    raise
+                print(f"  ⚠ {symbol}: {date} still has no close: {e}")
         rows.append(row)
-    if unpublished:
-        rows.append(recover_etf_close(symbol, result, unpublished, tz))
     rows.sort(key=lambda row: row["date"])
     return completed_rows(symbol, rows, observed_at, tz)
 
