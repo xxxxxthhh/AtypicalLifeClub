@@ -1657,7 +1657,7 @@
     ],
     "category": "energy",
     "date": "2026-07-05",
-    "lastUpdate": "2026-12-05",
+    "lastUpdate": "2026-12-24",
     "file": "/invest/research/reports/view.html?id=nrg-2026",
     "markdownFiles": {
       "zh": "/invest/research/NRG_Energy_深度研究报告_2026-07.md",
@@ -1741,14 +1741,14 @@
           "en": "PJM data-center capacity process, Texas reliability scarcity or capacity auctions lift realized capacity value"
         },
         "latest": {
-          "zh": "Q3 10-Q 在 East 经济毛利同比桥中列出一项 $30M 增益，归因于需求响应活动增加，包括收购 CPower 与 2026 年 PJM 拍卖价格提高。8-K 业绩稿同时披露 East 调整后 EBITDA $614M（上年同期 $107M），并把部分改善归于自有发电机组的容量价格提高。 已实现毛利归因直接支持原条件的 PJM 拍卖价格部分，沿用阈内读数。$30M 是合并归因，PJM 价格贡献无法单列。Texas 的披露归因于零售利润率和天气。",
-          "en": "The Q3 10-Q shows a $30M year-over-year benefit in the East economic gross-margin bridge from increased demand response activity, including the CPower acquisition and higher 2026 PJM auction prices. The earnings exhibit reports East adjusted EBITDA of $614M versus $107M and attributes part of the improvement to higher capacity prices for owned generation. The realized gross-margin attribution directly supports the PJM auction-price portion of the original condition and the existing within reading. The $30M is a combined attribution with no standalone auction-price amount. The release attributes the Texas result to retail margins and weather."
+          "zh": "NRG 在 12 月 23 日的 8-K 中披露，其发电资产在 PJM 2029–2030 交付年度出清 6,203 MW，平均出清价为每 MW·日 338 美元。 交付年度的容量出清为后续容量收入提供可跟踪的价格与规模。未来实际实现的收入和 Texas 电力稀缺性仍待分别核实。 核对后续申报中该交付年度的实际容量收入与可比期间归因。 https://www.sec.gov/Archives/edgar/data/1013871/000110465926140294/tm2632522d1_8k.htm\n\nQ3 10-Q 在 East 经济毛利同比桥中列出一项 $30M 增益，归因于需求响应活动增加，包括收购 CPower 与 2026 年 PJM 拍卖价格提高。8-K 业绩稿同时披露 East 调整后 EBITDA $614M（上年同期 $107M），并把部分改善归于自有发电机组的容量价格提高。 已实现毛利归因直接支持原条件的 PJM 拍卖价格部分，沿用阈内读数。$30M 是合并归因，PJM 价格贡献无法单列。Texas 的披露归因于零售利润率和天气。",
+          "en": "NRG disclosed in its December 23 Form 8-K that its generation assets cleared 6,203 MW in PJM's 2029–2030 delivery year at an average of $338 per MW-day. The auction establishes a price and quantity to track against future capacity revenue. Realized revenue and evidence of Texas power scarcity remain separate questions. Compare capacity revenue and period-over-period attribution in subsequent filings for the delivery year. https://www.sec.gov/Archives/edgar/data/1013871/000110465926140294/tm2632522d1_8k.htm\n\nThe Q3 10-Q shows a $30M year-over-year benefit in the East economic gross-margin bridge from increased demand response activity, including the CPower acquisition and higher 2026 PJM auction prices. The earnings exhibit reports East adjusted EBITDA of $614M versus $107M and attributes part of the improvement to higher capacity prices for owned generation. The realized gross-margin attribution directly supports the PJM auction-price portion of the original condition and the existing within reading. The $30M is a combined attribution with no standalone auction-price amount. The release attributes the Texas result to retail margins and weather."
         },
         "nextCheck": "2026-09 PJM 数据中心容量采购结果 / PJM September data-center capacity procurement result",
         "nextCheckDate": "2026-10",
         "reading": "within",
         "readingAsOf": "2026-11-09",
-        "readingNote": "「容量拍卖推升已实现容量价值」腿仍由发行人自述坐实，维持阈内；价格贡献不能单独拆出，Texas 无 scarcity 证据。 / The 'capacity auctions lift realized capacity value' leg is still confirmed by the issuer's own statement, so within; the price contribution cannot be separated and Texas shows no scarcity evidence."
+        "readingNote": "2029–2030 交付年度出清增添前瞻证据，本条阈内读数仍由此前已实现毛利披露支撑。 / The 2029–2030 auction adds forward evidence. The prior realized gross margin disclosure still supports the within reading."
       },
       {
         "id": "retail-vivint-margin",
