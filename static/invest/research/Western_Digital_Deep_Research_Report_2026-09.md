@@ -1,29 +1,51 @@
 # Western Digital (WDC) Deep Research Report
 
 Coverage date: 2026-09-23
-Last updated: 2026-11-27
+Last updated: 2026-12-24
 Ticker: NASDAQ: WDC
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
-Reported period: ~~FY2026 Form 10-K (fiscal year ended 2026-07-03) / Q4 FY2026~~ Q1 FY2027 (quarter ended 2026-10-02; 2026-10-23 Mode A factual update, valuation still on the 2026-09-21 basis); price anchor: $448.17 close on 2026-09-21; stance: cautious / medium conviction. Financial data is taken from Western Digital's SEC filings unless stated otherwise.
+Reported period: ~~FY2026 Form 10-K (fiscal year ended 2026-07-03) / Q4 FY2026~~ Q1 FY2027 (quarter ended 2026-10-02; 2026-12-24 Mode B re-anchor); price anchor: ~~$448.17 close on 2026-09-21~~ $362.62 close on 2026-12-23; stance: ~~cautious / medium~~ neutral-watch / low conviction. Financial data is taken from Western Digital's SEC filings unless stated otherwise.
 
 ---
 
 ## Executive Summary <!-- report-module:overview -->
+
+> **Update (2026-12-24): Mode B valuation re-anchor and stance re-adjudication (current view). Stance: neutral-watch | Conviction: low**, moved from cautious / medium. The price anchor is the 2026-12-23 close of **$362.62**; on the 374,323,269 shares on the Q1 FY2027 10-Q cover, market capitalization is **$135.7B** and enterprise value **$135.2B**, or 9.3x TTM revenue and 15.6x annualized Q2 FY2027 guided EPS. Q1 FY2027 nearline shipments were 223 EB (+21.9% Y/Y, +6.7% Q/Q), revenue per exabyte $17.67M (+8.9% Q/Q) and non-GAAP gross margin 58.1%. The rebuilt 20 / 50 / 30 grid gives bull $776 / base $357 / bear $126, weighting to **$371.59**, or **+1.2% annualized** over 2.51 years, below the 8% hurdle. The base value now sits close to the price and moving every multiple by 4x gives +11.0% or -10.4%, so the negative skew no longer holds, and the case does not reach constructive. The change is driven by a lower price and higher earnings together; the published upgrade conditions were not met as a set (see §7). Sources: [10-Q](https://www.sec.gov/Archives/edgar/data/106040/000162828026066933/wdc-20261002.htm); [earnings presentation](https://investor.wdc.com/static-files/0c54ec27-0e0d-46b1-a56b-2c72b02815ff); [closing price](https://thedesperatetrader.com/stocks/WDC/history).
 
 > **2026-11-27 · Western Digital Q1 FY2027 10-Q confirms pre-redemption shares and repurchases** (2026-10-23)
 > The 10-Q cover reports 374,323,269 shares outstanding at the October 15, 2026 close, up 13,782,325 from the August 7 10-K cover. The company repurchased 2.0M shares under its program for about $1.00B in cash during the quarter. The three subperiod purchase averages were $526.29, $488.15 and $461.59, all above the report’s historical $448.17 anchor. Shares outstanding rose across the cover dates despite repurchases. The $141M of principal outstanding at October 2 and the $109,505,000 called in the September 14 announcement need reconciliation by date and settlement scope. The October cover count predates the November 16 redemption date. Review both original legs against issuer-reported redemption and conversion settlement, a post-redemption outstanding-share count and same-date capitalization. Primary sources [1](https://www.sec.gov/Archives/edgar/data/106040/000162828026066933/wdc-20261002.htm) · [2](https://www.sec.gov/Archives/edgar/data/106040/000162828026057139/wdc-20260703.htm) · [3](https://www.sec.gov/Archives/edgar/data/106040/000119312526389859/d23939dex991.htm)
 
 > **2026-10-23 factual update (Mode A; Q1 FY2027, quarter ended 2026-10-02; released 2026-10-22 after the US close):** revenue was **$4.381B** (+17% sequentially from $3.747B, +55% YoY from $2.818B), above the $4.1B +/- $100M guide. Non-GAAP gross margin was **58.1%** (GAAP 57.8%), above the 55% to 56% guide and up from 54.4% in Q4 FY2026; non-GAAP operating margin was 49.1% (GAAP 46.7%). Diluted EPS was **$4.64 non-GAAP** (guide $4.00 +/- $0.15) and $4.63 GAAP, on 384 million diluted weighted shares (guide about 388 million). Operating cash flow was $1.604B and free cash flow $1.38B (capital expenditure $227M); the quarter used $1.001B for repurchases, $570M to settle convertible-note transactions and $56M for dividends, and cash ended at $1.314B against $789M of current debt (2026-07-03: $1.579B and $1.052B). The quarterly dividend rises 17% to $0.175 per share (payable 2026-12-17 to holders of record on 2026-12-04). Q2 FY2027 guidance: revenue $5.1B +/- $100M (+66% to +72% YoY), non-GAAP gross margin 60% to 61%, operating expenses $400M to $410M, tax rate about 17%, and non-GAAP EPS $5.80 +/- $0.20 on about 380 million diluted shares. The release gives no exabyte, end-market or HAMR figures, and the Q1 FY2027 earnings presentation could not be retrieved in this pass, so the exabyte and revenue-per-exabyte readings stay on the 2026-08-05 basis. **Valuation boundary: the valuation remains anchored to the 2026-09-21 basis ($448.17; 365,194,516 floor-basis shares; $527M of net cash at 2026-07-03; 28.0x Q1 FY2027 guidance-annualized P/E). Q1 FY2027 actuals and the Q2 FY2027 guide change the run-rate denominators; the current price, the 2026-10-02 share count (10-Q not yet filed), cash and debt await Mode B recomputation, and stance and conviction were not re-adjudicated in this pass.** Sources: [8-K](https://www.sec.gov/Archives/edgar/data/106040/000162828026066882/wdc-20261022.htm); [Exhibit 99.1 earnings release](https://www.sec.gov/Archives/edgar/data/106040/000162828026066882/a4ex991-pressreleaseq127.htm).
 
-**One-line thesis:** WDC's AI storage cycle is a countable **volume** cycle rather than a price spike — FY2026 revenue grew 36% on exabytes shipped up 25% and ASP per exabyte up 8%, with capital expenditure at only 3.2% of revenue — but at the 2026-09-21 close of $448.17 the market already prices this nearline HDD supply curve at 28.0x guidance-annualized earnings, for a business that two fiscal years ago (FY2024) earned a 1.5% operating margin excluding litigation and realignment, and posted a $403M GAAP operating loss.
+~~**One-line thesis:** WDC's AI storage cycle is a countable **volume** cycle rather than a price spike — FY2026 revenue grew 36% on exabytes shipped up 25% and ASP per exabyte up 8%, with capital expenditure at only 3.2% of revenue — but at the 2026-09-21 close of $448.17 the market already prices this nearline HDD supply curve at 28.0x guidance-annualized earnings, for a business that two fiscal years ago (FY2024) earned a 1.5% operating margin excluding litigation and realignment, and posted a $403M GAAP operating loss.~~
+
+**Update (2026-12-24):** **One-line thesis:** WDC's shipments and pricing are still rising together while the share price has fallen 19.1% since September 21, which takes the forward P/E from 28.0x to 15.6x. The earnings step the market requires is much smaller, but this is still a cyclical business, its long-term agreements have no auditable quantification and the 44TB HAMR is still in qualification, so the price looks about fair rather than cheap.
 
 **Investment judgment:**
-- **Stance:** cautious
-- **Confidence:** medium — operating momentum is verifiable and still accelerating; the negative skew comes from the exit-multiple assumption, and an exit multiple is an assumption, not an observation
-- **Key catalysts:** ~~Q1 FY2027 results (expected October 2026, date not yet announced)~~ Q1 FY2027 results released 2026-10-22 (see the 2026-10-23 update above); Q2 FY2027 results (date not yet announced); the 2026-11-16 convertible redemption date; whether the 44TB HAMR drive ships on its stated first-half calendar 2027 schedule (earnings call)
+- ~~**Stance:** cautious~~
+- **Stance:** neutral-watch, moved from cautious on 2026-12-24; the 2026-09-23 ruling is kept as history
+- ~~**Confidence:** medium — operating momentum is verifiable and still accelerating; the negative skew comes from the exit-multiple assumption, and an exit multiple is an assumption, not an observation~~
+- **Confidence:** low, because the exit multiple dominates the result and the sensitivities cross zero; neither the post-redemption share count nor long-term agreement coverage is disclosed
+- ~~**Key catalysts:** Q1 FY2027 results (expected October 2026, date not yet announced) Q1 FY2027 results released 2026-10-22 (see the 2026-10-23 update above); Q2 FY2027 results (date not yet announced); the 2026-11-16 convertible redemption date; whether the 44TB HAMR drive ships on its stated first-half calendar 2027 schedule (earnings call)~~
+- **Key catalysts:** Q2 FY2027 results (expected January 2027, date not announced) against revenue of $5.1B +/- $100M and a 60% to 61% gross margin; the post-redemption share count; 44TB HAMR qualification at two hyperscalers (expected to finish in the first quarter of calendar 2027)
 - **Monitoring window:** 12-18 months (one full nearline HDD supply-demand cycle)
 
-### Key data (anchored on the 2026-09-21 close)
+### Key data (Update (2026-12-24): anchored on the 2026-12-23 close)
+
+| Metric | Value | Basis |
+|---|---:|---|
+| Share price (2026-12-23 close) | **$362.62** | Two independent sources agree; -19.1% from the September anchor, -51.4% from the $746.23 closing high |
+| Shares outstanding | 374,323,269 | Q1 FY2027 10-Q cover, 2026-10-15; before the November 16 redemption |
+| Market capitalization / enterprise value | $135.7B / $135.2B | Net cash of $525M ($1.314B of cash less $789M of current debt, 2026-10-02) |
+| TTM revenue / EV multiple | $14.482B / 9.3x | Q2 FY2026 to Q1 FY2027; 6.6x on the annualized Q2 guide |
+| Q2 FY2027 guidance-annualized P/E | 15.6x | Guided EPS $5.80 x 4 |
+| TTM free cash flow yield | 3.2% | TTM free cash flow of $4.289B |
+| Q1 FY2027 nearline shipments | 223 EB | +21.9% Y/Y, +6.7% Q/Q; about 90% of the 248 EB total |
+| Q1 FY2027 revenue per exabyte | $17.67M | +27.9% Y/Y, +8.9% Q/Q (calculated) |
+| Customer concentration | Top ten 64%; two customers at 14% / 13% | 10-Q, on the new end-customer attribution method |
+| Grid weighted value / annualized | **$371.59 / +1.2%** | 20 / 50 / 30, to 2029-06-29 (2.51 years), including $1.75 of dividends |
+
+### Key data (anchored on the 2026-09-21 close) (historical, superseded by the 2026-12-24 re-anchor)
 
 | Metric | Value | Basis |
 |---|---:|---|
@@ -48,9 +70,13 @@ WDC is the post-separation pure-play nearline HDD company. FY2026 (53 weeks, end
 
 The character of this cycle can be decomposed, and the decomposition points the opposite way from the NAND leg. The 10-K splits FY2026's 36% growth into **exabytes shipped up 25% and ASP per exabyte up 8%**; within Cloud it is exabytes up 27% and ASP per exabyte up 8%. In the same window, the paired report [sandisk-2026](/invest/research/reports/view.html?id=sandisk-2026) rests on SanDisk's own statement that its Q4 sequential revenue growth came "approximately one-third from higher volumes and two-thirds from higher pricing". The same AI storage demand books mostly as price on the NAND side and mostly as bits on the HDD side.
 
-Valuation is the whole of this report's stance. At $448.17 on 365,194,516 shares, market capitalization is $163.67B and enterprise value $163.14B, or 12.63x FY2026 sales, 43.85x FY2026 non-GAAP EPS, and a 2.15% FCF yield; on Q1 FY2027 guidance annualized it is 28.0x earnings and 9.95x revenue. A 12-15x through-cycle multiple implies sustainable EPS of **$37.35 to $29.88**, which is **1.87x to 2.33x** the current guidance-annualized run rate of $16.00 and 2.92x to 3.65x FY2026 actual non-GAAP EPS of $10.22. For contrast: in its 2026-08-17 ruling, sandisk-2026's 12x reverse multiple ($148.90) was 94.8% of its Q4 annualized EPS — below peak. WDC's 12x reverse multiple is 233% of its current run rate — above peak. That is the fundamental difference in pricing posture between the two paired reports in this layer.
+~~Valuation is the whole of this report's stance. At $448.17 on 365,194,516 shares, market capitalization is $163.67B and enterprise value $163.14B, or 12.63x FY2026 sales, 43.85x FY2026 non-GAAP EPS, and a 2.15% FCF yield; on Q1 FY2027 guidance annualized it is 28.0x earnings and 9.95x revenue. A 12-15x through-cycle multiple implies sustainable EPS of **$37.35 to $29.88**, which is **1.87x to 2.33x** the current guidance-annualized run rate of $16.00 and 2.92x to 3.65x FY2026 actual non-GAAP EPS of $10.22. For contrast: in its 2026-08-17 ruling, sandisk-2026's 12x reverse multiple ($148.90) was 94.8% of its Q4 annualized EPS — below peak. WDC's 12x reverse multiple is 233% of its current run rate — above peak. That is the fundamental difference in pricing posture between the two paired reports in this layer.~~
 
-A 20 / 50 / 30 scenario grid weights to **$321.54** per share; adding $1.66 of dividends over the window puts that 27.9% below $448.17, or **-11.2%** annualized over 2.77 years — 19.2 to 21.2 points below an 8% to 10% required return. The negative skew is insensitive to the assumptions: lifting all three exit multiples by 4x still gives -4.1% annualized, and also lifting the revenue path and gross margin still gives only +2.0%. But the bull case itself delivers +11.8% annualized and does clear the hurdle — so this is a **price and exit-multiple judgment, not a business-quality judgment**, and the stance is cautious rather than bearish-avoid.
+**Update (2026-12-24):** Valuation still decides the stance. At $362.62, a 12-15x through-cycle multiple requires sustainable EPS of **$30.22 to $24.17**, or **1.30x to 1.04x** the annualized Q2 guide of $23.20, against 2.33x to 1.87x in September. The lower price explains only part of that; the rest comes from the earnings run rate rising from $16.00 to $23.20.
+
+~~A 20 / 50 / 30 scenario grid weights to **$321.54** per share; adding $1.66 of dividends over the window puts that 27.9% below $448.17, or **-11.2%** annualized over 2.77 years — 19.2 to 21.2 points below an 8% to 10% required return. The negative skew is insensitive to the assumptions: lifting all three exit multiples by 4x still gives -4.1% annualized, and also lifting the revenue path and gross margin still gives only +2.0%. But the bull case itself delivers +11.8% annualized and does clear the hurdle — so this is a **price and exit-multiple judgment, not a business-quality judgment**, and the stance is cautious rather than bearish-avoid.~~
+
+**Update (2026-12-24):** The rebuilt 20 / 50 / 30 grid weights to **$371.59** per share, +3.0% including $1.75 of dividends, or **+1.2%** annualized over 2.51 years, 6.8 points below an 8% required return. The bull case is +114.6%, the base -1.1% and the bear -64.7%. Lifting every multiple by 4x gives +11.0% and cutting it by 4x gives -10.4%, so the conclusion crosses zero and the stance is neutral-watch.
 
 ---
 
@@ -87,6 +113,8 @@ Geographically, FY2026 revenue by customer ship-to location was Americas $5.682B
 "Implied blended revenue per EB" is this report's own calculation — quarterly revenue divided by total exabytes shipped in the same period. It is not a company-disclosed ASP, and because the denominator includes small-capacity Client and Consumer drives its absolute level sits above a pure nearline ASP; its use here is **directional**. The direction is unambiguous: nearline exabytes grew 22.9% Y/Y (170 to 209), total exabytes 21.6%, while implied blended revenue per EB grew 18.3% Y/Y ($13.71M to $16.22M). In other words, **the full-year figure of 8% ASP per exabyte badly understates the pricing momentum of the most recent quarter** — in Q4 alone the price contribution approached the volume contribution. This is the hardest single piece of evidence on the bull side and has to be presented alongside the conclusion that FY2026 as a whole was volume-driven.
 
 Nearline rose from 89.5% to 90.5% of exabytes shipped, and non-nearline exabytes declined sequentially in Q4 (23 to 22). All of WDC's growth comes from data-center high-capacity drives; client and consumer bits are shrinking.
+
+**Update (2026-12-24):** Q1 FY2027 shipments totalled 248 EB (+22% Y/Y, +8% Q/Q), of which 223 EB was nearline. Revenue of $4.381B works out to $17.67M per EB. By end market the 10-Q gives Cloud exabytes up more than 20% with ASP per exabyte up about 25%, Client up about 15% and 90%, and Consumer down about 30% and up 70%. Against FY2026, when volume did most of the work, price contributed slightly more than volume to this quarter's growth, which also raises the risk from a later price retreat. On December 8 the CFO expected price-per-terabyte increases to strengthen over the next two to three quarters, then slow but stay positive; on December 1 the CEO expected three to four more quarters of increases before they plateau and slow. The company is adding no unit capacity. Sources: [10-Q](https://www.sec.gov/Archives/edgar/data/106040/000162828026066933/wdc-20261002.htm); [earnings presentation](https://investor.wdc.com/static-files/0c54ec27-0e0d-46b1-a56b-2c72b02815ff); [London conference transcript (third party)](https://www.investing.com/news/transcripts/western-digital-at-nasdaq-london-conference-demand-outlook-stays-strong-93CH-5074215); [UBS conference transcript (third party)](https://www.investing.com/news/transcripts/western-digital-at-ubs-tech-conference-ai-demand-keeps-storage-tight-93CH-5059519).
 
 ### Product and technology roadmap
 
@@ -217,6 +245,8 @@ That produces three share counts:
 
 On net cash: at 2026-07-03 cash was $1.579B against debt consisting only of the current portion of $1.052B (convertible notes carried at $702M plus a $350M revolver drawdown maturing January 2027, with $900M of remaining capacity), long-term debt of $0, and therefore **net cash of $527M**. That is a July 3 snapshot; roughly $600M of convertible principal has since gone out in cash, so net cash at the end of Q1 FY2027 will probably be back near zero or slightly negative. Because net cash is only 0.3% of a $163.7B market capitalization, enterprise value and market capitalization are approximately equal on any basis and this report does not treat the difference more finely.
 
+**Update (2026-12-24):** **Share count and cash flow.** Convertible principal of $141M was outstanding at 2026-10-02 and converts into at most about 3.74 million shares; added to the cover count that is a ceiling of about 378.1 million, below the 380 million trigger (calculated, before later repurchases and equity compensation). During the quarter about 14.0 million shares were issued through exchanges and conversions against 2.0 million repurchased, so the count still rose during heavy buybacks. That source of dilution closed with the November 16 redemption; the actual count after it has not been disclosed. Q1 operating cash flow was $1.604B and capital expenditure $227M. Management says capital expenditure will run modestly above its 4% to 6% long-run share of revenue for the next two years. Sources: [10-Q](https://www.sec.gov/Archives/edgar/data/106040/000162828026066933/wdc-20261002.htm); [UBS conference transcript (third party)](https://www.investing.com/news/transcripts/western-digital-at-ubs-tech-conference-ai-demand-keeps-storage-tight-93CH-5059519).
+
 ---
 
 ## 4. Management, Governance and Capital Allocation <!-- report-module:management -->
@@ -247,7 +277,9 @@ Irving Tan is chief executive officer and Kris Sennesael chief financial officer
 
 6. **A discount to the direct peer remains.** On FY2026 figures WDC trades at 12.63x EV/Sales against Seagate's 16.49x and 43.85x non-GAAP earnings against 56.31x — with nearly identical operating margins and identical Q1 FY2027 revenue guidance. If the re-rating of HDD as an AI infrastructure asset proves durable, WDC is the cheaper expression of that curve.
 
-**Valuation implication of the bull case:** in the §8 grid the bull scenario corresponds to FY2029 EPS of $30.45 at a 20x exit multiple, or $609 per share — a total return of +36.3% including dividends, or **+11.8% annualized** over 2.77 years, which does clear an 8% to 10% required return. The bull case does not need a miracle; it needs three things at once: nearline exabytes compounding at roughly 18%, revenue per exabyte continuing up to $18M, and gross margin holding at 59% — plus a market still willing to pay 20x three years out.
+~~**Valuation implication of the bull case:** in the §8 grid the bull scenario corresponds to FY2029 EPS of $30.45 at a 20x exit multiple, or $609 per share — a total return of +36.3% including dividends, or **+11.8% annualized** over 2.77 years, which does clear an 8% to 10% required return. The bull case does not need a miracle; it needs three things at once: nearline exabytes compounding at roughly 18%, revenue per exabyte continuing up to $18M, and gross margin holding at 59% — plus a market still willing to pay 20x three years out.~~
+
+**Update (2026-12-24):** **Valuation implication of the bull case:** FY2029 EPS of $43.13 at an 18x exit is $776 per share, +114.6% including dividends or +35.5% annualized. It needs revenue per exabyte to reach $22.5M with a 64% gross margin, meaning almost no retreat once price increases end.
 
 ---
 
@@ -267,50 +299,134 @@ Irving Tan is chief executive officer and Kris Sennesael chief financial officer
 
 7. **Part of free cash flow is a one-time working-capital shift.** FY2026 days payable rose from 79.3 to 98.0 and payables increased $385M, which the 10-K attributes to "more favorable payment terms with suppliers". That is real cash, but it is a level shift rather than a recurring flow, and it will not repeat in FY2027.
 
-**Valuation implication of the bear case:** in the §8 grid the bear scenario corresponds to FY2029 EPS of $9.89 at a 14x exit multiple, or $138 per share — a total return of -68.7% including dividends, or -34.3% annualized. Note that this scenario still assumes FY2029 revenue of $15.02B, **16% above FY2026's $12.919B** and 138% above FY2024's $6.317B. It is not a replay of FY2024; it simply assumes gross margin returns to 42%, between FY2025's 38.8% and FY2026's 48.9%.
+~~**Valuation implication of the bear case:** in the §8 grid the bear scenario corresponds to FY2029 EPS of $9.89 at a 14x exit multiple, or $138 per share — a total return of -68.7% including dividends, or -34.3% annualized. Note that this scenario still assumes FY2029 revenue of $15.02B, **16% above FY2026's $12.919B** and 138% above FY2024's $6.317B. It is not a replay of FY2024; it simply assumes gross margin returns to 42%, between FY2025's 38.8% and FY2026's 48.9%.~~
+
+**Update (2026-12-24):** **Valuation implication of the bear case:** FY2029 EPS of $10.53 at a 12x exit is $126 per share, -64.7% including dividends or -33.9% annualized. Revenue of $15.54B is 7% above the current TTM figure of $14.482B with gross margin back at 43%; a price retreat with shipments still growing is enough to produce it.
 
 ---
 
 ## 7. Key Uncertainties and Thesis-Breaking Conditions <!-- report-module:uncertainties -->
 
-**The core uncertainty is not the strength of this cycle but the multiple on the way out.** By the arithmetic in §8, earning an 8% annualized return from $448.17 requires the market to still pay **27.9x** in mid-2029 on this report's base-case FY2029 EPS of $19.78 — essentially today's 28.0x, three full years and one complete cycle later. That is where the risk sits: not that earnings fail to grow (the base case has FY2029 EPS 23.6% above the current run rate), but that **the multiple must not compress**.
+~~**The core uncertainty is not the strength of this cycle but the multiple on the way out.** By the arithmetic in §8, earning an 8% annualized return from $448.17 requires the market to still pay **27.9x** in mid-2029 on this report's base-case FY2029 EPS of $19.78 — essentially today's 28.0x, three full years and one complete cycle later. That is where the risk sits: not that earnings fail to grow (the base case has FY2029 EPS 23.6% above the current run rate), but that **the multiple must not compress**.~~
+
+**Update (2026-12-24):** **The core uncertainty is the margin after price increases end, and the multiple the market pays then.** Earning 8% annualized from $362.62 on the base path (FY2029 EPS of $25.49) requires the market to pay **17.2x** in mid-2029; the base case uses 14x and today's multiple on the annualized Q2 guide is 15.6x. That is a much lower bar than the 27.9x needed in September, but still above what cyclical stocks usually get near an earnings peak.
 
 The unknowns, each with the point at which it can be confirmed:
 
-1. **Durability of nearline exabyte demand.** Known: FY2026 nearline shipments of 783 EB, up 22.9% Y/Y on the Q4 basis. Unknown: how much of that is hyperscalers pre-building for AI data lakes versus steady-state capacity demand. Confirmation: whether Q1-Q2 FY2027 nearline exabytes keep rising sequentially. Two consecutive sequential declines would break the volume thesis outright.
+1. **Durability of nearline exabyte demand.** Known: FY2026 nearline shipments of 783 EB, up 22.9% Y/Y on the Q4 basis. Unknown: how much of that is hyperscalers pre-building for AI data lakes versus steady-state capacity demand. Confirmation: whether Q1-Q2 FY2027 nearline exabytes keep rising sequentially. Two consecutive sequential declines would break the volume thesis outright. **Update (2026-12-24):** Q1 nearline shipments were 223 EB, still rising sequentially. The next confirmation is the Q2 FY2027 presentation.
 
-2. **Direction of revenue per exabyte.** Known: Q4 FY2026 implied blended revenue of $16.22M per EB, up 18.3% Y/Y. Unknown: how much comes from the 40TB-class mix shift (durable) versus shortage pricing (not durable). Confirmation: Q1 FY2027 revenue divided by exabytes shipped. Two consecutive quarters back below $15.0M per EB would give back the entire FY2026 pricing gain.
+2. **Direction of revenue per exabyte.** Known: Q4 FY2026 implied blended revenue of $16.22M per EB, up 18.3% Y/Y. Unknown: how much comes from the 40TB-class mix shift (durable) versus shortage pricing (not durable). Confirmation: Q1 FY2027 revenue divided by exabytes shipped. Two consecutive quarters back below $15.0M per EB would give back the entire FY2026 pricing gain. **Update (2026-12-24):** Q1 was $17.67M. On December 8 the CFO expected price-per-terabyte increases to strengthen over the next two to three quarters, then slow but stay positive; on December 1 the CEO expected three to four more quarters of increases before they plateau and slow. Management does not expect prices to fall, but whether they do after the slowdown is unknown.
 
-3. **Where the gross-margin ceiling is.** Known: Q4 actual 54.4%, Q1 guided 55% to 56%. Unknown: how far formula-based pricing in the long-term agreements passes cost declines through to customers and therefore caps margin. Confirmation: whether Q1 FY2027 actual gross margin lands inside the 55% to 56% range.
+3. **Where the gross-margin ceiling is.** Known: Q4 actual 54.4%, Q1 guided 55% to 56%. Unknown: how far formula-based pricing in the long-term agreements passes cost declines through to customers and therefore caps margin. Confirmation: whether Q1 FY2027 actual gross margin lands inside the 55% to 56% range. **Update (2026-12-24):** The Q1 actual was 58.1% and the Q2 guide is 60% to 61%. The next confirmation is whether Q2 holds 60%.
 
-4. **Whether visibility can be quantified.** Known: remaining performance obligations were "not material" in both fiscal years. Unknown: the size, tenor and ASC 606 enforceability of the long-term agreement volume commitments. Confirmation: any 10-Q or 10-K that first discloses material remaining performance obligations, or an MD&A that quantifies the exabytes covered by the agreements.
+4. **Whether visibility can be quantified.** Known: remaining performance obligations were "not material" in both fiscal years. Unknown: the size, tenor and ASC 606 enforceability of the long-term agreement volume commitments. Confirmation: any 10-Q or 10-K that first discloses material remaining performance obligations, or an MD&A that quantifies the exabytes covered by the agreements. **Update (2026-12-24):** No remaining-performance-obligation amount was found in the Q1 10-Q; management says customers are discussing arrangements to 2031 without giving a coverage ratio.
 
-5. **The HAMR timetable (a slippage test).** Known: the filings give no date — the 10-K places HAMR on a multi-year roadmap and names it as a technology-transition risk; Q4 shipped 40TB-class ePMR. The 2026-08-05 earnings call (third-party transcript) gives 44TB HAMR shipments in the first half of calendar 2027 and 50TB products in the second half of calendar 2027. Unknown: whether those dates hold, whether customer qualification completes on time, and how much WDC leans instead on UltraSMR and higher platter counts. Confirmation: 44TB HAMR shipments and customer qualification reported by mid-2027; Seagate's already-disclosed HAMR share (about 40% of nearline exabytes exiting FY2026) is the comparison.
+5. **The HAMR timetable (a slippage test).** Known: the filings give no date — the 10-K places HAMR on a multi-year roadmap and names it as a technology-transition risk; Q4 shipped 40TB-class ePMR. The 2026-08-05 earnings call (third-party transcript) gives 44TB HAMR shipments in the first half of calendar 2027 and 50TB products in the second half of calendar 2027. Unknown: whether those dates hold, whether customer qualification completes on time, and how much WDC leans instead on UltraSMR and higher platter counts. Confirmation: 44TB HAMR shipments and customer qualification reported by mid-2027; Seagate's already-disclosed HAMR share (about 40% of nearline exabytes exiting FY2026) is the comparison. **Update (2026-12-24):** Qualification at two hyperscalers is expected to finish in the first quarter of 2027 with volume in the first half; the second-generation 55TB class is expected to ship in late 2027 or early 2028.
 
-6. **The true share count after settlement.** Known: 360,540,944 on the 10-K cover (2026-08-07), 4,653,572 exchange shares per the 8-K/A, and $109.505M of principal to be settled by 2026-11-16. Unknown: how much of the roughly $409.495M of principal converted between the cover date and the redemption announcement is already in the cover count. Confirmation: the Q1 FY2027 10-Q cover page.
+6. **The true share count after settlement.** Known: 360,540,944 on the 10-K cover (2026-08-07), 4,653,572 exchange shares per the 8-K/A, and $109.505M of principal to be settled by 2026-11-16. Unknown: how much of the roughly $409.495M of principal converted between the cover date and the redemption announcement is already in the cover count. Confirmation: the Q1 FY2027 10-Q cover page. **Update (2026-12-24):** The 10-Q cover shows 374,323,269 shares and the post-redemption ceiling is about 378.1 million; the actual count awaits the Q2 FY2027 10-Q.
 
-**Thesis-breaking conditions (any one requires a re-ruling):**
-- Nearline exabytes decline sequentially for two consecutive quarters, or full-year FY2027 nearline exabyte growth falls below 10%
-- Implied blended revenue per exabyte stays below $15.0M for two consecutive quarters
-- Q1 FY2027 actual non-GAAP gross margin comes in below the 55% floor of guidance, or declines sequentially for two consecutive quarters
-- Any one of the three 10%-plus customers falls below 10% of revenue with no replacement
-- Shares outstanding exceed 380 million after the 2026-11-16 redemption, or the company keeps repurchasing heavily above current prices while the count still rises
+~~**Thesis-breaking conditions (any one requires a re-ruling):**~~
+- ~~Nearline exabytes decline sequentially for two consecutive quarters, or full-year FY2027 nearline exabyte growth falls below 10%~~
+- ~~Implied blended revenue per exabyte stays below $15.0M for two consecutive quarters~~
+- ~~Q1 FY2027 actual non-GAAP gross margin comes in below the 55% floor of guidance, or declines sequentially for two consecutive quarters~~
+- ~~Any one of the three 10%-plus customers falls below 10% of revenue with no replacement~~
+- ~~Shares outstanding exceed 380 million after the 2026-11-16 redemption, or the company keeps repurchasing heavily above current prices while the count still rises~~
 
-**Upgrade conditions (required before considering neutral-watch or constructive):**
-- Filings first disclose material remaining performance obligations, or the MD&A quantifies the exabytes and tenor covered by the long-term agreements
-- Nearline exabytes and implied blended revenue per exabyte both rise for two consecutive quarters with gross margin above 56%
-- The 44TB HAMR ships on schedule in the first half of calendar 2027 with customer qualification completed, without sacrificing the ePMR cost curve
-- The share price falls to a level where a 12-15x through-cycle multiple implies sustainable EPS of $16 to $20, close to the current guidance-annualized run rate
+~~**Upgrade conditions (required before considering neutral-watch or constructive):**~~
+- ~~Filings first disclose material remaining performance obligations, or the MD&A quantifies the exabytes and tenor covered by the long-term agreements~~
+- ~~Nearline exabytes and implied blended revenue per exabyte both rise for two consecutive quarters with gross margin above 56%~~
+- ~~The 44TB HAMR ships on schedule in the first half of calendar 2027 with customer qualification completed, without sacrificing the ePMR cost curve~~
+- ~~The share price falls to a level where a 12-15x through-cycle multiple implies sustainable EPS of $16 to $20, close to the current guidance-annualized run rate~~
+
+**Update (2026-12-24):** **Old conditions, one by one.** On the upgrade side: remaining performance obligations are still undisclosed, not met; nearline exabytes and revenue per exabyte rose together for two quarters, but gross margin exceeded 56% only in Q1 (54.4% the quarter before), so this is met only if the margin test applies to the latest quarter; the 44TB HAMR date has not arrived; the price leg needs implied EPS of $16 to $20 and it is $24.17 to $30.22, not met. The first three are joined by "and", so the set is not met. On the downgrade side: exabytes, revenue per exabyte and gross margin did not trip; three large customers becoming two reflects a changed attribution method and settles nothing; heavy repurchases while the count still rises was literally met in Q1 because of the one-off convertible settlement. This ruling comes from the rebuilt grid.
+
+**Upgrade to constructive (any one):**
+- The share price falls below about $305 with fundamentals unchanged (the weighted value then returns about 8% annualized)
+- Nearline exabytes and revenue per exabyte both rise sequentially for two more quarters with non-GAAP gross margin at or above 60%, and the 44TB HAMR completes qualification with two hyperscalers on schedule
+- Filings first disclose material remaining performance obligations, or quantify the exabytes and tenor covered by long-term agreements
+
+**Downgrade to cautious (any one):**
+- The share price rises above about $415 with fundamentals unchanged (weighted value 10% or more below the price)
+- Nearline exabytes decline sequentially for two consecutive quarters, or full-year FY2027 nearline growth is below 10%
+- Revenue per exabyte is below $17.0M for two consecutive quarters
+- Q2 FY2027 non-GAAP gross margin is below the 60% floor of guidance, or declines sequentially for two quarters
+- The 44TB HAMR does not ship in the first half of calendar 2027
+- Either 10%-plus customer falls below 10% while Cloud revenue also falls sequentially, or the top ten rise above 80%
+- Shares outstanding exceed 380 million on the Q2 FY2027 10-Q cover
+
+The revenue-per-exabyte threshold moves from $15.0M to $17.0M because the old level is 15% below the current reading and no longer binds.
 
 ---
 
 ## 8. Valuation Context <!-- report-module:valuation -->
 
-> **Valuation boundary (2026-10-23, Mode A):** Section 8 remains anchored to the 2026-09-21 basis ($448.17; 365,194,516 floor-basis shares; $527M of net cash at 2026-07-03). The Q1 FY2027 actuals (non-GAAP EPS $4.64) and Q2 FY2027 guide (non-GAAP EPS $5.80 +/- $0.20) change the run-rate denominators used below; the current price, share count, cash and debt await Mode B recomputation. The multiples below are not a valuation at the current market price.
+**Update (2026-12-24):** Valuation uses the **2026-12-23 close of $362.62**, the **374,323,269 shares** on the Q1 FY2027 10-Q cover, and cash and debt from the 2026-10-02 balance sheet. The four tables below are the current basis; the parts marked "historical" keep the September basis.
 
-Valuation uses the **2026-09-21 close of $448.17** (US markets were inside the 2026-09-22 session when this report was finalized, so the anchor is the most recent completed close; no company earnings event falls between the anchor date and the finalization date) and the floor share count of **365,194,516**.
+### Multiples (Update (2026-12-24); 2026-12-23 close)
 
-### Multiples
+| Metric | Calculation | Result |
+|---|---|---:|
+| Market capitalization | $362.62 x 374,323,269 shares | $135.74B |
+| Net cash (2026-10-02) | $1.314B of cash less $789M of current debt | $525M |
+| Enterprise value | $135.74B less $525M | $135.21B |
+| EV / TTM revenue | $135.21B / $14.482B | 9.34x |
+| EV / annualized Q2 guided revenue | $135.21B / ($5.1B x 4) | 6.63x |
+| TTM non-GAAP P/E | $362.62 / $13.08 | 27.7x |
+| P/E on Q1 FY2027 actual annualized | $362.62 / ($4.64 x 4) | 19.5x |
+| P/E on Q2 FY2027 guide annualized | $362.62 / ($5.80 x 4) | 15.6x |
+| TTM free cash flow yield | $4.289B / $135.74B | 3.2% |
+| Implied sustainable EPS at 12x / 15x | $362.62 / 12; / 15 | $30.22 / $24.17 |
+
+Annualizing one quarter shows direction and is not a forecast; forward P/E looks low while earnings are in an up-leg.
+
+### Scenario grid (Update (2026-12-24); FY2029, to 2029-06-29)
+
+| Scenario | Driver assumptions (exabytes / revenue per EB / non-GAAP gross margin / exit multiple) | Valuation implication (versus $362.62) | Probability weight |
+|---|---|---|---:|
+| Bull scenario | 1,420 EB x $22.5M = $31.95B; 64%; $2.2B of operating expense; 350M shares; EPS $43.13; 18x | $776 per share, +114.6% total, +35.5% annualized. **Cheap** only if nearly all the pricing gain is kept | 20% |
+| Base scenario | 1,230 EB x $19.0M = $23.37B; 57%; $1.9B of operating expense; 370M shares; EPS $25.49; 14x | $357 per share, -1.1% total, -0.4% annualized. The price is **about fair**; earning 8% needs 17.2x | 50% |
+| Bear scenario | 1,050 EB x $14.8M = $15.54B; 43%; $1.8B of operating expense; 380M shares; EPS $10.53; 12x | $126 per share, -64.7% total, -33.9% annualized. Prices retreat and the multiple compresses | 30% |
+
+The weighted value is **$371.59** per share, +3.0% including $1.75 of dividends, or **+1.2% annualized**. Total returns include dividends. The exabyte path and the weights are unchanged from September; revenue per exabyte and gross margin move up on the Q1 actual and the Q2 guide; exit multiples are each cut by 2x because the earnings base is higher and closer to a cycle peak.
+
+### Side by side with the 2026-09-23 grid (Update (2026-12-24))
+
+| Input | 2026-09-23 | 2026-12-24 | Reason |
+|---|---|---|---|
+| Revenue per EB (bull / base / bear, $ millions) | 18.0 / 16.5 / 14.3 | 22.5 / 19.0 / 14.8 | The Q1 actual of $17.67M is already near the old bull assumption |
+| Non-GAAP gross margin | 59% / 53% / 42% | 64% / 57% / 43% | Q1 actual 58.1%, Q2 guide 60% to 61% |
+| Exit multiple | 20x / 16x / 14x | 18x / 14x / 12x | A higher earnings base calls for a more conservative multiple |
+| Bear share count | 375M | 380M | 10-Q cover and the conversion ceiling |
+| Weighted value | $321.54 | $371.59 | +15.6% |
+| Price | $448.17 | $362.62 | -19.1% |
+| Weighted annualized | -11.2% | +1.2% | Price and earnings together |
+
+The new grid at the old $448.17 price still gives -7.0% annualized, and the old grid at the current price gives -4.5%. Neither side alone changes the conclusion; together they bring the skew to roughly symmetric.
+
+**Robustness check (Update (2026-12-24)).**
+
+| Test | Weighted value | Annualized |
+|---|---:|---:|
+| Central case | $371.59 | +1.2% |
+| Every multiple +4x | $469.70 | +11.0% |
+| Every multiple -4x | $273.47 | -10.4% |
+| September multiples kept (20x / 16x / 14x) | $420.65 | +6.3% |
+| Weights 25 / 50 / 25 | $404.09 | +4.6% |
+| Weights 20 / 40 / 40 | $348.55 | -1.4% |
+| Base at Q2-guide economics ($20.5M, 60%) | $399.98 | +4.2% |
+| Lower base ($17.5M, 54%) | $344.93 | -1.8% |
+
+Only a 4x lift to every multiple clears the 8% hurdle. The price at which the weighted value returns 8% annualized is about $308, and the price at which it sits 10% below the share price is about $413; these are the two price triggers in §7.
+
+### What is priced in, and the expectation gap (Update (2026-12-24))
+
+At $362.62, earning 8% with a 14x exit requires FY2029 EPS of about $31.3, or 1.35x the annualized Q2 guide of $23.20; this report's base case gives $25.49, or 1.10x. The market still requires earnings to grow from today's high level, but the gap has narrowed to about a fifth from a multiple of the run rate in September. What remains in dispute is mainly how much revenue per exabyte survives once price increases end.
+
+> ~~**Valuation boundary (2026-10-23, Mode A):** Section 8 remains anchored to the 2026-09-21 basis ($448.17; 365,194,516 floor-basis shares; $527M of net cash at 2026-07-03). The Q1 FY2027 actuals (non-GAAP EPS $4.64) and Q2 FY2027 guide (non-GAAP EPS $5.80 +/- $0.20) change the run-rate denominators used below; the current price, share count, cash and debt await Mode B recomputation. The multiples below are not a valuation at the current market price.~~
+
+~~Valuation uses the **2026-09-21 close of $448.17** (US markets were inside the 2026-09-22 session when this report was finalized, so the anchor is the most recent completed close; no company earnings event falls between the anchor date and the finalization date) and the floor share count of **365,194,516**.~~
+
+### Multiples (historical, superseded by the 2026-12-24 re-anchor)
 
 | Metric | Calculation | Result |
 |---|---|---:|
@@ -335,7 +451,7 @@ Valuation uses the **2026-09-21 close of $448.17** (US markets were inside the 2
 
 **Denominator warning:** the FY2026 P/E rows use a **completed full fiscal year** of earnings ($10.22) as the denominator, while the Q4-annualized and Q1-guidance-annualized rows use a **forward run-rate extrapolation from a single quarter** ($14.24 and $16.00). In the up-leg of a cycle these denominators diverge widely and the multiples are not directly comparable across rows. The GAAP P/E row is shown only for completeness; its denominator contains the $6.498B Sandisk non-recurring gain and **must not be used for any judgment**.
 
-### Scenario grid (FY2029, fiscal year ending late June 2029)
+### Scenario grid (FY2029, fiscal year ending late June 2029) (historical, superseded by the 2026-12-24 re-anchor)
 
 | Scenario | Driver assumptions (exabytes / revenue per EB / non-GAAP gross margin / exit multiple) | Valuation implication (expensive / fair / cheap versus $448.17) | Probability weight |
 |---|---|---|---:|
@@ -347,7 +463,7 @@ The probability-weighted value is **$321.54** per share; adding $1.66 of dividen
 
 **Robustness check.** Lifting all three exit multiples by 4x (to 24x / 20x / 18x) raises the weighted value to $397.31, still -4.1% annualized. Lifting the revenue path and margin on top of that (revenue per exabyte plus $1.5M, gross margin plus 3 points) gives a weighted value of $471.76, or **+2.0% annualized** — still 6 points short of an 8% hurdle. The negative skew is insensitive to the assumptions. Conversely, the bull scenario on its own delivers +11.8% annualized and does clear the hurdle — **so this is a price judgment, not a business judgment**.
 
-### What is priced in, and the expectation gap
+### What is priced in, and the expectation gap (historical, superseded by the 2026-12-24 re-anchor)
 
 At $448.17 on 365,194,516 shares with $527M of net cash, the market is paying **28.0x Q1 FY2027 guidance-annualized EPS** and **9.95x guidance-annualized revenue**. Working backwards through a through-cycle multiple: if nearline HDD is ultimately priced as a 12-15x cyclical business, today's price requires sustainable EPS of **$37.35 to $29.88**, which is **1.87x to 2.33x** the current guidance-annualized run rate of $16.00 and **2.92x to 3.65x** FY2026 actual non-GAAP EPS of $10.22. If it is priced as an 18-20x infrastructure business, the requirement falls to $24.90 to $22.41 — still 1.40x to 1.56x the run rate. This report's base case puts FY2029 EPS at $19.78, only 23.6% above the run rate. **That is the expectation gap: the market requires earnings to multiply by 1.4x to 2.3x within three years, and our base path delivers 1.24x.**
 
@@ -364,10 +480,10 @@ That spread has a logic: the market is saying NAND's 84.6% gross margin is an un
 | Catalyst | Timing | Impact |
 |---|---|---|
 | Q1 FY2027 results | ~~October 2026 (date not announced; inferred from Q1 FY2026 reported on 2025-10-30)~~ Released 2026-10-22 after the US close (2026-10-23 update) | First test of the 55% to 56% gross-margin guide, the $4.1B revenue guide and the 388 million share guide |
-| 2028 convertible redemption date | 2026-11-16 | Permanently closes the dilution source and fixes the final share count |
+| 2028 convertible redemption date | ~~2026-11-16~~ Passed; the actual post-redemption count awaits the Q2 FY2027 10-Q | Permanently closes the dilution source and fixes the final share count |
 | Q2 FY2027 results | January 2027 (inferred) | A second quarter of nearline exabyte and revenue-per-exabyte readings, separating pre-building from steady-state demand |
 | Seagate Q1/Q2 FY2027 results | October 2026 / January 2027 (inferred) | Same-medium comparison: whether the duopoly stays in lockstep and whether HAMR share starts to move |
-| WDC 44TB HAMR shipments | First half of calendar 2027 (2026-08-05 earnings call) | Slippage test for the call-stated date; on time narrows the gap to Seagate, late widens it |
+| WDC 44TB HAMR shipments | ~~First half of calendar 2027 (2026-08-05 earnings call)~~ Qualification expected to finish in the first quarter of 2027, volume in the first half (October call, repeated on December 8) | Slippage test for the call-stated date; on time narrows the gap to Seagate, late widens it |
 | Innovation Day / technology day | Not announced (last held 2026-02-03) | Likely venue for HAMR qualification progress and the 50TB schedule (second half of calendar 2027 per the call) |
 | FY2027 Form 10-K | August 2027 (inferred) | Whether remaining performance obligations first become material, and whether the long-term agreements are quantified |
 
@@ -375,13 +491,13 @@ That spread has a logic: the market is saying NAND's 84.6% gross margin is an un
 
 | Monitored item | Latest reading | Trigger | Next check |
 |---|---|---|---|
-| Nearline exabytes shipped | Q4 FY2026 209 EB (Q4 FY2025 170 EB, up 22.9% Y/Y and 5.0% Q/Q); FY2026 total 783 EB, 89.8% of all exabytes | Nearline exabytes decline sequentially for two consecutive quarters, or full-year FY2027 nearline growth falls below 10% | The exabytes chart in the Q1 FY2027 earnings presentation |
-| Implied blended revenue per exabyte | Q4 FY2026 $16.22M per EB (Q4 FY2025 $13.71M, up 18.3% Y/Y); FY2026 full year $14.82M; the 10-K reports FY2026 ASP per exabyte up 8% | Two consecutive quarters below $15.0M per EB | Q1 FY2027 revenue divided by exabytes shipped |
-| Non-GAAP gross margin | ~~Q4 FY2026 actual 54.4% (Q3 50.5%, Q4 FY2025 41.3%); Q1 FY2027 guided 55% to 56%~~ **Q1 FY2027 actual 58.1% (GAAP 57.8%), above the 55% to 56% guide and up sequentially from 54.4% in Q4 FY2026; Q2 FY2027 guided 60% to 61% (reading: within, as of 2026-10-22)** | Q1 FY2027 actual below the 55% floor of guidance, or two consecutive sequential declines | The Q2 FY2027 earnings release (release date not yet issuer-announced) |
-| Cloud and customer concentration | FY2026 Cloud was 89% of revenue ($11.490B); three customers at 16% / 15% / 13% and the top ten at 73% (FY2024: top ten 55%, no customer above 10%) | Any of the three 10%-plus customers falls below 10% with no replacement, or the top ten rise above 80% | The customer-concentration disclosure in the FY2027 Form 10-K |
-| Contract visibility (remaining performance obligations) | 10-K wording: at 2026-07-03 and 2025-06-27 the transaction prices allocated to remaining performance obligations were "not material"; sandisk-2026 disclosed $59.8B of NBM remaining performance obligations in the same period | Any filing first disclosing material remaining performance obligations, or an MD&A quantifying the exabytes and tenor covered by the long-term agreements (this is an upgrade trigger) | The revenue-recognition note in the Q1 FY2027 10-Q |
-| HAMR transition progress | Filings give no date (the 10-K places HAMR on a multi-year roadmap and in the technology-transition risk factor); the 2026-08-05 call (third-party transcript) gives 44TB HAMR shipments in 1H CY2027 and 50TB in 2H CY2027; 40TB ePMR entering volume with two customers. Seagate: 44TB-class Mozaic 4 shipping since the March 2026 quarter, HAMR about 40% of nearline exabytes exiting FY2026 | 44TB HAMR not shipped or customer qualification failing in 1H CY2027, or 50TB pushed beyond calendar 2027 | Each earnings call through mid-2027 |
-| Share count and convertible settlement | 10-K cover 360,540,944 shares (2026-08-07); the 8-K/A discloses 4,653,572 exchange shares; the remaining $109.505M of principal was called on 2026-09-14 for redemption on 2026-11-16 at a conversion rate of 26.5231 shares per $1,000 with a 0% cash percentage; FY2026 buybacks of 14.7 million shares for $2.592B still did not stop weighted shares rising from 359 million to 383 million | Shares outstanding above 380 million after the redemption completes, or continued heavy repurchases above current prices while the count still rises | The share count on the Q1 FY2027 10-Q cover page |
+| Nearline exabytes shipped | ~~Q4 FY2026 209 EB (Q4 FY2025 170 EB, up 22.9% Y/Y and 5.0% Q/Q); FY2026 total 783 EB, 89.8% of all exabytes~~ **Update (2026-12-24):** Q1 FY2027 223 EB, +21.9% Y/Y and +6.7% Q/Q. Reading: within | Nearline exabytes decline sequentially for two consecutive quarters, or full-year FY2027 nearline growth falls below 10% | ~~The exabytes chart in the Q1 FY2027 earnings presentation~~ Q2 FY2027 earnings presentation (expected January 2027) |
+| Implied blended revenue per exabyte | ~~Q4 FY2026 $16.22M per EB (Q4 FY2025 $13.71M, up 18.3% Y/Y); FY2026 full year $14.82M; the 10-K reports FY2026 ASP per exabyte up 8%~~ **Update (2026-12-24):** Q1 FY2027 $17.67M per EB, +27.9% Y/Y and +8.9% Q/Q. Reading: within | ~~Two consecutive quarters below $15.0M per EB~~ Two consecutive quarters below $17.0M per EB | ~~Q1 FY2027 revenue divided by exabytes shipped~~ Q2 FY2027 revenue divided by exabytes shipped |
+| Non-GAAP gross margin | ~~Q4 FY2026 actual 54.4% (Q3 50.5%, Q4 FY2025 41.3%); Q1 FY2027 guided 55% to 56%~~ **Q1 FY2027 actual 58.1% (GAAP 57.8%), above the 55% to 56% guide and up sequentially from 54.4% in Q4 FY2026; Q2 FY2027 guided 60% to 61% (reading: within, as of 2026-10-22)** | ~~Q1 FY2027 actual below the 55% floor of guidance, or two consecutive sequential declines~~ Q2 FY2027 actual below the 60% floor of guidance, or two consecutive sequential declines | The Q2 FY2027 earnings release (release date not yet issuer-announced) |
+| Cloud and customer concentration | ~~FY2026 Cloud was 89% of revenue ($11.490B); three customers at 16% / 15% / 13% and the top ten at 73% (FY2024: top ten 55%, no customer above 10%)~~ **Update (2026-12-24):** Q1 FY2027 Cloud 88%; top ten 64%, two customers at 14% / 13%, now attributed to end customers. Reading: within (new basis) | ~~Any of the three 10%-plus customers falls below 10% with no replacement, or the top ten rise above 80%~~ Either customer falls below 10% while Cloud revenue also falls sequentially, or the top ten rise above 80% | ~~The customer-concentration disclosure in the FY2027 Form 10-K~~ Q2 FY2027 10-Q |
+| Contract visibility (remaining performance obligations) | ~~10-K wording: at 2026-07-03 and 2025-06-27 the transaction prices allocated to remaining performance obligations were "not material"; sandisk-2026 disclosed $59.8B of NBM remaining performance obligations in the same period~~ **Update (2026-12-24):** No remaining-performance-obligation amount found in the Q1 10-Q; at December conferences management said customers are discussing arrangements to 2031, with no coverage ratio. Reading: unclear | Any filing first disclosing material remaining performance obligations, or an MD&A quantifying the exabytes and tenor covered by the long-term agreements (this is an upgrade trigger) | ~~The revenue-recognition note in the Q1 FY2027 10-Q~~ Q2 FY2027 10-Q |
+| HAMR transition progress | ~~Filings give no date (the 10-K places HAMR on a multi-year roadmap and in the technology-transition risk factor); the 2026-08-05 call (third-party transcript) gives 44TB HAMR shipments in 1H CY2027 and 50TB in 2H CY2027; 40TB ePMR entering volume with two customers. Seagate: 44TB-class Mozaic 4 shipping since the March 2026 quarter, HAMR about 40% of nearline exabytes exiting FY2026~~ **Update (2026-12-24):** Qualification at two hyperscalers expected to finish in the first quarter of 2027, 44TB volume in the first half; second-generation 55TB class shipping in late 2027 or early 2028; 40TB ePMR expected at about 50% of nearline in Q3 FY2027. Reading: within | ~~44TB HAMR not shipped or customer qualification failing in 1H CY2027, or 50TB pushed beyond calendar 2027~~ 44TB HAMR not shipped in the first half of 2027 or failing qualification, or the second generation shipping later than the first half of 2028 | Each earnings call through mid-2027 |
+| Share count and convertible settlement | ~~10-K cover 360,540,944 shares (2026-08-07); the 8-K/A discloses 4,653,572 exchange shares; the remaining $109.505M of principal was called on 2026-09-14 for redemption on 2026-11-16 at a conversion rate of 26.5231 shares per $1,000 with a 0% cash percentage; FY2026 buybacks of 14.7 million shares for $2.592B still did not stop weighted shares rising from 359 million to 383 million~~ **Update (2026-12-24):** 10-Q cover 374,323,269 shares (2026-10-15); post-redemption ceiling about 378.1 million (calculated), actual count undisclosed. Reading: unclear | ~~Shares outstanding above 380 million after the redemption completes, or continued heavy repurchases above current prices while the count still rises~~ Above 380 million on the Q2 FY2027 10-Q cover, or the count still rising in any quarter after the redemption despite repurchases | ~~The share count on the Q1 FY2027 10-Q cover page~~ Q2 FY2027 10-Q cover |
 
 ---
 
@@ -389,13 +505,21 @@ That spread has a logic: the market is saying NAND's 84.6% gross margin is an un
 
 **(1) The question this report answers on the AI infrastructure chain.** WDC carries the `architecture-check` role in the memory-storage layer: it tests the real adoption strength of two **competing technology paths** in AI data-center storage tiering — the nearline HDD capacity tier against the QLC NAND and enterprise SSD hot tier — and asks whether they substitute or expand in parallel; and it decomposes the phrase "AI storage demand" into two falsifiable parts, bits and price, using countable exabytes shipped and revenue per exabyte. The `dashboard` role in this layer is already held by micron-2026 and WDC does not duplicate it; what WDC supplies is the leg that neither micron nor sandisk can provide — **a supply curve whose mechanics differ from NAND's** (4% to 6% capital intensity versus a fab, formula-based long-term agreement pricing versus spot and contract pricing). The FY2026 answer is unambiguous: substitution has not happened and both paths are rising together (WDC nearline exabytes up 22.9%, SanDisk datacenter revenue up 437%); and the HDD leg books its growth mainly as bits (exabytes up 25%, ASP per exabyte up 8%) while the NAND leg books its growth mainly as price (two-thirds of sequential growth). This conclusion holds for FY2026 only and must be re-verified each quarter.
 
-**(2) The expectation gap.** At $448.17 the market pays 28.0x Q1 FY2027 guidance-annualized EPS; a 12-15x through-cycle multiple requires sustainable EPS of $37.35 to $29.88, or 1.87x to 2.33x the current run rate. This report's base case puts FY2029 EPS at $19.78, only 1.24x the run rate. Earning 8% annualized on that earnings path requires the market to still pay 27.9x in mid-2029 — essentially today's multiple, three full years and one complete cycle later.
+~~**(2) The expectation gap.** At $448.17 the market pays 28.0x Q1 FY2027 guidance-annualized EPS; a 12-15x through-cycle multiple requires sustainable EPS of $37.35 to $29.88, or 1.87x to 2.33x the current run rate. This report's base case puts FY2029 EPS at $19.78, only 1.24x the run rate. Earning 8% annualized on that earnings path requires the market to still pay 27.9x in mid-2029 — essentially today's multiple, three full years and one complete cycle later.~~
 
-**(3) Stance and confidence.** The 20 / 50 / 30 scenario grid weights to $321.54 per share; adding $1.66 of dividends puts that 27.9% below $448.17, or **-11.2% annualized** over 2.77 years — 19.2 to 21.2 points below an 8% to 10% required return. Lifting all three exit multiples by 4x still gives -4.1%, and adding a higher revenue and margin path still gives only +2.0%; the negative skew is insensitive to the assumptions. But the bear scenario requires gross margin to fall from 54.4% back to 42% (still above FY2025's 38.8%), and the bull scenario itself delivers +11.8% annualized and does clear the hurdle. The skew is negative but the upside is not empty, and operating momentum is still accelerating, so the stance is **cautious / medium conviction** rather than bearish-avoid. Confidence is medium rather than high because the dominant variable in the conclusion is the exit multiple — an assumption, not an observation — and because two evidence gaps remain open: whether the call-stated 44TB HAMR date of the first half of calendar 2027 holds, and the true post-settlement share count.
+**Update (2026-12-24):** **(2) The expectation gap.** At $362.62 the market pays 15.6x annualized Q2 guided EPS; a 12-15x through-cycle multiple requires sustainable EPS of $30.22 to $24.17, or 1.30x to 1.04x the run rate, and the base case gives 1.10x. Earning 8% requires 17.2x in mid-2029.
 
-**(4) Upgrade and downgrade triggers.** Moving to neutral-watch or constructive requires: filings first disclosing material remaining performance obligations or quantifying the exabytes covered by the long-term agreements; nearline exabytes and implied blended revenue per exabyte both rising for two consecutive quarters with gross margin above 56%; and the 44TB HAMR shipping on schedule in the first half of calendar 2027 with customer qualification completed. Moving to bearish-avoid requires: nearline exabytes declining sequentially for two consecutive quarters or FY2027 growth below 10%; implied blended revenue per exabyte below $15.0M for two consecutive quarters; Q1 FY2027 actual gross margin below the 55% floor of guidance; or any of the three 10%-plus customers falling below 10% with no replacement.
+~~**(3) Stance and confidence.** The 20 / 50 / 30 scenario grid weights to $321.54 per share; adding $1.66 of dividends puts that 27.9% below $448.17, or **-11.2% annualized** over 2.77 years — 19.2 to 21.2 points below an 8% to 10% required return. Lifting all three exit multiples by 4x still gives -4.1%, and adding a higher revenue and margin path still gives only +2.0%; the negative skew is insensitive to the assumptions. But the bear scenario requires gross margin to fall from 54.4% back to 42% (still above FY2025's 38.8%), and the bull scenario itself delivers +11.8% annualized and does clear the hurdle. The skew is negative but the upside is not empty, and operating momentum is still accelerating, so the stance is **cautious / medium conviction** rather than bearish-avoid. Confidence is medium rather than high because the dominant variable in the conclusion is the exit multiple — an assumption, not an observation — and because two evidence gaps remain open: whether the call-stated 44TB HAMR date of the first half of calendar 2027 holds, and the true post-settlement share count.~~
 
-This is a very good business at a very expensive price. The separation is complete, debt is gone, cash flow is strong, and the cycle is of higher quality than NAND's — all of that is true. But two fiscal years ago this business earned a 1.5% operating margin excluding litigation and realignment (a $403M operating loss on a GAAP basis), remaining performance obligations are "not material" in the filings, the top three customers are 44% of revenue, its 44TB HAMR is a call-stated first-half 2027 event about one product generation behind Seagate, and the market is already pricing it to be worth 28x three years from now.
+**Update (2026-12-24):** **(3) Stance and confidence.** The 20 / 50 / 30 grid weights to $371.59, **+1.2% annualized**, below the 8% hurdle, with sensitivities from -10.4% to +11.0% crossing zero. The negative skew no longer holds and the return does not clear the hurdle, so the stance is **neutral-watch / low conviction**. The 2026-09-23 cautious ruling closes at -19.1% against -24.9% for SMH: the shares fell in absolute terms but less than the benchmark, so on a relative basis the call missed.
+
+~~**(4) Upgrade and downgrade triggers.** Moving to neutral-watch or constructive requires: filings first disclosing material remaining performance obligations or quantifying the exabytes covered by the long-term agreements; nearline exabytes and implied blended revenue per exabyte both rising for two consecutive quarters with gross margin above 56%; and the 44TB HAMR shipping on schedule in the first half of calendar 2027 with customer qualification completed. Moving to bearish-avoid requires: nearline exabytes declining sequentially for two consecutive quarters or FY2027 growth below 10%; implied blended revenue per exabyte below $15.0M for two consecutive quarters; Q1 FY2027 actual gross margin below the 55% floor of guidance; or any of the three 10%-plus customers falling below 10% with no replacement.~~
+
+**Update (2026-12-24):** **(4) Upgrade and downgrade triggers.** Upgrade to constructive: a price below about $305 with fundamentals unchanged; or volume and price rising together for two more quarters with gross margin at or above 60% and 44TB HAMR qualification completed on schedule; or filings first quantifying the long-term agreements. Downgrade to cautious: a price above about $415; nearline shipments, revenue per exabyte or gross margin breaking the §7 thresholds; a HAMR delay; worsening customer concentration; or more than 380 million shares outstanding.
+
+~~This is a very good business at a very expensive price. The separation is complete, debt is gone, cash flow is strong, and the cycle is of higher quality than NAND's — all of that is true. But two fiscal years ago this business earned a 1.5% operating margin excluding litigation and realignment (a $403M operating loss on a GAAP basis), remaining performance obligations are "not material" in the filings, the top three customers are 44% of revenue, its 44TB HAMR is a call-stated first-half 2027 event about one product generation behind Seagate, and the market is already pricing it to be worth 28x three years from now.~~
+
+**Update (2026-12-24):** The business is still very good and the price is no longer expensive. The market no longer needs 28x three years out, but it still needs most of the pricing gain to stick. Until the margin after price increases end, the post-redemption share count and the HAMR qualification result are visible, this report does not call it constructive.
 
 ---
 
@@ -403,6 +527,9 @@ This is a very good business at a very expensive price. The separation is comple
 
 ### Primary sources
 
+- Update (2026-12-24): [Western Digital Q1 FY2027 Form 10-Q](https://www.sec.gov/Archives/edgar/data/106040/000162828026066933/wdc-20261002.htm), filed 2026-10-23 (cover share count, end-market volume and price, customer concentration, convertible notes, cash flow); [Q1 FY2027 earnings presentation](https://investor.wdc.com/static-files/0c54ec27-0e0d-46b1-a56b-2c72b02815ff), 2026-10-22 (exabytes shipped).
+- Update (2026-12-24): Third-party transcripts: [Q1 FY2027 call](https://www.benzinga.com/news/26/10/62548876/western-digital-q1-2027-earnings-call-transcript), 2026-10-22; [UBS conference](https://www.investing.com/news/transcripts/western-digital-at-ubs-tech-conference-ai-demand-keeps-storage-tight-93CH-5059519), 2026-12-01; [Nasdaq London conference](https://www.investing.com/news/transcripts/western-digital-at-nasdaq-london-conference-demand-outlook-stays-strong-93CH-5074215), 2026-12-08. Used only for HAMR timing, the number of quarters of price increases, long-term agreement remarks and the capital expenditure range.
+- Update (2026-12-24): The Seagate comparison comes from a [third-party transcript of its Q1 FY2027 call](https://www.webull.com/news/15824229571375104), 2026-10-27: 198 EB of nearline, a 57.8% non-GAAP gross margin and the vast majority of nearline supply allocated under long-term agreements through 2028.
 - [Western Digital Q1 FY2027 earnings release (8-K Exhibit 99.1)](https://www.sec.gov/Archives/edgar/data/106040/000162828026066882/a4ex991-pressreleaseq127.htm), filed 2026-10-22 for the quarter ended 2026-10-02 (revenue, GAAP / non-GAAP margins and EPS, cash flow, balance sheet, dividend and Q2 FY2027 guidance). Used for the 2026-10-23 Mode A factual update only; no valuation input was recomputed. The Q1 FY2027 earnings presentation was not retrieved in this pass.
 - [Western Digital FY2026 Form 10-K](https://www.sec.gov/Archives/edgar/data/106040/000162828026057139/wdc-20260703.htm), filed 2026-08-14 for the fiscal year ended 2026-07-03.
 - [Western Digital Q4 FY2026 earnings release (8-K Exhibit 99.1)](https://www.sec.gov/Archives/edgar/data/106040/000162828026053305/a4ex991-pressreleaseq426.htm), filed 2026-08-05.
@@ -420,6 +547,7 @@ This is a very good business at a very expensive price. The separation is comple
 
 ### Price and share-count assumptions
 
+- Update (2026-12-24): The price is the **2026-12-23 close of $362.62**, cross-checked between a [public price-history page](https://thedesperatetrader.com/stocks/WDC/history) and a second independent quote source; the December 22 close was $351.50, at which the weighted return is +2.4% annualized and the ruling is unchanged. The share count is the 374,323,269 on the 10-Q cover and TTM figures sum Q2 FY2026 to Q1 FY2027.
 - The share price used is the **2026-09-21 close of $448.17**, cross-checked three ways: the Nasdaq `/historical` endpoint shows a 09/21/2026 close of $448.17; the `/info` endpoint shows lastSalePrice $449.8001 less netChange $1.6301, which equals $448.17; and the `/summary` endpoint shows PreviousClose $448.17. US markets were inside the 2026-09-22 session at finalization and no intraday price was used.
 - The 52-week range comes from the same daily series: closing high $746.23 (2026-06-18) and closing low $106.88 (2025-09-26); the intraday range was $105.42 to $799.87.
 - The primary share count for valuation is **365,194,516** = the 10-K cover figure of 360,540,944 (as of the close of business 2026-08-07) plus the 4,653,572 exchange shares disclosed in the 8-K/A. The ceiling of 377,412,497 is derived by settling the remaining convertibles at $448.17 using the method below. The difference is marked `review-pending` in §3.
@@ -427,6 +555,7 @@ This is a very good business at a very expensive price. The separation is comple
 
 ### Calculation assumptions
 
+- Update (2026-12-24): The grid window is 2026-12-24 to 2029-06-29 (918 days / 2.51 years) with dividends of $1.75 per share at $0.175 a quarter; the tax rate is 17% and net interest and other expense is $60M a year (Q2 guidance basis).
 - Enterprise value uses net cash of $527M at 2026-07-03 ($1.579B of cash less $1.052B of debt). Net cash is only 0.3% of market capitalization, and roughly $600M of convertible principal has since been paid out in cash, so enterprise value and market capitalization are approximately equal on any basis and are not treated more finely here.
 - The EBITDA proxy adds $375M of depreciation and amortization back to FY2026 GAAP operating income of $4.453B; it **is not a company-reported adjusted EBITDA**.
 - Capital expenditure basis: the three-year cycle table and the percentage-of-revenue figures use gross purchases of property, plant and equipment from the 10-K cash flow statement ($418M in FY2026, $412M in FY2025 and $487M in FY2024); the company's free cash flow definition uses the net figure ($418M in FY2026 and $407M in FY2025), with the difference being proceeds from the sale of property, plant and equipment.
@@ -436,7 +565,15 @@ This is a very good business at a very expensive price. The separation is comple
 - The scenario grid runs from 2026-09-23 to 2029-06-29 (1,010 days, 2.765 years); dividends over that window are estimated at $1.66 per share from the current $0.15 quarterly rate ($0.60 annualized). The company makes no commitment about future dividends.
 - The 8% to 10% required-return hurdle is this report's own standard, not a company or market datum.
 
-### Scenario grid detail
+### Scenario grid detail (Update (2026-12-24))
+
+| Scenario | FY2029 total EB | Revenue per EB ($M) | Revenue ($B) | Non-GAAP gross margin | Operating expense ($B) | Operating income ($B) | Net income ($B) | Shares (M) | EPS | Exit multiple | Value per share | Annualized | Weight |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Bull | 1,420 | 22.5 | 31.95 | 64% | 2.20 | 18.25 | 15.10 | 350 | $43.13 | 18x | $776 | +35.5% | 20% |
+| Base | 1,230 | 19.0 | 23.37 | 57% | 1.90 | 11.42 | 9.43 | 370 | $25.49 | 14x | $357 | -0.4% | 50% |
+| Bear | 1,050 | 14.8 | 15.54 | 43% | 1.80 | 4.88 | 4.00 | 380 | $10.53 | 12x | $126 | -33.9% | 30% |
+
+### Scenario grid detail (historical, superseded by the 2026-12-24 re-anchor)
 
 | Scenario | FY2029 total EB | Revenue per EB ($M) | Revenue ($B) | Non-GAAP gross margin | Operating expense ($B) | Operating income ($B) | After-tax net income ($B) | Shares (M) | EPS | Exit multiple | Value per share | Annualized return | Weight |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -446,7 +583,7 @@ This is a very good business at a very expensive price. The separation is comple
 
 The annualized return column is the total return including $1.66 of dividends over the window. The tax rate is held at 17% throughout (the company's Q1 FY2027 guidance basis) and interest and other expense, net at -$40M per year. FY2026 actuals are the starting point: 872 total exabytes, $14.82M of revenue per exabyte, a 49.1% non-GAAP gross margin and $1.532B of non-GAAP operating expense.
 
-### Peer comparison (all prices are 2026-09-21 closes)
+### Peer comparison (all prices are 2026-09-21 closes) (historical, superseded by the 2026-12-24 re-anchor)
 
 | Company | Share price | Fiscal year end | FY2026 revenue | FY2026 non-GAAP gross margin | FY2026 non-GAAP EPS | Next-quarter revenue guide | Next-quarter non-GAAP EPS guide | Guidance-annualized P/E |
 |---|---:|---|---:|---:|---:|---:|---:|---:|
