@@ -544,9 +544,49 @@ class ExactSessionCloseTests(unittest.TestCase):
             patch.object(fetch_historical, "fetch_chart_period", return_value=self.exact),
         ):
             changed, failed = update_data.update_section({"GLD": local}, ["GLD"], self.observed)
-        self.assertFalse(changed)
-        self.assertEqual(failed, ["GLD"])
-        self.assertEqual(local, before)
+        self.assertEqual((changed, failed), (True, []))
+        self.assertEqual(local[:2], before, "an omitted bar is kept, not deleted, and does not freeze the update")
+        self.assertEqual((local[2]["date"], local[2]["close"]), ("2026-12-15", 339.13))
+
+    def three_sessions(self, *later):
+        rolling = chart_result("GLD", [
+            ("2026-12-14", 335.3599853515625, 6639700), ("2026-12-15", None, 6445974), *later,
+        ])
+        rolling["meta"].update(self.wide["meta"])
+        return rolling
+
+    def refresh(self, rolling, observed, **exact):
+        local = history(("2026-12-14", 335.36))
+        with (
+            patch.object(fetch_historical, "fetch_chart_result", return_value=rolling),
+            patch.object(fetch_historical, "fetch_chart_period", **exact) as asked,
+        ):
+            _, failed = update_data.update_section({"GLD": local}, ["GLD"], ny(observed))
+        return [(row["date"], row["close"]) for row in local], failed, asked
+
+    def test_recovers_the_null_after_the_next_session_has_started(self):
+        rolling = self.three_sessions(("2026-12-16", 336.00, 1200))
+        local, failed, _ = self.refresh(rolling, "2026-12-16 11:00", return_value=self.exact)
+        self.assertEqual(failed, [])
+        self.assertEqual(local, [("2026-12-14", 335.36), ("2026-12-15", 339.13)])
+
+    def test_a_null_that_never_heals_stops_blocking_after_two_priced_sessions(self):
+        rolling = self.three_sessions(("2026-12-16", 336.00, 900), ("2026-12-17", 337.00, 800))
+        local, failed, _ = self.refresh(rolling, "2026-12-16 17:00", side_effect=OSError)
+        self.assertEqual((local, failed), ([("2026-12-14", 335.36)], ["GLD"]))
+        local, failed, _ = self.refresh(rolling, "2026-12-17 17:00", side_effect=OSError)
+        self.assertEqual(failed, [])
+        self.assertEqual(local, [("2026-12-14", 335.36), ("2026-12-16", 336.0), ("2026-12-17", 337.0)])
+
+    def test_the_same_session_listed_null_and_priced_uses_the_price(self):
+        rolling = self.three_sessions(("2026-12-15", 339.13, 6445974))
+        local, failed, asked = self.refresh(rolling, "2026-12-15 17:00", side_effect=OSError)
+        self.assertEqual((local, failed), ([("2026-12-14", 335.36), ("2026-12-15", 339.13)], []))
+        asked.assert_not_called()
+
+    def test_recovers_a_half_day_stamped_at_its_own_bell(self):
+        self.exact["timestamp"] = [int(ny("2026-12-15 13:00").timestamp())]
+        self.assertEqual(self.fetch()[-1], {"date": "2026-12-15", "close": 339.13, "volume": 6445974})
 
     def test_next_session_cannot_hide_an_unstored_etf_close(self):
         # A new finite quote makes Tuesday's null an interior gap even while

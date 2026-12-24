@@ -307,7 +307,10 @@ def fetch_recent(symbol, observed_at, history):
     # only a symbol that fails every attempt aborts the run.
     for attempt in range(1, FETCH_ATTEMPTS + 1):
         try:
-            rows = fetch_daily_rows(symbol, window_days(history, observed_at), observed_at)
+            rows = fetch_daily_rows(
+                symbol, window_days(history, observed_at), observed_at,
+                last_stored=history[-1]["date"] if history else None,
+            )
             if rows:
                 # A missing weekday could be a vendor omission. Reconciliation
                 # may remove weekend phantoms, but never a stored weekday close.
@@ -319,12 +322,24 @@ def fetch_recent(symbol, observed_at, history):
                     and datetime.fromisoformat(row["date"]).weekday() < 5
                 ]
                 if missing:
-                    raise ValueError(f"window omits stored weekday(s): {', '.join(missing)}")
+                    if attempt < FETCH_ATTEMPTS:
+                        raise ValueError(f"window omits stored weekday(s): {', '.join(missing)}")
+                    # Still omitted: keep the stored closes and carry on. Failing
+                    # here would freeze all 14 symbols, and a frozen history keeps
+                    # the hole inside every later window.
+                    print(f"  ⚠ {symbol}: vendor omits stored {', '.join(missing)}; keeping them")
+                    rows = sorted(
+                        rows + [{"date": d, "close": None, "volume": 0} for d in missing],
+                        key=lambda row: row["date"],
+                    )
                 # An in-progress bar can turn yesterday's missing ETF close into
-                # an interior null. Do not advance across an unpriced new session.
+                # an interior null. Do not advance across it while it may still
+                # heal; once two later sessions are priced, accept the gap rather
+                # than block every symbol on a close that may never come.
                 if symbol in ETFS:
                     for row in rows:
-                        if row["close"] is None and (not history or row["date"] > history[-1]["date"]):
+                        later = sum(r["date"] > row["date"] and r["close"] is not None for r in rows)
+                        if row["close"] is None and later < 2 and (not history or row["date"] > history[-1]["date"]):
                             raise ValueError(f"new ETF session {row['date']} has no close")
             return rows
         except Exception as e:
