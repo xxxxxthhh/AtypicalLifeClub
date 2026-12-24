@@ -9399,5 +9399,176 @@
       "rklb-2026:iridium-financing-dilution",
       "rklb-2026:valuation-hurdle-price"
     ]
+  },
+  {
+    "id": "coinbase-q3-valuation-20261224",
+    "date": "2026-12-24",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "股价跌破原上调价位，从谨慎上调至中性观察",
+      "en": "The price fell below the upgrade line; the stance moves from cautious to neutral-watch"
+    },
+    "detail": {
+      "zh": "按 12 月 23 日收盘价 $98.23 重建估值，并纳入 Q3 财报的收入、现金与股本。加权每股价值 $201.02，年化约 +42.5%。立场由谨慎调整为中性观察，确信度仍低。即使把权重大幅移向熊市，加权年化仍约 +18.1%。但熊市情景仍有约 21.6% 的累计下行，比特币 12 月前 23 天的均价也低于 $60,000，所以没有转为偏多。 来源：https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm https://www.nasdaq.com/market-activity/stocks/coin/historical",
+      "en": "Valuation was rebuilt at the December 23 close of $98.23 using Q3 revenue, cash and share count. The weighted value is $201.02 per share, about +42.5% annualized. The stance moves from cautious to neutral-watch, and conviction stays low. Even with weights shifted heavily to the bear case, the weighted return is about +18.1% a year. The bear case still loses about 21.6% in total and Bitcoin averaged below $60,000 over December 1–23, so the stance does not become constructive. Sources: https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm https://www.nasdaq.com/market-activity/stocks/coin/historical"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "COIN"
+    ],
+    "reportIds": [
+      "coinbase-2026"
+    ],
+    "monitoringRefs": [
+      "coinbase-2026:valuation-hurdle-price",
+      "coinbase-2026:btc-cycle-volume"
+    ]
+  },
+  {
+    "id": "pltr-q3-valuation-20261224",
+    "date": "2026-12-24",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "经营仍强，但估值过高，从谨慎下调至回避",
+      "en": "Operations stay strong but the price is too high; the stance moves from cautious to bearish-avoid"
+    },
+    "detail": {
+      "zh": "按 12 月 23 日收盘价 $207.83 重建估值，市值约为 FY2026 收入指引中值的 58.7 倍。2027 年末加权每股价值 $161.57，比收盘价低 22.3%。立场由谨慎调整为回避，确信度为中。Q3 收入增长 96%，经营没有变弱。美国商业剩余合同价值增速连续两季低于收入，满足原监测条件中的一项。主要问题仍是估值，牛市情景也只有约 11% 的上行。 来源：https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm https://www.nasdaq.com/market-activity/stocks/pltr/historical",
+      "en": "Valuation was rebuilt at the December 23 close of $207.83, about 58.7 times the midpoint of FY2026 revenue guidance. The weighted year-end 2027 value is $161.57, 22.3% below the close. The stance moves from cautious to bearish-avoid with medium conviction. Q3 revenue grew 96% and operations have not weakened. US commercial remaining deal value grew more slowly than revenue for two quarters, which meets one of the original monitoring conditions. Valuation is still the main problem: even the bull case offers only about 11% upside. Sources: https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm https://www.nasdaq.com/market-activity/stocks/pltr/historical"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "PLTR"
+    ],
+    "reportIds": [
+      "pltr-2026"
+    ],
+    "monitoringRefs": [
+      "pltr-2026:us-commercial-growth-vs-guide",
+      "pltr-2026:sbc-dilution-intensity"
+    ]
+  },
+  {
+    "id": "neov-december-financing-valuation-20261224",
+    "date": "2026-12-24",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "再次增发后，从谨慎下调至回避",
+      "en": "After another equity raise, the stance moves from cautious to bearish-avoid"
+    },
+    "detail": {
+      "zh": "按 12 月 23 日收盘价 $1.27 重建估值，并计入 12 月 16 日交割的 8,875,737 股增发，备考市值约 $87.8M，约为过去十二个月收入的 9.3 倍。立场由谨慎调整为回避，确信度为低。佐治亚工厂错过原定投产节点，FY2026 Q4 收入没有恢复，公司又在现金跑道内再次增发。三项原有条件均已满足。与 SK On 的 9 GWh 供货协议从 2028 年才开始交付。 来源：https://www.sec.gov/Archives/edgar/data/1748137/000168316826009520/neovolta_8k.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826009763/neovolta_pre14a.htm https://neovolta.com/blog/neovolta-signs-9-gwh-battery-pack-supply-agreement-with-sk-on",
+      "en": "Valuation was rebuilt at the December 23 close of $1.27, including the 8,875,737 shares sold in the offering closed on December 16. Pro forma market cap is about $87.8M, about 9.3 times trailing twelve-month sales. The stance moves from cautious to bearish-avoid with low conviction. The Georgia plant missed its original start date, FY2026 Q4 revenue did not recover, and the company raised equity again inside its cash runway. All three earlier conditions are met. The 9 GWh SK On supply agreement does not begin deliveries until 2028. Sources: https://www.sec.gov/Archives/edgar/data/1748137/000168316826009520/neovolta_8k.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826009763/neovolta_pre14a.htm https://neovolta.com/blog/neovolta-signs-9-gwh-battery-pack-supply-agreement-with-sk-on"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "NEOV"
+    ],
+    "reportIds": [
+      "neov-2026"
+    ],
+    "monitoringRefs": [
+      "neov-2026:dilution-runway",
+      "neov-2026:georgia-factory",
+      "neov-2026:revenue-collapse"
+    ]
+  },
+  {
+    "id": "alab-q3-valuation-20261224",
+    "date": "2026-12-24",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "股价回落后，从回避上调至谨慎",
+      "en": "After the price fall, the stance moves from bearish-avoid to cautious"
+    },
+    "detail": {
+      "zh": "按 12 月 23 日收盘价 $211.97 重建估值，企业价值约 $35.7B。10 月的情景假设不变，折现后的加权价值比现值高约 6.3%，10 月时低约 34.8%。立场由回避调整为谨慎，确信度由中降为低。这次调整来自价格。最大直接客户占收入 53%，权证冲减占收入 3.09%，两项风险都高于已发布门槛，所以没有上调更多。 来源：https://www.sec.gov/Archives/edgar/data/1736297/000173629726000045/alab-20260930.htm https://www.nasdaq.com/market-activity/stocks/alab/historical",
+      "en": "Valuation was rebuilt at the December 23 close of $211.97, an enterprise value of about $35.7B. With October scenario assumptions unchanged, the discounted weighted value is about 6.3% above that, versus about 34.8% below in October. The stance moves from bearish-avoid to cautious, and conviction from medium to low. The change comes from price. The largest direct customer is 53% of revenue and warrant contra-revenue is 3.09% of revenue. Both exceed their published thresholds, so the stance does not move further. Sources: https://www.sec.gov/Archives/edgar/data/1736297/000173629726000045/alab-20260930.htm https://www.nasdaq.com/market-activity/stocks/alab/historical"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "ALAB"
+    ],
+    "reportIds": [
+      "alab-2026"
+    ],
+    "monitoringRefs": [
+      "alab-2026:valuation-multiple-vs-growth",
+      "alab-2026:customer-concentration",
+      "alab-2026:customer-warrant-contra-revenue"
+    ]
+  },
+  {
+    "id": "airbnb-q3-valuation-20261224",
+    "date": "2026-12-24",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "重新估值后维持谨慎，上调与下调条件同时满足",
+      "en": "Cautious is held after a rebuilt valuation; upgrade and downgrade conditions were both met"
+    },
+    "detail": {
+      "zh": "按 12 月 23 日收盘价 $183.60 重建估值。加权每股价值 $183.43，年化约 −0.05%。立场维持谨慎、低确信。Q3 增长满足了上调条件，股价上涨又满足了下调复核条件。中心回报约为零，两侧大致对称，因此立场不变，价格触发线改为 $157 与 $199。 来源：https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/abnb-20260930.htm https://www.nasdaq.com/market-activity/stocks/abnb/historical",
+      "en": "Valuation was rebuilt at the December 23 close of $183.60. The weighted value is $183.43 per share, about −0.05% annualized. The stance stays cautious with low conviction. Q3 growth met the upgrade condition, while the higher price met the downgrade review condition. The central return is about zero and the two sides are roughly symmetric, so the stance does not change. The price lines move to $157 and $199. Sources: https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/abnb-20260930.htm https://www.nasdaq.com/market-activity/stocks/abnb/historical"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "ABNB"
+    ],
+    "reportIds": [
+      "airbnb-2026"
+    ],
+    "monitoringRefs": [
+      "airbnb-2026:valuation-hurdle-price",
+      "airbnb-2026:organic-growth-ex-fx"
+    ]
+  },
+  {
+    "id": "onds-q3-valuation-20261224",
+    "date": "2026-12-24",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "重新估值后维持谨慎，股本增幅超过原门槛",
+      "en": "Cautious is held after a rebuilt valuation; share growth exceeded the original threshold"
+    },
+    "detail": {
+      "zh": "按 12 月 23 日收盘价 $4.70 重建估值，并计入新增股本。加权每股价值 $5.75，年化约 +6.9%。立场维持谨慎、中确信。同比股数增加 60.52%，满足原下调条件。计入稀释后加权回报仍为正，但低于 8% 门槛，因此既不下调也不上调。 来源：https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm https://www.nasdaq.com/market-activity/stocks/onds/historical",
+      "en": "Valuation was rebuilt at the December 23 close of $4.70 with the added shares included. The weighted value is $5.75 per share, about +6.9% annualized. The stance stays cautious with medium conviction. Shares outstanding rose 60.52% year over year, which meets the original downgrade condition. The weighted return is still positive after dilution but below the 8% hurdle, so the stance moves neither down nor up. Sources: https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm https://www.nasdaq.com/market-activity/stocks/onds/historical"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "ONDS"
+    ],
+    "reportIds": [
+      "onds-2026"
+    ],
+    "monitoringRefs": [
+      "onds-2026:share-dilution",
+      "onds-2026:backlog-conversion",
+      "onds-2026:goodwill-impairment"
+    ]
+  },
+  {
+    "id": "cameco-q3-valuation-20261224",
+    "date": "2026-12-24",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "重新估值后维持中性观察",
+      "en": "Neutral-watch is held after a rebuilt valuation"
+    },
+    "detail": {
+      "zh": "按 12 月 23 日收盘价 67.70 美元重建估值，企业价值约为追溯调整后 EBITDA 的 24.2 倍。2028 年末加权每股价值 73.07 美元，年化约 +3.8%。立场维持中性观察、中确信。估值较 7 月收窄，但加权回报仍低于 8% 门槛。公司下调了高现货情景下的 2029、2030 年实现价，主要归因于一份合同的计价修正。 来源：https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf https://www.nasdaq.com/market-activity/stocks/ccj/historical",
+      "en": "Valuation was rebuilt at the December 23 close of US$67.70, about 24.2 times trailing adjusted EBITDA on enterprise value. The weighted year-end 2028 value is US$73.07 per share, about +3.8% annualized. The stance stays neutral-watch with medium conviction. The multiple has narrowed since July, but the weighted return is still below the 8% hurdle. The company lowered modeled 2029 and 2030 realized prices at high spot, mainly because of a pricing correction on one contract. Sources: https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf https://www.nasdaq.com/market-activity/stocks/ccj/historical"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "CCJ"
+    ],
+    "reportIds": [
+      "cameco-2026"
+    ],
+    "monitoringRefs": [
+      "cameco-2026:realized-vs-market-price-gap",
+      "cameco-2026:westinghouse-doe-conversion"
+    ]
   }
 ]

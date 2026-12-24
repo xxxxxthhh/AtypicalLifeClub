@@ -4607,7 +4607,7 @@
     "ticker": "NASDAQ: ABNB",
     "title": "Airbnb 深度研究报告 - 全球短租霸主的增长再加速之问",
     "titleEn": "Airbnb Deep Research Report - Can the Global Short-Term Rental Leader Re-Accelerate Growth?",
-    "summary": "2026-11-06 — Q3 2026（季度截至 2026-09-30；股东信 8-K Ex 99.1 与 10-Q，2026-11-05 盘后）收入 $4,869M（同比 +19%、剔除汇率 +16%），对照 $4.69–4.77B 指引；间夜及座位预订 1.550 亿（+16%）；GBV $27.7B（+21%，剔除汇率 +21%）；隐含 take rate（收入÷GBV）17.6%，公司称低于上年同期，主要因「先订后付」扩大。净利润 $1.9B（利润率 39%）、调整后 EBITDA $2.5B（利润率 52%，上年同期 50%）、自由现金流 $1.4B。Q3 回购 $0.7B，截至 9-30 剩余授权 $2.7B，另宣布新增 $12B 回购授权。Q4 2026 指引：收入 $3.22–3.28B（同比 +16% 至 +18%，含约 2 个百分点汇率顺风），take rate 同比略升，GBV 增速十几个百分点；全年收入增速上调至「high teens」，全年调整后 EBITDA 利润率上调至约 36%。10-Q 称风险因素较 10-K 及前两份 10-Q 无重大变化。附注 9 披露 7,000 万欧元保函，以暂缓执行西班牙短租拟议罚款并覆盖相关利息。 估值仍按 2026-10-01 历史基础；新实绩与指引待 Mode B 重算，上调触发第（2）条字面成立并已提交复核人裁决，价格、估值数字、立场和确信度本包未更新。",
+    "summary": "2026-12-24 估值与立场更新：维持谨慎／低确信。按 12 月 23 日收盘 $183.60，旧 30/40/30 网格加权 $180.86，剩余 2.0233 年年化 −0.74%；按最近五日均收 $184.042 为 −0.86%，满足原 $181 下调复核线。纳入 Q3 实绩、指引与资本结构后的三种退出值为 $255.84/$185.84/$107.80，加权 $183.43，按收盘年化 −0.05%、按均收 −0.16%。Q3 营收、剔除汇率增速和 Q4 指引又逐条满足经营上调条件。两条方向相反的条件同时成立，中心回报约为零：低于 8% 门槛，不支持上调；熊市 −41.3% 与牛市 +39.3% 大致对称，也未形成需要回避的负偏斜。维持谨慎、低确信。26x 退出要赚 8% 需 2027–28 年每年营收约 +19.85%。",
     "tags": [
       "在线旅游",
       "共享经济",
@@ -4616,7 +4616,7 @@
     ],
     "category": "tech",
     "date": "2026-02-13",
-    "lastUpdate": "2026-12-03",
+    "lastUpdate": "2026-12-24",
     "coverageTier": "full",
     "period": "2026H1",
     "versionType": "incremental",
@@ -4627,34 +4627,33 @@
       "en": "/invest/research/Airbnb_Deep_Research_Report_2026-02.md"
     },
     "highlights": [
-      "Q3 2026（2026-11-05 盘后）：收入 $4,869M（+19%，剔除汇率 +16%），高于 $4.69–4.77B 指引上沿",
-      "间夜及座位预订 1.550 亿（+16%，Q2 为 +10%）；GBV $27.7B（+21%）；隐含 take rate 17.6%，公司称同比下降、主要因先订后付",
-      "调整后 EBITDA 利润率 52%（上年同期 50%）；全年利润率指引上调至约 36%，全年收入增速上调至 high teens",
-      "Q4 指引收入 $3.22–3.28B（+16% 至 +18%，含约 2 个百分点汇率顺风）；新增 $12B 回购授权",
-      "上调触发第（2）条三项同时字面成立，已提交复核人裁决；估值仍按 2026-10-01 历史基础，立场未更新"
+      "2026-12-23 收盘 $183.60；30/40/30 情景 $255.84 / $185.84 / $107.80，加权 $183.43，年化 −0.05%，维持谨慎、低确信",
+      "Q3 营收 $4.869B（剔除汇率 +16%），Q4 指引同比 +16%–18%，满足原经营上调条件",
+      "五日均收 $184.042 高于原 $181 下调复核线，两条方向相反的条件同时成立",
+      "9 月末非受限公司净现金 $10.219B；Q3 回购 A 类股 440 万股、$712M，11 月新增 $12B 授权"
     ],
-    "summaryEn": "2026-11-06 — Q3 2026 (quarter ended 2026-09-30; shareholder letter 8-K Ex 99.1 and 10-Q, after the close on 2026-11-05) revenue was $4,869M (+19% YoY, +16% ex-FX) against the $4.69-4.77B guide; Nights and Seats Booked 155.0M (+16%); GBV $27.7B (+21%, +21% ex-FX); the implied take rate (revenue / GBV) was 17.6%, which the company says was down year over year, mainly from the expansion of Reserve Now, Pay Later. Net income $1.9B (39% margin), adjusted EBITDA $2.5B (52% margin vs 50%), free cash flow $1.4B. Q3 repurchases were $0.7B with $2.7B of authorization remaining at 9-30, and a new $12B authorization was announced. Q4 2026 guide: revenue $3.22-3.28B (+16% to +18% YoY, including about two points of FX tailwind), implied take rate up slightly YoY, GBV growth in the mid-teens; full-year revenue growth raised to the high teens and full-year adjusted EBITDA margin raised to about 36%. The 10-Q reports no material change in risk factors from the 10-K and the two prior 10-Qs. Note 9 discloses a EUR 70 million surety bond to suspend enforcement of the proposed Spanish short-term rental fine and cover related interest. Valuation remains on the 2026-10-01 historical basis; the new actuals and guidance await Mode B recomputation, branch (2) of the upgrade trigger is literally met and filed for reviewer adjudication, and price, valuation figures, stance and conviction are not updated in this package.",
+    "summaryEn": "2026-12-24 valuation and stance update: cautious, low conviction maintained. At the December 23 close of $183.60, the earlier 30/40/30 grid weights to $180.86, or −0.74% annualized over the remaining 2.0233 years, and −0.86% at the latest five-session average of $184.042, which meets the original $181 downgrade review line. The Q3-refreshed exits of $255.84/$185.84/$107.80 weight to $183.43, or −0.05% annualized at the close and −0.16% at the average. Q3 revenue, ex-FX growth and the Q4 guide also meet every part of the operating upgrade condition. Two conditions pointing in opposite directions are met at once and the central return is about zero. It is below the 8% hurdle, so an upgrade is not supported. The −41.3% bear case and +39.3% bull case are roughly symmetric, so the negative skew that would call for avoidance is not there either. The stance stays cautious with low conviction. At a 26x exit, an 8% return needs about +19.85% revenue growth in each of 2027 and 2028.",
     "reportedPeriod": "Q3 2026",
     "priceSymbol": "ABNB",
-    "priceAsOf": "2026-10-01",
+    "priceAsOf": "2026-12-23",
     "stance": "cautious",
     "conviction": "low",
     "stanceRationale": {
-      "zh": "以 2026-10-01 收盘 $160.47、A+B 类 5.896 亿股计市值 $946.1亿、EV $849.5亿（净现金 $96.6亿），对应 TTM P/E 35.2x（股价/摊薄 EPS 口径 36.4x）、P/FCF 19.6x、P/S 7.2x、EV/调整后 EBITDA 约 18.3x，按第三方一致预期 FY2026E / FY2027E P/E 为 30.3x / 25.4x。因 SBC 约占营收 13%、约占调整后 EBITDA 37%，退出估值以 FY2028 GAAP EPS × P/E 为基础：30% 牛市 / 40% 基准 / 30% 熊市（FY2028 营收 $190.8亿 / $176.2亿 / $157.3亿，EBITDA 利润率 37.5% / 36% / 33.5%，EPS $7.92 / $7.04 / $5.86，退出 P/E 32x / 26x / 18x，退出股数 5.473 亿 / 5.428 亿 / 5.355 亿）对应每股 $253.47 / $182.98 / $105.43，加权 $180.86，较 $160.47 为 +12.7%，2.248 年（2026-10-02 至 2028-12-31）年化 +5.5%，低于 8% 门槛 2.5 个百分点；基准情景本身仅 +6.0%。反推在 26x 退出下赚 8% 需 2027–2028 年营收每年约 +13.9%，而一致预期 FY2027 为 +11.6%、Q2 剔除汇率为 +13%。敏感性：退出 P/E +4 倍升至 +12.4%、权重 40/40/20 升至 +9.2%、增长 +3pp 为 +7.9%，P/E −4 倍降至 −2.1%。确信度为低而非中，因为结论离翻转只隔一档敏感性，且 AI 代理分流（Meta Muse）与监管两项尾部风险不在网格内；不选 neutral-watch，因为中心假设下的算术低于门槛。这是价格判断（价格回落至约 $152 时中心网格即赚到 8%），不是对生意的否定：Q2 营收 +17%、FCF 利润率 35%、净现金充裕；但内生增速在放缓、内部人 08-07 至 09-28 卖出约 $2.257 亿且零买入。",
-      "en": "At the 2026-10-01 close of $160.47 on 589.6M Class A+B shares, market cap is $94.61B and EV $84.95B (net cash $9.66B), or 35.2x TTM earnings (36.4x on price over diluted EPS), 19.6x P/FCF, 7.2x P/S and about 18.3x EV/adjusted EBITDA; on third-party consensus the FY2026E / FY2027E P/E is 30.3x / 25.4x. Because SBC is about 13% of revenue and about 37% of adjusted EBITDA, the exit is valued as FY2028 GAAP EPS x P/E: weighting 30% bull / 40% base / 30% bear (FY2028 revenue $19.08B / $17.62B / $15.73B, EBITDA margins 37.5% / 36% / 33.5%, EPS $7.92 / $7.04 / $5.86, exit P/E 32x / 26x / 18x, exit shares 547.3M / 542.8M / 535.5M) gives $253.47 / $182.98 / $105.43 per share and a weighted $180.86, +12.7% against $160.47, or +5.5% annualized over 2.248 years (2026-10-02 to 2028-12-31) - 2.5 points below the 8% hurdle; the base case alone earns only +6.0%. Working backwards, earning 8% at a 26x exit requires about 13.9% annual revenue growth in 2027-2028, against +11.6% consensus for FY2027 and +13% ex-FX in Q2. Sensitivity: four more turns of exit P/E lift it to +12.4%, a 40/40/20 weighting to +9.2%, and 3 points faster growth to +7.9%, while four fewer turns cut it to −2.1%. Conviction is low rather than medium because the conclusion is one sensitivity notch from flipping, and the AI-agent (Meta Muse) and regulatory tails sit outside the grid; it is not neutral-watch because the arithmetic at central assumptions is below the hurdle. This is a price call (the central grid earns 8% at about $152), not a verdict against the business: Q2 revenue grew 17% with a 35% FCF margin and ample net cash, but organic growth is slowing and insiders sold about $225.7M from 08-07 to 09-28 with zero purchases."
+      "zh": "按 12 月 23 日收盘 $183.60，旧 30/40/30 网格加权 $180.86，剩余 2.0233 年年化 −0.74%；按最近五日均收 $184.042 为 −0.86%，满足原 $181 下调复核线。纳入 Q3 实绩、指引与资本结构后的三种退出值为 $255.84/$185.84/$107.80，加权 $183.43，按收盘年化 −0.05%、按均收 −0.16%。Q3 营收、剔除汇率增速和 Q4 指引又逐条满足经营上调条件。两条方向相反的条件同时成立，中心回报约为零：低于 8% 门槛，不支持上调；熊市 −41.3% 与牛市 +39.3% 大致对称，也未形成需要回避的负偏斜。维持谨慎、低确信。26x 退出要赚 8% 需 2027–28 年每年营收约 +19.85%。",
+      "en": "At the December 23 close of $183.60, the earlier 30/40/30 grid weights to $180.86, or −0.74% annualized over the remaining 2.0233 years, and −0.86% at the latest five-session average of $184.042, which meets the original $181 downgrade review line. The Q3-refreshed exits of $255.84/$185.84/$107.80 weight to $183.43, or −0.05% annualized at the close and −0.16% at the average. Q3 revenue, ex-FX growth and the Q4 guide also meet every part of the operating upgrade condition. Two conditions pointing in opposite directions are met at once and the central return is about zero. It is below the 8% hurdle, so an upgrade is not supported. The −41.3% bear case and +39.3% bull case are roughly symmetric, so the negative skew that would call for avoidance is not there either. The stance stays cautious with low conviction. At a 26x exit, an 8% return needs about +19.85% revenue growth in each of 2027 and 2028."
     },
     "stanceTriggers": {
       "upgrade": {
-        "zh": "满足任一条件即上调至 neutral-watch：（1）5 个交易日平均收盘价回落至 $152 或以下，且情景网格假设不变；（2）Q3 2026 营收达到或超过 $47.7亿指引上限、剔除汇率营收增速不低于 +14%，且 Q4 指引隐含同比增速不低于 +13%。",
-        "en": "Move to neutral-watch if any one of the following holds: (1) the 5-session average close falls to $152 or below, with the scenario-grid assumptions unchanged; (2) Q3 2026 revenue reaches or exceeds the $4.77B top of guidance, ex-FX revenue growth is at least +14%, and the Q4 guide implies at least +13% year-over-year growth.",
+        "zh": "满足任一条件即上调至 neutral-watch：（1）5 个交易日平均收盘价回落至 $157 或以下，且情景网格假设不变（届时 $183.43 的加权价值年化约 8%）；（2）Q4 2026 营收达到或超过 $32.8亿指引上限、剔除汇率营收增速不低于 +14%，且 Q1 2027 指引隐含同比增速不低于 +13%。",
+        "en": "Move to neutral-watch if any one of the following holds: (1) the 5-trading-day average close falls to $157 or below with the scenario grid assumptions unchanged (the $183.43 weighted value would then return about 8% annualized); (2) Q4 2026 revenue is at or above the $3.28B top of guidance, ex-FX revenue growth is at least +14%, and the Q1 2027 guide implies at least +13% year-over-year growth.",
         "monitoringIds": [
           "valuation-hurdle-price",
           "organic-growth-ex-fx"
         ]
       },
       "downgrade": {
-        "zh": "满足任一条件即下调至 bearish-avoid：（1）Q3 2026 营收低于 $46.9亿指引下限，或剔除汇率营收增速低于 +10%；（2）间夜及座位预订同比增速低于 +7%；（3）implied take rate 连续两个季度低于 12.7%，或管理层把流量或预订放缓归因于第三方 AI 代理；（4）FY2026 调整后 EBITDA 利润率低于 35.5% 指引下限；（5）主要市场出台公司在财报或 8-K 中称为重大的短租禁令或上限；（6）5 个交易日平均收盘价升至 $181 或以上，且情景网格假设不变。",
-        "en": "Move to bearish-avoid if any one of the following holds: (1) Q3 2026 revenue falls below the $4.69B low end of guidance, or ex-FX revenue growth falls below +10%; (2) Nights and Seats Booked growth falls below +7% year over year; (3) the implied take rate is below 12.7% for two consecutive quarters, or management attributes a slowdown in traffic or bookings to third-party AI agents; (4) the FY2026 Adjusted EBITDA Margin comes in below the 35.5% guided floor; (5) a major market enacts a short-term-rental ban or cap that the company describes as material in its results or an 8-K; (6) the 5-session average close rises to $181 or above, with the scenario-grid assumptions unchanged.",
+        "zh": "满足任一条件即下调至 bearish-avoid：（1）Q4 2026 营收低于 $32.2亿指引下限，或剔除汇率营收增速低于 +10%；（2）间夜及座位预订同比增速低于 +7%；（3）implied take rate 连续两个季度低于 12.7%，或管理层把流量或预订放缓归因于第三方 AI 代理；（4）FY2026 调整后 EBITDA 利润率低于 35.5% 指引下限；（5）主要市场出台公司在财报或 8-K 中称为重大的短租禁令或上限；（6）5 个交易日平均收盘价升至 $199 或以上，且情景网格假设不变（届时加权年化约 −4%）。",
+        "en": "Move to bearish-avoid if any one of the following holds: (1) Q4 2026 revenue is below the $3.22B low end of guidance, or ex-FX revenue growth is below +10%; (2) nights and seats booked growth is below +7% year over year; (3) the implied take rate is below 12.7% for two consecutive quarters, or management attributes slower traffic or bookings to third-party AI agents; (4) FY2026 adjusted EBITDA margin is below the 35.5% low end of guidance; (5) a major market enacts a short-term rental ban or cap that the company describes as material in a filing; (6) the 5-trading-day average close rises to $199 or above with the scenario grid assumptions unchanged (the weighted value would then return about −4% annualized).",
         "monitoringIds": [
           "organic-growth-ex-fx",
           "nights-booked-growth",
@@ -4675,6 +4674,17 @@
           "zh": "立场补录 / Stance backfill。按 2026-10-01 收盘 $160.47 推导：30/40/30 情景网格（FY2028 GAAP EPS × 32x / 26x / 18x）加权每股 $180.86，2.248 年年化 +5.5%，低于 8% 门槛 2.5 个百分点；退出 P/E +4 倍或权重 40/40/20 即越过门槛，故确信度为低。此前正文为“中性偏积极 / 中等”（2026-08-08 版，无情景网格、前瞻 EPS 待复核）。",
           "en": "Stance backfill. Derived at the 2026-10-01 close of $160.47: the 30/40/30 scenario grid (FY2028 GAAP EPS x 32x / 26x / 18x) weights to $180.86 per share, +5.5% annualized over 2.248 years, 2.5 points below the 8% hurdle; four more turns of exit P/E or a 40/40/20 weighting clears the hurdle, so conviction is low. The body previously read Neutral-to-Positive / Medium (2026-08-08 version, with no scenario grid and forward EPS pending review)."
         }
+      },
+      {
+        "date": "2026-12-24",
+        "stance": "cautious",
+        "conviction": "low",
+        "price": 183.6,
+        "priceAsOf": "2026-12-23",
+        "note": {
+          "zh": "按 12 月 23 日收盘 $183.60，旧 30/40/30 网格加权 $180.86，剩余 2.0233 年年化 −0.74%；按最近五日均收 $184.042 为 −0.86%，满足原 $181 下调复核线。纳入 Q3 实绩、指引与资本结构后的三种退出值为 $255.84/$185.84/$107.80，加权 $183.43，按收盘年化 −0.05%、按均收 −0.16%。Q3 营收、剔除汇率增速和 Q4 指引又逐条满足经营上调条件。两条方向相反的条件同时成立，中心回报约为零：低于 8% 门槛，不支持上调；熊市 −41.3% 与牛市 +39.3% 大致对称，也未形成需要回避的负偏斜。维持谨慎、低确信。26x 退出要赚 8% 需 2027–28 年每年营收约 +19.85%。",
+          "en": "At the December 23 close of $183.60, the earlier 30/40/30 grid weights to $180.86, or −0.74% annualized over the remaining 2.0233 years, and −0.86% at the latest five-session average of $184.042, which meets the original $181 downgrade review line. The Q3-refreshed exits of $255.84/$185.84/$107.80 weight to $183.43, or −0.05% annualized at the close and −0.16% at the average. Q3 revenue, ex-FX growth and the Q4 guide also meet every part of the operating upgrade condition. Two conditions pointing in opposite directions are met at once and the central return is about zero. It is below the 8% hurdle, so an upgrade is not supported. The −41.3% bear case and +39.3% bull case are roughly symmetric, so the negative skew that would call for avoidance is not there either. The stance stays cautious with low conviction. At a 26x exit, an 8% return needs about +19.85% revenue growth in each of 2027 and 2028."
+        }
       }
     ],
     "monitoring": [
@@ -4687,15 +4697,18 @@
           "en": "Ex-FX revenue growth versus guidance"
         },
         "trigger": {
-          "zh": "下调信号：Q3 2026 营收低于 $46.9亿指引下限，或剔除汇率营收增速低于 +10%；上调信号：Q3 2026 营收达到或超过 $47.7亿指引上限、剔除汇率营收增速不低于 +14%，且 Q4 指引隐含同比增速不低于 +13%",
-          "en": "Downgrade signal: Q3 2026 revenue below the $4.69B low end of guidance, or ex-FX revenue growth below +10%; upgrade signal: Q3 2026 revenue at or above the $4.77B top of guidance, ex-FX revenue growth of at least +14%, and a Q4 guide implying at least +13% year-over-year growth"
+          "zh": "下调信号：Q4 2026 营收低于 $32.2亿指引下限，或剔除汇率营收增速低于 +10%；上调信号：Q4 2026 营收达到或超过 $32.8亿指引上限、剔除汇率营收增速不低于 +14%，且 Q1 2027 指引隐含同比增速不低于 +13%",
+          "en": "Downgrade signal: Q4 2026 revenue below the $3.22B low end of guidance, or ex-FX revenue growth below +10%; upgrade signal: Q4 2026 revenue at or above the $3.28B top of guidance, ex-FX revenue growth of at least +14%, and a Q1 2027 guide implying at least +13% year-over-year growth"
         },
         "latest": {
-          "zh": "Q3 2026（2026-11-05 盘后）：收入 $4,869M，高于 $4.69–4.77B 指引上沿；同比 +19%、剔除汇率 +16%。Q4 指引收入 $3.22–3.28B，同比 +16% 至 +18%（含约 2 个百分点汇率顺风）。按本项触发文字：下调信号（低于 $4.69B 或剔除汇率增速低于 +10%）未出现；上调信号三项——收入达到或超过 $4.77B、剔除汇率增速至少 +14%、Q4 指引隐含至少 +13%——同时字面成立。结构化评级随立场裁决一并由复核人处理，本包不写入。",
-          "en": "Q3 2026 (after the close on 2026-11-05): revenue was $4,869M, above the $4.69-4.77B guide, +19% YoY and +16% ex-FX. The Q4 guide is $3.22-3.28B, +16% to +18% YoY including about two points of FX tailwind. Against this item's trigger text, the downgrade signal (below $4.69B or ex-FX growth below +10%) did not occur, and all three legs of the upgrade signal - revenue at or above $4.77B, ex-FX growth of at least +14%, and a Q4 guide implying at least +13% - are literally met. The structured reading is left to the reviewer together with the stance adjudication and is not written in this package."
+          "zh": "Q3 营收 $4.869B、剔除汇率 +16%，Q4 营收指引 $3.22–3.28B（同比 +16%–18%）。三项均达上调分支门槛，下调分支未触发。",
+          "en": "Q3 revenue of $4.869B and +16% ex-FX growth, and Q4 guidance of $3.22–3.28B (+16%–18%), meet the upgrade branch. The downgrade criteria were not met."
         },
-        "nextCheck": "Q3 2026 财报（2026 年 11 月上旬，估计） / Q3 2026 results (early November 2026, estimated)",
-        "nextCheckDate": "2026-11"
+        "nextCheck": "Q4 2026 财报（日期待公司公布） / Q4 2026 results (date not yet announced)",
+        "nextCheckDate": "2027-02",
+        "reading": "unclear",
+        "readingAsOf": "2026-11-05",
+        "readingNote": "Q3 的上调分支已满足，并在 2026-12-24 的立场复核中了结。新条件等待 Q4 实绩。 / The Q3 upgrade branch was met and settled in the 2026-12-24 stance review. The new conditions await Q4 results."
       },
       {
         "id": "nights-booked-growth",
@@ -4713,8 +4726,8 @@
           "zh": "Q3 2026：间夜及座位预订 1.550 亿，同比 +16%（Q2 为 +10%），高于 +7% 门槛。Q4 指引称间夜及座位预订至少低双位数增长。",
           "en": "Q3 2026: Nights and Seats Booked were 155.0M, +16% YoY (Q2: +10%), above the +7% threshold. The Q4 guide calls for at least low-double-digit growth in Nights and Seats Booked."
         },
-        "nextCheck": "Q3 2026 财报 / Q3 2026 results",
-        "nextCheckDate": "2026-11",
+        "nextCheck": "Q4／FY2026 财报，日期待公司公布 / Q4 and FY2026 results, date not yet announced",
+        "nextCheckDate": "2027-02",
         "reading": "within",
         "readingAsOf": "2026-11-05",
         "readingNote": "+16% 高于 +7%。 / +16% is above +7%."
@@ -4735,8 +4748,8 @@
           "zh": "Airbnb 股东信披露 Q3 隐含 take rate 为 17.6%，Q2 为 13.2%，均高于 12.7%。Q3 同比下降主要因先订后付扩大，部分合同收入抵减增加也是因素。11 月 5 日电话会上，公司称 Muse 和 Instinct 带来的流量有限，预订更少，近四周的引流大致持平。所读披露中，管理层未将 Airbnb 整体流量或预订放缓归因于第三方 AI 代理。",
           "en": "Airbnb reported an implied take rate of 17.6% in Q3 and 13.2% in Q2, both above 12.7%. The Q3 year-over-year decline was primarily tied to the expansion of Reserve Now, Pay Later, with higher contra revenue also contributing. On the November 5 call, management described little referral traffic and even fewer bookings from Muse and Instinct, with referral traffic broadly flat over the prior four weeks. In the disclosures reviewed, management did not attribute a slowdown in Airbnb's overall traffic or bookings to third-party AI agents."
         },
-        "nextCheck": "Q3 2026 财报与电话会 / Q3 2026 results and call",
-        "nextCheckDate": "2026-11",
+        "nextCheck": "Q4／FY2026 财报，日期待公司公布 / Q4 and FY2026 results, date not yet announced",
+        "nextCheckDate": "2027-02",
         "reading": "within",
         "readingAsOf": "2026-11-05",
         "readingNote": "两季均高于 12.7%；电话会披露第三方代理引流有限，未将整体流量或预订放缓归因于代理。 / Both quarters exceeded 12.7%; the call described limited referrals and did not attribute an overall traffic or bookings slowdown to third-party agents."
@@ -4757,8 +4770,8 @@
           "zh": "Q3 2026：调整后 EBITDA $2.5B、利润率 52%（上年同期 50%）。公司把 FY2026 调整后 EBITDA 利润率指引上调至约 36%（原指引不低于 35.5%），Q4 利润率预计略低于 2025 Q4。评级为不明：本项按 FY2026 实际值判定，实际值随 2027 年 2 月 Q4 财报发布；当前指引高于 35.5%。",
           "en": "Q3 2026: adjusted EBITDA was $2.5B at a 52% margin (Q3 2025: 50%). The company raised its FY2026 adjusted EBITDA margin guide to about 36% (previously no less than 35.5%) and expects the Q4 margin to be slightly below Q4 2025. Graded unclear: this item is judged on the FY2026 actual, which arrives with Q4 results in February 2027; the current guide is above 35.5%."
         },
-        "nextCheck": "Q3 2026 财报（首读），FY2026 结果于 2027 年 2 月 / Q3 2026 results (first read), FY2026 results in February 2027",
-        "nextCheckDate": "2026-11",
+        "nextCheck": "Q4／FY2026 财报，日期待公司公布 / Q4 and FY2026 results, date not yet announced",
+        "nextCheckDate": "2027-02",
         "reading": "unclear",
         "readingAsOf": "2026-11-05",
         "readingNote": "全年实际值未出；指引高于门槛。 / The full-year actual is not out; guidance is above the threshold."
@@ -4779,8 +4792,8 @@
           "zh": "Q3 2026 10-Q（2026-11-05）：风险因素较 10-K 及前两份 10-Q 无重大变化。附注 9 称，公司于 2026 年 5 月根据法院命令签订协议取得 7,000 万欧元（约 $80M）保函，以在案件解决前暂缓执行西班牙消费部就短租房源规则拟议的约 6,500 万欧元（约 $76M）罚款，并覆盖相关利息。公司仍对罚款及规则适用有争议，称潜在损失既非很可能发生，也无法估计。股东信称密切关注 EMEA 的进展。所核对的 Q3 披露中，公司未将任何主要市场的短租禁令或上限列为重大，评级为阈内。",
           "en": "Q3 2026 10-Q (2026-11-05): risk factors show no material change from the 10-K and two prior 10-Qs. Note 9 says Airbnb entered into an agreement in May 2026 to obtain a EUR 70M (about $80M) surety bond under a court order, suspending enforcement of the Spanish Ministry of Consumer Affairs' proposed EUR 65M (about $76M) short-term rental fine and covering related interest pending resolution. Airbnb disputes the fine and the applicability of the rules and says the potential loss is neither probable nor estimable. The shareholder letter says Airbnb is closely monitoring EMEA developments. The Q3 disclosures reviewed identify no major-market short-term rental ban or cap that Airbnb describes as material. Graded within."
         },
-        "nextCheck": "Q3 2026 10-Q 风险因素与法律程序 / Q3 2026 10-Q risk factors and legal proceedings",
-        "nextCheckDate": "2026-11",
+        "nextCheck": "Q4／FY2026 财报，日期待公司公布 / Q4 and FY2026 results, date not yet announced",
+        "nextCheckDate": "2027-02",
         "reading": "within",
         "readingAsOf": "2026-11-05",
         "readingNote": "公司未把任何禁令或上限称为重大。 / The company describes no ban or cap as material."
@@ -4794,15 +4807,18 @@
           "en": "Valuation hurdle price"
         },
         "trigger": {
-          "zh": "5 个交易日平均收盘价回落至 $152 或以下（中心网格恰好赚 8%，上调复核），或升至 $181 或以上（中心网格加权回报降至 0% 以下，下调复核），且情景网格假设不变",
-          "en": "The 5-session average close falls to $152 or below (where the central grid earns exactly 8%; upgrade review), or rises to $181 or above (where the central grid's weighted return falls below 0%; downgrade review), with the scenario-grid assumptions unchanged"
+          "zh": "5 个交易日平均收盘价回落至 $157 或以下（中心网格约赚 8%，上调复核），或升至 $199 或以上（加权年化约 −4%，下调复核），且情景网格假设不变",
+          "en": "The 5-session average close falls to $157 or below (where the central grid earns about 8%; upgrade review), or rises to $199 or above (about −4% annualized; downgrade review), with the scenario-grid assumptions unchanged"
         },
         "latest": {
-          "zh": "2026-10-01 收盘 $160.47，加权年化 +5.5%；09-23 收 $149.58、09-24 收 $151.39，但 5 个交易日平均收盘价自 08-07 以来最低约 $154.30（09-23 至 09-29），从未触及 $152；截至 10-01 的 5 日均价约 $158.33；52 周收盘区间 $111.54–$190.50",
-          "en": "2026-10-01 close of $160.47, +5.5% weighted annualized; closes of $149.58 on 09-23 and $151.39 on 09-24, but the lowest 5-session average close since 08-07 was about $154.30 (09-23 to 09-29), never at or below $152; the 5-session average to 10-01 is about $158.33; 52-week closing range $111.54-$190.50"
+          "zh": "2026-12-23 收盘 $183.60，五日均收 $184.042，高于旧网格 $181 的下调复核线，该条件已在本次复核中了结。纳入 Q3 后的网格加权 $183.43，按收盘年化 −0.05%。",
+          "en": "The 2026-12-23 close was $183.60 and the five-session average $184.042, above the $181 downgrade review line on the old grid, which this review settles. The Q3-refreshed grid weights to $183.43, or −0.05% annualized at the close."
         },
-        "nextCheck": "每日价格账本 / Daily price ledger",
-        "nextCheckDate": "2026-10"
+        "nextCheck": "每日收盘价 / Daily close",
+        "nextCheckDate": "2027-01",
+        "reading": "within",
+        "readingAsOf": "2026-12-23",
+        "readingNote": "五日均收介于新的 $157 与 $199 之间。 / The five-session average sits between the new $157 and $199 lines."
       }
     ]
   },
@@ -5493,7 +5509,7 @@
     "ticker": "NASDAQ: COIN",
     "title": "Coinbase 深度研究报告 - 合规加密基础设施平台",
     "titleEn": "Coinbase Deep Research Report - Regulated Crypto Infrastructure Platform",
-    "summary": "2026-10-31 事实更新：Q3 2026（2026-10-29 发布，8-K 附件 99.1 财报演示与 10-Q）总收入 $1,215.6M（公司口径环比持平），订阅与服务 $570.2M（占净收入 49%，落在 $500-580M 展望内），调整后 EBITDA $332.9M（连续第 15 个季度为正），公司口径加密交易量市场份额 10.7%（Q2 为 10.3%）；GAAP 净利润 $718.7M 含 $715.0M 投资性加密资产收益。Q4 订阅与服务展望 $550-630M，FY2026 调整后费用指引下调至 $4,150-4,300M。估值与立场仍按 2026-10-01 收盘的历史基础，新实绩／指引待 Mode B；价格、估值数字、立场和确信度未更新。",
+    "summary": "2026-12-24 估值与立场更新：中性观察／低确信，由谨慎上调。12 月 23 日常规收盘 $98.23，原始情景固定值在 739 天期限对应加权年化 +41.9%，原 $168 价格条件成立。Q3 结果、现金及股本纳入后，30/40/30 情景 $337.77 / $191.45 / $77.04，加权 $201.02（年化 +42.5%）。即使把权重压到 10/30/60，加权仍为 $137.44（年化 +18.1%）。7x 退出获得 8% 需要 FY2028 收入 $4.31B，5x 则需 $5.86B。立场停在中性观察，原因有三：熊市仍有约 21.6% 累计下行，2x 熊市退出情景年化约 −32.8%；BTC 12 月前 23 天日收盘均值约 $47,739，低于本报告 $60,000 的下调线，12 月尚未结束，若 12 月与 1 月两个完整月份的均价都低于该线，最早在 1 月底满足下调条件；Q4 交易收入 $505M 是研究假设，尚无实绩。确信度保留 low。",
     "tags": [
       "加密货币",
       "交易所",
@@ -5502,7 +5518,7 @@
     ],
     "category": "tech",
     "date": "2026-02-11",
-    "lastUpdate": "2026-10-31",
+    "lastUpdate": "2026-12-24",
     "coverageTier": "full",
     "file": "/invest/research/reports/view.html?id=coinbase-2026",
     "markdownFiles": {
@@ -5510,10 +5526,12 @@
       "en": "/invest/research/Coinbase_Deep_Research_Report_2026-02.md"
     },
     "highlights": [
-      "Q3 2026（2026-10-29 发布）：总收入 $1,215.6M、订阅与服务 $570.2M（占净收入 49%，落在 $500-580M 展望内）、调整后 EBITDA $332.9M（连续第 15 季为正）、公司口径交易量份额 10.7%（Q2 10.3%）；Q4 订阅与服务展望 $550-630M，FY2026 调整后费用指引下调至 $4,150-4,300M",
-      "估值仍按 2026-10-01 历史基础；新实绩待 Mode B，价格、估值数字、立场和确信度未更新。"
+      "2026-12-23 常规收盘 $98.23；30/40/30 情景 $337.77 / $191.45 / $77.04，加权 $201.02，年化 +42.5%，由谨慎上调至中性观察，低确信",
+      "按 Q3 10-Q 股本与净现金，经营企业价值 $23.42B，为 TTM 收入 4.16 倍",
+      "压力权重 10/30/60 下加权仍为 $137.44（年化 +18.1%）；熊市情景累计约 −21.6%",
+      "BTC 12 月前 23 天均值约 $47,739，低于 $60,000 下调线；若 1 月均值仍低于该线，下调条件将满足"
     ],
-    "summaryEn": "Factual update on 2026-10-31: Q3 2026 (released 2026-10-29 in the 8-K Exhibit 99.1 earnings presentation and the 10-Q) total revenue was $1,215.6M (flat Q/Q per the company), subscription and services revenue $570.2M (49% of net revenue, inside the $500-580M outlook), adjusted EBITDA $332.9M (15th consecutive positive quarter) and company-defined crypto trading volume market share 10.7% (Q2: 10.3%); GAAP net income of $718.7M includes $715.0M of gains on crypto assets held for investment. The Q4 subscription and services outlook is $550-630M and FY2026 adjusted expense guidance was lowered to $4,150-4,300M. Valuation and stance remain on the historical 2026-10-01 close basis; new actuals/guidance await Mode B, and price, valuation numbers, stance and conviction are unchanged.",
+    "summaryEn": "2026-12-24 valuation and stance update: neutral-watch, low conviction, raised from cautious. At the $98.23 regular close on 2026-12-23, the original grid with fixed exit values annualizes to +41.9% over 739 days, so the registered $168 price condition is met. With Q3 results, cash and shares included, the 30/40/30 grid is $337.77 / $191.45 / $77.04, for $201.02 weighted (+42.5% annualized). Even a 10/30/60 weighting gives $137.44 (+18.1% annualized). An 8% return requires FY2028 revenue of $4.31B at a 7x exit and $5.86B at 5x. The stance stops at neutral-watch for three reasons. The bear case still loses about 21.6% in total and the 2x bear exit loses about 32.8% annualized. BTC daily closes averaged about $47,739 over December 1–23, below this report's $60,000 downgrade line. December is incomplete; the downgrade condition would be met at the end of January at the earliest, if both full-month averages are below that line. Q4 transaction revenue of $505M is a research assumption with no reported result yet. Conviction stays low.",
     "period": "2026H1",
     "versionType": "full-cycle",
     "versionLabel": "2026H1 Full Rerun",
@@ -5531,31 +5549,31 @@
       "summaryEn": "Archived pre-rerun 2026H1 baseline preserving the Q4/FY2025, trading volume, custody, USDC, and old valuation framework."
     },
     "priceSymbol": "COIN",
-    "stance": "cautious",
+    "stance": "neutral-watch",
     "conviction": "low",
     "stanceRationale": {
-      "zh": "以 2026-10-01 收盘 $189.29、10-Q 封面 263.837M 股（2026-07-23）计，市值 $49.94B；净现金 $2,614M（现金及等价物 $8,614M 减约 $6.0B 票据本金，不计 $1,468M 加密投资组合与 $840M 战略投资），企业价值 $47.33B，对应 EV/TTM 收入 7.53x、EV/Q2 年化收入 9.70x、EV/TTM 调整后 EBITDA 25.2x（$1,878M）、EV/FY2025 调整后 EBITDA 16.8x；TTM GAAP 净亏损，P/E 不适用。30% 牛市 / 40% 基准 / 30% 熊市情景（FY2028 收入 $10,000M / $7,200M / $4,800M，由本报告估计的 FY2026E $5.0B 出发；调整后 EBITDA 利润率 43.4% / 33.7% / 16.3%；退出 EV/收入 9x / 7x / 4x；退出股数 283.1M / 286.4M / 292.8M；退出净现金 $4,858M / $3,997M / $3,219M）每股价值 $335.08 / $189.91 / $76.56，加权 $199.46，较 $189.29 +5.4%，2.248 年（2026-10-02 至 2028-12-31，821 天）年化 +2.4%，低于 8% 门槛 5.6 个百分点。反推：在 7x 退出下，保本需要 FY2028 收入 $7,177M（≈ FY2025 的 $7.18B），获得 8% 需要 $8,514M，高于公司历史上任何一个完整年度。敏感度：退出倍数整体 -1 倍降至 -3.7%、增长放缓降至 -4.5%；但退出倍数整体 +1 倍恰好落在门槛（+8.0%，差 $0.05）、增长加快为 +8.6%、权重改为 40/40/20 为 +8.1%。立场为 cautious 而非 neutral-watch：基准情景只是保本，加权回报比门槛低 5.6 个百分点，且熊市 -59.6% 的深度与牛市 +77.0% 不对称地叠加在一个尚未报告的 Q3 之上；确信度为低而非中：任何一项有利方向的单步调整都能把加权回报推到门槛附近，而币价路径本身不可预测。这是对 $189.29 价格的偏斜判断（股价自 2026-07-31 收盘 +29.4%，主要跟随 BTC 反弹，而 Q3 季度均价与成交量并未改善），不是对 Coinbase 结构性优势（份额 10.3%、订阅占比 48%）的否认。",
-      "en": "At the 2026-10-01 close of $189.29 on 263.837M shares (10-Q cover, 2026-07-23), market capitalization is $49.94B; net cash is $2,614M (cash and equivalents of $8,614M less about $6.0B of note principal, excluding the $1,468M crypto investment portfolio and $840M of strategic investments), for an enterprise value of $47.33B - 7.53x TTM revenue, 9.70x Q2-annualized revenue, 25.2x TTM adjusted EBITDA ($1,878M) and 16.8x FY2025 adjusted EBITDA; TTM GAAP earnings are negative, so P/E does not apply. Weighting 30% bull / 40% base / 30% bear (FY2028 revenue of $10,000M / $7,200M / $4,800M from this report's FY2026E estimate of $5.0B; adjusted EBITDA margins of 43.4% / 33.7% / 16.3%; exit EV/revenue of 9x / 7x / 4x; exit shares of 283.1M / 286.4M / 292.8M; exit net cash of $4,858M / $3,997M / $3,219M) gives values of $335.08 / $189.91 / $76.56 per share and a weighted $199.46, +5.4% against $189.29, or +2.4% annualized over 2.248 years (2026-10-02 to 2028-12-31, 821 days) - 5.6 points below the 8% hurdle. Working backwards at a 7x exit, merely holding value requires FY2028 revenue of $7,177M (about FY2025's $7.18B), and earning 8% requires $8,514M, above any full year in the company's history. Sensitivity: cutting every exit multiple by one turn takes the weighted return to -3.7% and slower growth to -4.5%; but adding one turn lands exactly at the hurdle (+8.0%, $0.05 short), faster growth gives +8.6% and a 40/40/20 weighting +8.1%. The stance is cautious rather than neutral-watch because the base case only breaks even, the weighted return is 5.6 points short of the hurdle, and the -59.6% bear case sits against a +77.0% bull case ahead of an unreported Q3; conviction is low rather than medium because any single favorable notch brings the weighted return to about the hurdle, and the crypto price path itself cannot be forecast. This is a skew judgment at $189.29 - the shares are up 29.4% since the 2026-07-31 close, mostly tracking the BTC rebound, while Q3 average prices and volumes did not improve - not a denial of Coinbase's structural gains (10.3% market share, 48% subscription mix)."
+      "zh": "12 月 23 日常规收盘 $98.23，原始情景固定值在 739 天期限对应加权年化 +41.9%，原 $168 价格条件成立。Q3 结果、现金及股本纳入后，30/40/30 情景 $337.77 / $191.45 / $77.04，加权 $201.02（年化 +42.5%）。即使把权重压到 10/30/60，加权仍为 $137.44（年化 +18.1%）。7x 退出获得 8% 需要 FY2028 收入 $4.31B，5x 则需 $5.86B。立场停在中性观察，原因有三：熊市仍有约 21.6% 累计下行，2x 熊市退出情景年化约 −32.8%；BTC 12 月前 23 天日收盘均值约 $47,739，低于本报告 $60,000 的下调线，12 月尚未结束，若 12 月与 1 月两个完整月份的均价都低于该线，最早在 1 月底满足下调条件；Q4 交易收入 $505M 是研究假设，尚无实绩。确信度保留 low。",
+      "en": "At the $98.23 regular close on 2026-12-23, the original grid with fixed exit values annualizes to +41.9% over 739 days, so the registered $168 price condition is met. With Q3 results, cash and shares included, the 30/40/30 grid is $337.77 / $191.45 / $77.04, for $201.02 weighted (+42.5% annualized). Even a 10/30/60 weighting gives $137.44 (+18.1% annualized). An 8% return requires FY2028 revenue of $4.31B at a 7x exit and $5.86B at 5x. The stance stops at neutral-watch for three reasons. The bear case still loses about 21.6% in total and the 2x bear exit loses about 32.8% annualized. BTC daily closes averaged about $47,739 over December 1–23, below this report's $60,000 downgrade line. December is incomplete; the downgrade condition would be met at the end of January at the earliest, if both full-month averages are below that line. Q4 transaction revenue of $505M is a research assumption with no reported result yet. Conviction stays low."
     },
     "stanceTriggers": {
       "upgrade": {
-        "zh": "以下任一成立则上调至 neutral-watch：（a）Q3 2026 订阅与服务收入达到或超过 $580M 指引上限；（b）CLARITY Act（H.R. 3633）签署成法；（c）在情景取值不变的前提下 COIN 收盘价跌至 $168 或以下（届时 $199.46 的加权价值即可跨过 8% 门槛）。",
-        "en": "Move to neutral-watch if any one of the following holds: (a) Q3 2026 subscription and services revenue at or above the $580M top of guidance; (b) the CLARITY Act (H.R. 3633) is signed into law; (c) COIN closes at or below $168 with scenario values unchanged (the $199.46 weighted value would then clear the 8% hurdle).",
+        "zh": "以下任一成立则上调至偏多：（a）Q4 2026 订阅与服务收入达到或超过 $630M 指引上限，且当季调整后 EBITDA 为正。（b）CLARITY Act（H.R. 3633）签署成法。",
+        "en": "Move to constructive if any one of the following holds: (a) Q4 2026 subscription and services revenue is at or above the $630M top of guidance with positive adjusted EBITDA in the quarter. (b) The CLARITY Act (H.R. 3633) is signed into law.",
         "monitoringIds": [
           "subscription-services-guide",
-          "market-structure-regulation",
-          "valuation-hurdle-price"
+          "market-structure-regulation"
         ]
       },
       "downgrade": {
-        "zh": "以下任一成立则下调至 bearish-avoid：（a）BTC 月均价连续两个月低于 $60,000；（b）Q3 2026 订阅与服务收入低于 $500M 指引下限，或 Q4 2026 订阅与服务指引中值低于 Q3 实际；（c）公司口径加密交易量市场份额连续两个季度环比下降；（d）任一季度调整后 EBITDA 为负，或 FY2026 调整后费用超过 $4,450M 指引上限；（e）出现公司称为重大的联邦或州层面执法行动。",
-        "en": "Move to bearish-avoid if any one of the following holds: (a) the BTC monthly average price is below $60,000 for two consecutive months; (b) Q3 2026 subscription and services revenue is below the $500M low end of guidance, or the Q4 2026 subscription and services guide midpoint is below the Q3 actual; (c) the company-defined crypto trading volume market share declines quarter over quarter for two consecutive quarters; (d) adjusted EBITDA is negative in any quarter, or FY2026 adjusted expenses exceed the $4,450M top of guidance; (e) a federal or state enforcement action the company describes as material.",
+        "zh": "以下任一成立则下调至谨慎：（a）BTC 月均价连续两个月低于 $60,000。（b）Q4 2026 订阅与服务收入低于 $550M 指引下限。（c）公司口径加密交易量市场份额连续两个季度环比下降。（d）任一季度调整后 EBITDA 为负，或 FY2026 调整后费用超过 $4,300M 指引上限。（e）出现公司称为重大的联邦或州层面执法行动。（f）在情景取值不变的前提下 COIN 收盘价升至 $172 或以上（按本次估值期限，$201.02 的加权价值届时年化约 8.0%）。",
+        "en": "Move to cautious if any one of the following holds: (a) The BTC monthly average price is below $60,000 for two consecutive months. (b) Q4 2026 subscription and services revenue is below the $550M low end of guidance. (c) The company-defined crypto trading volume market share declines quarter over quarter for two consecutive quarters. (d) Adjusted EBITDA is negative in any quarter, or FY2026 adjusted expenses exceed the $4,300M top of guidance. (e) A federal or state enforcement action the company describes as material. (f) COIN closes at or above $172 with scenario values unchanged (at the current horizon, the $201.02 weighted value would then return about 8.0% annualized).",
         "monitoringIds": [
           "btc-cycle-volume",
           "subscription-services-guide",
           "trading-market-share",
           "adj-ebitda-expense",
-          "market-structure-regulation"
+          "market-structure-regulation",
+          "valuation-hurdle-price"
         ]
       }
     },
@@ -5568,6 +5586,17 @@
         "note": {
           "zh": "立场补录 / Stance backfill：以 2026-10-01 收盘 $189.29 重建 §8 估值。30/40/30 情景网格加权每股 $199.46，2.248 年年化 +2.4%，低于 8% 门槛 5.6 个百分点；基准情景仅保本。退出倍数整体 +1 倍即触及门槛，故确信度为低。此前（2026-07-31）文字倾向为中性偏积极、确信度中低，当时未做情景网格。",
           "en": "Stance backfill: §8 valuation rebuilt at the 2026-10-01 close of $189.29. The 30/40/30 scenario grid weights to $199.46 per share, +2.4% annualized over 2.248 years, 5.6 points below the 8% hurdle; the base case only breaks even. One turn more on every exit multiple reaches the hurdle, so conviction is low. The earlier text lean (2026-07-31) was neutral-to-constructive with medium-low confidence, without a scenario grid."
+        }
+      },
+      {
+        "date": "2026-12-24",
+        "stance": "neutral-watch",
+        "conviction": "low",
+        "price": 98.23,
+        "priceAsOf": "2026-12-23",
+        "note": {
+          "zh": "12 月 23 日常规收盘 $98.23，原始情景固定值在 739 天期限对应加权年化 +41.9%，原 $168 价格条件成立。Q3 结果、现金及股本纳入后，30/40/30 情景 $337.77 / $191.45 / $77.04，加权 $201.02（年化 +42.5%）。即使把权重压到 10/30/60，加权仍为 $137.44（年化 +18.1%）。7x 退出获得 8% 需要 FY2028 收入 $4.31B，5x 则需 $5.86B。立场停在中性观察，原因有三：熊市仍有约 21.6% 累计下行，2x 熊市退出情景年化约 −32.8%；BTC 12 月前 23 天日收盘均值约 $47,739，低于本报告 $60,000 的下调线，12 月尚未结束，若 12 月与 1 月两个完整月份的均价都低于该线，最早在 1 月底满足下调条件；Q4 交易收入 $505M 是研究假设，尚无实绩。确信度保留 low。",
+          "en": "At the $98.23 regular close on 2026-12-23, the original grid with fixed exit values annualizes to +41.9% over 739 days, so the registered $168 price condition is met. With Q3 results, cash and shares included, the 30/40/30 grid is $337.77 / $191.45 / $77.04, for $201.02 weighted (+42.5% annualized). Even a 10/30/60 weighting gives $137.44 (+18.1% annualized). An 8% return requires FY2028 revenue of $4.31B at a 7x exit and $5.86B at 5x. The stance stops at neutral-watch for three reasons. The bear case still loses about 21.6% in total and the 2x bear exit loses about 32.8% annualized. BTC daily closes averaged about $47,739 over December 1–23, below this report's $60,000 downgrade line. December is incomplete; the downgrade condition would be met at the end of January at the earliest, if both full-month averages are below that line. Q4 transaction revenue of $505M is a research assumption with no reported result yet. Conviction stays low."
         }
       }
     ],
@@ -5585,11 +5614,14 @@
           "en": "BTC monthly average price below $60,000 for two consecutive months"
         },
         "latest": {
-          "zh": "CoinGecko 日线：BTC 于 2026-10-02 00:00 UTC 约 $84,842（较 2026-07-31 约 $62,764 +35.2%），ETH 约 $2,705；月均价 7 月 $63,731、8 月 $68,980、9 月 $80,306；Q3 均价 $70,904，较 Q2 的 $71,731 为 -1.2%，BTC 全市场日均成交额（第三方汇总口径）环比 -15.9%、ETH -18.9%——价格反弹集中在 8 月底至 9 月，Q3 季度均值与成交量并未改善",
-          "en": "CoinGecko daily data: BTC about $84,842 at 2026-10-02 00:00 UTC (+35.2% from about $62,764 on 2026-07-31), ETH about $2,705; monthly averages of $63,731 in July, $68,980 in August and $80,306 in September; the Q3 average of $70,904 was 1.2% below Q2's $71,731, and aggregate BTC daily spot volume (third-party proxy) fell 15.9% quarter over quarter, ETH 18.9% - the price rebound came in late August and September, so the Q3 averages and volumes did not improve"
+          "zh": "Coinbase Exchange BTC-USD 日线 UTC 收盘均值：2026 年 10 月 $82,124.89、11 月 $67,397.16，均高于 $60,000。12 月 1 至 23 日均值约 $47,739，低于该线；12 月尚未结束，不计入已满足月份。若 12 月与 1 月均值都低于 $60,000，下调条件最早在 1 月底满足。",
+          "en": "Coinbase Exchange BTC-USD average daily UTC closes were $82,124.89 in October 2026 and $67,397.16 in November, both above $60,000. The December 1–23 average is about $47,739, below that line, but the month is not complete and does not count yet. If both December and January average below $60,000, the downgrade condition is met at the end of January at the earliest."
         },
-        "nextCheck": "每月 BTC 月均价 / Monthly BTC average price",
-        "nextCheckDate": "2026-11"
+        "nextCheck": "12 月与 1 月 BTC 月均价 / December and January BTC monthly averages",
+        "nextCheckDate": "2027-01",
+        "reading": "within",
+        "readingAsOf": "2026-12-23",
+        "readingNote": "最近两个完整月份均高于 $60,000；12 月截至 23 日低于该线，需要重点跟踪。 / Both of the last two complete months are above $60,000. December through the 23rd is below it and needs close tracking."
       },
       {
         "id": "subscription-services-guide",
@@ -5600,18 +5632,18 @@
           "en": "Subscription and services revenue versus guidance (including stablecoin revenue)"
         },
         "trigger": {
-          "zh": "Q3 2026 订阅与服务收入低于 $500M 指引下限，或 Q4 2026 订阅与服务指引中值低于 Q3 实际（负面）；Q3 2026 订阅与服务收入达到或超过 $580M 指引上限（正面）",
-          "en": "Q3 2026 subscription and services revenue below the $500M low end of guidance, or a Q4 2026 subscription and services guide midpoint below the Q3 actual (negative); Q3 2026 subscription and services revenue at or above the $580M top of guidance (positive)"
+          "zh": "Q4 2026 订阅与服务收入低于 $550M 指引下限（负面）；达到或超过 $630M 指引上限且当季调整后 EBITDA 为正（正面）",
+          "en": "Q4 2026 subscription and services revenue below the $550M low end of guidance (negative); at or above the $630M top of guidance with positive adjusted EBITDA in the quarter (positive)"
         },
         "latest": {
           "zh": "Q3 2026（8-K 附件 99.1 财报演示与 10-Q，2026-10-29）：订阅与服务收入 $570.2M（环比 +3%，占净收入 49%），对照 $500-580M 展望；稳定币收入 $307M（环比 +5%）；平台平均 USDC 余额 $22B、平均 USDC 市值 $73B。Q4 2026 订阅与服务展望 $550-630M（中值 $590M，自算），公司列出的驱动为更高的平均利率与 QTD 加密资产价格。",
           "en": "Q3 2026 (8-K Exhibit 99.1 earnings presentation and 10-Q, 2026-10-29): subscription and services revenue $570.2M (+3% Q/Q, 49% of net revenue) against the $500-580M outlook; stablecoin revenue $307M (+5% Q/Q); average USDC held in Coinbase products $22B and average USDC market cap $73B. Q4 2026 subscription and services outlook $550-630M (midpoint $590M, calculated), with higher average interest rates and quarter-to-date crypto asset prices cited as drivers."
         },
-        "nextCheck": "Q3 2026 财报（预计 10 月下旬至 11 月上旬，截至 2026-10-02 未公布日期） / Q3 2026 results (estimated late October to early November; date not announced as of 2026-10-02)",
-        "nextCheckDate": "2026-10",
-        "reading": "within",
+        "nextCheck": "Q4 2026 财报（日期待公司公布） / Q4 2026 results (date not yet announced)",
+        "nextCheckDate": "2027-02",
+        "reading": "unclear",
         "readingAsOf": "2026-10-29",
-        "readingNote": "Q3 实际 $570.2M 不低于 $500M 下限，也未达到 $580M 上限；Q4 指引中值 $590M（自算）不低于 Q3 实际，三条腿均未触发。 / The Q3 actual of $570.2M is neither below the $500M floor nor at the $580M top, and the Q4 guide midpoint of $590M (calculated) is not below the Q3 actual, so none of the three legs fired."
+        "readingNote": "Q3 三条旧条件均未触发，已了结。触发条件滚动到 Q4 指引 $550–630M，等待实绩。 / None of the three Q3 conditions fired, and they are settled. The trigger rolls to the Q4 guide of $550–630M and awaits results."
       },
       {
         "id": "trading-market-share",
@@ -5629,8 +5661,8 @@
           "zh": "Q3 2026 财报演示（2026-10-29）：公司口径加密交易量市场份额 10.7%，Q2 2026 为 10.3%、Q1 2026 为 9.1%，公司称为连续第四个季度增长，现货与衍生品份额均有提升；演示注明该定义与数字已按稳定币兑换（Stablecoin Conversion）活动调整，且部分依赖第三方数据与公司自定的竞争对手集合。",
           "en": "Q3 2026 earnings presentation (2026-10-29): company-defined crypto trading volume market share 10.7%, versus 10.3% in Q2 2026 and 9.1% in Q1 2026, described as a fourth consecutive quarter of growth with gains in both spot and derivatives; the deck notes the definition and figures were adjusted for Stablecoin Conversion activity and that the measure relies in part on third-party data and a proprietary competitor set."
         },
-        "nextCheck": "Q3 2026 财报演示 / Q3 2026 earnings deck",
-        "nextCheckDate": "2026-10",
+        "nextCheck": "Q4 2026 财报演示 / Q4 2026 earnings deck",
+        "nextCheckDate": "2027-02",
         "reading": "within",
         "readingAsOf": "2026-10-29",
         "readingNote": "在同一份 Q3 演示序列内，Q3 较 Q2 上升，未出现环比下降，更无连续两季下降。 / Within the same Q3-deck series Q3 rose versus Q2, so there is no quarter-over-quarter decline, let alone two consecutive ones."
@@ -5644,15 +5676,15 @@
           "en": "Adjusted EBITDA and expense discipline"
         },
         "trigger": {
-          "zh": "任一季度调整后 EBITDA 为负，或 FY2026 调整后费用超过 $4,450M 指引上限",
-          "en": "Negative adjusted EBITDA in any quarter, or FY2026 adjusted expenses above the $4,450M top of guidance"
+          "zh": "任一季度调整后 EBITDA 为负，或 FY2026 调整后费用超过 $4,300M 指引上限（2026-12-24 随公司下调指引由 $4,450M 更新）",
+          "en": "Negative adjusted EBITDA in any quarter, or FY2026 adjusted expenses above the $4,300M top of guidance (updated from $4,450M on 2026-12-24 after the company lowered its guide)"
         },
         "latest": {
           "zh": "Q3 2026（财报演示与 10-Q，2026-10-29）：调整后 EBITDA $332.9M（环比 +60%），连续第 15 个季度为正；Q3 调整后费用 $975.0M，对照 $980-1,080M 展望；Q4 调整后费用展望 $1,007-1,157M；FY2026 调整后费用指引由 $4,200-4,450M 下调至 $4,150-4,300M；员工 4,204 人。",
           "en": "Q3 2026 (earnings presentation and 10-Q, 2026-10-29): adjusted EBITDA $332.9M (+60% Q/Q), the 15th consecutive positive quarter; Q3 adjusted expenses $975.0M against the $980-1,080M outlook; Q4 adjusted expense outlook $1,007-1,157M; FY2026 adjusted expense guidance lowered to $4,150-4,300M from $4,200-4,450M; FTEs 4,204."
         },
-        "nextCheck": "Q3 2026 财报 / Q3 2026 results",
-        "nextCheckDate": "2026-10",
+        "nextCheck": "Q4 2026 财报与 10-K / Q4 2026 results and 10-K",
+        "nextCheckDate": "2027-02",
         "reading": "unclear",
         "readingAsOf": "2026-10-29",
         "readingNote": "调整后 EBITDA 腿截至 Q3 未触发（Q3 为正）；费用腿要到 FY2026 结束才有实绩，$4,150-4,300M 只是指引而非已实现结果，故为 unclear。 / The adjusted EBITDA leg has not fired through Q3 (Q3 is positive), but the FY2026 expense leg is only guided ($4,150-4,300M) until the year is reported, so the item is unclear."
@@ -5670,14 +5702,14 @@
           "en": "The CLARITY Act (H.R. 3633) is signed into law (positive), or a federal or state enforcement action the company describes as material (negative)"
         },
         "latest": {
-          "zh": "2026-10-29 10-Q：新泽西州证券监管机构通知拟撤销 summary penalty 和 cease-and-desist order，尚非已撤销；既有州质押案件不利结果仍可能有重大影响。参议院民主党团官方 2026-09-15 当日记录：H.R.3633 议事动议的 cloture 以49票赞成、50票反对未获通过。该历史表决不认证本轮全部立法／执法状态，故 unclear。",
-          "en": "The 2026-10-29 10-Q says New Jersey informed the company that it intends to rescind its summary penalty and cease-and-desist order; this is not a completed rescission. An adverse outcome in existing state staking matters could still be material. The Senate Democratic Caucus official 2026-09-15 record says cloture on the motion to proceed to H.R.3633 was not invoked, 49 for and 50 against. This historical vote does not certify all current legislative/enforcement status; unclear."
+          "zh": "2026-10-29 10-Q：新泽西州证券监管机构通知拟撤销 summary penalty 和 cease-and-desist order，尚非已撤销；既有州质押案件不利结果仍可能有重大影响。参议院民主党团官方 2026-09-15 当日记录：H.R.3633 议事动议的 cloture 以49票赞成、50票反对未获通过。GovInfo 法案记录更新至 12 月 5 日，最新动作仍为 9 月 15 日的程序表决，法案尚未签署成法。",
+          "en": "The 2026-10-29 10-Q says New Jersey informed the company that it intends to rescind its summary penalty and cease-and-desist order; this is not a completed rescission. An adverse outcome in existing state staking matters could still be material. The Senate Democratic Caucus official 2026-09-15 record says cloture on the motion to proceed to H.R.3633 was not invoked, 49 for and 50 against. The GovInfo bill record, updated through December 5, still shows the September 15 procedural vote as the latest action, and the bill has not been signed into law."
         },
-        "nextCheck": "中期选举后的国会会期与公司 8-K / The post-midterm congressional session and company 8-Ks",
-        "nextCheckDate": "2026-11",
+        "nextCheck": "新一届国会的立法动作与公司 8-K / Legislative action in the new Congress and company 8-Ks",
+        "nextCheckDate": "2027-01",
         "reading": "unclear",
-        "readingAsOf": "2026-10-29",
-        "readingNote": "历史表决和公司披露已核；本轮完整当前法律状态未核，不以未发现替代阴性证明。 / Historical vote and issuer disclosure verified; complete current legal status is not certified."
+        "readingAsOf": "2026-12-24",
+        "readingNote": "法案尚未成法，所核公司披露也没有新的重大执法行动；既有州案件结果未定，故为不明。 / The bill is not law and the company disclosures reviewed show no new material enforcement action. Existing state cases are unresolved, so the reading stays unclear."
       },
       {
         "id": "valuation-hurdle-price",
@@ -5688,18 +5720,21 @@
           "en": "Share price versus the scenario grid's 8% hurdle price"
         },
         "trigger": {
-          "zh": "在情景取值不变的前提下 COIN 收盘价跌至 $168 或以下（届时 $199.46 的加权价值即可跨过 8% 门槛）",
-          "en": "COIN closes at or below $168 with scenario values unchanged (the $199.46 weighted value would then clear the 8% hurdle)"
+          "zh": "在情景取值不变的前提下 COIN 收盘价升至 $172 或以上（按本次估值期限，$201.02 的加权价值届时年化约 8.0%）",
+          "en": "COIN closes at or above $172 with scenario values unchanged (at the current horizon, the $201.02 weighted value would then return about 8.0% annualized)"
         },
         "latest": {
-          "zh": "2026-10-01 收盘 $189.29；30/40/30 网格加权每股 $199.46，2.248 年年化 +2.4%，低于 8% 门槛 5.6 个百分点",
-          "en": "2026-10-01 close of $189.29; the 30/40/30 grid weights to $199.46 per share, +2.4% annualized over 2.248 years, 5.6 points below the 8% hurdle"
+          "zh": "Nasdaq 2026-12-23 常规收盘 $98.23，低于旧上调线 $168，该条件已在本次上调中了结。重建的 30/40/30 网格加权每股 $201.02，2.023 年年化 +42.5%。",
+          "en": "The Nasdaq regular close on 2026-12-23 was $98.23, below the old $168 upgrade line, and that condition is settled by this upgrade. The rebuilt 30/40/30 grid weights to $201.02 per share, +42.5% annualized over 2.023 years."
         },
-        "nextCheck": "每日价格账本 / Daily price ledger",
-        "nextCheckDate": "2026-10"
+        "nextCheck": "每日收盘价 / Daily close",
+        "nextCheckDate": "2027-01",
+        "reading": "within",
+        "readingAsOf": "2026-12-23",
+        "readingNote": "$98.23 低于 $172 的新下调线。 / $98.23 is below the new $172 downgrade line."
       }
     ],
-    "priceAsOf": "2026-10-01",
+    "priceAsOf": "2026-12-23",
     "reportedPeriod": "Q3 2026"
   },
   {
@@ -6393,7 +6428,7 @@
     "priceSymbol": "NEOV",
     "title": "NeoVolta 深度研究报告 - 美国住宅储能新势力",
     "titleEn": "NeoVolta Deep Research Report - Emerging U.S. Residential Energy Storage Player",
-    "summary": "NeoVolta 于 12 月 14 日签署协议，拟发行 8,875,737 股普通股，以及可认购等量普通股的权证。每股及所附权证的组合价格为 1.69 美元，按股数乘组合价格计算毛额约 1,500 万美元。权证行权价 1.94 美元，须经股东批准后方可行权。公司预计约于 12 月 16 日交割，仍须满足惯常条件。 新协议提供了发行规模和潜在稀释的证据。到账、实际新增股数和现金跑道仍待交割后核对。 月度监测核对：FY2026 Q4 营收为 13,460 美元，原恢复条件未达成；FY2027 Q1 营收回升至 278.7 万美元，97.0% 来自新的住宅第三方所有权平台。佐治亚首条产线在 9 月 17 日仍在调试和现场验收测试，8 月底的投产节点推迟。Infinite Grid 约 5,300 万美元的具约束力产能预留已关联原 1.1 GWh 框架，全量订单仍待核实。此前更新与历史背景：2026-11-29 融资监测补录：9 月签订 $20M 担保贷款并发行认股权证，9 月末现金及等价物为 $25.97M；10-Q 称公司预计该票据将在 12 个月内按成交量条款还清，已列为流动负债。2026-11-17 合约身份核对（仅此项更新）：2026-11-12 业绩稿称已签 $116M master purchase agreement，交付将支持 Georgia 工厂 2027 年爬坡；本稿未点名买方，亦未将新协议明确对应原 Infinite Grid 1.1GWh/$200M LOI。期间截至 2026-09-30 的 10-Q（EDGAR filingDate 为 11-13、受理时间为 11-12T22:57:56Z）的顾问协议段只称在 9 月末没有已执行或很可能执行的相关 offtake，不能把期末状态外推为 11 月仍无合同。所核两份材料未提供新协议与旧 LOI 的具名条款对账，精确转换条件仍 unclear；主协议、具体订单、交付、收入确认和回款不可互换。 原收入萎缩、Georgia 历史时点和融资风险未被该合同摘要清除；下列旧叙述仅保留其原日期背景：【2026-08-18 价格重锚：NEOV 于 2026-08-18 收于 $3.64，较 07-30 锚点 $2.13 上涨 +70.9%，期间无新财报事实（FY2026 Q4/全年业绩预计 8 月下旬）；股本按 S-3 重锚为 58,863,247 股（2026-08-03），市值约 $214M、P/S（TTM）约 11.9x，比 07-31 复核时显著更贵；立场依据的收入下滑/稀释/跑道风险无一被价格修复，维持谨慎（低确信）。】Q3 FY2026 营收骤降至 $2.02M（环比 -56%）；股价 2026-02 高点 $4.21、06 月低点约 $1.93，5 月公开发行大幅稀释。佐治亚工厂目标 8 月底完成调试投产、Infinite Grid $2 亿 LOI 仍非约束——08-11 S-3 披露其持股 4.5M 股（2026-02 定向 $2.50/股 + 顾问签约费股），是利益绑定信号而非订单转化。极高风险。",
+    "summary": "2026-12-24 估值与立场更新。立场由谨慎下调至回避，确信度维持低。按 12 月 23 日收盘 1.27 美元计算，股价较 8 月锚点低 65.1%。下调依据是已经发生的事实：8 月底投产节点错过；FY2026 Q4 营收仅 13,460 美元，恢复测试失败；在现金跑道内再次增发，12 月 16 日交割的融资按每股 1.69 美元发行 8,875,737 股，相当于原股本的 14.7%。1.69 美元等于签约当日收盘价，但每股附送一份行权价 1.94 美元的权证，实际融资成本更高。融资后，静态测算的现金余量可覆盖 2.6–3.2 个季度的经营与本金用现，仍依赖后续融资。12 月 18 日与 SK On 签署的 9 GWh 供货协议是新的正面证据，但交付从 2028 年开始，承诺量不等于收入。确信度为低，因为实际现金、产线交付和回款可能很快改变判断。",
     "tags": [
       "储能",
       "新能源",
@@ -6412,18 +6447,18 @@
     "versionType": "incremental",
     "versionLabel": "2026H1 Incremental Update",
     "highlights": [
-      "2026-08-18 价格重锚：$3.64（2026-08-18 收盘），较 07-30 锚点 $2.13 +70.9%；股本 58,863,247（S-3，2026-08-03），市值约 $214M、P/S（TTM）约 11.9x；维持谨慎 / 低确信",
-      "FY2026 Q4 营收 13,460 美元，环比下降 99.3%；FY2027 Q1 营收回升至 278.7 万美元，新住宅第三方所有权平台贡献 97.0%",
-      "股价 2026-02 高点 $4.21、06 月低点 ~$1.93、08-17 收盘 $3.64；流通股 2026-05-14 42.7M → 2026-08-03 58,863,247（5 月公开发行等），稀释持续",
-      "佐治亚工厂错过 8 月底投产节点；Infinite Grid 约 5,300 万美元具约束力产能预留属于原 1.1 GWh 框架，全量订单仍待核实",
-      "08-11 S-3 披露 Infinite Grid 持股 4.5M 股（2026-02-05 定向 $2.50/股 ×4M + 0.5M 顾问签约费股，注册转售）；现金 $11.48M（2026-03-31，未含 5 月发行募资）；FY2026 全年业绩于 9 月 23 日发布"
+      "2026-12-23 收盘 1.27 美元，按备考 69,124,477 股计市值约 8,779 万美元，市销率 9.27 倍；由谨慎下调至回避，低确信",
+      "12 月 16 日以每股 1.69 美元发行 8,875,737 股并附送等量行权价 1.94 美元的权证，股本增加 14.7%",
+      "融资后静态现金余量可覆盖 2.60–3.17 个季度的经营与本金用现，未扣 10 月以来的用现",
+      "FY2026 Q4 营收仅 13,460 美元；FY2027 Q1 营收 278.7 万美元，97.0% 来自住宅第三方所有权平台",
+      "12 月 18 日与 SK On 签署 9 GWh 供货协议，交付期 2028–2031 年"
     ],
-    "summaryEn": "NeoVolta signed an agreement on December 14 to sell 8,875,737 common shares paired with warrants for up to the same number of shares. At $1.69 per share-and-warrant package, gross proceeds would be about $15M. The warrants have a $1.94 strike and require shareholder approval before exercise. Closing was expected around December 16, subject to customary conditions. The agreement establishes the offering size and potential dilution. Cash received, actual issuance and runway still need post-closing confirmation. Monthly monitoring: FY2026 Q4 revenue was $13,460 and failed the original recovery test. FY2027 Q1 revenue rebounded to $2.787M, with 97.0% from a new residential third-party ownership platform. The first Georgia line remained in commissioning and Site Acceptance Testing on September 17, after the end-August production-start milestone. Infinite Grid’s approximately $53M binding capacity reservation is linked to the 1.1 GWh framework, with full order conversion still unverified. Prior updates and historical context: 2026-11-29 financing update: the September $20M secured loan included lender warrants. Cash and equivalents at September 30 were $25.97M; the 10-Q says the company expects the note to be repaid in full within twelve months under its volume-based terms and classifies it as a current liability. 2026-11-17 agreement-identity check (only this item updated): The November 12, 2026 release says a $116M master purchase agreement was signed, with deliveries anchoring the Georgia plant’s 2027 ramp. It does not name the buyer or explicitly connect that agreement to the original Infinite Grid 1.1GWh/$200M LOI. The consulting-agreement section of the September 30 10-Q (EDGAR filingDate November 13, accepted November 12 at 22:57:56Z) only states that no related offtake had been executed or was probable at September 30; that period-end state is not a claim of no contract in November. These two inspected documents do not provide named terms reconciling the new agreement to the original LOI, so the exact conversion condition remains unclear. A master agreement, specific orders, delivery, recognized revenue and cash collection are not interchangeable. This contract summary does not clear historical contraction, Georgia-timing or financing risks. Older context below retains its original dates: [2026-08-18 price re-anchor: NEOV closed at $3.64 on 2026-08-18, +70.9% off the 07-30 anchor of $2.13, with no new reported fundamentals in between (Q4/FY2026 results expected late August); share base re-anchored to 58,863,247 (S-3, as of 2026-08-03), for about $214M market cap and ~11.9x P/S (TTM) — much richer than at the 07-31 check. None of the cautious legs — contraction, dilution, runway risk — is repaired by the move, so cautious (low conviction) holds.] Q3 FY2026 revenue collapsed to $2.02M (-56% QoQ); the stock's February 2026 high was $4.21 and its June low ~$1.93, with heavy dilution from the May offering. The Georgia factory targets end-August commissioning; Infinite Grid's ~$200M 1.1 GWh LOI remains non-binding — the 08-11 S-3 shows IGC holds 4.5M shares (Feb 2026 placement at $2.50 plus consulting signing-fee shares), an alignment signal, not order conversion. Very high risk.",
+    "summaryEn": "2026-12-24 valuation and stance update. The stance moves from cautious to bearish-avoid, with conviction still low. The December 23 close of $1.27 is 65.1% below the August anchor. The change rests on events that have already happened: the end-August production milestone slipped; FY2026 Q4 revenue was $13,460 and failed the recovery test; and the company raised equity again inside its runway, closing a sale of 8,875,737 shares at $1.69 on December 16, or 14.7% of the prior share count. The price equaled the signing-day close, but each share came with a warrant at $1.94, which raises the effective cost. After the raise, static cash headroom covers 2.6–3.2 quarters of operating use and scheduled principal, so further funding is still likely to be needed. The 9 GWh supply agreement signed with SK On on December 18 is new positive evidence, but deliveries begin in 2028 and committed volume is not revenue. Conviction is low because actual cash, shipments and collections can change the assessment quickly.",
     "chainLayer": "power",
     "coverageTier": "lite",
-    "stance": "cautious",
-    "priceAsOf": "2026-08-17",
-    "reportedPeriod": "Quarter ended 2026-09-30 agreement monitoring / 2026-08-17 historical valuation frame",
+    "stance": "bearish-avoid",
+    "priceAsOf": "2026-12-23",
+    "reportedPeriod": "FY2027 Q1 (quarter ended 2026-09-30)",
     "monitoring": [
       {
         "id": "revenue-collapse",
@@ -6438,13 +6473,14 @@
           "en": "revenue fails to recover in Q4 FY2026/FY2027 — near-term fundamentals keep deteriorating"
         },
         "latest": {
-          "zh": "FY2026 Q4 营收为 13,460 美元，较 Q3 的 2,023,718 美元环比下降 99.3%，同比下降 99.7%。历史 Q4 恢复条件未达成。FY2027 Q1 营收回升至 2,786,782 美元，同比下降 58.1%。新住宅第三方所有权平台贡献 2,702,839 美元，占当季 97.0%，住宅产品收入为 83,943 美元。合并口径回升尚不足以确认 FY2027 持续恢复或原有产品恢复。 结构化评级保留此前截点，相关立场触发条件待复核。",
-          "en": "FY2026 Q4 revenue was $13,460, down 99.3% sequentially from $2,023,718 and 99.7% year over year. The historical Q4 recovery test failed. FY2027 Q1 revenue rose to $2,786,782, down 58.1% year over year. The new residential third-party ownership platform provided $2,702,839 (97.0%) of the quarter’s revenue. Residential product revenue was $83,943. The consolidated rebound leaves sustained FY2027 and legacy-product recovery unconfirmed. The structured grade retains its prior date pending review of the linked stance trigger."
+          "zh": "FY2026 Q4 营收为 13,460 美元，较 Q3 的 2,023,718 美元环比下降 99.3%，同比下降 99.7%。历史 Q4 恢复条件未达成。FY2027 Q1 营收回升至 2,786,782 美元，同比下降 58.1%。新住宅第三方所有权平台贡献 2,702,839 美元，占当季 97.0%，住宅产品收入为 83,943 美元。合并口径回升尚不足以确认 FY2027 持续恢复或原有产品恢复。",
+          "en": "FY2026 Q4 revenue was $13,460, down 99.3% sequentially from $2,023,718 and 99.7% year over year. The historical Q4 recovery test failed. FY2027 Q1 revenue rose to $2,786,782, down 58.1% year over year. The new residential third-party ownership platform provided $2,702,839 (97.0%) of the quarter’s revenue. Residential product revenue was $83,943. The consolidated rebound leaves sustained FY2027 and legacy-product recovery unconfirmed."
         },
-        "nextCheck": "FY2026-Q4 财报 / Q4 FY2026 earnings",
-        "nextCheckDate": "2026-08",
-        "reading": "unclear",
-        "readingAsOf": "2026-08-18"
+        "nextCheck": "FY2027 Q2 财报 / FY2027 Q2 results",
+        "nextCheckDate": "2027-02",
+        "reading": "breached",
+        "readingAsOf": "2026-11-13",
+        "readingNote": "FY2026 Q4 原恢复测试失败。FY2027 Q1 合并反弹主要由新平台驱动，保留持续恢复观察。 / The original FY2026 Q4 recovery test failed. The new platform drove the consolidated FY2027 Q1 rebound, and sustained recovery remains under observation."
       },
       {
         "id": "georgia-factory",
@@ -6459,13 +6495,14 @@
           "en": "the end-August production start slips again"
         },
         "latest": {
-          "zh": "NeoVolta 在 9 月 17 日称 Pendergrass 首条产线仍处于调试和现场验收测试阶段，预计自然年第四季度开始爬坡。原 8 月底投产节点已推迟。11 月 12 日业绩稿称工厂在 9 月开幕后推进爬坡，9 月季度 10-Q 则称最终认证和投产要等设备安装及调试完成后进行。首次商业投产日期和出货量仍待确认。 结构化评级保留此前截点，相关立场触发条件待复核。",
-          "en": "NeoVolta reported on September 17 that its first Pendergrass line was still in commissioning and Site Acceptance Testing, with ramp-up expected in calendar Q4. The original end-August production-start milestone slipped. The November 12 release describes ramp-up after the September opening, while the September-quarter 10-Q describes final certification and production as following completion of equipment installation and commissioning. The first commercial production date and shipment volume remain unconfirmed. The structured grade retains its prior date pending review of the linked stance trigger."
+          "zh": "NeoVolta 在 9 月 17 日称 Pendergrass 首条产线仍处于调试和现场验收测试阶段，预计自然年第四季度开始爬坡。原 8 月底投产节点已推迟。11 月 12 日业绩稿称工厂在 9 月开幕后推进爬坡，9 月季度 10-Q 则称最终认证和投产要等设备安装及调试完成后进行。首次商业投产日期和出货量仍待确认。",
+          "en": "NeoVolta reported on September 17 that its first Pendergrass line was still in commissioning and Site Acceptance Testing, with ramp-up expected in calendar Q4. The original end-August production-start milestone slipped. The November 12 release describes ramp-up after the September opening, while the September-quarter 10-Q describes final certification and production as following completion of equipment installation and commissioning. The first commercial production date and shipment volume remain unconfirmed."
         },
-        "nextCheck": "2026-08 投产确认 / August start confirmation",
-        "nextCheckDate": "2026-08",
-        "reading": "unclear",
-        "readingAsOf": "2026-08-18"
+        "nextCheck": "首次商业投产与出货公告、FY2027 Q2 10-Q / first commercial production and shipment news, FY2027 Q2 10-Q",
+        "nextCheckDate": "2027-02",
+        "reading": "breached",
+        "readingAsOf": "2026-09-17",
+        "readingNote": "8 月底原节点已错过，9 月 17 日首线仍在调试和现场验收。首次商业出货仍待来源。 / The end-August milestone slipped. The first line was still in commissioning and Site Acceptance Testing on September 17. First commercial shipments remain unverified."
       },
       {
         "id": "dilution-runway",
@@ -6483,11 +6520,11 @@
           "zh": "NeoVolta 股东于 12 月 22 日批准将普通股授权上限从 1 亿股增至 1.5 亿股。公司于 12 月 23 日向内华达州提交章程修订并于当日生效。年度股东大会上的 2026 年股票计划提案未获通过。12 月 23 日提交的初步委托书载明，注册直接发行已于 12 月 16 日交割，扣除费用前的募资毛额约 1,500 万美元。随附权证行权对应的至多 8,875,737 股发行，仍需特别股东会批准。该文件所列在外股数 60,248,740 股为交割前登记日口径。发行已经交割，募资毛额与新股发行不再是待定事项。授权修订增加了 5,000 万股的法定发行空间。到账净额、交割后股本、不受限现金和现金跑道仍待核实。用后续申报核对募资净额、期末在外股数、不受限现金和特别股东会结果。 https://www.sec.gov/Archives/edgar/data/1748137/000168316826009768/neovolta_8k.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826009768/neovolta_ex0301.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826009763/neovolta_pre14a.htm\n\n此前读数（协议签署时点，交割状态已由上文更新）：NeoVolta 于 12 月 14 日签署协议，拟发行 8,875,737 股普通股，以及可认购等量普通股的权证。每股及所附权证的组合价格为 1.69 美元，按股数乘组合价格计算毛额约 1,500 万美元。权证行权价 1.94 美元，须经股东批准后方可行权。公司预计约于 12 月 16 日交割，仍须满足惯常条件。 新协议提供了发行规模和潜在稀释的证据。到账、实际新增股数和现金跑道仍待交割后核对。 https://www.sec.gov/Archives/edgar/data/1748137/000168316826009520/neovolta_8k.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826009522/neovolta_424b5.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826009520/neovolta_ex9901.htm 此前披露: 9 月 4 日签订本金 $20M 的优先担保贷款，并向贷款人发行 1,454,545 份认股权证，行权价 $3.30。9 月末现金及等价物为 $25.97M，另有 $2.81M 受限现金。9 月季度经营及投资活动分别净用现 $6.62M 和 $7.35M。11 月 12 日普通股为 59,103,184 股。截至 9 月 30 日，该 $20M 票据账面净额为 $15.07M，并列为流动负债：公司依据近期成交量预计，按成交量计算的本金偿付将在 12 个月内还清全部票据；合同最低偿付额为 2027 财年剩余期间 $8.75M、2028 财年 $11.25M。贷款要求无限制现金不低于 $5.0M，公司称 9 月 30 日遵守全部契约。公司还预计到 2027 年 6 月 30 日为佐治亚合资公司追加最多 $19M 现金出资，主要来自此前发行的剩余募资款，并可能依靠未来股权和债务融资；公司称 2026 年 3 月的招股说明书涵盖最高 $30M 的 at-the-market 发行，预计用于营运资金。 本次融资带来潜在稀释。10-Q 确认 9 月季度未再完成公开或私募股权发行。单季用现和贷款后现金余额不足以判定是否出现原条件所指的再次增发或现金告急。",
           "en": "NeoVolta shareholders approved an increase in authorized common shares from 100 million to 150 million on December 22. The company filed the charter amendment in Nevada on December 23, and it took effect that day. The annual meeting proposal for the 2026 Stock Plan failed. A preliminary proxy filed on December 23 states that the registered direct offering closed on December 16 with gross proceeds of about $15.0 million before fees and expenses. Issuing up to 8,875,737 shares on exercise of the accompanying warrants still requires stockholder approval at a special meeting. The filing reports 60,248,740 shares outstanding at the record date, which precedes the closing. The offering has closed, so its gross proceeds and share issuance are no longer pending. The authorization adds legal capacity for 50 million shares. Net cash received, post-closing shares outstanding, unrestricted cash and runway remain open. Use subsequent filings to verify net proceeds, period-end shares outstanding, unrestricted cash and the special meeting result. https://www.sec.gov/Archives/edgar/data/1748137/000168316826009768/neovolta_8k.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826009768/neovolta_ex0301.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826009763/neovolta_pre14a.htm\n\nPrior reading (as of signing; the closing status is updated above): NeoVolta signed an agreement on December 14 to sell 8,875,737 common shares paired with warrants for up to the same number of shares. At $1.69 per share-and-warrant package, gross proceeds would be about $15M. The warrants have a $1.94 strike and require shareholder approval before exercise. Closing was expected around December 16, subject to customary conditions. The agreement establishes the offering size and potential dilution. Cash received, actual issuance and runway still need post-closing confirmation. https://www.sec.gov/Archives/edgar/data/1748137/000168316826009520/neovolta_8k.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826009522/neovolta_424b5.htm https://www.sec.gov/Archives/edgar/data/1748137/000168316826009520/neovolta_ex9901.htm Earlier disclosure: On September 4, NeoVolta entered into a $20M senior secured loan and issued lenders 1,454,545 warrants with a $3.30 exercise price. At September 30 it had $25.97M of cash and equivalents plus $2.81M of restricted cash. The September quarter used $6.62M in operating cash and $7.35M in investing cash. Common shares outstanding were 59,103,184 on November 12. At September 30 the $20M note had a net carrying amount of $15.07M and was classified as a current liability because, based on recent trading volume, the company expects its volume-based principal payments to repay the note in full within twelve months; the contractual minimum payments are $8.75M in the rest of fiscal 2027 and $11.25M in fiscal 2028. The loan requires unrestricted cash of at least $5.0M, and the company reported covenant compliance at September 30. The company also anticipates up to $19M of additional cash contributions to the Georgia joint venture through June 30, 2027, to be funded largely from remaining offering proceeds and possibly future equity and debt financings, and says a March 2026 prospectus covers an at-the-market offering of up to $30M that it expects to use for working capital. The financing introduced potential dilution. The 10-Q reports no further public or private equity offering in the September quarter. The quarter’s cash use and post-financing cash balance leave the original renewed equity-issuance or cash-squeeze trigger unclear."
         },
-        "nextCheck": "现金与增发公告 / cash & issuance announcements",
-        "nextCheckDate": "2026-08",
-        "reading": "unclear",
+        "nextCheck": "FY2027 Q2 10-Q 与特别股东会结果 / FY2027 Q2 10-Q and special meeting results",
+        "nextCheckDate": "2027-02",
+        "reading": "breached",
         "readingAsOf": "2026-12-23",
-        "readingNote": "12 月 23 日初步委托书确认发行已于 12 月 16 日交割、毛额约 $15.0M；到账净额、交割后股本与现金跑道待核，是否触及原增发条件留待 Mode B 复核。 / The December 23 preliminary proxy confirms the December 16 closing with about $15.0M gross. Net cash, post-closing shares and runway remain open, and whether the trigger is met is left to Mode B review."
+        "readingNote": "12 月 16 日交割的约 $15.0M 增发发生在约 4 个季度跑道之内，原条件满足。按备考现金约 $37.8M 估算，扣除契约底线后可覆盖 2.60–3.17 个季度的经营与本金用现，未扣 10 月以来的用现。到账净额与交割后股本仍待申报核对。 / The roughly $15.0M raise closed on December 16 fell inside the ~4-quarter runway, so the original condition is met. On estimated pro forma cash of about $37.8M less the covenant floor, headroom covers 2.60–3.17 quarters of operating use and principal, before deducting cash used since October. Net proceeds and the post-closing share count still await filings."
       },
       {
         "id": "infinite-grid-conversion",
@@ -6512,13 +6549,13 @@
     ],
     "conviction": "low",
     "stanceRationale": {
-      "zh": "2026-08-18 按 Q1 政策以当前价格重新推导。按 2026-08-18 收盘 $3.64（股本按 S-3 重锚为 58,863,247 股，市值约 $214M、P/S（TTM）约 11.9x、FY2026E $15-18M 口径前瞻 P/S 约 12-14x）：+70.9% 的两周反弹没有伴随任何新财报事实（Q4/全年业绩预计 8 月下旬），谨慎立场的依据——收入连续下滑、稀释、亏损与现金跑道风险——无一被修复，倍数反而显著更贵、预期差更负；上调触发条件（投产确认、LOI 转约束、毛利率 25%+、无重大稀释下延长跑道）一项未兑现，维持谨慎/低确信。",
-      "en": "Re-derived 2026-08-18 at the current price under the Q1 policy. At the 2026-08-18 close of $3.64 (share base re-anchored to 58,863,247 per the S-3; about $214M cap, ~11.9x TTM P/S, ~12-14x forward on the FY2026E $15-18M frame): the +70.9% two-week rally came with no new reported fundamentals (Q4 / FY results expected late August). None of the cautious legs — sequential revenue contraction, dilution, losses, cash-runway risk — is repaired, while the multiple is now much richer and the expectation gap more negative; no upgrade condition (start-up confirmation, binding LOI, 25%+ gross margin, runway extension without major dilution) has been met. Cautious / low conviction holds."
+      "zh": "立场由谨慎下调至回避，确信度维持低。按 12 月 23 日收盘 1.27 美元计算，股价较 8 月锚点低 65.1%。下调依据是已经发生的事实：8 月底投产节点错过；FY2026 Q4 营收仅 13,460 美元，恢复测试失败；在现金跑道内再次增发，12 月 16 日交割的融资按每股 1.69 美元发行 8,875,737 股，相当于原股本的 14.7%。1.69 美元等于签约当日收盘价，但每股附送一份行权价 1.94 美元的权证，实际融资成本更高。融资后，静态测算的现金余量可覆盖 2.6–3.2 个季度的经营与本金用现，仍依赖后续融资。12 月 18 日与 SK On 签署的 9 GWh 供货协议是新的正面证据，但交付从 2028 年开始，承诺量不等于收入。确信度为低，因为实际现金、产线交付和回款可能很快改变判断。",
+      "en": "The stance moves from cautious to bearish-avoid, with conviction still low. The December 23 close of $1.27 is 65.1% below the August anchor. The change rests on events that have already happened: the end-August production milestone slipped; FY2026 Q4 revenue was $13,460 and failed the recovery test; and the company raised equity again inside its runway, closing a sale of 8,875,737 shares at $1.69 on December 16, or 14.7% of the prior share count. The price equaled the signing-day close, but each share came with a warrant at $1.94, which raises the effective cost. After the raise, static cash headroom covers 2.6–3.2 quarters of operating use and scheduled principal, so further funding is still likely to be needed. The 9 GWh supply agreement signed with SK On on December 18 is new positive evidence, but deliveries begin in 2028 and committed volume is not revenue. Conviction is low because actual cash, shipments and collections can change the assessment quickly."
     },
     "stanceTriggers": {
       "upgrade": {
-        "zh": "若佐治亚工厂按更新后的 2026 年 8 月底节点量产、neuClick/Infinite Grid 从意向书转为可交付收入、毛利率回到 25%+，且现金跑道在无重大稀释下延长，则上调至 neutral-watch。",
-        "en": "Move to neutral-watch if the Georgia factory reaches volume production around the updated end-August 2026 timing, neuClick / Infinite Grid move from LOI to deliverable revenue, gross margin returns to 25%+, and runway extends without major dilution.",
+        "zh": "若首次商业出货及持续爬坡获确认，具名客户约束订单能对账到交付和回款，合并毛利率连续两个已报季度不低于 25%，且在偿债与爬坡支出后仍有至少三个季度的无限制现金余量、无需重大折价稀释，则上调至谨慎。",
+        "en": "Move to cautious if first commercial shipments and a sustained ramp are confirmed, named binding orders reconcile to deliveries and collections, consolidated gross margin is at least 25% in two consecutive reported quarters, and at least three quarters of unrestricted cash headroom remain after debt service and ramp spending without material discounted dilution.",
         "monitoringIds": [
           "georgia-factory",
           "infinite-grid-conversion",
@@ -6526,8 +6563,8 @@
         ]
       },
       "downgrade": {
-        "zh": "若 Q4/FY2027 收入继续低于 Q3、Luminia/Infinite Grid 仍停留在非约束状态、毛利率低于 20%、现金余额只能覆盖不足 3 个季度，或再次折价融资，则下调至 bearish-avoid。",
-        "en": "Move to bearish-avoid if Q4 / FY2027 revenue remains below Q3, Luminia / Infinite Grid remain non-binding, gross margin stays below 20%, cash covers fewer than 3 quarters, or another discounted financing is required.",
+        "zh": "当前已为最低立场。若披露流动性低于契约线、本金延期，或再次以低于 1.69 美元的价格发行股票，则维持回避并复核是否继续覆盖。",
+        "en": "This is already the lowest stance. If a liquidity covenant shortfall or deferred principal is disclosed, or equity is again sold below $1.69, maintain bearish-avoid and reassess whether to continue coverage.",
         "monitoringIds": [
           "revenue-collapse",
           "infinite-grid-conversion",
@@ -6571,6 +6608,17 @@
         "note": {
           "zh": "价格重锚：2026-08-18 收盘 $3.64，较 07-30 锚点 +70.9%，期间无新财报事实（Q4/全年业绩预计 8 月下旬）；股本按 S-3 重锚为 58,863,247 股（2026-08-03），市值约 $214M、P/S（TTM）约 11.9x——比 07-31 时显著更贵（07-31 注所用 $91M/5.1x 基于 5 月发行前的 42.7M 封面股数，按当前股本口径当时已约 $125M/6.9x）。谨慎的依据（收入连续下滑、稀释、亏损、跑道）无一被价格修复；08-11 S-3 披露的 Infinite Grid 持股是利益绑定信号而非订单转化，上调条件一项未兑现，维持谨慎/低确信。",
           "en": "Price re-anchor: $3.64 at the 2026-08-18 close, +70.9% off the 07-30 anchor, with no new reported fundamentals in between (Q4 / FY results expected late August); share base re-anchored to 58,863,247 (S-3, 2026-08-03), for about $214M cap and ~11.9x TTM P/S — much richer than at the 07-31 check (the $91M / 5.1x published then used the pre-offering 42.7M cover count; on the current share base it was already ~$125M / ~6.9x). None of the cautious legs — sequential contraction, dilution, losses, runway — is repaired by the move; the Infinite Grid stake disclosed in the 08-11 S-3 is alignment, not order conversion, and no upgrade condition has been met. Cautious / low conviction holds."
+        }
+      },
+      {
+        "date": "2026-12-24",
+        "stance": "bearish-avoid",
+        "conviction": "low",
+        "price": 1.27,
+        "priceAsOf": "2026-12-23",
+        "note": {
+          "zh": "立场由谨慎下调至回避，确信度维持低。按 12 月 23 日收盘 1.27 美元计算，股价较 8 月锚点低 65.1%。下调依据是已经发生的事实：8 月底投产节点错过；FY2026 Q4 营收仅 13,460 美元，恢复测试失败；在现金跑道内再次增发，12 月 16 日交割的融资按每股 1.69 美元发行 8,875,737 股，相当于原股本的 14.7%。1.69 美元等于签约当日收盘价，但每股附送一份行权价 1.94 美元的权证，实际融资成本更高。融资后，静态测算的现金余量可覆盖 2.6–3.2 个季度的经营与本金用现，仍依赖后续融资。12 月 18 日与 SK On 签署的 9 GWh 供货协议是新的正面证据，但交付从 2028 年开始，承诺量不等于收入。确信度为低，因为实际现金、产线交付和回款可能很快改变判断。",
+          "en": "The stance moves from cautious to bearish-avoid, with conviction still low. The December 23 close of $1.27 is 65.1% below the August anchor. The change rests on events that have already happened: the end-August production milestone slipped; FY2026 Q4 revenue was $13,460 and failed the recovery test; and the company raised equity again inside its runway, closing a sale of 8,875,737 shares at $1.69 on December 16, or 14.7% of the prior share count. The price equaled the signing-day close, but each share came with a warrant at $1.94, which raises the effective cost. After the raise, static cash headroom covers 2.6–3.2 quarters of operating use and scheduled principal, so further funding is still likely to be needed. The 9 GWh supply agreement signed with SK On on December 18 is new positive evidence, but deliveries begin in 2028 and committed volume is not revenue. Conviction is low because actual cash, shipments and collections can change the assessment quickly."
         }
       }
     ]
@@ -10394,8 +10442,8 @@
     },
     "title": "Cameco 深度研究报告 - 核燃料循环对核电基荷叙事的上游约束检验",
     "titleEn": "Cameco Deep Research Report - Upstream Constraint Check on the Nuclear Baseload Story",
-    "summary": "Cameco 汇编的 11 月 30 日 UxC 与 TradeTech 均值为长期 98.50 美元/磅、现货 89.78 美元/磅。10 月末分别为 98.00 与 91.55 美元/磅。复算长期溢价由 6.45 升至 8.72 美元/磅。 长期报价指标上升，现货回落。公司实际实现价格和合同定价仍须查看同期申报。 2026-10-31 — 2026 Q3（季度截至 2026-09-30，2026-10-30 以 Form 6-K 发布）收入 6.19 亿加元、净利润 0.43 亿加元、调整后净亏损 0.02 亿加元、调整后 EBITDA 2.67 亿加元；铀分部权益产量 350 万磅、交付 560 万磅、平均实现价格 65.78 美元/磅（91.76 加元/磅）、调整后 EBITDA 1.79 亿加元。Westinghouse 权益份额净亏损 0.24 亿加元、调整后 EBITDA 1.43 亿加元，前九个月 4.27 亿加元，2026 年 3.70-4.30 亿美元权益份额指引维持。2026 年权益产量指引由 1,950-2,150 万磅收窄至 1,950-2,050 万磅（McArthur River/Key Lake 1,000-1,150 → 1,000-1,050 万磅权益），交付由 2,900-3,200 万磅收窄至 2,950-3,050 万磅，单位销售成本指引上调至 67.00-70.00 加元/磅；Key Lake 选厂检修停产延续至 Q4、新设施调试中。2026-09-30 交付承诺仍为 2026-2030 年年均约 2,800 万磅（2029-2030 低于均值）；Cameco 转载的 2026-09-30 长期价 96.50 美元/磅、现货 89.63 美元/磅。估值、价格锚、情景网格、立场与确信度仍按 2026-07-30 历史基础，Q3 实绩待 Mode B。",
-    "summaryEn": "Cameco’s November 30 averages of UxC and TradeTech data were US$98.50/lb long-term and US$89.78/lb spot, versus US$98.00 and US$91.55 at October month-end. The calculated term premium widened from US$6.45 to US$8.72/lb. The long-term benchmark rose while spot declined. Cameco’s realized price and contract terms require separate filings. 2026-10-31 — Q3 2026 (quarter ended 2026-09-30, furnished on Form 6-K 2026-10-30): revenue C$619M, net earnings C$43M, an adjusted net loss of C$2M and adjusted EBITDA of C$267M; the uranium segment produced 3.5M lb (our share), delivered 5.6M lb at an average realized price of US$65.78/lb (C$91.76/lb) and earned C$179M of adjusted EBITDA. Westinghouse contributed an our-share net loss of C$24M and adjusted EBITDA of C$143M (C$427M for nine months), with the US$370-430M our-share 2026 guide maintained. The 2026 production outlook was narrowed from 19.5-21.5M lb to 19.5-20.5M lb our share (McArthur River/Key Lake 10.0-11.5M to 10.0-10.5M lb our share), deliveries from 29-32M lb to 29.5-30.5M lb, and unit cost of sales guidance raised to C$67.00-70.00/lb; the Key Lake mill outage carried into Q4 with commissioning underway. Commitments at 2026-09-30 still average about 28M lb/year for 2026-2030 (2029-2030 below average); Cameco-reported prices at 2026-09-30 were US$96.50/lb long-term and US$89.63/lb spot. Valuation, the price anchor, the scenario grid, stance and conviction remain on the 2026-07-30 historical basis; Q3 actuals await Mode B.",
+    "summary": "2026-12-24 估值与立场更新：维持中性观察／中确信。按 2026-12-23 收盘 67.70 美元，市值 294.9 亿美元、企业价值 425.4 亿加元，为追溯调整后 EBITDA 的 24.2 倍。20/50/30 情景加权至 2028 年末为每股 73.07 美元，年化 +3.8%。市场对增长支付的溢价较 7 月收窄，但加权回报仍低于 8% 门槛。Q3 敏感性表把 2029／2030 年高现货实现价下调 3／2 美元/磅，满足一项监测条件，公司主要归因于一份合同的计价修正。新签合同条款与 Key Lake 停修进度仍待核。Westinghouse 与美国政府的最终协议若到 2026-12-31 仍未签署，将满足下调触发中的一项，届时需要重新评估。",
+    "summaryEn": "2026-12-24 valuation and stance update: neutral-watch, medium conviction maintained. At the 2026-12-23 close of US$67.70, equity value is US$29.49B and enterprise value is C$42.54B, or 24.2× trailing adjusted EBITDA. The 20/50/30 scenario grid implies US$73.07 at 2028 year-end, or +3.8% annualized. The premium paid for growth has narrowed since July, but the weighted return is still below the 8% hurdle. The Q3 sensitivity table lowered 2029/2030 high-spot realizations by US$3/2 per lb, which meets one monitoring condition; the company attributes it mainly to a pricing correction on one contract. New contract terms and the Key Lake outage remain open. If Westinghouse has no definitive agreement with the US government by 2026-12-31, one downgrade clause will be met and the stance will need reassessment.",
     "tags": [
       "核能",
       "铀",
@@ -10404,7 +10452,7 @@
     ],
     "category": "nuclear",
     "date": "2026-07-31",
-    "lastUpdate": "2026-12-23",
+    "lastUpdate": "2026-12-24",
     "file": "/invest/research/reports/view.html?id=cameco-2026",
     "markdownFiles": {
       "zh": "/invest/research/Cameco_深度研究报告_2026-07.md",
@@ -10414,16 +10462,17 @@
     "versionType": "initial",
     "versionLabel": "2026H1 Initial Coverage",
     "highlights": [
-      "Cameco 汇编的 11 月长期铀价较现货溢价扩大。",
-      "2026 Q3（2026-10-30 发布）：收入 6.19 亿加元、调整后 EBITDA 2.67 亿加元；铀实现价格 65.78 美元/磅；权益产量指引收窄至 1,950-2,050 万磅、交付 2,950-3,050 万磅，Key Lake 停修延续至 Q4；Westinghouse 3.70-4.30 亿美元权益份额指引维持；2026-09-30 长期价 96.50、现货 89.63 美元/磅",
-      "估值仍按 2026-07-30 历史基础；新实绩待 Mode B，价格、估值数字、立场和确信度未更新。"
+      "2026-12-23 收盘 67.70 美元，企业价值 425.4 亿加元，为追溯调整后 EBITDA 的 24.2 倍",
+      "20/50/30 情景加权至 2028 年末每股 73.07 美元，年化 +3.8%，维持中性观察、中确信",
+      "Q3 高现货实现价模拟值下调，满足一项监测条件；公司归因于一份合同的计价修正",
+      "Westinghouse 与美国政府的最终协议若到 2026-12-31 仍未签署，下调触发中的一项将满足"
     ],
     "chainLayer": "resources",
     "coverageTier": "full",
     "chainRole": "common-constraint",
     "stance": "neutral-watch",
     "conviction": "medium",
-    "priceAsOf": "2026-07-30",
+    "priceAsOf": "2026-12-23",
     "reportedPeriod": "Q3 2026",
     "related": [
       "oklo-2026",
@@ -10448,10 +10497,11 @@
           "en": "Reported 2026-07-31 pre-market (quarter ended 2026-06-30): net earnings C$25M, adjusted net earnings C$77M, adjusted EBITDA C$391M; six months C$156M / C$281M / C$899M. Uranium segment earnings before taxes C$170M on C$252M adjusted EBITDA, 7.1M lb delivered and 3.9M lb produced (our share); fuel services earnings before taxes C$30M on C$42M adjusted EBITDA, 3.0M kgU produced and 3.6M kgU sold. The 2026 outlook for uranium-segment average realized price, revenue and cost of sales and for consolidated revenue was raised on a higher UxC spot price and a stronger US-dollar assumption — consolidated revenue to C$3,320-3,570M from C$3,130-3,370M — while the production outlook is unchanged. The consolidated miss (US$0.13 adjusted EPS against a roughly US$0.26 consensus) is Westinghouse, which swung to a C$10M net loss to Cameco against roughly US$170M of Q2 2025 equity earnings from Dukovany. Graded within: this item's published trigger is a deterioration in realized price, deliveries or contracting against the Q1 sensitivity path, or a guidance cut — none of which happened. Realized prices improved, the uranium outlook was raised, and H1 deliveries of 14.9M lb track the unchanged 29-32M lb full-year guide. The consensus miss is a Westinghouse equity-earnings event and is graded on that item, not this one.",
           "zh": "2026-07-31 盘前发布（季度截至 2026-06-30）：净利润 0.25 亿加元、调整后净利润 0.77 亿加元、调整后 EBITDA 3.91 亿加元；上半年累计 1.56 亿 / 2.81 亿 / 8.99 亿加元。铀分部税前利润 1.70 亿加元、调整后 EBITDA 2.52 亿加元，交付 710 万磅、权益产量 390 万磅；燃料服务税前利润 0.30 亿加元、调整后 EBITDA 0.42 亿加元，产量 300 万 kgU、销量 360 万 kgU。2026 年铀分部平均实现价格、收入、销售成本指引与合并收入指引均上调，理由是 UxC 现货价上升与美元走强——合并收入由 31.30-33.70 亿上调至 33.20-35.70 亿加元；产量指引不变。合并层面不及预期（调整后每股 0.13 美元 vs 一致预期约 0.26 美元）源于 Westinghouse——本季给 Cameco 带来 0.10 亿加元净亏损，而 2025 Q2 曾因 Dukovany 贡献约 1.70 亿美元权益收益。　评级为阈内：本项发布的触发条件是实现价格、交付量或签约相对 Q1 敏感性路径恶化，或指引被下调——三者均未发生。实现价格改善、铀业务指引上调，上半年交付 1,490 万磅相对不变的全年 2,900-3,200 万磅指引进度正常。不及市场一致预期属 Westinghouse 权益收益事件，按该监测项评级，不计入本项。"
         },
-        "nextCheck": "2026 Q3 业绩与 MD&A（约 2026 年 11 月）/ Q3 2026 results and MD&A (around November 2026)",
-        "nextCheckDate": "2026-11",
+        "nextCheck": "Q4 业绩与 MD&A，计划于 2027-02-12 公布 / Q4 results and MD&A, scheduled for February 12, 2027",
+        "nextCheckDate": "2027-02-12",
         "reading": "within",
-        "readingAsOf": "2026-07-31"
+        "readingAsOf": "2026-07-31",
+        "readingNote": "本项保留二季度事件本身的阈内读数。若把年度指引一项延伸至 Q3，产量上限从 2,150 万降至 2,050 万磅、中值减少 50 万磅，下限及收入指引未变。 / The original Q2 event remains within. If the annual-guide clause also covers Q3, the production ceiling fell from 21.5M to 20.5M lb and the midpoint fell 0.5M lb, with the floor and revenue guidance unchanged."
       },
       {
         "id": "term-vs-spot-spread",
@@ -10487,12 +10537,13 @@
           "en": "the quarterly realized price fails to converge toward the long-term indicator as delivery years roll forward, or the company's refreshed sensitivity table lowers the 2029-2030 realizations at high spot prices"
         },
         "latest": {
-          "zh": "2026 Q1、Q2、Q3 的季度实现铀价分别为 66.21、67.79、65.78 美元/磅，对应季末长期价指标为 91.50、95.50、96.50 美元/磅。差额分别为 25.29、27.71、30.72 美元/磅（自算）。在现货 160 美元/磅的情景下，Q3 MD&A 将 2029 年和 2030 年的实现价估计从 Q2 的 101、106 美元/磅下调到 98、104 美元/磅。Cameco 主要归因于一份合同的计价方法更正。高现货情景下调触发原条件，结构化读数待复核。跨交付年度是否收敛仍待观察。",
-          "en": "Quarterly realized uranium prices in Q1, Q2 and Q3 2026 were US$66.21, US$67.79 and US$65.78/lb, against quarter-end long-term indicators of US$91.50, US$95.50 and US$96.50/lb. The derived gaps were US$25.29, US$27.71 and US$30.72/lb. At US$160/lb spot, the Q3 MD&A lowers the estimated realizations for 2029 and 2030 from US$101 and US$106/lb in Q2 to US$98 and US$104/lb. Cameco attributes the decreases primarily to a pricing-method correction for one contract. The high-spot revision meets the original trigger and the structured grade is pending review. Convergence across delivery years remains open."
+          "en": "At US$160/lb spot, the Q3 MD&A reduced modeled 2029 and 2030 realized prices from US$101 and US$106/lb to US$98 and US$104/lb. The respective US$3 and US$2 cuts meet the second clause as of 2026-10-30. Cameco attributes them primarily to a pricing calculation for one contract. The quarterly gap widened to US$30.72/lb in Q3, with convergence across delivery years still open.",
+          "zh": "在现货 160 美元/磅时，三季度 MD&A 将 2029、2030 实现价模拟值从 101、106 美元/磅下调至 98、104 美元/磅。分别下调 3、2 美元/磅，于 2026-10-30 满足第二项原条件。公司主要归因于一份合同的计价修正。三季度实现价差扩至 30.72 美元/磅，跨交付年是否收敛待观察。"
         },
         "nextCheck": "每季 MD&A 的实现价格与刷新后的敏感性表 / quarterly MD&A realized price and refreshed sensitivity table",
-        "reading": "unclear",
-        "readingAsOf": "2026-05-05"
+        "reading": "breached",
+        "readingAsOf": "2026-10-30",
+        "readingNote": "在现货 160 美元/磅时，三季度 MD&A 将 2029、2030 实现价模拟值从 101、106 美元/磅下调至 98、104 美元/磅。分别下调 3、2 美元/磅，于 2026-10-30 满足第二项原条件。公司主要归因于一份合同的计价修正。三季度实现价差扩至 30.72 美元/磅，跨交付年是否收敛待观察。 / At US$160/lb spot, the Q3 MD&A reduced modeled 2029 and 2030 realized prices from US$101 and US$106/lb to US$98 and US$104/lb. The respective US$3 and US$2 cuts meet the second clause as of 2026-10-30. Cameco attributes them primarily to a pricing calculation for one contract. The quarterly gap widened to US$30.72/lb in Q3, with convergence across delivery years still open."
       },
       {
         "id": "contract-book-depth",
@@ -10552,20 +10603,21 @@
           "zh": "三季度 MD&A 显示，Key Lake 选厂停修由第三季度延续至第四季度，新设施正在调试。2026 年权益产量指引由 1,950–2,150 万磅收窄至 1,950–2,050 万磅。 Cameco 将指引收窄归因于临近年底时生产时点更明确。二季度 MD&A 给出停修开始季度及较长的计划停修期，未列明确完工日。两项原条件所需的中断归因与计划完工日仍待证实，读数由阈内改为不明。 来源：https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20News%20Release.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf",
           "en": "The Q3 MD&A says the Key Lake mill outage carried into Q4, with new infrastructure being commissioned. The 2026 attributable production range narrowed from 19.5–21.5M lb to 19.5–20.5M lb. Cameco attributed the narrower range to greater certainty about production timing near year-end. The Q2 MD&A gave a start quarter and a longer planned outage without giving a completion date. The two original tests still lack disruption attribution and a planned completion date, respectively. The reading moves from within range to unclear. Sources: https://www.cameco.com/sites/default/files/documents/2026%20Q3%20MD%26A%2C%20FS%20%26%20Notes.pdf https://www.cameco.com/sites/default/files/documents/2026%20Q3%20News%20Release.pdf https://www.cameco.com/sites/default/files/documents/2026-Q2-MDA-FS-Notes_0.pdf"
         },
-        "nextCheck": "2026 Q3 业绩与任何运营更新公告 / Q3 2026 results and any operations update releases",
+        "nextCheck": "Q4 业绩与 MD&A，计划于 2027-02-12 公布 / Q4 results and MD&A, scheduled for February 12, 2027",
         "reading": "unclear",
         "readingAsOf": "2026-10-30",
-        "readingNote": "Cameco 将指引收窄归因于临近年底时生产时点更明确。二季度 MD&A 给出停修开始季度及较长的计划停修期，未列明确完工日。两项原条件所需的中断归因与计划完工日仍待证实，读数由阈内改为不明。 / Cameco attributed the narrower range to greater certainty about production timing near year-end. The Q2 MD&A gave a start quarter and a longer planned outage without giving a completion date. The two original tests still lack disruption attribution and a planned completion date, respectively. The reading moves from within range to unclear."
+        "readingNote": "Cameco 将指引收窄归因于临近年底时生产时点更明确。二季度 MD&A 给出停修开始季度及较长的计划停修期，未列明确完工日。两项原条件所需的中断归因与计划完工日仍待证实，读数由阈内改为不明。 / Cameco attributed the narrower range to greater certainty about production timing near year-end. The Q2 MD&A gave a start quarter and a longer planned outage without giving a completion date. The two original tests still lack disruption attribution and a planned completion date, respectively. The reading moves from within range to unclear.",
+        "nextCheckDate": "2027-02-12"
       }
     ],
     "stanceRationale": {
-      "zh": "以 88.23 美元（2026-07-30 收盘）计，市场已经把 CCJ 从 1 月 28 日的 134.09 美元下调了 34.2%，而同期铀现货月均价只从 94.28 美元降到 85.00 美元（约 −9.9%）——股权重估幅度约为商品的三倍半，因此单纯的『泡沫』论据已经弱了很多。但折价本身不等于机会：按截至 2026-06-30 的追溯十二个月计约 152x 追溯报告盈利、约 102x 追溯调整后净利润、约 29.9x 企业价值/追溯调整后 EBITDA，加上约 15.6x 2026 年指引收入与 0.19% 的股息率，仍然假设实现价格会按期向长期价收敛、Westinghouse 的能源部计划会转化。30/40/30 的对称网格是结论而不是骑墙：两侧差在时点与证据质量而非概率——支撑上行的一切（2029-2030 空档、95.50 美元的长期价、800 亿美元的 AP1000 计划）都标注在 2028 年之后且以尚未签署的合同为前提；支撑下行的一切（倍数、上调后中值仍低于上年的 2026 年收入指引、现货每涨 5 美元反而使调整后净利润下降、被撤回的 Westinghouse 五年展望）已经印在 2026 年的备案文件里。因此初始立场为中性观察而非偏多；是中性观察而非谨慎，则因为一级矿体与净现金资产负债表消除了『谨慎』本应隐含的下行尾部。",
-      "en": "At US$88.23 (2026-07-30 close) the market has already marked CCJ down 34.2% from US$134.09 on January 28, while the monthly average uranium spot price fell only from US$94.28 to US$85.00 (about -9.9%) - the equity de-rated roughly three and a half times as much as the commodity, so the simple froth argument is much weaker than it was. But the de-rating is not by itself an opportunity: ~152x trailing reported earnings, ~102x trailing adjusted net earnings and ~29.9x EV/trailing adjusted EBITDA on the twelve months ended 2026-06-30, plus ~15.6x guided 2026 revenue and a 0.19% dividend yield, still assume that realized prices converge toward the term price on schedule and that Westinghouse's DOE program converts. The symmetric 30/40/30 grid is the finding rather than a hedge: the two sides differ in timing and evidence quality, not probability - everything supporting the upside (the 2029-2030 slots, the US$95.50 term price, the US$80B AP1000 program) is dated 2028 or later and conditional on contracts not yet signed, while everything supporting the downside (the multiple, 2026 revenue guidance whose midpoint is still below the prior year even after being raised, adjusted net earnings falling when spot rises US$5/lb, the withdrawn five-year Westinghouse outlook) is already printed in filings dated 2026. Hence neutral-watch rather than constructive - and neutral-watch rather than cautious, because tier-one orebodies and a roughly net-cash balance sheet remove the downside tail a cautious rating should imply."
+      "zh": "按 2026-12-23 收盘 67.70 美元，市值 294.9 亿美元、企业价值 425.4 亿加元，为追溯调整后 EBITDA 的 24.2 倍。20/50/30 情景加权至 2028 年末为每股 73.07 美元，年化 +3.8%。市场对增长支付的溢价较 7 月收窄，但加权回报仍低于 8% 门槛。Q3 敏感性表把 2029／2030 年高现货实现价下调 3／2 美元/磅，满足一项监测条件，公司主要归因于一份合同的计价修正。新签合同条款与 Key Lake 停修进度仍待核。Westinghouse 与美国政府的最终协议若到 2026-12-31 仍未签署，将满足下调触发中的一项，届时需要重新评估。",
+      "en": "At the 2026-12-23 close of US$67.70, equity value is US$29.49B and enterprise value is C$42.54B, or 24.2× trailing adjusted EBITDA. The 20/50/30 scenario grid implies US$73.07 at 2028 year-end, or +3.8% annualized. The premium paid for growth has narrowed since July, but the weighted return is still below the 8% hurdle. The Q3 sensitivity table lowered 2029/2030 high-spot realizations by US$3/2 per lb, which meets one monitoring condition; the company attributes it mainly to a pricing correction on one contract. New contract terms and the Key Lake outage remain open. If Westinghouse has no definitive agreement with the US government by 2026-12-31, one downgrade clause will be met and the stance will need reassessment."
     },
     "stanceTriggers": {
       "upgrade": {
-        "zh": "长期价指标在 2027 年前守在 95 美元/磅以上，同时 Cameco 以带高上限的市场挂钩条款填满 2029-2030 空档、季度实现价格开始向长期价指标收敛，Westinghouse 签署与美国政府的最终协议并交付到 3.70-4.30 亿美元指引上沿或以上，且产量在 Key Lake 接入期间守住 1,950-2,150 万磅，则上调至偏多。",
-        "en": "Upgrade to constructive if the long-term indicator holds above US$95/lb into 2027 while Cameco fills its 2029-2030 slots at high-ceiling market-related terms and the quarterly realized price begins converging toward the term indicator, Westinghouse signs definitive US government agreements and delivers at or above the top of its US$370-430M guide, and production holds at 19.5-21.5M lb through the Key Lake tie-in.",
+        "zh": "长期价指标在 2027 年前守在 95 美元/磅以上，同时 Cameco 以带高上限的市场挂钩条款填满 2029-2030 空档、季度实现价格开始向长期价指标收敛，Westinghouse 签署与美国政府的最终协议并交付到 3.70-4.30 亿美元指引上沿或以上，且产量在 Key Lake 接入期间守住 1,950-2,150 万磅（设定时的原始基准，现行指引为 1,950-2,050 万磅），则上调至偏多。",
+        "en": "Upgrade to constructive if the long-term indicator holds above US$95/lb into 2027 while Cameco fills its 2029-2030 slots at high-ceiling market-related terms and the quarterly realized price begins converging toward the term indicator, Westinghouse signs definitive US government agreements and delivers at or above the top of its US$370-430M guide, and production holds at 19.5-21.5M lb (the original baseline; the current guide is 19.5-20.5M lb) through the Key Lake tie-in.",
         "monitoringIds": [
           "term-vs-spot-spread",
           "realized-vs-market-price-gap",
@@ -10574,8 +10626,8 @@
         ]
       },
       "downgrade": {
-        "zh": "Q2 或后续财报显示实现价格与合同签订相对已公布的敏感性路径恶化、长期价指标回落至现货附近、2029-2030 合同簿以基准递增定价填满、Westinghouse 指引被下调或其最终协议滑出 2026 年，或一次生产中断迫使下调 1,950-2,150 万磅指引，则下调至谨慎。",
-        "en": "Downgrade to cautious if the Q2 or a subsequent print shows realized price and contracting deteriorating against the published sensitivity path, the long-term indicator falls back toward spot, the 2029-2030 book fills at base-escalated pricing, Westinghouse guidance is cut or its definitive agreements slip past 2026, or a production disruption forces a cut to the 19.5-21.5M lb guide.",
+        "zh": "Q2 或后续财报显示实现价格与合同签订相对已公布的敏感性路径恶化、长期价指标回落至现货附近、2029-2030 合同簿以基准递增定价填满、Westinghouse 指引被下调或其最终协议滑出 2026 年，或一次生产中断迫使下调 1,950-2,150 万磅指引（设定时的原始基准，现行指引为 1,950-2,050 万磅），则下调至谨慎。",
+        "en": "Downgrade to cautious if the Q2 or a subsequent print shows realized price and contracting deteriorating against the published sensitivity path, the long-term indicator falls back toward spot, the 2029-2030 book fills at base-escalated pricing, Westinghouse guidance is cut or its definitive agreements slip past 2026, or a production disruption forces a cut to the 19.5-21.5M lb guide (the original baseline; the current guide is 19.5-20.5M lb).",
         "monitoringIds": [
           "q2-2026-print",
           "realized-vs-market-price-gap",
@@ -10591,6 +10643,17 @@
         "stance": "neutral-watch",
         "conviction": "medium",
         "price": 88.23
+      },
+      {
+        "date": "2026-12-24",
+        "stance": "neutral-watch",
+        "conviction": "medium",
+        "price": 67.7,
+        "priceAsOf": "2026-12-23",
+        "note": {
+          "zh": "按 2026-12-23 收盘 67.70 美元，市值 294.9 亿美元、企业价值 425.4 亿加元，为追溯调整后 EBITDA 的 24.2 倍。20/50/30 情景加权至 2028 年末为每股 73.07 美元，年化 +3.8%。市场对增长支付的溢价较 7 月收窄，但加权回报仍低于 8% 门槛。Q3 敏感性表把 2029／2030 年高现货实现价下调 3／2 美元/磅，满足一项监测条件，公司主要归因于一份合同的计价修正。新签合同条款与 Key Lake 停修进度仍待核。Westinghouse 与美国政府的最终协议若到 2026-12-31 仍未签署，将满足下调触发中的一项，届时需要重新评估。",
+          "en": "At the 2026-12-23 close of US$67.70, equity value is US$29.49B and enterprise value is C$42.54B, or 24.2× trailing adjusted EBITDA. The 20/50/30 scenario grid implies US$73.07 at 2028 year-end, or +3.8% annualized. The premium paid for growth has narrowed since July, but the weighted return is still below the 8% hurdle. The Q3 sensitivity table lowered 2029/2030 high-spot realizations by US$3/2 per lb, which meets one monitoring condition; the company attributes it mainly to a pricing correction on one contract. New contract terms and the Key Lake outage remain open. If Westinghouse has no definitive agreement with the US government by 2026-12-31, one downgrade clause will be met and the stance will need reassessment."
+        }
       }
     ]
   },
@@ -10794,8 +10857,8 @@
     "priceSymbol": "ALAB",
     "title": "Astera Labs 深度研究报告 - 机架级 fan-out 是否构成独立瓶颈的架构校验",
     "titleEn": "Astera Labs Deep Research Report - Architecture Check on Whether Rack-Scale Fan-Out Is a Distinct Bottleneck",
-    "summary": "2026-12-05 监测复核：Q3 最大直接客户占收入 53%（Q2 为 29%），超过约 35% 门槛；达到 10% 披露门槛的直接客户由四家减至三家，终端客户留存情况仍不明确。已发布的立场与确信度维持原判断。 2026-11-05 — Q3 10-Q 客户表列直接客户 A/B/C 为 53%/14%/10%，合计 77%；部分直接客户为制造伙伴，不能将字母跨文件匹配或视为终端需求。Note 9 披露单季权证冲减约 $18.1M，权益表精确值 $18.084M / 收入 $584.899M = 3.09%（比率为复算）。两条已发布门槛的数值腿成立；同一 Holder 的新权证不满足第二客户腿。此处记录事实，不构成新的立场或当前估值裁定。 2026-11-05 — Q3 2026 10-Q（0001736297-26-000045，2026-11-04 申报）：MD&A 把 GAAP 毛利率同比下降 390 个基点至 72.3% 归因于存货相关费用、制造费用上升和认股权证。存货 $200.9M（其中在制品 $160.7M；2025-12-31 为 $59.0M），经营现金流讨论称前九个月存货现金流调整 $139.1M 主要为支持预期需求。购买承诺 $163.6M，原文称也包括软件许可和云服务，未披露各类拆分。 2026-11-04 — Q3 2026（季度截至 2026-09-30；8-K Ex 99.1，2026-11-03）收入 $584.9M（环比 +49%、同比 +154%），指引 $540–560M；公司称 Scorpio 成为收入最大的产品家族；GAAP／非 GAAP 毛利率 72.3%／72.4%，GAAP／非 GAAP 营业利润率 30.6%／44.7%，GAAP／非 GAAP 摊薄 EPS $0.99／$1.32。Q4 2026 指引：收入 $730–750M、毛利率约 72%（GAAP 与非 GAAP）、非 GAAP 摊薄 EPS $1.62–1.66。 估值与立场仍按 2026-10-09 历史基础；Q3 实绩与新指引待 Mode B 重算，客户表与权证项未更新，价格、估值数字、立场和确信度本包未更新。",
-    "summaryEn": "2026-12-05 monitoring review: the largest direct customer accounted for 53% of Q3 revenue (29% in Q2), above the ~35% threshold. The number of direct customers at or above the 10% disclosure threshold fell from four to three. End-customer retention remains unresolved. The published stance and conviction are unchanged. 2026-11-05 — The Q3 10-Q lists direct customers A/B/C at 53%/14%/10%, 77% combined. Some direct customers are manufacturing partners; letters cannot be matched across filings or treated as end-customer demand. Note 9 reports about $18.1M of quarterly warrant contra-revenue; the equity statement gives $18.084M / revenue of $584.899M = 3.09% (ratio recomputed). The numerical legs of the two published thresholds are met; another warrant to the same Holder does not meet the second-customer leg. These are facts, not a new stance or current-valuation adjudication. 2026-11-05 — Q3 2026 10-Q (0001736297-26-000045, filed 2026-11-04): MD&A attributes the 390 bp YoY decline in GAAP gross margin to 72.3% to higher inventory-related charges, higher manufacturing overhead and the warrants. Inventory was $200.9M (work-in-progress $160.7M; $59.0M at 2025-12-31), and the cash-flow discussion says the $139.1M nine-month cash-flow inventory adjustment was primarily a build to support anticipated demand. Purchase commitments were $163.6M and also include software licenses and cloud services; no category breakdown is disclosed. 2026-11-04 — Q3 2026 (quarter ended 2026-09-30; 8-K Ex 99.1, 2026-11-03) revenue was $584.9M (+49% QoQ, +154% YoY) against guidance of $540-560M; the company says Scorpio became its largest product family by revenue; GAAP / non-GAAP gross margin 72.3% / 72.4%, GAAP / non-GAAP operating margin 30.6% / 44.7%, GAAP / non-GAAP diluted EPS $0.99 / $1.32. Q4 2026 guidance: revenue $730-750M, gross margin about 72% (GAAP and non-GAAP), non-GAAP diluted EPS $1.62-1.66. Valuation and stance remain on the 2026-10-09 historical basis; Q3 actuals and the new guidance await Mode B recomputation, the customer table and warrant items are not updated, and price, valuation figures, stance and conviction are not updated in this package.",
+    "summary": "2026-12-24 估值与立场更新。立场由回避上调至谨慎，确信度由中降为低。10 月定为回避时，企业价值 $58.12B，20/50/30 情景终值折现后低于当时价值 34.8%。按 12 月 23 日收盘 $211.97，企业价值降至 $35.670B，同一网格折现值 $37.902B 比现价高 6.3%，三年年化约 +10.2%；把权重移到 10/50/40 则低 12.5%，年化约 +3.3%。负偏斜已不足以支持回避。没有上调更多，是因为 Q3 最大直接客户占比 53%、权证冲减占收入 3.09% 都超过已发布门槛，原“回到谨慎”条件中权证冲减回落到约 2% 以下这一项没有满足。本次调整由价格重估推动，不代表这些风险已经解除。",
+    "summaryEn": "2026-12-24 valuation and stance update. The stance moves from bearish-avoid to cautious, and conviction from medium to low. When the avoid call was set in October, enterprise value was $58.12B and the discounted 20/50/30 scenario value was 34.8% below it. At the December 23 close of $211.97, enterprise value is $35.670B. The same grid discounts to $37.902B, 6.3% above it, or about +10.2% annualized over three years. Shifting weights to 10/50/40 gives 12.5% below, or about +3.3% annualized. The negative skew no longer supports avoidance. The stance does not move further because the largest direct customer at 53% of Q3 revenue and warrant contra-revenue at 3.09% both exceed their published thresholds, and the warrant leg of the original return-to-cautious condition (below about 2%) is not met. This change is driven by price and does not mean those risks are resolved.",
     "tags": [
       "AI基础设施",
       "芯片互连",
@@ -10804,7 +10867,7 @@
     ],
     "category": "tech",
     "date": "2026-07-31",
-    "lastUpdate": "2026-12-22",
+    "lastUpdate": "2026-12-24",
     "file": "/invest/research/reports/view.html?id=alab-2026",
     "markdownFiles": {
       "zh": "/invest/research/Astera_Labs_深度研究报告_2026-07.md",
@@ -10814,19 +10877,19 @@
     "versionType": "incremental",
     "versionLabel": "2026H1 + 2026-10-11 Independent Review",
     "highlights": [
-      "Q3 2026（2026-11-03 发布）：收入 $584.9M（+154%），高于 $540–560M 指引；公司称 Scorpio 成为收入最大的产品家族",
-      "毛利率：非 GAAP 72.4%（Q2 为 73.7%），Q4 指引约 72%；未低于约 70%。10-Q 把 GAAP 毛利率下降归因于存货费用、制造费用和认股权证，未提新折让",
-      "Q4 指引：收入 $730–750M、非 GAAP 摊薄 EPS $1.62–1.66",
-      "Q3 10-Q：最大直接客户占比 53%，超过约 35% 门槛；单季权证冲减 $18.084M，占收入 3.09%（复算）；待独立立场复核，估值未重锚",
-      "估值仍按 2026-10-09 历史基础；新实绩／指引待 Mode B，价格、估值数字、立场和确信度未更新。"
+      "2026-12-23 收盘 $211.97，EV $35.670B，为 TTM 收入 22.92 倍；由回避上调至谨慎，确信度由中降为低",
+      "10 月 20/50/30 网格折现值 $37.902B，比现 EV 高 6.3%，年化约 +10.2%；偏熊权重 10/50/40 下年化约 +3.3%",
+      "Q3 收入 $584.899M（同比 +153.7%），非 GAAP 毛利率 72.4%；公司称 Scorpio 成为收入最大的产品家族",
+      "Q4 指引：收入 $730–750M、两口径毛利率约 72%、非 GAAP 摊薄 EPS $1.62–1.66",
+      "最大直接客户占比 53%，单季权证冲减占收入 3.09%，两项均超过已发布门槛"
     ],
     "chainLayer": "interconnect",
     "coverageTier": "full",
     "chainRole": "architecture-check",
-    "stance": "bearish-avoid",
-    "conviction": "medium",
-    "priceAsOf": "2026-10-09",
-    "reportedPeriod": "Q3 2026 / 2026-10-09 valuation anchor",
+    "stance": "cautious",
+    "conviction": "low",
+    "priceAsOf": "2026-12-23",
+    "reportedPeriod": "Q3 2026",
     "related": [
       "broadcom-2026",
       "marvell-2026",
@@ -10852,10 +10915,10 @@
           "zh": "Q3 2026（8-K Ex 99.1，2026-11-03）收入 $584.9M（同比 +154%、环比 +49%），公司称 Scorpio 爬升至大批量生产并成为收入最大的产品家族；稿内没有产品线收入金额。Q4 指引 $730–750M。",
           "en": "Q3 2026 (8-K Ex 99.1, 2026-11-03) revenue was $584.9M (+154% YoY, +49% QoQ); the company says Scorpio ramped to high-volume production and became its largest product family by revenue; the release gives no product-line revenue amount. Q4 guidance is $730-750M."
         },
-        "nextCheck": "2026 Q3 财报与 Scorpio 产品结构 / Q3 2026 earnings and Scorpio mix",
+        "nextCheck": "Q4／FY2026 财报，日期待公司公布 / Q4 and FY2026 results, date not yet announced",
         "reading": "within",
         "readingAsOf": "2026-11-03",
-        "nextCheckDate": "2026-11",
+        "nextCheckDate": "2027-02",
         "readingNote": "同比增速远高于约 40%，Scorpio 最大产品家族为发行人陈述（无金额）。 / YoY growth is far above ~40%; Scorpio being the largest family is an issuer statement without amounts."
       },
       {
@@ -10874,10 +10937,10 @@
           "zh": "Q3 2026 GAAP／非 GAAP 毛利率 72.3%／72.4%（Q2：73.3%／73.7%），Q4 指引约 72%，未低于约 70%。10-Q（2026-11-04 申报）MD&A 把 GAAP 毛利率同比下降 390 个基点归因于存货相关费用、制造费用上升和认股权证，没有提到认股权证以外的新折让；这是公司的归因，不能证明不存在其他定价让步。",
           "en": "Q3 2026 GAAP / non-GAAP gross margin was 72.3% / 72.4% (Q2: 73.3% / 73.7%), and Q4 guidance is about 72%, so it is not below about 70%. The 10-Q (filed 2026-11-04) MD&A attributes the 390 bp YoY GAAP decline to higher inventory-related charges, higher manufacturing overhead and the warrants, and mentions no new discount beyond the warrants; this is the issuer's attribution and does not prove that no other pricing concession exists."
         },
-        "nextCheck": "每季毛利率与 Q3 指引兑现情况 / quarterly gross margin and delivery against the Q3 guide",
+        "nextCheck": "Q4／FY2026 财报，日期待公司公布 / Q4 and FY2026 results, date not yet announced",
         "reading": "unclear",
         "readingAsOf": "2026-11-04",
-        "nextCheckDate": "2026-11",
+        "nextCheckDate": "2027-02",
         "readingNote": "两季低于约 70% 的腿未成立；新结构性折让腿缺少可证伪的披露。 / The two-quarter-below-70% leg is not met; the new-structural-discount leg lacks falsifying disclosure."
       },
       {
@@ -10896,11 +10959,11 @@
           "zh": "Q3 10-Q（2026-11-04 申报）：三家直接客户占单季收入 53%／14%／10%，合计 77%。Q2 有四家达到 10% 披露门槛，分别为 29%／25%／15%／13%，合计 82%。最大客户占比由 29% 升至 53%，超过约 35% 门槛。达到披露门槛的客户数减少一家；匿名申报表和制造伙伴说明不足以识别哪一家客户退出集中度表或确认终端客户流失。",
           "en": "Q3 10-Q (filed 2026-11-04): three direct customers accounted for 53%/14%/10% of quarterly revenue, 77% combined. Q2 had four at the 10% disclosure threshold or higher (29%/25%/15%/13%, 82% combined). The largest share rose from 29% to 53%, above the ~35% threshold. The disclosed count fell by one; the anonymous tables and manufacturing-partner disclosure leave the identity of any customer who dropped out and actual end-customer retention unresolved."
         },
-        "nextCheck": "每季 10-Q 集中度表 / quarterly 10-Q concentration table",
-        "nextCheckDate": "2026-11",
+        "nextCheck": "FY2026 10-K 集中度表 / the concentration table in the FY2026 10-K",
+        "nextCheckDate": "2027-02",
         "reading": "breached",
-        "readingAsOf": "2026-08-05",
-        "readingNote": "结构化评级仍引用 2026-08-05 的 Q2 记录。2026-11-04 申报的 Q3 集中度读数列于上方，评级日期待独立复核。 / The structured grade still cites the 2026-08-05 Q2 record. The Q3 concentration reading filed on 2026-11-04 is shown above. Its grade date is pending independent review."
+        "readingAsOf": "2026-11-04",
+        "readingNote": "最大直接客户占比 53%，超过约 35%。达到 10% 披露门槛的客户由四家降至三家，匿名披露无法识别具体退出者或终端客户留存。 / The largest direct customer was 53%, above ~35%. The disclosed count at or above 10% fell from four to three; the anonymous tables leave the identity of any exiting customer and end-customer retention unresolved."
       },
       {
         "id": "customer-warrant-contra-revenue",
@@ -10918,11 +10981,11 @@
           "zh": "Q3 10-Q（2026-11-04 申报）：权益变动表列单季权证冲减收入 $18.084M，占列报收入 $584.899M 的 3.09%（以冲减前收入为分母则为 3.00%），两种口径均超过约 2% 门槛。附注 9 披露截至 9 月 30 日，1,866,936 股对应权证已归属并可行权，另有 27,272 股很可能归属，Holder 尚未行权。申报将 2026 年 2 月采购挂钩权证列为发给同一 Holder，未证实向第二家客户发行。",
           "en": "Q3 10-Q (filed 2026-11-04): the equity statement records $18.084M of quarterly warrant contra-revenue, 3.09% of $584.899M reported revenue (3.00% of revenue before the reduction). Both ratios exceed the ~2% threshold. Note 9 reports warrants covering 1,866,936 vested and exercisable shares and 27,272 shares probable of vesting at September 30, with no exercise by the Holder. The filing identifies the same Holder as the recipient of the February 2026 purchase-linked warrant and provides no confirmation of issuance to a second customer."
         },
-        "nextCheck": "每季现金流量表的权证冲减收入行与毛利率 / quarterly warrant contra-revenue line in the cash-flow statement and gross margin",
-        "nextCheckDate": "2026-11",
+        "nextCheck": "Q4 财报与 10-K 的权证冲减金额 / warrant contra-revenue in Q4 results and the 10-K",
+        "nextCheckDate": "2027-02",
         "reading": "breached",
-        "readingAsOf": "2026-08-05",
-        "readingNote": "结构化评级仍引用 2026-08-05 的 Q2 裁定。2026-11-04 申报的 Q3 数字再次证实同一门槛已触发，供独立复核。 / The structured grade still cites the Q2 adjudication dated 2026-08-05. Q3 figures filed on 2026-11-04 confirm the same threshold was exceeded and are available for independent review."
+        "readingAsOf": "2026-11-04",
+        "readingNote": "权益变动表 $18.084M ÷ 列报收入 $584.899M = 3.09%，冲减前口径为 3.00%，两者超过约 2%。附注 9 的 2 月发行对象仍是同一 Holder。 / Equity statement contra-revenue of $18.084M divided by $584.899M of reported sales is 3.09%, or 3.00% before the reduction, both above ~2%. Note 9 identifies the same Holder for the February warrant."
       },
       {
         "id": "scale-up-socket-absorption",
@@ -10962,7 +11025,7 @@
           "en": "Note 5 of the Q2 and Q3 Forms 10-Q: June-end total inventory was $113.781M, including $98.694M of work in process. September-end total inventory was $200.893M, including $160.735M of work in process, up 76.6% and 62.9% respectively from June (calculated from the filings). The company says it built inventory primarily to support anticipated demand. The $163.595M in Q3 purchase commitments also includes software licenses and cloud services, without a category breakdown. Allocation, materially longer lead times, or a customer cluster delay due to an interconnect-chip shortage remain unverified."
         },
         "nextCheck": "Astera 与同层竞争者每季的供应与交期口径 / quarterly supply and lead-time commentary from Astera and its peers",
-        "nextCheckDate": "2026-11",
+        "nextCheckDate": "2027-02",
         "reading": "unclear",
         "readingAsOf": "2026-11-04",
         "readingNote": "存货余额不能证明配额或交期变化。 / Inventory balances do not establish allocation or lead-time changes."
@@ -10980,23 +11043,24 @@
           "en": "EV/forward revenue stays above ~30x while year-over-year growth decelerates below ~40% (downgrade evidence), or compresses below ~20x while growth holds above 60% (upgrade evidence)"
         },
         "latest": {
-          "zh": "$342.21（10-09 收盘）、最新披露 173,485,104 股（07-31）与 06-30 净现金 $1.253B：EV $58.12B，48.4x TTM 收入，30.9-32.3x 本报告自估 CY2026E $1.801-1.881B（中点 31.6x）。Q2 YoY 104.5%，未触发增速低于约 40% 且倍数高于约 30x 的联合条件；也未触发约 20x 上调条件。within 不表示便宜，现有权证条件另行已触发。",
-          "en": "$342.21 (Oct 9 close), latest disclosed 173,485,104 shares (July 31) and June 30 net cash of $1.253B: EV $58.12B, 48.4x TTM revenue and 30.9-32.3x our own CY2026E revenue of $1.801-1.881B (31.6x midpoint). Q2 YoY growth of 104.5% does not meet the combined <~40% growth / >~30x multiple condition, nor is the ~20x upgrade condition met. Within does not mean inexpensive; the separate warrant condition has fired."
+          "zh": "2026-12-23 收盘 $211.97。按 Q3 10-Q 披露的 10 月 31 日在外股数与 9 月 30 日净现金计算，EV $35.670B、TTM 收入 22.92 倍，CY2026E 中点收入 17.61 倍（已申报前九个月加 Q4 指引）。Q3 同比增速 153.7%。2027 年收入没有公司指引，前瞻倍数无法确认。",
+          "en": "The 2026-12-23 close was $211.97. October 31 shares and September 30 net cash from the Q3 10-Q imply $35.670B EV, 22.92x TTM sales and 17.61x CY2026E midpoint sales (filed nine months plus Q4 guidance). Q3 revenue grew 153.7% year over year. There is no company guidance for 2027 revenue, so a forward multiple cannot be confirmed."
         },
-        "nextCheck": "每季价格账本与 Q2/Q3 收入实绩 / quarterly price ledger and Q2/Q3 revenue actuals",
-        "nextCheckDate": "2026-11",
-        "reading": "within",
-        "readingAsOf": "2026-10-09"
+        "nextCheck": "Q4 2026 财报与 2027 年指引 / Q4 2026 results and 2027 guidance",
+        "nextCheckDate": "2027-02",
+        "reading": "unclear",
+        "readingAsOf": "2026-12-23",
+        "readingNote": "增速低于约 40% 的下调条件未成立。17.61 倍低于约 20 倍，但 CY2026E 已含九个月实绩，不能当作前瞻倍数。 / The below-~40% growth condition was not met. 17.61x is below ~20x, but CY2026E already includes nine months of actuals and is not a true forward multiple."
       }
     ],
     "stanceRationale": {
-      "zh": "权证冲减 2.60% 已触发既有单季约 2% 降级条件，而客户表减少只说明直接客户跨越披露门槛，不能证实终端客户流失。以 $342.21、EV $58.12B（48.4x TTM、31.6x 自估 CY2026E 中点）计，20/50/30 情景中点给出约 $47.75B 的三年终值 EV，按 8% 折现约 $37.90B，比当前 EV 低约 34.8%。这是主观情景检验而非目标价。104.5% Q2 增长、Q3 $540-560M 指引和 Scorpio 爬坡支持牛市反证，但不足以消除客户让利与集成风险；下调回避，维持中确信。",
-      "en": "Warrant contra-revenue of 2.60% fires the existing quarterly ~2% downgrade condition; the smaller direct-customer table does not establish end-customer loss. At $342.21 and EV of $58.12B (48.4x TTM, 31.6x our own CY2026E midpoint), the 20/50/30 scenario midpoints imply ~$47.75B of three-year terminal EV, or ~$37.90B discounted at 8%, about 34.8% below current EV. This is a subjective scenario test, not a price target. Q2 growth of 104.5%, Q3 guidance of $540-560M and the Scorpio ramp support the bull countercase but do not remove customer give-back and integration risk: bearish-avoid, medium conviction."
+      "zh": "立场由回避上调至谨慎，确信度由中降为低。10 月定为回避时，企业价值 $58.12B，20/50/30 情景终值折现后低于当时价值 34.8%。按 12 月 23 日收盘 $211.97，企业价值降至 $35.670B，同一网格折现值 $37.902B 比现价高 6.3%，三年年化约 +10.2%；把权重移到 10/50/40 则低 12.5%，年化约 +3.3%。负偏斜已不足以支持回避。没有上调更多，是因为 Q3 最大直接客户占比 53%、权证冲减占收入 3.09% 都超过已发布门槛，原“回到谨慎”条件中权证冲减回落到约 2% 以下这一项没有满足。本次调整由价格重估推动，不代表这些风险已经解除。",
+      "en": "The stance moves from bearish-avoid to cautious, and conviction from medium to low. When the avoid call was set in October, enterprise value was $58.12B and the discounted 20/50/30 scenario value was 34.8% below it. At the December 23 close of $211.97, enterprise value is $35.670B. The same grid discounts to $37.902B, 6.3% above it, or about +10.2% annualized over three years. Shifting weights to 10/50/40 gives 12.5% below, or about +3.3% annualized. The negative skew no longer supports avoidance. The stance does not move further because the largest direct customer at 53% of Q3 revenue and warrant contra-revenue at 3.09% both exceed their published thresholds, and the warrant leg of the original return-to-cautious condition (below about 2%) is not met. This change is driven by price and does not mean those risks are resolved."
     },
     "stanceTriggers": {
       "upgrade": {
-        "zh": "回到谨慎需权证冲减单季回落到约 2% 以下、非 GAAP 毛利率不低于约 70%，且有 Scorpio 实际收入结构/增长证据；进一步至中性观察仍需 2027 收入按期兑现、最大客户低于约 25%、毛利率回到约 75% 以上，且 EV/前瞻收入低于约 20x 后重算情景偏度。价格下跌本身不证明条件成熟。",
-        "en": "Return to cautious requires quarterly warrant contra-revenue below ~2%, non-GAAP gross margin at or above ~70%, and actual Scorpio mix/growth evidence. A further move to neutral-watch still requires timely 2027 revenue conversion, the largest customer below ~25%, gross margin above ~75%, and EV/forward revenue below ~20x with a recomputed scenario skew. A price decline alone does not establish these conditions.",
+        "zh": "上调至中性观察需同时满足：权证冲减占收入比单季回落到约 2% 以下、非 GAAP 毛利率不低于约 70%、最大直接客户占比连续两个季度低于约 35%，且公司披露 Scorpio 实际收入或 2027 年收入指引，重算后的情景加权年化不低于 8%。价格下跌本身不证明这些条件成熟。",
+        "en": "Move to neutral-watch only if all of the following hold: warrant contra-revenue falls below about 2% of revenue in a quarter, non-GAAP gross margin is at least about 70%, the largest direct customer is below about 35% for two consecutive quarters, and the company discloses actual Scorpio revenue or 2027 revenue guidance, with the refreshed scenario grid returning at least 8% annualized. A lower price alone does not satisfy these conditions.",
         "monitoringIds": [
           "revenue-growth-and-scorpio-mix",
           "gross-margin-trajectory",
@@ -11007,8 +11071,8 @@
         ]
       },
       "downgrade": {
-        "zh": "既有单季权证冲减约 2% 条件已在 Q2 以 2.60% 兑现，2026-10-11 据此及当前情景负偏度下调回避。维持/强化回避的反证检查：同比增长低于约 40%、非 GAAP 毛利率持续低于约 70%、重大平台明确吸收独立 retiming/PCIe 交换，或最大直接客户超过约 35%。客户表减少仅为观察警报，不单独证明终端客户流失。",
-        "en": "The existing quarterly ~2% warrant condition fired at 2.60% in Q2; the 2026-10-11 review downgrades to bearish-avoid on that evidence and current negative scenario skew. Further adverse checks are YoY growth below ~40%, sustained non-GAAP gross margin below ~70%, confirmed absorption of discrete retiming/PCIe switching by a major platform, or the largest direct customer above ~35%. A smaller customer table is an observation alert, not standalone proof of end-customer loss.",
+        "zh": "满足任一条件即下调至回避：同比收入增长低于约 40%；非 GAAP 毛利率连续两个季度低于约 70%；权证冲减占收入比单季超过约 5%；最大直接客户占比超过约 60%，或其订单明显减少；重大平台明确吸收独立 retiming/PCIe 交换；或股价升至 $281 以上而情景假设不变（20/50/30 网格的零回报临界价约为 $281.05）。",
+        "en": "Move to bearish-avoid if any one of the following holds: year-over-year revenue growth falls below about 40%; non-GAAP gross margin is below about 70% for two consecutive quarters; warrant contra-revenue exceeds about 5% of revenue in a quarter; the largest direct customer exceeds about 60% or its orders fall materially; a major platform explicitly absorbs standalone retiming or PCIe switching; or the price rises above $281 with scenario assumptions unchanged (the break-even price on the 20/50/30 grid is about $281.05).",
         "monitoringIds": [
           "revenue-growth-and-scorpio-mix",
           "gross-margin-trajectory",
@@ -11030,6 +11094,17 @@
         "stance": "bearish-avoid",
         "conviction": "medium",
         "price": 342.21
+      },
+      {
+        "date": "2026-12-24",
+        "stance": "cautious",
+        "conviction": "low",
+        "price": 211.97,
+        "priceAsOf": "2026-12-23",
+        "note": {
+          "zh": "立场由回避上调至谨慎，确信度由中降为低。10 月定为回避时，企业价值 $58.12B，20/50/30 情景终值折现后低于当时价值 34.8%。按 12 月 23 日收盘 $211.97，企业价值降至 $35.670B，同一网格折现值 $37.902B 比现价高 6.3%，三年年化约 +10.2%；把权重移到 10/50/40 则低 12.5%，年化约 +3.3%。负偏斜已不足以支持回避。没有上调更多，是因为 Q3 最大直接客户占比 53%、权证冲减占收入 3.09% 都超过已发布门槛，原“回到谨慎”条件中权证冲减回落到约 2% 以下这一项没有满足。本次调整由价格重估推动，不代表这些风险已经解除。",
+          "en": "The stance moves from bearish-avoid to cautious, and conviction from medium to low. When the avoid call was set in October, enterprise value was $58.12B and the discounted 20/50/30 scenario value was 34.8% below it. At the December 23 close of $211.97, enterprise value is $35.670B. The same grid discounts to $37.902B, 6.3% above it, or about +10.2% annualized over three years. Shifting weights to 10/50/40 gives 12.5% below, or about +3.3% annualized. The negative skew no longer supports avoidance. The stance does not move further because the largest direct customer at 53% of Q3 revenue and warrant contra-revenue at 3.09% both exceed their published thresholds, and the warrant leg of the original return-to-cautious condition (below about 2%) is not met. This change is driven by price and does not mean those risks are resolved."
+        }
       }
     ]
   },
@@ -11482,8 +11557,8 @@
     "priceSymbol": "PLTR",
     "title": "Palantir 深度研究报告 - AI 应用变现跑通了，但价格在跟倍数赛跑",
     "titleEn": "Palantir Deep Research Report - Application-Layer AI Monetization Works, but the Price Is Racing the Multiple",
-    "summary": "2026-11-04 — Q3 10-Q（0001321655-26-000048，申报日 2026-11-03）：公司称截至 2026-09-30 对美国与英国递延所得税资产维持全额估值备抵，并称未来有合理可能释放全部或部分；国际（Rest of world）收入 $376.2M（同比 +26.0%），占总收入 16%（上年同期 25%）。 2026-11-03 — Q3 2026（季度截至 2026-09-30；8-K Ex 99.1，2026-11-02 盘后）收入 $2,313.4M（同比 +96%、环比 +20%）；美国商业 $984M（同比 +148%、环比 +29%）首次超过美国政府 $953M（同比 +96%、环比 +18%）；美国商业 TCV $1.463B（同比 +11%），总 TCV $2.918B（同比 +6%）；美国商业 RDV $6.517B（同比 +79%、环比 +4%）。GAAP／调整后营业利润率 47%／62%，调整后自由现金流 $1.216B（利润率 53%）。FY2026 指引上调至收入 $8.530–8.534B、美国商业逾 $3.559B（至少 +143%）、调整后营业利润 $5.245–5.249B、调整后自由现金流 $4.8–5.0B；Q4 收入指引 $2.649–2.653B。 估值与立场仍按 2026-08-03 历史基础；Q3 实绩与新指引待 Mode B 重算，价格、估值数字、立场和确信度本包未更新。",
-    "summaryEn": "2026-11-04 — Q3 10-Q (0001321655-26-000048, filing date 2026-11-03): the company says it maintained a full valuation allowance on its U.S. and U.K. deferred tax assets as of 2026-09-30, and that there is a reasonable possibility of releasing all or a portion in the future; international (rest of world) revenue was $376.2M (+26.0% YoY), 16% of total revenue (25% a year earlier). 2026-11-03 — Q3 2026 (quarter ended 2026-09-30; 8-K Ex 99.1, released after the 2026-11-02 close) revenue was $2,313.4M (+96% YoY, +20% QoQ); US commercial $984M (+148% YoY, +29% QoQ) exceeded US government $953M (+96% YoY, +18% QoQ) for the first time; US commercial TCV was $1.463B (+11% YoY) and total TCV $2.918B (+6% YoY); US commercial RDV was $6.517B (+79% YoY, +4% QoQ). GAAP / adjusted operating margin was 47% / 62% and adjusted free cash flow $1.216B (53% margin). FY2026 guidance was raised to revenue of $8.530-8.534B, US commercial above $3.559B (at least +143%), adjusted operating income of $5.245-5.249B and adjusted free cash flow of $4.8-5.0B; the Q4 revenue guide is $2.649-2.653B. Valuation and stance remain on the 2026-08-03 historical basis; Q3 actuals and the new guidance await Mode B recomputation, and price, valuation figures, stance and conviction are not updated in this package.",
+    "summary": "2026-12-24 估值与立场更新。立场由谨慎下调至回避，中确信。以 $207.83 计，市值相当于 FY2026 收入指引中值的 58.7 倍、追溯 GAAP 稀释盈利的 145.7 倍。Q3 收入同比增长 96%，GAAP 营业利润率 46.9%，经营仍然很强。问题在价格：2027 年末三种情景为 $230.82 / $160.04 / $96.94，牛市也只有 +11.1%，基准 −23.0%，熊市 −53.4%，加权 $161.57，低于收盘价 22.3%。新旧四种权重与口径的结果都在 −21.9% 至 −31.4% 之间。美国商业剩余合同价值（RDV）增速在 Q2、Q3 连续两季低于收入，满足原监测条件中的 RDV 分项；按新签合同总额（TCV）则只有 Q3 低于收入。RDV 放缓是本次下调的依据之一，主要依据仍是估值。经营强劲、股本增幅仅 1.09%、GAAP 营业利润率 46.9% 是反方证据，也是确信度不设为高的原因。股价回到 $161 附近、加权回报不再为负，或 FY2027 收入指引达到 $15.0B 且合同增速重新快于收入，立场应重新评估。",
+    "summaryEn": "2026-12-24 valuation and stance update. The stance moves from cautious to bearish-avoid, medium conviction. At $207.83, Palantir trades at 58.7× FY2026 guided revenue and 145.7× trailing GAAP diluted earnings. Q3 revenue grew 96% with a 46.9% GAAP operating margin, so operations remain very strong. The problem is price. The year-end 2027 scenarios are $230.82 / $160.04 / $96.94: the bull case returns only +11.1%, the base case −23.0% and the bear case −53.4%, for a weighted $161.57, 22.3% below the close. Across the old and new grids and weights the result ranges from −21.9% to −31.4%. US commercial remaining deal value (RDV) grew more slowly than revenue in both Q2 and Q3, which meets the RDV part of the original monitoring condition. On new bookings measured by total contract value (TCV), only Q3 trailed revenue. Slower RDV growth is one factor in the downgrade; valuation is the main one. Strong operations, 1.09% share growth and a 46.9% GAAP operating margin are the counter-evidence and the reason conviction is not high. The stance should be re-examined if the price returns to about $161, where the weighted return is no longer negative, or if FY2027 revenue guidance reaches $15.0B with contract growth again ahead of revenue.",
     "tags": [
       "AI基础设施",
       "AI应用层",
@@ -11492,7 +11567,7 @@
     ],
     "category": "tech",
     "date": "2026-08-04",
-    "lastUpdate": "2026-11-28",
+    "lastUpdate": "2026-12-24",
     "file": "/invest/research/reports/view.html?id=pltr-2026",
     "markdownFiles": {
       "zh": "/invest/research/Palantir_深度研究报告_2026-08.md",
@@ -11502,18 +11577,18 @@
     "versionType": "initial",
     "versionLabel": "2026H1 Initial Coverage",
     "highlights": [
-      "Q3 2026（2026-11-02 盘后发布）：收入 $2,313.4M（+96%），美国商业 $984M（+148%）首次超过美国政府 $953M（+96%）；国际（10-Q 地理表）$376.2M（+26.0%，占 16%）",
-      "订单：美国商业 TCV $1.463B（+11%），明显低于上季 +153%；美国商业 RDV $6.517B（+79%、环比 +4%）",
-      "盈利：GAAP／调整后营业利润率 47%／62%，调整后自由现金流 $1.216B（利润率 53%）；所得税费用 $13.56M 对税前利润 $1,148.0M；10-Q 称截至 9-30 对美英递延所得税资产维持全额估值备抵",
-      "FY2026 指引上调至收入 $8.530–8.534B、美国商业逾 $3.559B（至少 +143%）；Q4 收入指引 $2.649–2.653B",
-      "估值仍按 2026-08-03 历史基础；新实绩／指引待 Mode B，价格、估值数字、立场和确信度未更新。"
+      "2026-12-23 收盘 $207.83，为 FY2026 收入指引中值的 58.7 倍、追溯 GAAP 稀释盈利的 145.7 倍，由谨慎下调至回避，中确信",
+      "2027 年末情景 $230.82 / $160.04 / $96.94，加权 $161.57，低于收盘价 22.3%",
+      "Q3 收入 $2.313B（+96%），美国商业 $984M（+148%），国际 $376.222M（+26.0%）",
+      "美国商业剩余合同价值增速连续两季低于收入；新签合同总额仅 Q3 低于收入",
+      "FY2026 收入指引 $8.530–8.534B，调整后自由现金流指引 $4.8–5.0B"
     ],
     "chainLayer": "demand-risk",
     "coverageTier": "full",
     "chainRole": "dashboard",
-    "stance": "cautious",
+    "stance": "bearish-avoid",
     "conviction": "medium",
-    "priceAsOf": "2026-08-03",
+    "priceAsOf": "2026-12-23",
     "reportedPeriod": "Q3 2026",
     "related": [
       "microsoft-2026",
@@ -11539,9 +11614,11 @@
           "zh": "2026 Q3 美国商业收入 $984M（同比 +148%），总收入 $2,313.411M，高于 Q2 给出的 $2,160–2,164M 指引。美国商业剩余合同价值（RDV）在 Q2、Q3 分别同比 +124%、+79%，两季均低于同口径收入增速 +149%、+148%；美国商业合同总额（TCV）分别 +153%、+11%，只有 Q3 低于收入增速。",
           "en": "Q3 2026 US commercial revenue was $984M (+148% YoY). Total revenue of $2,313.411M exceeded the $2,160–2,164M guide issued with Q2 results. US commercial remaining deal value (RDV) grew 124% and 79% YoY in Q2 and Q3, below US commercial revenue growth of 149% and 148% in both quarters. US commercial total contract value (TCV) grew 153% and 11%, trailing revenue growth only in Q3."
         },
-        "nextCheck": "2026 Q3 财报（2026 年 11 月初）/ Q3 2026 earnings (early Nov 2026)",
-        "nextCheckDate": "2026-11",
-        "readingNote": "RDV 连续两季低于收入增速，命中原监测条件的 RDV 分项；TCV 只低一季（Q2 TCV +153% 快于收入 +149%）。美国商业增速仍高于约 60%，总收入高于指引。立场规则所称订单增速是否包含 RDV 属估值与立场判断，交由 Mode B 评估，本次 Mode A 不改动。 / RDV meets the RDV leg of the original two-quarter monitoring test. TCV trails for one quarter only (Q2 TCV growth of 153% was above revenue growth of 149%). US commercial growth remains above ~60% and total revenue exceeded guidance. Whether the stance rule’s bookings measure includes RDV is a valuation and stance judgement for Mode B; Mode A leaves it untouched."
+        "nextCheck": "Q4 2026 财报与 FY2027 指引 / Q4 2026 results and FY2027 guidance",
+        "nextCheckDate": "2027-02",
+        "readingNote": "RDV 连续两季低于美国商业收入增速，触发原监测分项。TCV 仅 Q3 低于收入。美国商业增速仍高于约 60%，总收入超指引。 / RDV trailed US commercial revenue growth in both quarters and meets the monitoring test. TCV trailed in Q3 only. Growth stayed above ~60% and total revenue beat guidance.",
+        "reading": "breached",
+        "readingAsOf": "2026-11-03"
       },
       {
         "id": "valuation-allowance-tax-transition",
@@ -11559,11 +11636,11 @@
           "zh": "Q3 2026 10-Q（申报日 2026-11-03）：公司称截至 2026-09-30 对美国与英国递延所得税资产维持全额估值备抵，并称未来有合理可能释放全部或部分。Q3 税前利润 $1,148.0M、所得税费用 $13.56M，约 1.18%。",
           "en": "Q3 2026 10-Q (filed 2026-11-03): the company says it maintained a full valuation allowance on its U.S. and U.K. deferred tax assets as of 2026-09-30, and that there is a reasonable possibility of releasing all or a portion in the future. Q3 pre-tax income was $1,148.0M and the tax provision $13.56M, about 1.18%."
         },
-        "nextCheck": "每季 10-Q 税务附注，下次为 2026 年 11 月初 / Quarterly 10-Q tax footnote, next early Nov 2026",
-        "nextCheckDate": "2026-11",
+        "nextCheck": "FY2026 10-K 税务附注 / FY2026 10-K tax footnote",
+        "nextCheckDate": "2027-02",
         "reading": "within",
         "readingAsOf": "2026-11-03",
-        "readingNote": "10-Q 明确截至期末未释放备抵，trigger 的释放事件尚未发生。 / The 10-Q states the allowance was still maintained at period end, so the release event in the trigger has not occurred."
+        "readingNote": "Q3 10-Q 截至期末仍维持全额备抵，释放事件未发生。 / The Q3 10-Q shows that a full allowance remained in place at period end, so the release event had not occurred."
       },
       {
         "id": "sbc-dilution-intensity",
@@ -11581,9 +11658,11 @@
           "zh": "2026 Q3 股权激励费用 $318.889M，占收入 13.78%（Q2 为 13.70%，上年同期为 14.59%，均为推算）。10-Q 封面 A/B/F 三类普通股合计 24.095 亿股（10 月 26 日），同比约 +1.09%（上年 10 月 27 日）。前九个月普通股回购 $1.5M。",
           "en": "Q3 2026 stock-based compensation was $318.889M, or 13.78% of revenue (13.70% in Q2 and 14.59% a year earlier, derived). Class A, B and F common shares on the 10-Q cover totaled 2.4095B on October 26, up about 1.09% from October 27, 2025. Nine-month common-stock repurchases were $1.5M."
         },
-        "nextCheck": "每季现金流量表与股本披露 / Quarterly cash-flow statement and share-count disclosure",
-        "nextCheckDate": "2026-11",
-        "readingNote": "股权激励占比环比未降、仍高于约 13%，但同比下降。原监测条件未指定比较期间，保留两种比较。封面流通股同比低于 3%，未命中股数与回购的组合条件。 / SBC intensity remained above ~13% and did not decline sequentially, while it fell year over year. The original monitor does not specify the comparison period. Cover-page shares grew below 3% YoY, so the combined share-count and buyback test did not fire."
+        "nextCheck": "Q4 2026 现金流量表与股本披露 / Q4 2026 cash-flow statement and share-count disclosure",
+        "nextCheckDate": "2027-02",
+        "readingNote": "13.78% 高于约 13%，高于 Q2 的 13.70%，低于 2025 Q3 的 14.59%。环比非下降分项成立。封面股数同比 +1.09%，低于 3%，股数与回购组合分项未命中。 / 13.78% exceeds ~13% and Q2’s 13.70% while below Q3 2025’s 14.59%. The sequential non-decline leg applies. Cover-page share growth of 1.09% is below 3%, so the combined share and repurchase leg does not apply.",
+        "reading": "breached",
+        "readingAsOf": "2026-11-03"
       },
       {
         "id": "international-inflection",
@@ -11601,11 +11680,11 @@
           "zh": "Q3 2026 10-Q 地理表（申报日 2026-11-03）：国际（Rest of world）收入 $376.2M（同比 +26.0%），占总收入 16%（上年同期 25%）。公司按客户总部或机构所在地划分。",
           "en": "Q3 2026 10-Q geographic table (filed 2026-11-03): international (rest of world) revenue was $376.2M (+26.0% YoY), 16% of total revenue (25% a year earlier). The company attributes revenue by customer headquarters or agency location."
         },
-        "nextCheck": "每季分部披露与欧洲商业客户数 / Quarterly segment disclosure and European commercial customer counts",
-        "nextCheckDate": "2026-11",
-        "reading": "unclear",
+        "nextCheck": "Q4 2026 分部披露 / Q4 2026 segment disclosure",
+        "nextCheckDate": "2027-02",
+        "reading": "within",
         "readingAsOf": "2026-11-03",
-        "readingNote": "增速未破约 50%；+26.0% 低于已发布的「30% 出头」区间，字面区间未命中，是否算确认「仅美国」论点留待完整裁定。 / Growth did not break above ~50%; +26.0% sits below the published low-30s band, so the literal band is not met and whether it confirms the US-only thesis is left to a full adjudication."
+        "readingNote": "国际增速 +26.0%，收入占比由 25.3% 降至 16.3%。+26.0% 未突破约 50%，也低于「30% 出头」字面区间。 / International growth was +26.0% and its revenue share dropped from 25.3% to 16.3%. Growth falls short of ~50% and lies below the literal low-30s band."
       },
       {
         "id": "government-concentration",
@@ -11630,13 +11709,13 @@
       }
     ],
     "stanceRationale": {
-      "zh": "这是一个估值与倍数风险的判断，不是对生意质量的判断——本书其他 cautious 结论（Oracle 的负自由现金流、Nebius 的杠杆、MiniMax 的模型层商品化）都源于生意本身有问题，而这门生意没有：现金 $92 亿对债务 $2.12 亿、每季 GAAP 盈利、47% GAAP 营业利润率、Rule of 40 155%，是本书最强的经营答卷。问题在价格：以 2026-08-03 收盘 $125.65 计约 107 倍追溯 GAAP 盈利（还原 1.3% 有效税率后约 134 倍）、约 48.9 倍追溯收入；以盘后指示价 $144.42 计为约 123 倍与约 56.2 倍——两个锚点指向同一结论。决定性证据是它自己的历史：2025-11-03 至 2026-06-25 股价跌 48%，同期季度增速却从 63% 加速到 85%，倍数压缩快于生意复利。30/40/30 网格把预期差读为负向。",
-      "en": "This is a valuation and multiple-risk call, not a business-quality call. Every other cautious verdict in this book (Oracle's negative free cash flow, Nebius's leverage, MiniMax's model-layer commoditization) rests on something being wrong with the business; nothing is wrong with this one - $9.2B of cash against $212M of debt, GAAP-profitable every quarter, a 47% GAAP operating margin, and a Rule of 40 score of 155% make it the strongest operating print in the book. The problem is the price: ~107x trailing GAAP earnings at the 2026-08-03 close of $125.65 (~134x once the ~1.3% effective tax rate is normalized) and ~48.9x trailing sales; ~123x and ~56.2x at the $144.42 post-market indication - both anchors reach the same verdict. The decisive evidence is the stock's own history: it fell 48% between 2025-11-03 and 2026-06-25 while quarterly growth accelerated from 63% to 85%, because the multiple compressed faster than the business compounded. The 30/40/30 grid reads the expectation gap as negative."
+      "zh": "立场由谨慎下调至回避，中确信。以 $207.83 计，市值相当于 FY2026 收入指引中值的 58.7 倍、追溯 GAAP 稀释盈利的 145.7 倍。Q3 收入同比增长 96%，GAAP 营业利润率 46.9%，经营仍然很强。问题在价格：2027 年末三种情景为 $230.82 / $160.04 / $96.94，牛市也只有 +11.1%，基准 −23.0%，熊市 −53.4%，加权 $161.57，低于收盘价 22.3%。新旧四种权重与口径的结果都在 −21.9% 至 −31.4% 之间。美国商业剩余合同价值（RDV）增速在 Q2、Q3 连续两季低于收入，满足原监测条件中的 RDV 分项；按新签合同总额（TCV）则只有 Q3 低于收入。RDV 放缓是本次下调的依据之一，主要依据仍是估值。经营强劲、股本增幅仅 1.09%、GAAP 营业利润率 46.9% 是反方证据，也是确信度不设为高的原因。股价回到 $161 附近、加权回报不再为负，或 FY2027 收入指引达到 $15.0B 且合同增速重新快于收入，立场应重新评估。",
+      "en": "The stance moves from cautious to bearish-avoid, medium conviction. At $207.83, Palantir trades at 58.7× FY2026 guided revenue and 145.7× trailing GAAP diluted earnings. Q3 revenue grew 96% with a 46.9% GAAP operating margin, so operations remain very strong. The problem is price. The year-end 2027 scenarios are $230.82 / $160.04 / $96.94: the bull case returns only +11.1%, the base case −23.0% and the bear case −53.4%, for a weighted $161.57, 22.3% below the close. Across the old and new grids and weights the result ranges from −21.9% to −31.4%. US commercial remaining deal value (RDV) grew more slowly than revenue in both Q2 and Q3, which meets the RDV part of the original monitoring condition. On new bookings measured by total contract value (TCV), only Q3 trailed revenue. Slower RDV growth is one factor in the downgrade; valuation is the main one. Strong operations, 1.09% share growth and a 46.9% GAAP operating margin are the counter-evidence and the reason conviction is not high. The stance should be re-examined if the price returns to about $161, where the weighted return is no longer negative, or if FY2027 revenue guidance reaches $15.0B with contract growth again ahead of revenue."
     },
     "stanceTriggers": {
       "upgrade": {
-        "zh": "美国商业增速在 FY2027 守住约 100% 以上且国际增速拐头至约 50% 以上、调整后营业利润率维持 ≥60%、股权激励降至收入的约 10% 以下，且前瞻市销率企稳而非继续压缩，则上调至 neutral-watch；若杀估值把上述基本面带到约 25 倍前瞻市销率以下，则上调至 constructive。",
-        "en": "US commercial growth holds above ~100% into FY2027 with international inflecting above ~50%, adjusted operating margin holds >=60%, SBC falls below ~10% of revenue, and the forward sales multiple stabilizes rather than continuing to compress - upgrade to neutral-watch; and to constructive if a de-rate delivers those fundamentals below ~25x forward sales.",
+        "zh": "满足任一条件即上调至谨慎：（1）5 个交易日平均收盘价回落至 $161 或以下，且情景网格假设不变（届时 $161.57 的加权回报不再为负）；（2）公司给出的 FY2027 收入指引达到或超过 $15.0B，且美国商业剩余合同价值增速重新不低于收入增速。进一步上调至中性观察需要股价在情景假设不变时回落至 $149 或以下，或重算后的加权年化不低于 8%。",
+        "en": "Move to cautious if either of the following holds: (1) the 5-trading-day average close falls to $161 or below with the scenario grid assumptions unchanged (the $161.57 weighted value would then no longer imply a loss); (2) company guidance for FY2027 revenue is at or above $15.0B and US commercial remaining deal value again grows at least as fast as revenue. A further move to neutral-watch requires a price of $149 or below with scenario assumptions unchanged, or a rebuilt grid returning at least 8% annualized.",
         "monitoringIds": [
           "us-commercial-growth-vs-guide",
           "international-inflection",
@@ -11645,8 +11724,8 @@
         ]
       },
       "downgrade": {
-        "zh": "美国商业增速跌破约 60% 而倍数仍在约 30 倍前瞻市销率之上、估值备抵转回叠加常态税率暴露出显著更慢的 GAAP EPS 增长、美国商业订单增速连续两个季度低于收入增速，或政府预算/政策事件损害占比 42% 的政府基本盘，则下调至 bearish-avoid。",
-        "en": "US commercial growth decelerates below ~60% while the multiple is still above ~30x forward sales, a valuation-allowance release plus a normalized tax rate exposes materially slower GAAP EPS growth, US commercial bookings growth runs below revenue growth for two consecutive quarters, or a government-budget or policy event impairs the 42% government base - downgrade to bearish-avoid.",
+        "zh": "当前已为最低立场。以下任一情况会强化回避判断：美国商业同比增速跌破约 60%；估值备抵转回并叠加常态税率，使 GAAP EPS 增长明显放慢；美国商业 TCV 与剩余合同价值增速同时连续两个季度低于收入；或政府预算、政策事件损害政府业务。",
+        "en": "This is already the lowest stance. Any of the following would reinforce it: US commercial growth falls below about 60% year over year; a valuation-allowance release plus a normalized tax rate materially slows GAAP EPS growth; US commercial TCV and remaining deal value growth both trail revenue for two consecutive quarters; or a government budget or policy event impairs the government business.",
         "monitoringIds": [
           "us-commercial-growth-vs-guide",
           "valuation-allowance-tax-transition",
@@ -11661,6 +11740,17 @@
         "stance": "cautious",
         "conviction": "medium",
         "price": 144.42
+      },
+      {
+        "date": "2026-12-24",
+        "stance": "bearish-avoid",
+        "conviction": "medium",
+        "price": 207.83,
+        "priceAsOf": "2026-12-23",
+        "note": {
+          "zh": "立场由谨慎下调至回避，中确信。以 $207.83 计，市值相当于 FY2026 收入指引中值的 58.7 倍、追溯 GAAP 稀释盈利的 145.7 倍。Q3 收入同比增长 96%，GAAP 营业利润率 46.9%，经营仍然很强。问题在价格：2027 年末三种情景为 $230.82 / $160.04 / $96.94，牛市也只有 +11.1%，基准 −23.0%，熊市 −53.4%，加权 $161.57，低于收盘价 22.3%。新旧四种权重与口径的结果都在 −21.9% 至 −31.4% 之间。美国商业剩余合同价值（RDV）增速在 Q2、Q3 连续两季低于收入，满足原监测条件中的 RDV 分项；按新签合同总额（TCV）则只有 Q3 低于收入。RDV 放缓是本次下调的依据之一，主要依据仍是估值。经营强劲、股本增幅仅 1.09%、GAAP 营业利润率 46.9% 是反方证据，也是确信度不设为高的原因。股价回到 $161 附近、加权回报不再为负，或 FY2027 收入指引达到 $15.0B 且合同增速重新快于收入，立场应重新评估。",
+          "en": "The stance moves from cautious to bearish-avoid, medium conviction. At $207.83, Palantir trades at 58.7× FY2026 guided revenue and 145.7× trailing GAAP diluted earnings. Q3 revenue grew 96% with a 46.9% GAAP operating margin, so operations remain very strong. The problem is price. The year-end 2027 scenarios are $230.82 / $160.04 / $96.94: the bull case returns only +11.1%, the base case −23.0% and the bear case −53.4%, for a weighted $161.57, 22.3% below the close. Across the old and new grids and weights the result ranges from −21.9% to −31.4%. US commercial remaining deal value (RDV) grew more slowly than revenue in both Q2 and Q3, which meets the RDV part of the original monitoring condition. On new bookings measured by total contract value (TCV), only Q3 trailed revenue. Slower RDV growth is one factor in the downgrade; valuation is the main one. Strong operations, 1.09% share growth and a 46.9% GAAP operating margin are the counter-evidence and the reason conviction is not high. The stance should be re-examined if the price returns to about $161, where the weighted return is no longer negative, or if FY2027 revenue guidance reaches $15.0B with contract growth again ahead of revenue."
+        }
       }
     ]
   },
@@ -12096,7 +12186,7 @@
     "priceSymbol": "ONDS",
     "title": "Ondas Inc. 深度研究报告 - 用股权买来的收入增长与一台仍在运转的稀释机器",
     "titleEn": "Ondas Inc. Deep Research Report - Revenue Growth Bought with Equity and a Dilution Machine Still Running",
-    "summary": "12 月 9 日 8-K 披露，Ondas 以现金和股票完成 Aran Defense 收购，为此发行 5,019,533 股普通股，并提交覆盖其潜在转售的招股补充文件。收购对价仍须按营运资金、现金、负债及交易费用等项目作交割后调整。 申报确认交易发股。分母仍需以同一时点的在外股数和 DZYNE 递延股份口径核对，之后才能更新十二个月股本增长。 两份 10-Q 封面分别披露 2025 年和 2026 年 11 月 10 日在外普通股 368,459,664 股和 591,442,459 股。同比增加 60.52%，超过在外股数监控项的 25% 阈值。 Ondas 11 月 23 日股东信重申 FY2026 营收至少 5.50 亿美元和 FY2027 初步目标至少 11 亿美元，均不含新增收购。管理层称拟大幅放缓新增收购，提高资本投放门槛，优先投入交付、整合和营运资本。 2026-11-16 事实补充（证据日 2026-11-12）：2026-11-12 业绩稿：Q3 2026 收入约 $167.5M，超过原 $140M 下沿；FY2026 目标从 $525–550M 调为至少 $550M，非下调，原两条负面腿均未满足，reading=within。公司口径 backlog $835M、新订单 $214M；Q4 收入目标逾 $250M，FY2027 目标至少 $1.1B，均为前瞻而非已确认收入；backlog 不等于 GAAP RPO 或可随时回收的现金。 Q3 2026 公司称假设当前组合在两期均持有，备考同口径有机同比增长 64%，高于原 30% 下限，按该公司口径 reading=within；不是报告收入的同比 16 倍。该 64% 是管理层定义/计算的指标，本单元未取得逐收购组合的可独立重建分子与分母，因此不把它当独立核数后的有机增速，亦不用于判定 DZYNE 独立质量。 Q3 2026 调整后现金经营费用 $118.7M÷收入 $167.5M≈70.9%（按披露四舍五入数自算），调整后 EBITDA 亏损 $59.7M；GAAP 经营亏损 $189.5M。本季比率低于 80%，但原触发条件点名 Q4 2026，不能用 Q3 代替 Q4 成熟判定，故 unclear。管理层仍预计 Q4 经营平台层面 EBITDA 盈亏平衡，全公司目标提前至 Q3 2027；均不是已实现利润，且平台与全公司口径不能混用。 以上仅为指定监测项的事实更新。下文旧期事实按其原日期保留，不代表已核实所有监测项为当前期；估值沿用已发布的 2026-09-18 历史锚，当前资本及财务分母待 Mode B，已发布立场及确信度不变。 历史摘要：2026-09-21 首次覆盖，锚定 2026-09-18 收盘 $7.39。以 581,241,996 股（10-Q 封面 2026-08-11 的 570,552,341 股 + 2026-09-14 Gate/Bron 对价股 10,689,655 股）计市值 $4,295.4M，备考现金 $940.665M、有息负债仅 $6.408M，企业价值 $3,495.2M，对应 TTM（$174.103M）EV/Sales 20.08x、FY2026 指引中值（$537.5M）EV/Sales 6.50x。核心发现：报告口径上半年收入增长 +1,172.5%，但备考同口径只有 +112.4%——增长的绝大部分是买来的；全年 $525-550M 目标在上半年 $133.894M、Q3 指引 $140-155M 之下，隐含第四季度必须做到 $251.1-261.1M。Ondas Networks 已于 2026-01-16 去合并（保留约 47.5% 权益），公司现在只有一个报告分部。上半年 GAAP 净利 +$273.073M 由认股权证公允价值收益 $404.8M 等非经营项主导，同期经营亏损 -$205.617M、经营现金流 -$137.379M、股权激励 $88.753M（占收入 66.3%）。情景权重 30/40/30 加权年化回报 -6.8%，低于 8%-10% 要求回报 14.8-16.8 个百分点，立场谨慎/中确信。",
+    "summary": "2026-12-24 估值与立场更新：维持谨慎／中确信。ONDS 12 月 23 日收于 $4.70，较 9 月 18 日研究锚低 36.4%。两年同为 11 月 10 日的 10-Q 封面股数同比增加 60.52%，超过 25% 稀释阈值，下调条件已满足。以新收盘价重算，原 30/40/30 网格加权每股价值 $5.86，年化 +7.59%；更新退出股数后为 $5.75，年化 +6.90%，已低于 8% 门槛，但仍为正。熊市情景累计损失约 71.4%，牛市约 +109%，两侧都很宽。经营证据偏正面：Q3 收入 $167.489M 高于指引，12 月 23 日和 24 日又先后披露约 $60M 的欧洲合同与上限 $500M 的美国陆军反无人机 IDIQ 合同，后者的实际收入取决于后续订单。计入稀释后，加权回报仍为正，因此维持谨慎、中等确信，不下调至回避。",
     "tags": [
       "国防科技",
       "无人机",
@@ -12105,7 +12195,7 @@
     ],
     "category": "tech",
     "date": "2026-09-21",
-    "lastUpdate": "2026-12-09",
+    "lastUpdate": "2026-12-24",
     "coverageTier": "full",
     "file": "/invest/research/reports/view.html?id=onds-2026",
     "markdownFiles": {
@@ -12113,22 +12203,13 @@
       "en": "/invest/research/Ondas_Holdings_Deep_Research_Report_2026-09.md"
     },
     "highlights": [
-      "Ondas 完成 Aran Defense 收购并披露发股数量。",
-      "Ondas Q3：收入 $167.5M；同口径增长为公司估计，Q4 经营杠杆仍待验证",
-      "市场数据（2026-09-18 收盘）：股价 $7.39、市值 $4,295.4M、企业价值 $3,495.2M；52 周盘中区间 $4.95-$15.28，距 2026-01-08 的 $14.01 收盘高点回撤 47.3%",
-      "增长来源拆解：H1 2026 报告收入 $133.894M（+1,172.5%），但备考同口径 $156.583M vs $73.737M 仅 +112.4%；Q2 收入 $83.772M（环比 +67.1%）",
-      "指引算术：FY2026 目标 $525-550M，在 H1 $133.894M 与 Q3 指引 $140-155M 之下，隐含 Q4 须做到 $251.1-261.1M（较 Q3 再增 68.5%-79.4%）",
-      "分部变更：Ondas Networks 于 2026-01-16 去合并、确认收益 $51.5M，保留约 47.5% 权益（2026-06-30 账面 $26.802M）；公司现仅有一个报告分部",
-      "GAAP 净利是会计产物：H1 归属股东净利 +$273.073M 由认股权证公允价值净收益 $404.8M、去合并收益 $51.5M、Indo 取得损失 -$46.2M 主导；同期经营亏损 -$205.617M",
-      "现金与烧钱：2026-06-30 现金＋受限现金＋短期投资 $1,392.965M，扣 Q3 并购现金 $322.3M 与 Gate/Bron $130.0M 后备考 $940.665M；H1 经营现金流 -$137.379M，Q2 单季 -$86.081M",
-      "稀释：在外股数 15 个月 +181.2%（206,732,666 → 581,241,996）；全口径摊薄 955,350,116 股（1.64x），授权上限 1,200,000,000 股仅剩 244,649,884 股空间；2027-01-04 另须交付 44,999,998 股 DZYNE 递延对价",
-      "权证：October 2025 的 73,920,000 份（行权价 $20.00）与 January 2026 的 121,580,548 份（行权价 $28.00）在三个情景退出价下均不行权；认股权证负债 $1,043,740 千美元不计入 EV",
-      "治理：CEO 于 2026-02-11 获授 13,500,000 份 RSU（按当日收盘 $9.23 计约 $124.6M，占当时股本 2.88%），而 FY2025 薪酬总额仅 $426,066；2025-06 以来 35 份 Form 4 中代码-P 公开市场买入为 0 笔，代码-S 卖出 3,826,090 股约 $44.31M，其中 Brock 的 $36.55M 经脚注核实为归属/换股代扣税，但原董事 Stern 850,000 股（约 $6.73M）无代扣税脚注、属清仓式自主减持，卖出后 16 天辞任；审计师自 FY2026 由 RRBB 更替为 BDO USA, P.C.（FY2023/FY2024 审计意见含持续经营疑虑段，FY2025 干净）",
-      "质量红旗：商誉 $661,362 千美元＋无形 $583,268 千美元＝总资产 41.6%（DZYNE 再带来 $493,460 千美元）；客户 A 占 Q2 收入 40%、应收 43%；H1 股权激励 $88.753M＝收入 66.3%；未确认股权激励费用合计约 $403.9M（期权 $101.7M／2.55 年 ＋ RSU $302.2M／2.32 年），零新增授予也须入账",
-      "在手订单为公司自定义口径：2026-06-30 报告 $613M、含 DZYNE/Cyberhawk 备考 $757M（2025 年底 $68M），业绩稿未定义 backlog，10-Q 全文无 GAAP 剩余履约义务披露",
-      "估值：情景 30/40/30 加权每股价值 $5.86（-20.7%），3.28 年年化 -6.8%，低于 8%-10% 门槛 14.8-16.8 个百分点；放宽退出倍数得 -0.9%、放宽收入路径得 +1.0%，仍不达标 ⇒ 谨慎 / 中确信"
+      "2026-12-23 收盘 $4.70；更新股数后的网格加权 $5.75，年化 +6.90%，熊市情景每股 $1.35，维持谨慎、中确信",
+      "两份 10-Q 封面 11 月 10 日股数同比 +60.52%，超过 25% 稀释阈值",
+      "Q3 营收 $167.489M，季度经营现金流 −$140.648M；FY2026 目标至少 $550M，FY2027 初步目标至少 $1.1B",
+      "12 月 23 日与 24 日披露约 $60M 欧洲合同与上限 $500M 的美国陆军反无人机 IDIQ 合同",
+      "Q3 商誉和无形资产占总资产 62.72%；季末流动资金 $788.873M，不含受限现金"
     ],
-    "summaryEn": "The December 9 Form 8-K reports completion of the cash-and-stock acquisition of Aran Defense and issuance of 5,019,533 Ondas common shares covered by a resale prospectus supplement. The consideration remains subject to post-closing adjustment for working capital, cash, indebtedness and transaction expenses. The filing establishes transaction issuance. A consistent outstanding-share denominator and the treatment of deferred DZYNE shares are still needed for an updated twelve-month dilution comparison. The two Form 10-Q covers show 368,459,664 and 591,442,459 common shares outstanding on November 10, 2025 and November 10, 2026 respectively. The calculated 60.52% increase exceeds the monitor’s 25% threshold. Ondas’s November 23 shareholder letter reaffirmed revenue targets of at least $550 million for FY2026 and an initial $1.1 billion for FY2027, excluding additional acquisitions. Management intends to substantially slow new acquisitions, raise approval thresholds and prioritize delivery, integration and working capital. November 16, 2026 factual addendum (evidence dated November 12): The November 12, 2026 release reports approximately $167.5M of Q3 revenue, above the original $140M floor, and raises the FY2026 target from $525-550M to at least $550M. Neither original adverse leg is met, so within. Company-defined backlog is $835M with $214M of new orders. Targets of more than $250M Q4 revenue and at least $1.1B FY2027 revenue are forward-looking, not recognized revenue; backlog is not GAAP RPO or immediately collectible cash. For Q3 2026 management reports 64% pro forma organic YoY growth assuming the current portfolio was owned in both periods, above the original 30% floor: within on that issuer-defined basis. It is not the roughly sixteen-fold reported-revenue comparison. The 64% is management-defined and calculated; this unit does not have independently reconstructible numerator and denominator for each acquisition cohort, and does not present it as an independently recomputed organic rate or proof of DZYNE standalone quality. Q3 2026 adjusted cash operating expense of $118.7M divided by revenue of $167.5M is approximately 70.9% (derived from rounded disclosures); adjusted EBITDA was a $59.7M loss and GAAP operating loss $189.5M. The ratio is below 80% this quarter, but the original condition explicitly names Q4 2026: Q3 does not mature that future-period test, so unclear. Management still targets Q4 platform-level EBITDA break-even and moves company-wide break-even forward to Q3 2027. Neither is achieved profit, and platform and consolidated scopes are not interchangeable. This is a factual update of the named monitoring items only. Older facts below retain their original dates and do not certify all monitoring as current. Valuation retains the published 2026-09-18 historical anchor; current capital and financial denominators await Mode B. The published stance and conviction are unchanged. Historical summary: Initial coverage dated 2026-09-21, anchored on the 2026-09-18 close of $7.39. On 581,241,996 shares (570,552,341 from the 10-Q cover dated 2026-08-11 plus 10,689,655 Gate/Bron consideration shares issued 2026-09-14) the market capitalization is $4,295.4M; with pro forma cash of $940.665M and only $6.408M of interest-bearing debt, enterprise value is $3,495.2M, or 20.08x TTM revenue of $174.103M and 6.50x the FY2026 guidance midpoint of $537.5M. Core finding: reported first-half revenue grew 1,172.5% but pro forma same-portfolio growth was only 112.4% - almost all of the growth was purchased; and the $525-550M full-year target, against first-half revenue of $133.894M and Q3 guidance of $140-155M, implies a fourth quarter of $251.1-261.1M. Ondas Networks was deconsolidated on 2026-01-16 (a roughly 47.5% stake is retained) and the company now reports a single segment. First-half GAAP net income of +$273.073M is dominated by non-operating items including a $404.8M warrant fair-value gain, against an operating loss of $205.617M, operating cash flow of -$137.379M and stock-based compensation of $88.753M (66.3% of revenue). The 30/40/30 scenario grid weights to -6.8% annualized, 14.8 to 16.8 points below the 8%-10% required return: cautious, medium conviction.",
+    "summaryEn": "2026-12-24 valuation and stance update: cautious, medium conviction maintained. ONDS closed at $4.70 on December 23, 36.4% below the September 18 research anchor. The same-day November cover counts rose 60.52% YoY, exceeding the 25% dilution threshold, so the downgrade condition is met. At the new close, the original 30/40/30 grid gives $5.86 per share and +7.59% annualized. Updating the exit share counts gives $5.75 and +6.90% annualized, now below the 8% hurdle but still positive. The bear case loses about 71.4% and the bull case gains about +109%, a wide two-sided range. Operating evidence leans positive: Q3 revenue of $167.489M beat guidance, and on December 23 and 24 the company announced a European contract of about $60M and a U.S. Army counter-drone IDIQ contract with a $500M ceiling, where actual revenue depends on later delivery orders. With dilution counted, the weighted return is still positive, so the stance stays cautious with medium conviction rather than moving to bearish-avoid.",
     "period": "2026H2",
     "versionType": "initial",
     "versionLabel": "2026H2 Initial Coverage",
@@ -12136,8 +12217,8 @@
     "isCurrent": true,
     "stance": "cautious",
     "conviction": "medium",
-    "priceAsOf": "2026-09-18",
-    "reportedPeriod": "Q3 2026 selected operating monitoring / 2026-09-18 valuation frame",
+    "priceAsOf": "2026-12-23",
+    "reportedPeriod": "Q3 2026",
     "monitoring": [
       {
         "id": "backlog-conversion",
@@ -12148,17 +12229,17 @@
           "en": "Conversion of backlog into revenue"
         },
         "trigger": {
-          "zh": "Q3 2026 收入低于 $140M 指引下沿，或管理层下调 FY2026 的 $525-550M 目标",
-          "en": "Q3 2026 revenue below the $140M low end of guidance, or management cutting the FY2026 $525-550M target"
+          "zh": "FY2026 收入低于 $550M 目标下限，或管理层下调 FY2027 至少 $1.1B 的初步目标",
+          "en": "FY2026 revenue below the $550M target floor, or management lowering the preliminary FY2027 target of at least $1.1B"
         },
         "latest": {
-          "zh": "2026-11-12 业绩稿：Q3 2026 收入约 $167.5M，超过原 $140M 下沿；FY2026 目标从 $525–550M 调为至少 $550M，非下调，原两条负面腿均未满足，reading=within。公司口径 backlog $835M、新订单 $214M；Q4 收入目标逾 $250M，FY2027 目标至少 $1.1B，均为前瞻而非已确认收入；backlog 不等于 GAAP RPO 或可随时回收的现金。 来源：https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm",
-          "en": "The November 12, 2026 release reports approximately $167.5M of Q3 revenue, above the original $140M floor, and raises the FY2026 target from $525-550M to at least $550M. Neither original adverse leg is met, so within. Company-defined backlog is $835M with $214M of new orders. Targets of more than $250M Q4 revenue and at least $1.1B FY2027 revenue are forward-looking, not recognized revenue; backlog is not GAAP RPO or immediately collectible cash. Source: https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm"
+          "zh": "Q3 10-Q 实报 $167.489M，高于 $140M；11 月 23 日股东信重申 FY2026 至少 $550M。公司口径在手订单 $835M、新订单 $214M。https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm https://www.sec.gov/Archives/edgar/data/1646188/000121390026122950/ea031321601ex99-1.htm",
+          "en": "Q3 10-Q reports $167.489M, above $140M. The November 23 shareholder letter reaffirms at least $550M for FY2026. Issuer-defined backlog was $835M, with $214M in new orders. https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm https://www.sec.gov/Archives/edgar/data/1646188/000121390026122950/ea031321601ex99-1.htm"
         },
-        "nextCheck": "Q3 2026 财报与 10-Q，对照 $140-155M 指引 / Q3 2026 results and 10-Q against the $140-155M guidance",
-        "nextCheckDate": "2026-11",
+        "nextCheck": "Q4 2026 财报 / Q4 2026 results",
+        "nextCheckDate": "2027-03",
         "reading": "within",
-        "readingAsOf": "2026-11-12"
+        "readingAsOf": "2026-11-23"
       },
       {
         "id": "organic-vs-acquired-growth",
@@ -12173,11 +12254,11 @@
           "en": "Pro forma same-portfolio year-over-year growth falling below 30%, the basis management set for the FY2026 midpoint"
         },
         "latest": {
-          "zh": "Q3 2026 公司称假设当前组合在两期均持有，备考同口径有机同比增长 64%，高于原 30% 下限，按该公司口径 reading=within；不是报告收入的同比 16 倍。该 64% 是管理层定义/计算的指标，本单元未取得逐收购组合的可独立重建分子与分母，因此不把它当独立核数后的有机增速，亦不用于判定 DZYNE 独立质量。 来源：https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm",
-          "en": "For Q3 2026 management reports 64% pro forma organic YoY growth assuming the current portfolio was owned in both periods, above the original 30% floor: within on that issuer-defined basis. It is not the roughly sixteen-fold reported-revenue comparison. The 64% is management-defined and calculated; this unit does not have independently reconstructible numerator and denominator for each acquisition cohort, and does not present it as an independently recomputed organic rate or proof of DZYNE standalone quality. Source: https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm"
+          "zh": "Q3 2026 公司称假设当前组合在两期均持有，备考同口径有机同比增长 64%，高于原 30% 下限，按该公司口径 reading=within；不是报告收入的同比 16 倍。该 64% 是管理层定义/计算的指标，本报告未取得逐收购组合的可独立重建分子与分母，因此不把它当独立核数后的有机增速，亦不用于判定 DZYNE 独立质量。 来源：https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm",
+          "en": "For Q3 2026 management reports 64% pro forma organic YoY growth assuming the current portfolio was owned in both periods, above the original 30% floor: within on that issuer-defined basis. It is not the roughly sixteen-fold reported-revenue comparison. The 64% is management-defined and calculated; this report does not have independently reconstructible numerator and denominator for each acquisition cohort, and does not present it as an independently recomputed organic rate or proof of DZYNE standalone quality. Source: https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm"
         },
-        "nextCheck": "Q3 2026 10-Q 首次将 DZYNE 纳入备考表 / the Q3 2026 10-Q, which first includes DZYNE in the pro forma table",
-        "nextCheckDate": "2026-11",
+        "nextCheck": "Q4／FY2026 业绩及 10-K / Q4 and FY2026 results and Form 10-K",
+        "nextCheckDate": "2027-03",
         "reading": "within",
         "readingAsOf": "2026-11-12"
       },
@@ -12197,8 +12278,8 @@
           "zh": "Q3 2026 调整后现金经营费用 $118.7M÷收入 $167.5M≈70.9%（按披露四舍五入数自算），调整后 EBITDA 亏损 $59.7M；GAAP 经营亏损 $189.5M。本季比率低于 80%，但原触发条件点名 Q4 2026，不能用 Q3 代替 Q4 成熟判定，故 unclear。管理层仍预计 Q4 经营平台层面 EBITDA 盈亏平衡，全公司目标提前至 Q3 2027；均不是已实现利润，且平台与全公司口径不能混用。 来源：https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm",
           "en": "Q3 2026 adjusted cash operating expense of $118.7M divided by revenue of $167.5M is approximately 70.9% (derived from rounded disclosures); adjusted EBITDA was a $59.7M loss and GAAP operating loss $189.5M. The ratio is below 80% this quarter, but the original condition explicitly names Q4 2026: Q3 does not mature that future-period test, so unclear. Management still targets Q4 platform-level EBITDA break-even and moves company-wide break-even forward to Q3 2027. Neither is achieved profit, and platform and consolidated scopes are not interchangeable. Source: https://www.sec.gov/Archives/edgar/data/1646188/000119312526457088/onds-ex99_1.htm"
         },
-        "nextCheck": "Q3 2026 财报的调整后 EBITDA 与调整后现金经营费用 / adjusted EBITDA and adjusted cash operating expense in the Q3 2026 results",
-        "nextCheckDate": "2026-11",
+        "nextCheck": "Q4／FY2026 业绩及 10-K / Q4 and FY2026 results and Form 10-K",
+        "nextCheckDate": "2027-03",
         "reading": "unclear",
         "readingAsOf": "2026-11-12"
       },
@@ -12211,17 +12292,18 @@
           "en": "Growth in shares outstanding and the fully diluted share count"
         },
         "trigger": {
-          "zh": "12 个月在外股数增幅超过 25%（不含已知的 DZYNE 递延对价股）",
-          "en": "Twelve-month growth in shares outstanding above 25%, excluding the known DZYNE deferred consideration shares"
+          "zh": "在外股数较计入 DZYNE 递延股后的 641,461,990 股再增加 10% 以上（2026-12-24 起）；原条件为 12 个月增幅超过 25%",
+          "en": "Shares outstanding more than 10% above the 641,461,990 count that includes the DZYNE deferred shares (from 2026-12-24); the original condition was 12-month growth above 25%"
         },
         "latest": {
           "zh": "2026-12-09 12 月 9 日 8-K 披露 Aran Defense 收购交割，Ondas 为此发行 5,019,533 股普通股并登记可能转售。该笔是本次交割发股数。当前期末在外股数、递延 DZYNE 股及十二个月同比仍须用同一口径的股本披露另核。 https://www.sec.gov/Archives/edgar/data/1646188/000121390026127885/ea0314774-8k_ondas.htm\n\n两份 10-Q 封面分别披露 2025 年和 2026 年 11 月 10 日在外普通股 368,459,664 股和 591,442,459 股。同比增加 60.52%，超过在外股数监控项的 25% 阈值。 2026 年 10-Q 将 44,999,998 股 DZYNE 递延对价列为 2027 年 1 月 4 日待交付，该笔未计入上述在外股数。股数为封面实报口径。",
           "en": "2026-12-09 The December 9 Form 8-K records completion of the Aran Defense acquisition and issuance of 5,019,533 Ondas common shares registered for potential resale. This is the transaction issuance count. Current outstanding shares, deferred DZYNE shares and the twelve-month comparison require a consistent share-count disclosure. https://www.sec.gov/Archives/edgar/data/1646188/000121390026127885/ea0314774-8k_ondas.htm\n\nThe two Form 10-Q covers show 368,459,664 and 591,442,459 common shares outstanding on November 10, 2025 and November 10, 2026 respectively. The calculated 60.52% increase exceeds the monitor’s 25% threshold. The 2026 Form 10-Q lists 44,999,998 deferred DZYNE consideration shares for delivery on January 4, 2027. They are excluded from the comparison, which uses the actual cover-page share counts."
         },
-        "nextCheck": "Q3 2026 10-Q 封面页股数 / the share count on the Q3 2026 10-Q cover page",
-        "nextCheckDate": "2026-11",
-        "reading": "breached",
-        "readingAsOf": "2026-11-12"
+        "nextCheck": "FY2026 10-K 封面股数 / the FY2026 10-K cover share count",
+        "nextCheckDate": "2027-03",
+        "reading": "within",
+        "readingAsOf": "2026-12-09",
+        "readingNote": "原同比增长超过 25% 的条件已以 +60.52% 触发，并于 2026-12-24 完成复核。按已披露股数及 DZYNE 递延股份计算，新条件须超过 705,608,189 股，目前披露的股数尚未达到。 / The original 25% year-over-year condition was met at +60.52% and reviewed on December 24, 2026. The revised condition requires more than 705,608,189 shares, and disclosed counts, including the DZYNE deferred shares, remain below that level."
       },
       {
         "id": "customer-concentration",
@@ -12239,8 +12321,8 @@
           "zh": "2026-11-12 提交的 Q3 10-Q 附注 2 显示，客户 A 占单季收入 15%，高于 10% 阈值，客户 D 与 E 分别占 21% 和 13%。2026-09-30 应收账款占比达到 10% 的只有客户 A（22%）与 B（12%），无单一客户达到原 60% 阈值。按本期表内匿名标签，原两项下行条件均未触发，读数为阈内。跨期客户身份和收入替代关系未得到确认。 https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm",
           "en": "Note 2 of the Q3 Form 10-Q filed November 12 reports Customer A at 15% of quarterly revenue, above the 10% threshold. Customers D and E were at 21% and 13%. The only customers at or above 10% of September 30 receivables were A (22%) and B (12%), leaving every individual disclosed share below the 60% threshold. The reading is within on the filing’s anonymous labels. Cross-period customer identity and replacement relationships remain unverified. https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm"
         },
-        "nextCheck": "Q3 2026 10-Q 的集中度表 / the concentration table in the Q3 2026 10-Q",
-        "nextCheckDate": "2026-11",
+        "nextCheck": "Q4／FY2026 业绩及 10-K / Q4 and FY2026 results and Form 10-K",
+        "nextCheckDate": "2027-03",
         "reading": "within",
         "readingAsOf": "2026-11-12"
       },
@@ -12257,11 +12339,14 @@
           "en": "Recognition of a goodwill impairment in any period, or market capitalization persistently below carrying equity"
         },
         "latest": {
-          "zh": "2026-06-30 商誉 $661,362 千美元（2026-01-01 为 $251,809 千美元，期内取得 $432,342 千美元、计量期调整 -$21,870 千美元、汇兑 -$919 千美元）＋无形资产净额 $583,268 千美元 ＝ 总资产 $2,993,497 千美元的 41.6%；商誉占股东权益 $1,569,992 千美元的 42.1%。2026-07-02 交割的 High Point UAS（DZYNE）另带来 $493,460 千美元商誉，将于 Q3 入表。10-Q 明示 2025 与 2026 全部收购的购买价格分摊均为初步，最终分摊可能与初步分摊存在重大差异；公司仅有一个报告单元，减值测试颗粒度极粗。当前市值 $4,295.4M 为股东权益的 2.74 倍。",
-          "en": "At 2026-06-30 goodwill was $661,362 thousand (from $251,809 thousand at 2026-01-01, with $432,342 thousand acquired, -$21,870 thousand of measurement-period adjustments and -$919 thousand of currency translation) and net intangibles $583,268 thousand, together 41.6% of total assets of $2,993,497 thousand; goodwill is 42.1% of stockholders' equity of $1,569,992 thousand. High Point UAS (DZYNE), which closed 2026-07-02, adds a further $493,460 thousand of goodwill in the third quarter. The 10-Q states that every 2025 and 2026 purchase-price allocation remains preliminary and that the final allocation could differ materially; with only one reporting unit, impairment testing is very coarse. The current market capitalization of $4,295.4M is 2.74x carrying equity."
+          "zh": "Q3 10-Q 未报告商誉减值迹象，未做期中减值测试，也未确认减值。Q3 母公司权益 $2,367.305M。9 月 30 日以来有 7 个交易日收盘市值低于该账面权益（11 月 20、24、25 日及 12 月 8、14、15、16 日），12 月 23 日收盘 $4.70 对应估算市值 $2,803.371M，重新高于账面权益。Q3 商誉和无形资产合计占总资产 62.72%。 https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm",
+          "en": "The Q3 10-Q reports no triggering event, no interim test and no goodwill impairment. Q3 parent equity was $2,367.305M. The closing market cap was below that book value on 7 sessions since September 30 (November 20, 24 and 25, December 8, 14, 15 and 16). The December 23 close of $4.70 implies an estimated $2,803.371M, back above book. Goodwill and intangibles were 62.72% of total assets at Q3. https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm"
         },
         "nextCheck": "FY2026 年报的首次完整年度商誉测试 / the first full-year goodwill test in the FY2026 annual report",
-        "nextCheckDate": "2027-03"
+        "nextCheckDate": "2027-03",
+        "reading": "unclear",
+        "readingAsOf": "2026-12-23",
+        "readingNote": "低于账面的交易日断续出现，未形成持续折价；是否减值等待年度测试。 / The sessions below book were intermittent and do not show a persistent discount. Impairment awaits the annual test."
       },
       {
         "id": "cash-burn-refinancing",
@@ -12272,15 +12357,15 @@
           "en": "Pro forma cash balance, operating cash flow and the pricing of any refinancing"
         },
         "trigger": {
-          "zh": "备考现金降至 $500M 以下，或以低于 $7.39 的价格增发股票",
-          "en": "Pro forma cash falling below $500M, or equity issued at a price below $7.39"
+          "zh": "在备考现金低于 $500M 时以低于 $4.70 的价格增发",
+          "en": "Equity issued below $4.70 while pro forma cash is under $500M"
         },
         "latest": {
           "zh": "2026-09-30 现金及等价物 $262.811M、受限现金 $31.463M、短期投资 $526.062M，合计 $820.336M。用前九月经营现金流 −$278.027M 减上半年 −$137.379M，得 Q3 −$140.648M。仅从期末合计扣除已完成的 PDW 投资 $50M 及计划中的 Stemme 现金对价约 $25.1M，得约 $745.2M（另扣受限现金约 $713.8M）。 两种备考口径均高于 $500M，均为基于季末的计算，未覆盖其后全部现金变动。Gate/Bron 的 10,689,655 股对价按收购会计公允价值 $77.286M 折算约 $7.23/股，9 月协议 8-K 披露固定股数，未列每股融资价格。11 月 18 日 8-K 涉及先前取得股份的转售登记。低价增发分项仍待核实。",
           "en": "At September 30, 2026, cash and equivalents of $262.811M, restricted cash of $31.463M and short-term investments of $526.062M totaled $820.336M. Subtracting H1 operating cash flow of −$137.379M from nine-month operating cash flow of −$278.027M gives −$140.648M for Q3. Deducting only the completed $50M PDW investment and the planned Stemme cash consideration of about $25.1M from the period-end total gives about $745.2M (about $713.8M excluding restricted cash). Both illustrative balances exceed $500M and start from quarter-end disclosures, so subsequent cash movements remain outside the calculation. The $77.286M acquisition-date accounting fair value on 10,689,655 Gate/Bron consideration shares implies about $7.23 per share. The September agreement filing specifies the share count and gives no financing price per share. The November 18 filing registers shares acquired earlier for resale. The low-price issuance leg remains unresolved."
         },
-        "nextCheck": "Q3 2026 10-Q 的现金流量表与资产负债表 / the cash-flow statement and balance sheet in the Q3 2026 10-Q",
-        "nextCheckDate": "2026-11",
+        "nextCheck": "FY2026 10-K 的现金流量表与资产负债表 / the cash-flow statement and balance sheet in the FY2026 10-K",
+        "nextCheckDate": "2027-03",
         "reading": "unclear",
         "readingAsOf": "2026-11-18"
       },
@@ -12300,20 +12385,20 @@
           "zh": "Q3 10-Q 披露 DZYNE 自 7 月 2 日交割后贡献收入 $30.1M、净亏损 $22.2M。初步总对价从 Q2 披露的 $878.994M 修订至 $850.493M（减少 $28.501M），商誉从 $493.460M 增至 $536.148M（增加 $42.688M），无形资产从 $313.1M 降至 $283.4M，净资产从 $385.534M 降至 $314.345M。 DZYNE 并表后的亏损可单独识别。备考表合并 DZYNE 和其他九宗收购，无法据此确认 DZYNE 的独立备考收入、盈利或经营质量。分摊仍属初步，最终重大不利变动分项仍待核实。",
           "en": "The Q3 10-Q reports $30.1M of DZYNE revenue and a $22.2M net loss since the July 2 close. Preliminary total consideration fell $28.501M from the Q2 disclosure of $878.994M to $850.493M. Goodwill rose $42.688M from $493.460M to $536.148M, intangible assets fell from $313.1M to $283.4M and net assets fell from $385.534M to $314.345M. The filing identifies DZYNE’s post-close loss separately. Its pro forma table combines DZYNE with nine other acquisitions, leaving DZYNE’s standalone pro forma revenue, earnings and operating quality unresolved. The allocation remains preliminary, so the final adverse-change leg is still open."
         },
-        "nextCheck": "Q3 2026 10-Q 的 DZYNE 备考数据与 PPA 进度 / DZYNE pro forma data and PPA progress in the Q3 2026 10-Q",
-        "nextCheckDate": "2026-11",
+        "nextCheck": "Q4／FY2026 业绩及 10-K / Q4 and FY2026 results and Form 10-K",
+        "nextCheckDate": "2027-03",
         "reading": "unclear",
         "readingAsOf": "2026-11-12"
       }
     ],
     "stanceRationale": {
-      "zh": "以 2026-09-18 收盘 $7.39、581,241,996 股计市值 $4,295.4M、企业价值 $3,495.2M，对应 TTM EV/Sales 20.08x、FY2026 指引中值 EV/Sales 6.50x（同业 AVAV 4.73x、KTOS 4.89x）。决定立场的是加权预期回报：30% 牛市 / 40% 基准 / 30% 熊市（FY2029 收入 $1,450M / $1,181M / $600M，退出 EV/Sales 5.0x / 3.5x / 1.5x，退出股数 793M / 742M / 765M）加权每股价值 $5.86，较 $7.39 为 -20.7%，3.28 年（2026-09-21 至 2029-12-31，1,197 天）年化 -6.8%，低于 8%-10% 要求回报 14.8-16.8 个百分点。负偏斜对假设不敏感：退出倍数整体上调至 6.0x/4.5x/2.0x 仍为 -0.9%，FY2029 收入路径整体上调至 $2,000M/$1,500M/$800M 仍为 +1.0%，两者距 8% 门槛尚差 7-9 个百分点。反推可知现价隐含 2026-2029 年 35.3%-55.6% 的收入复合增速（取决于 3.5x-5.0x 退出倍数），本报告基准情景为 30.0%。更关键的是牛市情景本身也只交付 +9.8% 年化，即勉强触及门槛下沿，而基准 -5.6%、熊市 -40.2%。这是估值与资本结构判断，不是生意质量判断——订单与客户可在一手申报中核到，备考净现金约 $934M、有息负债仅 $6.408M，观察窗口内不存在被迫结局；我们反对的是在 $7.39 上为一个尚未经完整周期检验的整合叙事支付 35%-56% 复合增速预期，同时承担 1.64 倍的全口径摊薄与占总资产 41.6% 的商誉与无形资产。",
-      "en": "At the 2026-09-18 close of $7.39 on 581,241,996 shares, market capitalization is $4,295.4M and enterprise value $3,495.2M, or 20.08x TTM revenue and 6.50x the FY2026 guidance midpoint (against AVAV at 4.73x and KTOS at 4.89x). What settles the stance is the probability-weighted expected return: weighting 30% bull / 40% base / 30% bear (FY2029 revenue of $1,450M / $1,181M / $600M, exit EV/Sales of 5.0x / 3.5x / 1.5x, exit share counts of 793M / 742M / 765M) gives a weighted value of $5.86 per share, 20.7% below $7.39, or -6.8% annualized over 3.28 years (2026-09-21 to 2029-12-31, 1,197 days) - 14.8 to 16.8 points below the 8%-10% required return. The negative skew is insensitive to the assumptions: lifting every exit multiple to 6.0x/4.5x/2.0x still gives -0.9%, and raising the whole FY2029 revenue path to $2,000M/$1,500M/$800M still gives +1.0%, both 7 to 9 points short of the 8% hurdle. Working backwards, today's price implies a 2026-2029 revenue CAGR of 35.3%-55.6% depending on a 3.5x-5.0x exit multiple, against this report's base case of 30.0%. More tellingly, the bull case itself delivers only +9.8% annualized - merely reaching the bottom of the hurdle - while the base case is -5.6% and the bear case -40.2%. This is a valuation and capital-structure judgment, not a business-quality judgment: the orders and customers verify against primary filings, and with roughly $934M of pro forma net cash against $6.408M of interest-bearing debt no outcome is forced within the window. What we object to is paying, at $7.39, for a 35%-56% compound growth expectation on an integration story no complete cycle has tested, while carrying 1.64x fully diluted shares and goodwill and intangibles equal to 41.6% of total assets."
+      "zh": "ONDS 12 月 23 日收于 $4.70，较 9 月 18 日研究锚低 36.4%。两年同为 11 月 10 日的 10-Q 封面股数同比增加 60.52%，超过 25% 稀释阈值，下调条件已满足。以新收盘价重算，原 30/40/30 网格加权每股价值 $5.86，年化 +7.59%；更新退出股数后为 $5.75，年化 +6.90%，已低于 8% 门槛，但仍为正。熊市情景累计损失约 71.4%，牛市约 +109%，两侧都很宽。经营证据偏正面：Q3 收入 $167.489M 高于指引，12 月 23 日和 24 日又先后披露约 $60M 的欧洲合同与上限 $500M 的美国陆军反无人机 IDIQ 合同，后者的实际收入取决于后续订单。计入稀释后，加权回报仍为正，因此维持谨慎、中等确信，不下调至回避。",
+      "en": "ONDS closed at $4.70 on December 23, 36.4% below the September 18 research anchor. The same-day November cover counts rose 60.52% YoY, exceeding the 25% dilution threshold, so the downgrade condition is met. At the new close, the original 30/40/30 grid gives $5.86 per share and +7.59% annualized. Updating the exit share counts gives $5.75 and +6.90% annualized, now below the 8% hurdle but still positive. The bear case loses about 71.4% and the bull case gains about +109%, a wide two-sided range. Operating evidence leans positive: Q3 revenue of $167.489M beat guidance, and on December 23 and 24 the company announced a European contract of about $60M and a U.S. Army counter-drone IDIQ contract with a $500M ceiling, where actual revenue depends on later delivery orders. With dilution counted, the weighted return is still positive, so the stance stays cautious with medium conviction rather than moving to bearish-avoid."
     },
     "stanceTriggers": {
       "upgrade": {
-        "zh": "若 Q3 2026 收入达到或超过 $155M 指引上沿且管理层维持 FY2026 的 $525-550M 目标，同时调整后现金经营费用占收入比降至 80% 以下、调整后 EBITDA 亏损环比收窄至 $30M 以内，客户 A 占比不再上升，且 Q3 10-Q 首次披露的 DZYNE 备考数据证实其独立经营质量与 $878.994M 对价相称，则上调至 neutral-watch 或 constructive。",
-        "en": "Move to neutral-watch or constructive if Q3 2026 revenue reaches or exceeds the $155M top of guidance with management maintaining the FY2026 $525-550M target, adjusted cash operating expense falls below 80% of revenue, the adjusted EBITDA loss narrows sequentially to within $30M, Customer A's share stops rising, and the DZYNE pro forma data first disclosed in the Q3 10-Q confirms standalone operating quality commensurate with the $878.994M consideration.",
+        "zh": "若 Q4 2026 收入达到或超过 $250M 且管理层维持 FY2027 至少 $1.1B 的初步目标，同时调整后 EBITDA 亏损收窄至 $30M 以内、调整后现金经营费用占收入比保持在 80% 以下，客户 A 占比不再上升，且申报文件披露的 DZYNE 单体数据证实其经营质量与 $850.493M 初步对价相称，则上调至 neutral-watch。",
+        "en": "Move to neutral-watch if Q4 2026 revenue is at or above $250M and management maintains the preliminary FY2027 target of at least $1.1B, while the adjusted EBITDA loss narrows to $30M or less, adjusted cash operating expenses stay below 80% of revenue, Customer A's share does not rise further, and filed standalone DZYNE data support its operating quality against the $850.493M preliminary consideration.",
         "monitoringIds": [
           "backlog-conversion",
           "organic-vs-acquired-growth",
@@ -12323,8 +12408,8 @@
         ]
       },
       "downgrade": {
-        "zh": "若 Q3 2026 收入低于 $140M 指引下沿或管理层下调 FY2026 目标；或首次确认商誉减值；或在备考现金低于 $500M 时以低于 $7.39 的价格增发；或客户 A 占季度收入比跌破 10% 而无替代客户填补；或 12 个月在外股数增幅（剔除 DZYNE 递延对价股）超过 25%，则下调至 bearish-avoid。",
-        "en": "Move to bearish-avoid if Q3 2026 revenue falls below the $140M low end of guidance or management cuts the FY2026 target; or a goodwill impairment is first recognized; or equity is issued below $7.39 while pro forma cash is under $500M; or Customer A falls below 10% of quarterly revenue with no replacement; or twelve-month growth in shares outstanding excluding the DZYNE deferred consideration shares exceeds 25%.",
+        "zh": "若 FY2026 收入低于 $550M 目标下限或管理层下调 FY2027 初步目标；或首次确认商誉减值；或在备考现金低于 $500M 时以低于 $4.70 的价格增发；或客户 A 占季度收入比跌破 10% 而无替代客户填补；或在外股数较计入 DZYNE 递延股后的 641,461,990 股再增加 10% 以上，则下调至 bearish-avoid。",
+        "en": "Move to bearish-avoid if FY2026 revenue is below the $550M target floor or management lowers the preliminary FY2027 target; or goodwill is impaired for the first time; or equity is issued below $4.70 while pro forma cash is under $500M; or Customer A falls below 10% of quarterly revenue without a replacement; or shares outstanding grow more than 10% beyond the 641,461,990 count that includes the DZYNE deferred shares.",
         "monitoringIds": [
           "backlog-conversion",
           "goodwill-impairment",
@@ -12343,6 +12428,17 @@
         "note": {
           "zh": "首次覆盖裁定。30/40/30 情景网格加权每股价值 $5.86，3.28 年年化 -6.8%，低于 8%-10% 要求回报 14.8-16.8 个百分点；放宽退出倍数与收入路径后仍为 -0.9% 至 +1.0%，负偏斜成立。",
           "en": "Initiation ruling. The 30/40/30 scenario grid weights to $5.86 per share, or -6.8% annualized over 3.28 years, 14.8 to 16.8 points below the 8%-10% required return; widening both the exit multiples and the revenue paths still gives -0.9% to +1.0%, establishing a negative skew."
+        }
+      },
+      {
+        "date": "2026-12-24",
+        "stance": "cautious",
+        "conviction": "medium",
+        "price": 4.7,
+        "priceAsOf": "2026-12-23",
+        "note": {
+          "zh": "ONDS 12 月 23 日收于 $4.70，较 9 月 18 日研究锚低 36.4%。两年同为 11 月 10 日的 10-Q 封面股数同比增加 60.52%，超过 25% 稀释阈值，下调条件已满足。以新收盘价重算，原 30/40/30 网格加权每股价值 $5.86，年化 +7.59%；更新退出股数后为 $5.75，年化 +6.90%，已低于 8% 门槛，但仍为正。熊市情景累计损失约 71.4%，牛市约 +109%，两侧都很宽。经营证据偏正面：Q3 收入 $167.489M 高于指引，12 月 23 日和 24 日又先后披露约 $60M 的欧洲合同与上限 $500M 的美国陆军反无人机 IDIQ 合同，后者的实际收入取决于后续订单。计入稀释后，加权回报仍为正，因此维持谨慎、中等确信，不下调至回避。",
+          "en": "ONDS closed at $4.70 on December 23, 36.4% below the September 18 research anchor. The same-day November cover counts rose 60.52% YoY, exceeding the 25% dilution threshold, so the downgrade condition is met. At the new close, the original 30/40/30 grid gives $5.86 per share and +7.59% annualized. Updating the exit share counts gives $5.75 and +6.90% annualized, now below the 8% hurdle but still positive. The bear case loses about 71.4% and the bull case gains about +109%, a wide two-sided range. Operating evidence leans positive: Q3 revenue of $167.489M beat guidance, and on December 23 and 24 the company announced a European contract of about $60M and a U.S. Army counter-drone IDIQ contract with a $500M ceiling, where actual revenue depends on later delivery orders. With dilution counted, the weighted return is still positive, so the stance stays cautious with medium conviction rather than moving to bearish-avoid."
         }
       }
     ]
