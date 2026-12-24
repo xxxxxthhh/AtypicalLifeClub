@@ -1,11 +1,15 @@
 # NeoVolta (NEOV) Deep Research Report
 
 Coverage date: 2026-02-09
-Last updated: 2026-12-16
+Last updated: 2026-12-24
 Ticker: NASDAQ: NEOV
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
+
+> **2026-12-23 · NeoVolta raises authorized common shares to 150 million**
+>
+> NeoVolta shareholders approved an increase in authorized common shares from 100 million to 150 million on December 22. The company filed the charter amendment in Nevada on December 23, and it took effect that day. The annual meeting proposal for the 2026 Stock Plan failed. A preliminary proxy filed on December 23 states that the registered direct offering closed on December 16 with gross proceeds of about $15.0 million before fees and expenses. Issuing up to 8,875,737 shares on exercise of the accompanying warrants still requires stockholder approval at a special meeting. The filing reports 60,248,740 shares outstanding at the record date, which precedes the closing. The offering has closed, so its gross proceeds and share issuance are no longer pending. The authorization adds legal capacity for 50 million shares. Net cash received, post-closing shares outstanding, unrestricted cash and runway remain open. Use subsequent filings to verify net proceeds, period-end shares outstanding, unrestricted cash and the special meeting result. The report retains the 2026-08-17 historical valuation basis. The published stance and conviction are unchanged. [Primary source 1](https://www.sec.gov/Archives/edgar/data/1748137/000168316826009768/neovolta_8k.htm) · [Primary source 2](https://www.sec.gov/Archives/edgar/data/1748137/000168316826009768/neovolta_ex0301.htm) · [Primary source 3](https://www.sec.gov/Archives/edgar/data/1748137/000168316826009763/neovolta_pre14a.htm)
 
 > **2026-11-29 monthly monitoring update**
 >
