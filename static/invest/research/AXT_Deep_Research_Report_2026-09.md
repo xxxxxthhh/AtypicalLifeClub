@@ -84,7 +84,7 @@ This report carries the `common-constraint` role for the optical layer. The ques
 
 ~~**Update (2026-11-02):** Valuation and skew decide the stance. At $55.06, subtracting $9.55 per share of look-through net cash (on 66.1M shares) leaves $45.51 of operating value, or $3.008B in total; at a 28x exit multiple that needs $107.4M of attributable operating earnings — about $178.5M of EBIT at 73.4% attribution and 18% tax, for example FY2028 revenue of about $480M at a 52% gross margin with $72M of operating expense; on the base case's 68% attribution and $80M of operating expense it is about $520M, which is why the $500M base sits slightly below the price. **The expectation gap has reversed since September: the market then paid in full for the target; it now prices about 74-81% of the derived $650M.** A 30 / 40 / 30 scenario grid weights to **$58.43** per share, **+2.8% annualized** over 2.163 years to 2028-12-31, 5.2 points below an 8% required return; bull +91.0% against bear -63.3%, with symmetric weights. The skew is roughly symmetric rather than negative, so the stance is **neutral-watch**; the return does not clear the hurdle and the sensitivities cross zero, so it is not constructive. The hypothesis that AXTI's outperformance against AAOI reflects a better financing model is tested in §5: the answer is **partly on the shape of the dilution, not on its size, and mostly on per-share results**.~~
 
-**Update (2026-12-24):** This time valuation and stance point in different directions. After $9.55 per share of look-through net cash, $27.05 of the $36.60 price is operating value, $1.788B in total; at a 24x exit that needs about $124M of EBIT, roughly FY2028 revenue of $410-445M at a 48% gross margin. The $500M base is above that and the weighted +11.1% clears the hurdle. What holds the stance back is a fact that has not been published: if the Tongmei minimum neither closed nor was extended, the agreements terminate, and both expansion funding and attribution must be reworked. A rough no-placement case weights to $43.02, or +8.3% annualized, only just above the hurdle.
+**Update (2026-12-24):** This time valuation and stance point in different directions. After $9.55 per share of look-through net cash, $27.05 of the $36.60 price is operating value, $1.788B in total; at a 24x exit that needs about $124M of EBIT, roughly FY2028 revenue of $410-445M at a 48% gross margin. The $500M base is above that and the weighted +11.1% clears the hurdle. What holds the stance back is a fact that has not been published: if the Tongmei minimum neither closed nor was extended, the agreements terminate, and both expansion funding and attribution must be reworked. A rough no-placement case weights to $42.10, or +7.2% annualized, below the 8% hurdle.
 
 ---
 
@@ -475,7 +475,7 @@ The unknowns, each with a confirmation point:
 - Q4 2026 revenue below $80M, or withdrawal of the goal to double again in 2027
 - Termination or refund of the Coherent or Lumentum agreements, or current contract liabilities falling while revenue also falls
 
-Both price triggers move down with the new grid; the thresholds of the other conditions are unchanged.
+Both price triggers move down with the new grid; the numerical thresholds of the other conditions are unchanged. Two wordings did change: the price leg for an upgrade now also requires confirmation that the Tongmei placement closed or was extended, and the placement leg for a downgrade now requires confirmation that it failed to close.
 
 ---
 
@@ -531,7 +531,7 @@ Every changed assumption except the redemption deduction moves in the conservati
 | Weights 30 / 40 / 30 | $49.02 | +15.6% |
 | Weights 20 / 40 / 40 | $41.47 | +6.4% |
 | -4x on every multiple and 20 / 40 / 40 weights | $36.44 | -0.2% |
-| Placement does not close (86.1% attribution, $11.16 of net cash per share, revenue of $500M / $400M / $320M) | $43.02 | +8.3% |
+| Placement does not close (86.1% attribution, $11.16 of net cash per share, revenue of $500M / $400M / $320M) | $42.10 | +7.2% |
 
 **How the stance follows.** The weighted return clears the hurdle and the base sits above the price, so the grid alone would support constructive. But the published price leg carries the condition of unchanged fundamentals, which cannot be confirmed while the placement outcome is unknown, and if that outcome is a termination it is a published downgrade trigger. The two rules point in opposite directions and are separated by one unpublished fact, so the stance is held until that fact is out and is then ruled under §9. The price at which the weighted value returns 8% annualized is about $38.7, and the price at which it sits 10% below the share price is about $50.
 
@@ -677,7 +677,7 @@ Against the optical peers (2026-10-30 closes): AXTI at 16.8x EV/TTM revenue and 
 | Tongmei placement closing | ~~Expected December 2026; minimum by 2026-12-20 (extension to be considered); designated investors by 2026-12-31~~ The 2026-12-20 deadline for the minimum has passed; no closing, extension or termination notice found as of December 24 | Attribution (73.40% at the maximum), AXT's $400M injection, the new redemption right takes effect |
 | ~~Exit-2026 InP capacity target~~ Q4 2026 results and exit-2026 InP capacity | ~~Q4 2026 (reported February 2027)~~ February 2027 (inferred, not announced by the issuer) | ~~About $60M per quarter (call)~~ Revenue against about $90M, non-GAAP EPS $0.57-$0.59; whether gross margin reaches the 60s; capacity 2.75-3x (call) |
 | Tongmei Hong Kong filing | "About a year" from 2026-07-30 (call) | ~~Subsidiary-level dilution and valuation marker; **HKEX active applications were not independently reviewed this run**~~ Subsidiary-level dilution and valuation marker; no Tongmei entry on HKEXnews's active list at 2026-11-02; a Qualified IPO needs an investor IRR of 13% or more |
-| Two suspended sets of Chinese control notices expire | 2027-01-10 and 2027-01-27 | Update (2026-12-24): reinstatement, extension or revision would each change the permit setting; there is no basis yet for saying InP is covered |
+| Two suspended sets of Chinese control notices expire | 2027-01-10 and 2027-01-27 | Update (2026-12-24): reinstatement, extension or revision would each change the permit setting; there is no basis yet for saying InP is covered. The January 27 set covers gallium, germanium, antimony and superhard materials shipped to the US, and AXT also sells GaAs and germanium substrates |
 | Casela 2027 delivery term begins | 2027-01-01 | Converts prepaid contract into revenue |
 | ~~Exit-2027 InP capacity target~~ 2027 capacity-doubling goal | Q4 2027 | ~~About $130M per quarter (call); second Lumentum deposit terms set during 2028~~ "Double again" (call), no dollar-per-quarter target; the company hopes to update by mid-2027; second Lumentum deposit terms set during 2028 |
 
