@@ -3,6 +3,58 @@
   "mode": "live",
   "entries": [
     {
+      "id": "wdc-20261224",
+      "publishedDate": "2026-12-24",
+      "evidenceDate": "2026-12-24",
+      "type": "stance",
+      "reportId": "wdc-2026",
+      "signalId": "wdc-q1-fy2027-mode-b-20261224",
+      "company": "Western Digital",
+      "ticker": "WDC",
+      "title": {
+        "zh": "重新估值后，从谨慎调整为观望中性",
+        "en": "A rebuilt valuation moves the stance from cautious to neutral-watch"
+      },
+      "change": {
+        "zh": "按 12 月 23 日收盘价 $362.62 重建估值，并纳入 Q1 FY2027 的出货、每 EB 收入与 Q2 指引。近线出货同比增长 22%，每 EB 收入环比增长 9%。立场由谨慎、中确信调整为观望中性、低确信。",
+        "en": "Valuation was rebuilt at the December 23 close of $362.62 using Q1 FY2027 shipments, revenue per exabyte and the Q2 guide. Nearline exabytes rose 22% year over year and revenue per exabyte 9% sequentially. The stance moves from cautious / medium to neutral-watch / low conviction."
+      },
+      "meaning": {
+        "zh": "股价下跌、盈利上升后，基准情景价值已接近现价，此前的负偏斜不再成立。加权年化回报约 1.2%，仍低于 8% 门槛，因此没有转为偏多。",
+        "en": "With a lower price and higher earnings, the base-case value is now close to the price and the earlier negative skew no longer holds. The weighted annualized return of about 1.2% is still below the 8% hurdle, so the stance does not become constructive."
+      },
+      "next": {
+        "zh": "用 Q2 FY2027 业绩核对 60% 毛利率下沿、近线出货与赎回后的在外股数，并跟踪 44TB HAMR 认证。",
+        "en": "Use Q2 FY2027 results to check the 60% gross margin floor, nearline shipments and the post-redemption share count, and track 44TB HAMR qualification."
+      }
+    },
+    {
+      "id": "axti-20261224",
+      "publishedDate": "2026-12-24",
+      "evidenceDate": "2026-12-24",
+      "type": "facts",
+      "reportId": "axti-2026",
+      "signalId": "axti-tongmei-deadline-mode-b-20261224",
+      "company": "AXT Inc",
+      "ticker": "AXTI",
+      "title": {
+        "zh": "通美私募期限已过，结果未见公告；维持观望中性",
+        "en": "The Tongmei placement deadline passed without an announced outcome; neutral-watch is held"
+      },
+      "change": {
+        "zh": "通美私募的最低额须在 12 月 20 日前交割。截至 12 月 24 日，未查到交割、延期或终止公告。按 12 月 23 日收盘价 $36.60 重建估值，加权价值 $45.24，年化约 11.1%。",
+        "en": "The Tongmei placement minimum had to close by December 20. No closing, extension or termination notice was found as of December 24. The valuation rebuilt at the December 23 close of $36.60 weights to $45.24, about 11.1% annualized."
+      },
+      "meaning": {
+        "zh": "股价已低于报告给出的约 $50 上调价位，但该条件要求基本面不变。私募结果未知时无法确认这一点，因此维持观望中性、低确信。",
+        "en": "The price is below the report's upgrade level of about $50, but that condition requires unchanged fundamentals. That cannot be confirmed while the placement outcome is unknown, so the stance stays neutral-watch / low conviction."
+      },
+      "next": {
+        "zh": "等待发行人披露私募交割、延期或终止；随后核对 2027 年 1 月到期的出口管制暂停安排与 Q4 业绩。",
+        "en": "Wait for the issuer to disclose a closing, extension or termination, then check the export-control suspensions that expire in January 2027 and Q4 results."
+      }
+    },
+    {
       "reportId": "neov-2026",
       "signalId": "neov-authorized-share-amendment-20261223",
       "type": "facts",

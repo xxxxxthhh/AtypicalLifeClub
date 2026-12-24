@@ -740,11 +740,11 @@
       "symbol": "WDC",
       "status": "carried-forward",
       "attemptedAt": "2026-12-24",
-      "baseDate": "2026-09-21",
-      "basePrice": 448.17,
-      "lastDate": "2026-12-22",
-      "lastClose": 351.5,
-      "changePct": -21.6,
+      "baseDate": "2026-12-23",
+      "basePrice": 362.62,
+      "lastDate": "2026-12-23",
+      "lastClose": 362.62,
+      "changePct": 0.0,
       "currency": "USD"
     },
     {
@@ -764,11 +764,11 @@
       "symbol": "AXTI",
       "status": "carried-forward",
       "attemptedAt": "2026-12-24",
-      "baseDate": "2026-10-30",
-      "basePrice": 55.06,
-      "lastDate": "2026-12-22",
-      "lastClose": 34.58,
-      "changePct": -37.2,
+      "baseDate": "2026-12-23",
+      "basePrice": 36.6,
+      "lastDate": "2026-12-23",
+      "lastClose": 36.6,
+      "changePct": 0.0,
       "currency": "USD"
     },
     {
