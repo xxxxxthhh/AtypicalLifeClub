@@ -1,7 +1,7 @@
 # Astera Labs (ALAB) Deep Research Report
 
 Coverage date: 2026-07-31
-Last updated: 2026-12-22
+Last updated: 2026-12-24
 Ticker: NASDAQ: ALAB
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
@@ -9,13 +9,32 @@ Disclaimer: This report is for informational and research purposes only. It does
 
 ## Executive Summary
 
+**2026-12-24 review: cautious, low conviction.** The December 23 close was $211.97. At the filed share count and September 30 net cash, that implies $35.670B EV and 22.92× trailing sales. The stance moves from bearish-avoid to cautious, and conviction from medium to low. When the avoid call was set in October, enterprise value was $58.12B and the discounted 20/50/30 scenario value was 34.8% below it. At the December 23 close of $211.97, enterprise value is $35.670B. The same grid discounts to $37.902B, 6.3% above it, or about +10.2% annualized over three years. Shifting weights to 10/50/40 gives 12.5% below, or about +3.3% annualized. The negative skew no longer supports avoidance. The stance does not move further because the largest direct customer at 53% of Q3 revenue and warrant contra-revenue at 3.09% both exceed their published thresholds, and the warrant leg of the original return-to-cautious condition (below about 2%) is not met. This change is driven by price and does not mean those risks are resolved.
+
+| Current metric | 2026-12-24 review |
+|---|---|
+| Valuation anchor | $211.97, 2026-12-23 regular-session Nasdaq close, USD |
+| Shares / implied market cap | 174,782,075 outstanding at 2026-10-31 / $37.049B |
+| Cash / marketable securities / EV | $209.396M / $1,168.847M at 2026-09-30 / $35.670B EV |
+| Q3 revenue / reported growth | $584.899M / +153.7% YoY, +49.1% QoQ |
+| Q3 margins / diluted EPS (GAAP / non-GAAP) | Gross 72.3% / 72.4%, operating 30.6% / 44.7%, EPS $0.99 / $1.32 |
+| TTM revenue / OCF / capex / FCF | $1.556243B / $436.742M / $92.052M / $344.690M through September 30 |
+| Q4 issuer outlook | $730–750M revenue, ~72% gross margin on both bases, $1.62–1.66 non-GAAP diluted EPS |
+| Customer economics | Largest direct customer 53%; warrant contra-revenue $18.084M, 3.09% of reported revenue |
+
+[Q3 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000045/alab-20260930.htm) · [Q3 earnings release](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000044/q326exhibit991.htm) · [Nasdaq ALAB closes](https://api.nasdaq.com/api/quote/ALAB/historical?assetclass=stocks&fromdate=2026-10-09&todate=2026-12-23&limit=60)
+
+**Historical monitoring and valuation snapshots (August–December 5, 2026).** Sections 9–11 and the table above give the December 24 readings. Earlier prices, judgments and monitoring dates below apply to their original snapshots.
+
 > **2026-12-22 · Inventory comparison (Q3 filing dated 2026-11-04).** Note 5 of the Q2 and Q3 Forms 10-Q shows total inventory rising from $113.781M at June 30 to $200.893M at September 30 (+76.6%). Work in process rose from $98.694M to $160.735M (+62.9%). Both percentages are calculated from the filings. The increase leaves the supply trigger unresolved. Product-specific allocation, materially longer lead times, and delays to customer clusters due to interconnect chip shortages still require direct evidence. The report retains its historical valuation basis. The published stance and conviction are unchanged. [Q2 10-Q](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000035/alab-20260630.htm) · [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000045/alab-20260930.htm)
 
 > **2026-12-05 monitoring review (Q3 10-Q filed 2026-11-04):** The largest direct customer accounted for 53% of quarterly revenue, up from 29% in Q2 and above the existing ~35% threshold. The filing lists three direct customers at 10% or more (53%/14%/10%, 77% combined), versus four in Q2 (29%/25%/15%/13%, 82% combined). The count fell by one. The anonymized tables and the issuer's manufacturing-partner disclosure leave the identity and retention of individual end customers unresolved. [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000045/alab-20260930.htm) · [Q2 10-Q](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000035/alab-20260630.htm)
 >
 > **Customer-warrant monitoring (Q3 10-Q):** The equity statement records $18.084M of quarterly contra-revenue, or 3.09% of $584.899M reported revenue (3.00% before the reduction). Both ratios exceed the existing ~2% threshold. Note 9 reports warrants covering 1,866,936 vested and exercisable shares and 27,272 shares probable of vesting at September 30, with no exercise by the Holder. The February purchase-linked warrant went to the same Holder. The filing provides no confirmation of issuance to a second customer. [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000045/alab-20260930.htm)
 >
-> The published stance and conviction are unchanged. The report retains its historical valuation basis of 2026-10-09.
+> ~~The published stance and conviction are unchanged. The report retains its historical valuation basis of 2026-10-09.~~
+>
+> **2026-12-24:** The current valuation uses the December 23 close. Phrasing about pending valuation and prior grades in the November notes below is historical.
 
 > **2026-11-05 factual update**: Q3 2026 10-Q (0001736297-26-000045, filed 2026-11-04): MD&A attributes the 390 bp YoY decline in GAAP gross margin to 72.3% to higher inventory-related charges, higher manufacturing overhead and the warrants. Inventory was $200.9M (work-in-progress $160.7M; $59.0M at 2025-12-31), and the cash-flow discussion says the $139.1M nine-month cash-flow inventory adjustment was primarily a build to support anticipated demand. Purchase commitments were $163.6M and also include software licenses and cloud services; no category breakdown is disclosed. [10-Q](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000045/alab-20260930.htm) [Filing text read for this update](https://ir.asteralabs.com/node/9376/html).
 > The Q3 10-Q lists direct customers A/B/C at 53%/14%/10%, 77% combined. Some direct customers are manufacturing partners; letters cannot be matched across filings or treated as end-customer demand. Note 9 reports about $18.1M of quarterly warrant contra-revenue; the equity statement gives $18.084M / revenue of $584.899M = 3.09% (ratio recomputed). The numerical legs of the two published thresholds are met; another warrant to the same Holder does not meet the second-customer leg. These are facts, not a new stance or current-valuation adjudication.
@@ -29,6 +48,8 @@ Disclaimer: This report is for informational and research purposes only. It does
 >
 > **Valuation boundary (2026-11-04, Mode A):** Valuation and stance remain on the 2026-10-09 historical basis ($342.21); Q3 actuals and the new guidance await Mode B recomputation, the customer table and warrant items are not updated, and price, valuation figures, stance and conviction are not updated in this package.
 
+
+**Historical summary and quick stats (2026-10-11, superseded).**
 
 Historical valuation basis: **2026-10-11 independent review — current view: bearish-avoid, medium conviction.** The prior cautious judgment is superseded. The price anchor is **$342.21, the 2026-10-09 regular-session close**, independently refreshed from [Yahoo market data](https://query1.finance.yahoo.com/v8/finance/chart/ALAB?range=1y&interval=1d); October 11 is a weekend, not another trading observation. The current facts are the filed Q2 2026 statements, not merely the preliminary August 4 release. The chain role remains architecture-check; reviewed sources do not establish a separate supply bottleneck.
 
@@ -169,6 +190,8 @@ This is the question the coverage queue commissioned, it is the reason the `inte
 Astera's honest defense is the treadmill: every PCIe generation shortens electrical reach, so the retiming problem regenerates faster than integration can absorb it, and each generation lifts content. That defense has worked from Gen 4 through Gen 6. It is a bet on physics staying ahead of integration economics, and it is unfalsifiable until a generation arrives where it does not.
 
 ## 4. Financial Analysis
+
+**2026-12-24 financial refresh.** Q3 GAAP operating income was $179.056M and net income was $182.944M. Stock-based compensation was $82.590M, 14.1% of revenue. The issuer reported that Scorpio was the largest product family by revenue, led by Scorpio X-Series production, and did not disclose a revenue amount by family. The $730–750M Q4 revenue range is guidance. The financial discussion and peer tables below cover the earlier periods indicated. [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000045/alab-20260930.htm) · [Q3 earnings release](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000044/q326exhibit991.htm)
 
 **2026-10-11 financial review:** the [filed Q2 statements](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000035/alab-20260630.htm) confirm the preliminary revenue and GAAP figures; the [issuer release](https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-reports-second-quarter-2026-financial-results) provides the non-GAAP reconciliation and Q3 guidance. Q2 GAAP operating income was $89.248M (22.7%), net income $153.088M and diluted EPS $0.83; non-GAAP operating income was $153.5M (39.1%) and EPS $0.80. The $50.263M income-tax benefit flatters GAAP net income. Quarterly stock compensation was $63.992M, 16.3% of revenue, excluding $4.0M acquisition share consideration. Revenue growth does not erase dilution economics.
 
@@ -317,6 +340,30 @@ Thesis-breaking conditions:
 
 ## 9. Valuation Context
 
+**2026-12-24 valuation, at the December 23 Nasdaq close.** $211.97 × 174,782,075 basic shares outstanding at October 31 gives $37.049B equity value. The balance sheet separately reports approximately 174.752M September 30 shares. September 30 cash of $209.396M plus marketable securities of $1,168.847M gives $1.378243B net cash under a convention that excludes $44.993M in operating lease liabilities. The balance sheet lists no interest-bearing debt separately. EV is $35.670B. Substituting Q4 guided weighted-average diluted shares of 187M gives $39.638B market cap and $38.260B EV as a dilution sensitivity. Weighted-average diluted shares measure a period and the basic share count is a dated observation. [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000045/alab-20260930.htm) · [Q3 earnings release](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000044/q326exhibit991.htm) · [Nasdaq ALAB closes](https://api.nasdaq.com/api/quote/ALAB/historical?assetclass=stocks&fromdate=2026-10-09&todate=2026-12-23&limit=60)
+
+| Measure | December valuation |
+|---|---|
+| P / TTM sales, EV / TTM sales | $37.049B / $1.556243B = 23.81×; $35.670B / $1.556243B = 22.92× |
+| GAAP P/E, EV / GAAP operating income | $37.049B / $461.324M = 80.31×; $35.670B / $397.095M = 89.83× |
+| EV / FCF, equity FCF yield | $35.670B / $344.690M = 103.49×; $344.690M / $37.049B = 0.93% |
+| CY2026E sales | $1.285660B of filed nine-month revenue + $0.730–0.750B of Q4 guidance = $2.015660–2.035660B. EV / sales 17.52–17.70×, 17.61× at the $2.025660B midpoint. |
+
+For TTM through September 30, add FY2025 and 9M2026, then subtract 9M2025. In $M, the inputs (9M2026 + FY2025 − 9M2025) are revenue 1,285.660 + 852.525 − 581.942, operating income 330.137 + 173.423 − 106.465, net income 416.342 + 219.134 − 174.152, operating cash flow 341.477 + 319.306 − 224.041, and purchases of property and equipment 73.363 + 37.544 − 18.855. FCF is operating cash flow less those purchases. [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000045/alab-20260930.htm) · [FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000010/alab-20251231.htm) · [Q3 2025 10-Q](https://www.sec.gov/Archives/edgar/data/1736297/000173629725000147/alab-20250930.htm)
+
+Historical assumptions, ranges and scenario weights are recorded below at their original October 11 valuation date.
+
+**2026-12-24 re-reading of the October scenario grid at the current price.** Revenue, margin and terminal multiple assumptions are the October ones, not raised for the Q3 beat, and the three-year discounting convention is unchanged.
+
+| Weights (bull / base / bear) | Weighted terminal EV | Discounted at 8% | Versus current EV of $35.670B | Three-year annualized |
+|---|---:|---:|---:|---:|
+| 20/50/30 (October weights) | $47.745B | $37.902B | +6.3% | +10.2% |
+| 10/50/40 (more bear) | $39.323B | $31.215B | −12.5% | +3.3% |
+
+At scenario midpoints, terminal EV versus current EV is +189.1% bull, +20.3% base and −47.0% bear. At a 12× terminal sales multiple and an 8% required return, 2029 revenue must reach about $3.74B, a three-year growth rate of about 22.7% from the CY2026E midpoint, versus 49.1% in October. Limits: the October assumptions predate the Q3 report, and there is no company guidance for 2027 revenue.
+
+**Historical valuation (2026-10-11, superseded).**
+
 Historical valuation basis: **2026-10-11 current valuation; supersedes the historical July grid below.** Market cap = $342.21 × 173,485,104 = $59.368B; EV = $59.368B - ($111.453M + $1,141.505M) = $58.115B. The share count is the latest disclosed cover count dated July 31, not a verified October count. As a dilution sensitivity, using the issuer's Q3 guide of 185M weighted-average diluted shares instead gives ~$63.31B equity value and ~$62.06B EV; weighted-average diluted shares are not shares outstanding. The base proxy may understate fully diluted value.
 
 | Current method | Recomputed value | Input boundary |
@@ -374,6 +421,10 @@ Historical valuation basis: Using each revenue and multiple midpoint gives 20% �
 
 ## 10. Catalysts & Timeline
 
+**2026-12-24 monitoring review.** The Q3 filing shows the largest direct customer above ~35% and the quarterly warrant percentage above ~2%. Both readings are `breached`, using the November 4 filing date. Q3 growth of 153.7% and Scorpio's reported revenue rank support the growth/mix reading. Filed Q3 YoY growth was 153.7%, so the below-~40% condition was not met. CY2026E includes nine months of filed sales. Evidence for the next full year is limited to research sensitivities, leaving the forward-revenue upgrade leg unconfirmed. Two non-GAAP margins of 73.7% and 72.4% clear ~70%, while other structural discounts remain unresolved. The next issuer financial checkpoint is Q4/FY2026 results and the 10-K. The SEC submissions and results reviewed give no confirmed release date. [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000045/alab-20260930.htm) · [Q2 10-Q](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000035/alab-20260630.htm) · [SEC submissions](https://data.sec.gov/submissions/CIK0001736297.json)
+
+**Historical catalyst checkpoint (2026-10-11, superseded).**
+
 **2026-10-11 current checkpoint:** [Issuer notice of October 6](https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-announces-conference-call-review-third-quarter-2026) confirms Q3 results after market close on **November 3, 2026**, with the call at 4:30 p.m. Eastern. Scorpio becoming the largest family was an August Q3 forecast, not a demonstrated Q2 mix. All seven monitoring items were adjudicated; nextCheckDate is 2026-11. Historical catalysts below are prior expectations, not new event confirmations.
 
 **Historical initiation evidence (2026-07-31); current changes above supersede it.**
@@ -394,6 +445,10 @@ The structured monitoring fields track seven readouts: revenue growth and Scorpi
 
 ## 11. Conclusion
 
+**2026-12-24 close and monitoring.** The December 23 close of $211.97 implies $35.670B EV and 17.61× CY2026E midpoint sales. The stance moves from bearish-avoid to cautious, and conviction from medium to low. When the avoid call was set in October, enterprise value was $58.12B and the discounted 20/50/30 scenario value was 34.8% below it. At the December 23 close of $211.97, enterprise value is $35.670B. The same grid discounts to $37.902B, 6.3% above it, or about +10.2% annualized over three years. Shifting weights to 10/50/40 gives 12.5% below, or about +3.3% annualized. The negative skew no longer supports avoidance. The stance does not move further because the largest direct customer at 53% of Q3 revenue and warrant contra-revenue at 3.09% both exceed their published thresholds, and the warrant leg of the original return-to-cautious condition (below about 2%) is not met. This change is driven by price and does not mean those risks are resolved. The October 11 avoid call is scored from $342.21. By December 23, ALAB's price fell 38.1% from that basis versus 25.1% for SMH over the corresponding sessions, a −12.9 percentage-point spread. [Nasdaq ALAB](https://api.nasdaq.com/api/quote/ALAB/historical?assetclass=stocks&fromdate=2026-10-09&todate=2026-12-23&limit=60) · [Nasdaq SMH](https://api.nasdaq.com/api/quote/SMH/historical?assetclass=etf&fromdate=2026-10-09&todate=2026-12-23&limit=60) · [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1736297/000173629726000045/alab-20260930.htm)
+
+**Historical stance decision (2026-10-11).** The November checkpoint and the original ledger status in this passage describe that decision date.
+
 Historical valuation basis: **2026-10-11 judgment change:** ~~Cautious, medium conviction.~~ **Bearish-avoid, medium conviction**, at the independently refreshed $342.21 October 9 close. The customer-table count alert and the investment downgrade are distinct: the former calls for investigation and does not prove end-customer loss; the warrant charge does fire the existing ~2% quarterly economic condition. The new 20/50/30 grid also yields negative expected skew at $58.12B EV. This conclusion does not require asserting that growth has collapsed, that a customer has left, that warrants were exercised, or that a product roadmap already generated revenue. Q2 growth and Q3 guidance are important bull counterevidence; medium conviction reflects that strength and the uncertainty around the 2027 socket rather than uncertainty about the 2.60% arithmetic.
 
 Return to cautious requires contra-revenue below ~2%, non-GAAP gross margin at or above ~70%, and observed Scorpio mix/growth evidence. Neutral-watch requires the additional 2027 conversion, <~25% largest-customer share, >~75% margins, <~20x forward EV/revenue and a fresh scenario review. Further growth below ~40%, sustained margins below ~70%, >~35% largest-customer concentration or confirmed platform absorption would reinforce the avoid view. November 3 results are the next financial checkpoint; no review date is backdated to August. The original cautious call is closed in the ledger at this review, with the new call pending until a post-review session exists.
@@ -410,6 +465,11 @@ At the company level the operating evidence is close to the best in this coverag
 ~~The initiation stance is **cautious, medium conviction**, from a 20% bull / 50% base / 30% bear grid. Cautious because the skew at this price is negative in both probability and magnitude, not because the company is weak. Medium rather than low because no single quarter closes a gap of this size, so the 2026-08-05 print is unlikely to change the arithmetic. Medium rather than high because the two variables that settle the thesis - whether 2027 NVLink Fusion and UALink revenue arrives, and whether the retimer function survives integration - are both outside the current disclosure window.~~
 
 Upgrade trigger: revenue growth holds above 60% through 2027 with Scorpio confirmed as the largest product line, NVLink Fusion or UALink revenue arriving on schedule, gross margin returning above 75% once the warrant impact laps, the top customer's share falling back below ~25%, and EV/forward revenue compressing below ~20x through growth rather than through price - upgrade to neutral-watch. Downgrade trigger: revenue growth decelerating below ~40% year over year, gross margin settling below ~70%, a major customer's next platform dropping discrete retiming or PCIe switching for integrated silicon, or the top customer exceeding ~35% of revenue - downgrade to bearish-avoid.
+
+The conditions below are current from 2026-12-24. The paragraph above is the earlier trigger text, now superseded.
+
+- Move to neutral-watch only if all of the following hold: warrant contra-revenue falls below about 2% of revenue in a quarter, non-GAAP gross margin is at least about 70%, the largest direct customer is below about 35% for two consecutive quarters, and the company discloses actual Scorpio revenue or 2027 revenue guidance, with the refreshed scenario grid returning at least 8% annualized. A lower price alone does not satisfy these conditions.
+- Move to bearish-avoid if any one of the following holds: year-over-year revenue growth falls below about 40%; non-GAAP gross margin is below about 70% for two consecutive quarters; warrant contra-revenue exceeds about 5% of revenue in a quarter; the largest direct customer exceeds about 60% or its orders fall materially; a major platform explicitly absorbs standalone retiming or PCIe switching; or the price rises above $281 with scenario assumptions unchanged (the 20/50/30 grid would then return less than zero).
 
 ## Appendix: Sources & Assumptions
 

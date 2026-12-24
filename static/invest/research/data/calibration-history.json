@@ -15434,7 +15434,7 @@
           },
           "bearish-avoid": {
             "scoredCount": 2,
-            "medianRelativePct": -17.1
+            "medianRelativePct": -17.3
           }
         }
       },
@@ -15455,12 +15455,12 @@
       },
       "URA": {
         "scoredCount": 1,
-        "medianRelativePct": -1.3,
+        "medianRelativePct": -1.4,
         "nonNeutralBeatRate": null,
         "byStance": {
           "neutral-watch": {
             "scoredCount": 1,
-            "medianRelativePct": -1.3
+            "medianRelativePct": -1.4
           }
         }
       },
