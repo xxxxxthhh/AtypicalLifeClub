@@ -216,9 +216,9 @@ Muddy Waters 于 2026-03-17 发布做空报告，指称公司至少有 $312M 借
 
 | 类别 | 内容 | 如何理解 |
 |---|---|---|
-| 公开市场买入 | Noto 2026 年分五次买入 130,211 股，均价 $17.29，共 $2.25M | 正面，但 2026-06-16 之后没有任何内部人买入 |
+| 公开市场买入 | Noto 2026 年分五次买入 130,211 股，均价 $17.29，共 $2.25M。总法律顾问 Lavet 和贷款业务负责人 Schuppenhauer 2 月各买入 5,000 股，分别为 $105,220 和 $99,650 | 正面，但 2026-06-16 之后没有任何内部人买入 |
 | 公开市场卖出 | 2026 年合计 $7.71M，约 75% 按预设计划执行 | 规模不大，信息量有限 |
-| 预付远期合约 | Noto 两笔共 3.5M 股，预收 $46.6M。Lapointe 500,000 股，预收 $11.8M | 保留上限价以内的上行、锁定下限，需要单独看待 |
+| 预付远期合约 | Noto 两笔共 3.5M 股，预收 $46.6M。Lapointe 500,000 股，预收 $11.8M。首席风险官 Pinto 2026-02-02 签约 71,500 股，预收约 $1.2M，下限价 $19.01，上限价 $36.10 | 保留上限价以内的上行、锁定下限，需要单独看待 |
 
 Noto 自上市以来没有在公开市场卖出过股票，这个说法和 Form 4 一致。但远期合约已经让 Noto 拿到 $46.6M 现金，下限价为 $13.06 和 $18.21。Lapointe 的合约签于 2025-11-12，当天收盘 $32.21，是该股历史最高收盘价。此后三周内，副董事长和董事长也做了类似对冲，12 月 4 日公司启动 $27.50 增发。文件没有说明这些交易与增发的关系，本报告只记录时间。[12,26]
 
@@ -328,7 +328,7 @@ Noto 自上市以来没有在公开市场卖出过股票，这个说法和 Form 
 | 30 / 50 / 20 | $14.98 | +7.3% |
 | 20 / 40 / 40 | $13.00 | +0.1% |
 
-四组权重都低于 8%，但余地不大，35/45/20 会得到约 +8.4%，15/45/40 约 −1.1%。股权成本的影响更大，取 10% 时加权年化约 +11.7%，取 12% 约 −4.6%。
+四组权重都低于 8%，但余地不大，35/45/20 会得到约 +8.4%，15/45/40 约 −1.1%。股权成本的影响更大，取 10% 时加权年化约 +11.7%，取 12% 约 −4.5%。
 
 2027 年指引隐含约 1,422M 股，多于基准情景 2028 年末的 1,375M 股。若三档都至少用 1,422M 股，加权年化降到约 +1.3%。
 
@@ -404,7 +404,7 @@ SoFi 证明了自己能快速放贷，坏账数据也在好转。它还没有证
 23. [联邦存款保险公司关于 Affirm Bank 的公告](https://content.govdelivery.com/accounts/USFDIC/bulletins/435db04)、[Banking Dive，开业时间与内华达州审批](https://www.bankingdive.com/news/affirm-fdic-bank-charter-approval-nevada/877102/)。Upstart 的状态见其 [三季度 10-Q](https://www.sec.gov/Archives/edgar/data/1647639/000164763926000084/upst-20260930.htm)
 24. 平台业务协议：[Blue Owl，2025-03-13](https://s27.q4cdn.com/749715820/files/doc_news/SoFi-Expands-Loan-Platform-Business-with-5-Billion-Agreement-with-Blue-Owl-Capital-Funds-2025.pdf)、[Fortress 与 Edge Focus，2025-04-17](https://s27.q4cdn.com/749715820/files/doc_news/SoFi-Secures-3-2-Billion-Expansion-to-Loan-Platform-Business-Across-Agreements-with-Fortress-and-Edge-Focus-2025.pdf)
 25. [散户常设投票计划，DEFA14A，2026-12-11](https://www.sec.gov/Archives/edgar/data/1818874/000181887426000075/sofidefa14a2026svi.htm)
-26. 远期合约：[Noto，8-K 2024-12-17](https://www.sec.gov/Archives/edgar/data/1818874/000181887424000256/sofi-20241216.htm)、[Noto，8-K 2025-08-29](https://www.sec.gov/Archives/edgar/data/1818874/000181887425000195/sofi-20250828.htm)、[Lapointe，8-K 2025-11-13](https://www.sec.gov/Archives/edgar/data/1818874/000181887425000215/sofi-20251112.htm)。副董事长 Freiberg（2025-11-26）和董事长 Hutton（2025-12-01）的合约见各自 Form 4，编号 0001338913-25-000005 和 0001196460-25-000008。2026 年买卖汇总及上市以来未卖出的核对，由本报告解析 2021 至 2026 年 Form 4 得出
+26. 远期合约：[Noto，8-K 2024-12-17](https://www.sec.gov/Archives/edgar/data/1818874/000181887424000256/sofi-20241216.htm)、[Noto，8-K 2025-08-29](https://www.sec.gov/Archives/edgar/data/1818874/000181887425000195/sofi-20250828.htm)、[Lapointe，8-K 2025-11-13](https://www.sec.gov/Archives/edgar/data/1818874/000181887425000215/sofi-20251112.htm)。副董事长 Freiberg（2025-11-26）和董事长 Hutton（2025-12-01）的合约见各自 Form 4，编号 0001338913-25-000005 和 0001196460-25-000008。Pinto 的合约见 [Form 4，2026-02-02](https://www.sec.gov/Archives/edgar/data/1818874/000201213526000007/0002012135-26-000007-index.html)。Lavet 和 Schuppenhauer 的买入见 [Form 4，2026-02-06](https://www.sec.gov/Archives/edgar/data/1818874/000135111926000007/0001351119-26-000007-index.html) 和 [Form 4，2026-02-05](https://www.sec.gov/Archives/edgar/data/1818874/000203485726000002/0002034857-26-000002-index.html)。2026 年买卖汇总及上市以来未卖出的核对，由本报告解析 2021 至 2026 年 Form 4 得出
 27. KRE 收盘价取自 [CNBC](https://www.cnbc.com/quotes/KRE)，区间为 2026-10-26 至 2026-12-22 收盘
 28. [2026 年一季度电话会文字稿，公司发布](https://s27.q4cdn.com/749715820/files/doc_financials/2026/q1/SoFi-Q1-2026-Transcript-docx.pdf)
 29. [2025 年四季度电话会，公司发布的文字稿](https://s27.q4cdn.com/749715820/files/doc_financials/2025/q4/SoFi-Q4-FY-2025-Earnings-Conference-Call-Transcript.pdf)
