@@ -6,16 +6,21 @@ on:
       - main
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   validate-and-build:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
       - name: Set up Hugo
-        uses: peaceiris/actions-hugo@v3
+        # 第三方 action，锁到具体提交（v3.3.0）。
+        uses: peaceiris/actions-hugo@d1c81a15d4e6dca7086a17b9c2565cb70fd576bf
         with:
           hugo-version: "0.154.2"
           extended: true
@@ -28,7 +33,7 @@ jobs:
       - name: Set up Node
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "22"
 
       - name: Test safe data publication with real Git races
         run: python3 -m unittest discover -s scripts/tests -p "test_*.py"
@@ -60,6 +65,10 @@ jobs:
 
       - name: Validate coverage map
         run: python3 static/invest/research/validate_coverage_map.py
+
+      # 每日股价任务无人值守地装这份锁定文件，装不上要在合并前发现。
+      - name: Install locked price dependencies
+        run: pip install --quiet --require-hashes -r scripts/requirements-prices.txt && python3 -c 'import yfinance'
 
       - name: Validate research prices
         run: python3 static/invest/research/validate_prices.py
