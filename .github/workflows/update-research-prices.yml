@@ -45,7 +45,8 @@ jobs:
           python-version: '3.11'
 
       - name: Install dependencies
-        run: pip install --only-binary=:all: --require-hashes -r scripts/requirements-prices.txt
+        run: |
+          pip install --only-binary=:all: --require-hashes -r scripts/requirements-prices.txt
 
       - name: Regenerate, validate, and publish data safely
         env:

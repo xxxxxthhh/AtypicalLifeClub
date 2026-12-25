@@ -68,7 +68,8 @@ jobs:
 
       # 每日股价任务无人值守地装这份锁定文件，装不上要在合并前发现。
       - name: Install locked price dependencies
-        run: pip install --quiet --only-binary=:all: --require-hashes -r scripts/requirements-prices.txt && python3 -c 'import yfinance'
+        run: |
+          pip install --quiet --only-binary=:all: --require-hashes -r scripts/requirements-prices.txt && python3 -c 'import yfinance'
 
       - name: Validate research prices
         run: python3 static/invest/research/validate_prices.py
