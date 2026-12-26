@@ -216,9 +216,9 @@ Together these came to 140.5M shares at an average of $23.58, or about $3.31B gr
 
 | Type | Detail | How to read it |
 |---|---|---|
-| Open-market purchases | Noto bought 130,211 shares in five trades in 2026 at an average of $17.29, $2.25M in total | Positive, but no insider has bought since 2026-06-16 |
+| Open-market purchases | Noto bought 130,211 shares in five trades in 2026 at an average of $17.29, $2.25M in total. General Counsel Lavet and lending business head Schuppenhauer each bought 5,000 shares in February, for $105,220 and $99,650 | Positive, but no insider has bought since 2026-06-16 |
 | Open-market sales | $7.71M in 2026, about 75% under pre-arranged plans | Small, with limited information |
-| Prepaid forward contracts | Noto: two contracts on 3.5M shares, $46.6M received. Lapointe: 500,000 shares, $11.8M received | Keeps upside to a cap and sets a floor; consider separately |
+| Prepaid forward contracts | Noto: two contracts on 3.5M shares, $46.6M received. Lapointe: 500,000 shares, $11.8M received. Chief Risk Officer Pinto: 71,500 shares on 2026-02-02, about $1.2M received, floor $19.01 and cap $36.10 | Keeps upside to a cap and sets a floor; consider separately |
 
 Noto has not sold shares on the open market since SoFi listed, which matches the Form 4 filings. The forward contracts have nonetheless given Noto $46.6M in cash, with floor prices of $13.06 and $18.21. Lapointe's contract was signed on 2025-11-12, when the stock closed at $32.21, its highest close on record. Within three weeks the vice chair and the chair made similar hedges, and on December 4 the company launched the $27.50 offering. The filings do not say how these trades related to the offering. We record only the timing. [12,26]
 
@@ -328,7 +328,7 @@ The offering row looks favorable because selling shares above book raises tangib
 | 30 / 50 / 20 | $14.98 | +7.3% |
 | 20 / 40 / 40 | $13.00 | +0.1% |
 
-All four sets fall below 8%, though not by much: 35/45/20 would give about +8.4%, and 15/45/40 about −1.1%. The cost of equity matters more. At 10% the weighted return is about +11.7% a year, and at 12% about −4.6%.
+All four sets fall below 8%, though not by much: 35/45/20 would give about +8.4%, and 15/45/40 about −1.1%. The cost of equity matters more. At 10% the weighted return is about +11.7% a year, and at 12% about −4.5%.
 
 Guidance for 2027 implies about 1,422M shares, more than the 1,375M in our base case at the end of 2028. Using at least 1,422M shares in every case lowers the weighted return to about +1.3% a year.
 
@@ -404,7 +404,7 @@ Figures described as our estimates are calculated from the sources. Quarterly ch
 23. [FDIC notice on Affirm Bank](https://content.govdelivery.com/accounts/USFDIC/bulletins/435db04); [Banking Dive on timing and Nevada's approval](https://www.bankingdive.com/news/affirm-fdic-bank-charter-approval-nevada/877102/). For Upstart's status, see its [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1647639/000164763926000084/upst-20260930.htm)
 24. Platform agreements: [Blue Owl, 2025-03-13](https://s27.q4cdn.com/749715820/files/doc_news/SoFi-Expands-Loan-Platform-Business-with-5-Billion-Agreement-with-Blue-Owl-Capital-Funds-2025.pdf), [Fortress and Edge Focus, 2025-04-17](https://s27.q4cdn.com/749715820/files/doc_news/SoFi-Secures-3-2-Billion-Expansion-to-Loan-Platform-Business-Across-Agreements-with-Fortress-and-Edge-Focus-2025.pdf)
 25. [Retail standing voting program, DEFA14A, 2026-12-11](https://www.sec.gov/Archives/edgar/data/1818874/000181887426000075/sofidefa14a2026svi.htm)
-26. Forward contracts: [Noto, 8-K 2024-12-17](https://www.sec.gov/Archives/edgar/data/1818874/000181887424000256/sofi-20241216.htm), [Noto, 8-K 2025-08-29](https://www.sec.gov/Archives/edgar/data/1818874/000181887425000195/sofi-20250828.htm), [Lapointe, 8-K 2025-11-13](https://www.sec.gov/Archives/edgar/data/1818874/000181887425000215/sofi-20251112.htm). Vice chair Freiberg's contract (2025-11-26) and chair Hutton's (2025-12-01) are in their Form 4s, accession numbers 0001338913-25-000005 and 0001196460-25-000008. The 2026 totals, and the check that Noto has not sold since listing, come from our reading of Form 4s filed from 2021 to 2026
+26. Forward contracts: [Noto, 8-K 2024-12-17](https://www.sec.gov/Archives/edgar/data/1818874/000181887424000256/sofi-20241216.htm), [Noto, 8-K 2025-08-29](https://www.sec.gov/Archives/edgar/data/1818874/000181887425000195/sofi-20250828.htm), [Lapointe, 8-K 2025-11-13](https://www.sec.gov/Archives/edgar/data/1818874/000181887425000215/sofi-20251112.htm). Vice chair Freiberg's contract (2025-11-26) and chair Hutton's (2025-12-01) are in their Form 4s, accession numbers 0001338913-25-000005 and 0001196460-25-000008. Pinto's contract is in a [Form 4, 2026-02-02](https://www.sec.gov/Archives/edgar/data/1818874/000201213526000007/0002012135-26-000007-index.html). The purchases by Lavet and Schuppenhauer are in [Form 4, 2026-02-06](https://www.sec.gov/Archives/edgar/data/1818874/000135111926000007/0001351119-26-000007-index.html) and [Form 4, 2026-02-05](https://www.sec.gov/Archives/edgar/data/1818874/000203485726000002/0002034857-26-000002-index.html). The 2026 totals, and the check that Noto has not sold since listing, come from our reading of Form 4s filed from 2021 to 2026
 27. KRE closes from [CNBC](https://www.cnbc.com/quotes/KRE), 2026-10-26 to 2026-12-22
 28. [Q1 2026 call transcript, published by the company](https://s27.q4cdn.com/749715820/files/doc_financials/2026/q1/SoFi-Q1-2026-Transcript-docx.pdf)
 29. [Q4 2025 call transcript, published by the company](https://s27.q4cdn.com/749715820/files/doc_financials/2025/q4/SoFi-Q4-FY-2025-Earnings-Conference-Call-Transcript.pdf)
