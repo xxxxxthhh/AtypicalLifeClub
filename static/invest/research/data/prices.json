@@ -198,11 +198,11 @@
       "symbol": "AAOI",
       "status": "carried-forward",
       "attemptedAt": "2026-12-26",
-      "baseDate": "2026-08-21",
-      "basePrice": 124.82,
+      "baseDate": "2026-12-22",
+      "basePrice": 31.65,
       "lastDate": "2026-12-24",
       "lastClose": 32.19,
-      "changePct": -74.2,
+      "changePct": 1.7,
       "currency": "USD"
     },
     {

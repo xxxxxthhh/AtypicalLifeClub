@@ -9570,5 +9570,32 @@
       "cameco-2026:realized-vs-market-price-gap",
       "cameco-2026:westinghouse-doe-conversion"
     ]
+  },
+  {
+    "id": "aaoi-q3-valuation-20261225",
+    "date": "2026-12-25",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "重新估值后维持回避",
+      "en": "Bearish-avoid is held after a rebuilt valuation"
+    },
+    "detail": {
+      "zh": "按 12 月 22 日收盘价 $31.65 重建估值，股价较 8 月 21 日估值锚点低 74.6%。企业价值约 $25.8 亿，约为追溯十二个月收入 $747.2M 的 3.45 倍、Q4 指引中点年化收入的 1.60 倍。估值过高不再是主要问题，资金缺口成为主要风险：9 月 30 日约 $955.9M 的未付资本承诺，超过 $605.4M 的现金。公司 11 月 24 日公布的四年期协议中，一家现有大客户承诺 2027 年采购约 $15 亿 800G 光模块，三个情景的收入已据此上调；公告未披露毛利率，客户也没有投入资金。2027 年末情景（30/30/40）加权每股价值 $33.15，累计 +4.7%，低于 10% 的年化要求回报；牛市 $66.47、基准 $33.38、熊市 $7.98。结果对退出倍数很敏感：各情景下调或上调 0.25 倍，分别为 −9.1% 和 +18.5%，后者越过该门槛。承诺额按全额待付现假设；若已付的设备预付款可全部抵扣，加权为 $36.75（+16.1%），同样越过该门槛。立场维持回避、低确信度，回到谨慎的条件首个检验是 Q4 2026 财报。同时更正第三轮 ATM 的时间：约 570 万股中，4,976,521 股在 9 月售出，已计入季末现金。 来源：https://newsroom.ao-inc.com/news-releases/aoi-announces-multi-year-long-term-agreement-with-tier-1-hyperscale-datacenter-customer/ https://www.sec.gov/Archives/edgar/data/1158114/000143774926035282/aaoi20260930_10q.htm https://www.sec.gov/Archives/edgar/data/1158114/000110465926129051/tm2629531-1_424b5.htm https://www.sec.gov/Archives/edgar/data/1158114/000110465926139601/tm2631408-2_def14a.htm",
+      "en": "Valuation was rebuilt at the December 22 close of $31.65, 74.6% below the August 21 valuation anchor. Enterprise value is about $2.58B, about 3.45 times trailing twelve-month revenue of $747.2M and 1.60 times the annualized Q4 guide midpoint. An excessive valuation is no longer the main problem; the funding gap is. About $955.9M of capital commitments unpaid at September 30 exceeded $605.4M of cash. In a four-year agreement announced on November 24, an existing large customer committed to buy about $1.5B of 800G transceivers in 2027, and revenue in all three scenarios has been raised for it; the release discloses no margins, and the customer put in no capital. Year-end 2027 scenarios (30/30/40) give a weighted value of $33.15 per share, +4.7% in total and short of a 10% annualized required return, with $66.47 in the bull case, $33.38 in the base case and $7.98 in the bear case. The result is very sensitive to exit multiples: moving each case down or up by 0.25x gives −9.1% or +18.5%, and the upper figure clears that hurdle. The commitments are assumed fully payable in cash; if equipment prepayments already made all count toward them, the weighted value is $36.75 (+16.1%), which also clears that hurdle. The stance stays bearish-avoid with low conviction, and the return-to-cautious conditions are first tested on the Q4 2026 report. The timing of the third ATM is also corrected: 4,976,521 of about 5.7M shares were sold in September and are already in quarter-end cash. Sources: https://newsroom.ao-inc.com/news-releases/aoi-announces-multi-year-long-term-agreement-with-tier-1-hyperscale-datacenter-customer/ https://www.sec.gov/Archives/edgar/data/1158114/000143774926035282/aaoi20260930_10q.htm https://www.sec.gov/Archives/edgar/data/1158114/000110465926129051/tm2629531-1_424b5.htm https://www.sec.gov/Archives/edgar/data/1158114/000110465926139601/tm2631408-2_def14a.htm"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "AAOI"
+    ],
+    "reportIds": [
+      "aaoi-2026"
+    ],
+    "monitoringRefs": [
+      "aaoi-2026:guide-delivery",
+      "aaoi-2026:800g-ramp",
+      "aaoi-2026:cash-burn-dilution",
+      "aaoi-2026:customer-concentration",
+      "aaoi-2026:valuation-tolerance"
+    ]
   }
 ]

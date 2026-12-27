@@ -3,6 +3,32 @@
   "mode": "live",
   "entries": [
     {
+      "id": "aaoi-20261226",
+      "publishedDate": "2026-12-26",
+      "evidenceDate": "2026-12-25",
+      "type": "facts",
+      "reportId": "aaoi-2026",
+      "signalId": "aaoi-q3-valuation-20261225",
+      "company": "Applied Optoelectronics",
+      "ticker": "AAOI",
+      "title": {
+        "zh": "股价跌去四分之三后，风险从估值转向资金",
+        "en": "After a 75% price fall, the risk moves from valuation to funding"
+      },
+      "change": {
+        "zh": "按 12 月 22 日收盘价 $31.65 重建估值，并纳入 Q3 财报、最新股本和 11 月 24 日的长期协议。企业价值约为追溯十二个月收入的 3.45 倍，8 月为 17.3 倍。加权每股价值 $33.15，累计 +4.7%，低于 10% 的年化要求回报。立场维持回避、低确信度。",
+        "en": "Valuation was rebuilt at the December 22 close of $31.65 using Q3 results, the latest share count and the November 24 long-term agreement. Enterprise value is about 3.45 times trailing twelve-month revenue, against 17.3 times in August. The weighted value is $33.15 per share, +4.7% in total and short of a 10% annualized required return. The stance stays bearish-avoid with low conviction."
+      },
+      "meaning": {
+        "zh": "股价已不算贵，但 9 月 30 日约 $955.9M 的未付资本承诺超过 $605.4M 的现金。股价越低，用增发补缺口的稀释越大。一家现有客户承诺 2027 年采购约 $15 亿 800G 光模块，但没有投入资金，扩产要由公司自己承担。",
+        "en": "The stock no longer looks expensive, but about $955.9M of capital commitments unpaid at September 30 exceeded $605.4M of cash. The lower the share price, the more dilution it takes to fill the gap with new shares. An existing customer committed to buy about $1.5B of 800G transceivers in 2027 but put in no capital, so the company must fund the expansion itself."
+      },
+      "next": {
+        "zh": "1 月 29 日看授权股本表决结果；Q4 财报核对收入是否不低于 $385M、非 GAAP 毛利率是否不低于 29.5%。",
+        "en": "Watch the January 29 vote on authorized shares, then check whether Q4 revenue is at least $385M and non-GAAP gross margin at least 29.5%."
+      }
+    },
+    {
       "id": "coin-20261224",
       "publishedDate": "2026-12-24",
       "evidenceDate": "2026-12-24",
