@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26",
+  "generatedAt": "2026-12-27",
   "dataAsOf": "2026-12-25",
   "benchmark": "SMH",
   "entries": [
@@ -316,7 +316,7 @@
       "benchmarkSymbol": "SMH",
       "monitoringOverdue": true,
       "recordedPriceAtStance": 1786.85,
-      "priceBasisDate": "2026-12-26",
+      "priceBasisDate": "2026-12-27",
       "lastDate": "2026-12-24",
       "lastClose": 87.46,
       "changePct": -60.8,
@@ -413,7 +413,7 @@
       "benchmarkSymbol": "XLU",
       "monitoringOverdue": false,
       "status": "pending",
-      "daysHeld": 2,
+      "daysHeld": 3,
       "stale": false
     },
     {
@@ -767,7 +767,7 @@
       "benchmarkSymbol": "URA",
       "monitoringOverdue": false,
       "status": "pending",
-      "daysHeld": 2,
+      "daysHeld": 3,
       "stale": false
     },
     {
@@ -798,7 +798,7 @@
       "benchmarkSymbol": "SMH",
       "monitoringOverdue": true,
       "status": "pending",
-      "daysHeld": 2,
+      "daysHeld": 3,
       "stale": false
     },
     {
@@ -829,7 +829,7 @@
       "benchmarkSymbol": "SMH",
       "monitoringOverdue": true,
       "recordedPriceAtStance": 46500.0,
-      "priceBasisDate": "2026-12-26",
+      "priceBasisDate": "2026-12-27",
       "lastDate": "2026-12-25",
       "lastClose": 8847.0,
       "changePct": -42.9,
@@ -850,7 +850,7 @@
       "benchmarkSymbol": "QQQ",
       "monitoringOverdue": false,
       "status": "pending",
-      "daysHeld": 2,
+      "daysHeld": 3,
       "stale": false
     },
     {
@@ -900,7 +900,7 @@
       "benchmarkSymbol": "SMH",
       "monitoringOverdue": false,
       "status": "pending",
-      "daysHeld": 2,
+      "daysHeld": 3,
       "stale": false
     },
     {
@@ -931,7 +931,7 @@
       "benchmarkSymbol": "SMH",
       "monitoringOverdue": false,
       "status": "pending",
-      "daysHeld": 2,
+      "daysHeld": 3,
       "stale": false
     },
     {
