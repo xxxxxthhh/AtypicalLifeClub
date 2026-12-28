@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27",
+  "generatedAt": "2026-12-28",
   "dataAsOf": "2026-12-25",
   "benchmark": "SMH",
   "entries": [
@@ -273,19 +273,12 @@
       "reportId": "aaoi-2026",
       "stance": "bearish-avoid",
       "conviction": "low",
-      "stanceDate": "2026-11-19",
-      "priceAtStance": 40.79,
+      "stanceDate": "2026-12-25",
+      "priceAtStance": 31.65,
       "benchmarkSymbol": "SMH",
       "monitoringOverdue": false,
-      "lastDate": "2026-12-24",
-      "lastClose": 32.19,
-      "changePct": -21.1,
-      "benchmarkChangePct": 0.3,
-      "relativePct": -21.4,
-      "bookBenchmarkSymbol": "SMH",
-      "bookBenchmarkChangePct": 0.3,
-      "bookRelativePct": -21.4,
-      "daysHeld": 35,
+      "status": "pending",
+      "daysHeld": 3,
       "stale": false
     },
     {
@@ -316,7 +309,7 @@
       "benchmarkSymbol": "SMH",
       "monitoringOverdue": true,
       "recordedPriceAtStance": 1786.85,
-      "priceBasisDate": "2026-12-27",
+      "priceBasisDate": "2026-12-28",
       "lastDate": "2026-12-24",
       "lastClose": 87.46,
       "changePct": -60.8,
@@ -413,7 +406,7 @@
       "benchmarkSymbol": "XLU",
       "monitoringOverdue": false,
       "status": "pending",
-      "daysHeld": 3,
+      "daysHeld": 4,
       "stale": false
     },
     {
@@ -767,7 +760,7 @@
       "benchmarkSymbol": "URA",
       "monitoringOverdue": false,
       "status": "pending",
-      "daysHeld": 3,
+      "daysHeld": 4,
       "stale": false
     },
     {
@@ -798,7 +791,7 @@
       "benchmarkSymbol": "SMH",
       "monitoringOverdue": true,
       "status": "pending",
-      "daysHeld": 3,
+      "daysHeld": 4,
       "stale": false
     },
     {
@@ -829,7 +822,7 @@
       "benchmarkSymbol": "SMH",
       "monitoringOverdue": true,
       "recordedPriceAtStance": 46500.0,
-      "priceBasisDate": "2026-12-27",
+      "priceBasisDate": "2026-12-28",
       "lastDate": "2026-12-25",
       "lastClose": 8847.0,
       "changePct": -42.9,
@@ -850,7 +843,7 @@
       "benchmarkSymbol": "QQQ",
       "monitoringOverdue": false,
       "status": "pending",
-      "daysHeld": 3,
+      "daysHeld": 4,
       "stale": false
     },
     {
@@ -900,7 +893,7 @@
       "benchmarkSymbol": "SMH",
       "monitoringOverdue": false,
       "status": "pending",
-      "daysHeld": 3,
+      "daysHeld": 4,
       "stale": false
     },
     {
@@ -931,7 +924,7 @@
       "benchmarkSymbol": "SMH",
       "monitoringOverdue": false,
       "status": "pending",
-      "daysHeld": 3,
+      "daysHeld": 4,
       "stale": false
     },
     {
@@ -1807,6 +1800,25 @@
       "bookBenchmarkChangePct": -20.2,
       "bookRelativePct": -47.1,
       "daysHeld": 89,
+      "migration": false,
+      "benchmarkSymbol": "SMH"
+    },
+    {
+      "reportId": "aaoi-2026",
+      "fromStance": "bearish-avoid",
+      "toStance": "bearish-avoid",
+      "toConviction": "low",
+      "startDate": "2026-11-19",
+      "startPrice": 40.79,
+      "endDate": "2026-12-25",
+      "endPrice": 31.65,
+      "changePct": -22.4,
+      "benchmarkChangePct": 0.3,
+      "relativePct": -22.7,
+      "bookBenchmarkSymbol": "SMH",
+      "bookBenchmarkChangePct": 0.3,
+      "bookRelativePct": -22.7,
+      "daysHeld": 36,
       "migration": false,
       "benchmarkSymbol": "SMH"
     },
