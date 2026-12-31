@@ -1,35 +1,53 @@
 # PayPal Holdings Inc. (PYPL) Deep Research Report
 
 Coverage date: 2026-02-03
-Last updated: 2026-11-24
+Last updated: 2026-12-28
 Ticker: NASDAQ: PYPL
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
-> **2026-11-20 — PayPal appoints Claire Bramley as its next CFO.** PayPal’s November 20 Form 8-K says the board appointed Claire Bramley as EVP and CFO effective February 3, 2027. Jamie Miller will step down as EVP, chief financial and operating officer effective February 2. The release gives February 1 as Bramley’s start date. The 8-K says Miller’s departure did not result from a disagreement over reported financial statements or related financial results. The historical 2026-10-01 valuation anchor and the published stance and conviction remain in place. [Source 1](https://www.sec.gov/Archives/edgar/data/1633917/000119312526469335/d196713d8k.htm) · [Source 2](https://www.sec.gov/Archives/edgar/data/1633917/000119312526469335/d196713dex991.htm)
+## Update — December 28, 2026 (valuation rebuilt at the 2026-12-24 close of $57.17 · stance unchanged)
 
-## Update — October 28, 2026 (Q3 2026 results · primary-source 8-K · Mode A, no re-anchor)
+> **Result:** At the **2026-12-24 close of $57.17**, 7.7% above the October 1 anchor of $53.06, the rebuilt 30/40/30 grid weights to **$69.22 per share** (bull $99.64, base $67.96, bear $40.48). That is **+21.1%, or +9.9% annualized** over the 2.018 years to 2028-12-31: 1.9 points above the 8% hurdle and slightly below 10%. The October assumptions at the same price give $71.34 and +11.6%. The stance stays **constructive with low conviction** in this update. Cutting every exit multiple by one turn takes the return to +4.6%. The tables are in the 2026-12-28 subsection of §8 and the trigger readings open §10.
 
-> **Event:** On **2026-10-27** PayPal reported **Q3 2026 results (quarter ended September 30, 2026)** in an [8-K](https://www.sec.gov/Archives/edgar/data/1633917/000163391726000086/pypl-20261027.htm) with [Exhibit 99.1](https://www.sec.gov/Archives/edgar/data/1633917/000163391726000086/pypl3q-26earningsrelease.htm); the Q3 10-Q was filed the same day after the close and was not read in this pass.
+> **What drives the lower return:** On the October 27 earnings call the CEO said PayPal is "targeting 2027 non-GAAP EPS growth similar to this year", and the CFO said 2027 guidance would come on the next call in February. This is management's verbal target, not formal guidance; it does not appear in the earnings release or the slides. FY2026 EPS guidance of about $5.60 is about +5.5% on FY2025's $5.31, and all of that growth comes from a lower share count: this report estimates FY2026 non-GAAP net income at about $4.89B, about 4.9% below FY2025. The base case therefore moves 2027 non-GAAP net income growth from +1% to −5%, which gives 2027 EPS growth of +5.6%. Keeping the old 2027 growth rates would give +13.9% annualized instead of +9.9%.
 
-> **Q3'26 key figures (primary source):** net revenues **$8,584M (+2%; +1% FX-neutral)**; TM$ **$3,950M (+2%)**, TM$ excluding interest on customer balances **$3,661M (+3%)**; GAAP operating income $1,402M (16.3% margin, -173 bps); non-GAAP operating income $1,613M (18.8%, +16 bps); **GAAP EPS $1.25 (-4%), non-GAAP EPS $1.45 (+8%)**; TPV $487.1B (+6%; +7% FXN); active accounts 440M (+0.6%). Free cash flow $1,431M and adjusted free cash flow $2,047M; cash, cash equivalents and investments $15.1B and debt $13.5B at September 30; about 28M shares repurchased for $1.5B in Q3; quarterly dividend $0.14.
+> **Downgrade condition 5 has been met:** The condition is a close above $60.13 without an upward revision to the base-case path. PYPL closed at $60.20 on November 4, the only such close among those recorded in this site's price ledger since October, and this report had not raised its base case. The rule says any one condition is enough. The December 24 close of $57.17 is back below the line, but that does not undo the November 4 reading. The new base case starts higher (FY2026 EPS $5.60 against $5.38) and ends lower (FY2028 EPS $6.68 against $6.90), so it is not an upward revision either. **At the November 4 close of $60.20 the same new assumptions give about +6.8% annualized, below 8%; at $57.17 they give +9.9%.** A downgrade needs both a met trigger and a recalculated return below 8% at the current price. At $57.17 the return is +9.9%, so the stance is unchanged. The price at which the return falls to 8% is now $59.26, 3.7% above the current price. The trigger wording is unchanged.
 
-> **Guidance (primary source):** FY'26 non-GAAP EPS raised to **~$5.60** (July: ~$5.38); FY'26 GAAP EPS ~$5.07; Q4'26 non-GAAP EPS ~$1.43 and GAAP ~$1.37. The company says it also raised full-year non-GAAP TM$ guidance; that figure, branded-checkout and Venmo growth, and the adjusted-FCF guide are in the earnings presentation, which was not read in this pass.
+> **Other readings:** Q3 branded checkout grew +1% as disclosed, exactly on the "below +1%" line. No unrounded figure was found, so whether that condition is met is unknown; on October 27 the company expected about 1% to 2% in Q4. The remaining downgrade conditions are not met: TM$ excluding interest on customer balances rose 3% (on October 27 the company guided it to be only slightly positive in Q4, so the 3% is not the cushion for Q4), Q3 non-GAAP EPS was $1.45, FY2026 guidance is about $5.60, quarterly repurchases were $1,552M and $1,501M, adjusted FCF guidance is $6.5B or more, and corporate net cash is $1,593M (about −$135M if about $1.7B of strategic investments is excluded).
 
-> Historical valuation basis: **Monitoring readings:** Q3 non-GAAP EPS $1.45 is above the $1.27 downgrade line and FY'26 guidance moved up, not below $5.25; TM$ ex-interest +3% is neither negative nor at the +5% upgrade condition; quarterly repurchases stayed at or above $1.0B. **Valuation boundary:** the scenario grid, multiples and the constructive / low-conviction stance remain on the **2026-10-02 backfill basis** (2026-10-01 close of $53.06; 855,460,874 shares; Q2 balance sheet). Q3 actuals and the raised guide change the denominators; current price, share count and net cash await Mode B recomputation, and the stance was not re-adjudicated in this pass.
+> **New since October:** (1) The Q3 10-Q says PayPal received an FTC civil investigative demand in September 2026 about whether its advertising, marketing, fees and purchase protection for financial products involved deceptive, unfair or otherwise unlawful practices. This is an investigation, not a lawsuit. (2) Brian J. Lee, former chief risk officer of Goldman Sachs, joined the board on November 30, taking it from 11 to 12 members. PayPal also named Kartik Mani (from American Express) to run consumer financial services and Venmo, moved Suzan Kereere to payment services and crypto, hired Juan Rio for AI transformation and operations, and said chief risk officer Aaron Webster will leave. (3) On December 15 PayPal named Meron Colbeci, chief product officer of Checkout.com, as EVP and chief product officer. He joins in January 2027 and reports to Frank Keller, president of Checkout Solutions & PayPal. (4) Q4 2026 results are set for February 2, 2027, 8:00 a.m. ET. (5) Forms 4 filed from October 1 to December 28 show four executives selling 14,163 shares in total on the open market at $55.37 to $59.11, all marked as made under 10b5-1 trading plans, with no open-market purchases. Separately, Aaron Webster, whose departure as chief risk officer was announced in November, filed a Form 144 on December 3 to sell 9,649 shares, listing a 10b5-1 plan adopted on August 25; no matching Form 4 was found, so it is not in that total.
+>
+> **Press reports, original remarks not checked:** The CEO reportedly said at the Wells Fargo TMT Summit on December 8 that Q4 branded checkout growth should stay within 1% to 2% but probably closer to 1% ([Stocktwits](https://stocktwits.com/news-articles/markets/equity/pay-pal-ceo-signals-multi-year-turnaround-as-branded-checkout-growth-tracks-near-1/cN5jFc6R9v8), [Defense World](https://www.defenseworld.net/2026/12/10/paypal-sees-q4-growth-near-low-end-as-ceo-outlines-multiyear-turnaround.html)), and that transaction margin would be roughly flat because of merchant mix ([Defense World](https://www.defenseworld.net/2026/12/10/paypal-sees-q4-growth-near-low-end-as-ceo-outlines-multiyear-turnaround.html), which does not say whether this means dollars or the margin rate, or whether interest on customer balances is excluded). PayPal's [event page](https://investor.pypl.com/news-and-events/events/event-details/2026/Wells-Fargo-10th-Annual-TMT-Summit/default.aspx) lists only the event, the speaker and a webcast, with no transcript, and this report has not heard the webcast. The remarks are therefore not treated as verified and are not used in the trigger readings or the valuation. If accurate, they put Q4 branded checkout closer to its downgrade line than the October 27 outlook did, and TM$ as well if the margin remark refers to dollars. A single quarter is enough for either condition.
+
+> **Sources:** [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1633917/000163391726000086/pypl3q-26earningsrelease.htm) · [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1633917/000163391726000088/pypl-20260930.htm) · [Q3 2026 call transcript, hosted on PayPal's investor site](https://s205.q4cdn.com/875401827/files/content_files/PYPL-3Q-26-Earnings-Transcript.pdf) · [Q3 2026 slides](https://s205.q4cdn.com/875401827/files/content_files/PYPL-3Q-26-Earnings-Presentation.pdf) · [November 20 8-K](https://www.sec.gov/Archives/edgar/data/1633917/000119312526469335/d196713d8k.htm) and [leadership release](https://www.sec.gov/Archives/edgar/data/1633917/000119312526469335/d196713dex991.htm) · [chief product officer release](https://investor.pypl.com/news-and-events/news-details/2026/PayPal-Appoints-Meron-Colbeci-as-Chief-Product-Officer/default.aspx) · [Q4 2026 call page](https://investor.pypl.com/news-and-events/events/event-details/2027/PayPals-Fourth-Quarter-2026-Earnings-Call/default.aspx) · [price ledger, November 4](https://github.com/xxxxxthhh/AtypicalLifeClub/blob/53bde5d975ae6cd16865e4af57a8d61abe94c807/static/invest/research/data/prices.json) · [price ledger, December 24](https://github.com/xxxxxthhh/AtypicalLifeClub/blob/79bf920b915fbd46d2b119e78a4cbfeac7afa1b7/static/invest/research/data/prices.json)
 
 ---
 
-## Update — October 2, 2026 (stance backfill · price anchor reset to the 2026-10-01 close)
+> **2026-11-20 — PayPal appoints Claire Bramley as its next CFO.** PayPal’s November 20 Form 8-K says the board appointed Claire Bramley as EVP and CFO effective February 3, 2027. Jamie Miller will step down as EVP, chief financial and operating officer effective February 2. The release gives February 1 as Bramley’s start date. The 8-K says Miller’s departure did not result from a disagreement over reported financial statements or related financial results. ~~The historical 2026-10-01 valuation anchor and the published stance and conviction remain in place.~~ **Update (2026-12-28):** the valuation anchor is now the 2026-12-24 close; stance and conviction are unchanged. [Source 1](https://www.sec.gov/Archives/edgar/data/1633917/000119312526469335/d196713d8k.htm) · [Source 2](https://www.sec.gov/Archives/edgar/data/1633917/000119312526469335/d196713dex991.htm)
 
-> Historical valuation basis: **Stance backfill:** this report previously carried only a text stance (neutral / medium conviction) and never had a scenario grid. Under the rule that the stance is always re-derived at the current price, this pass re-anchors to the **2026-10-01 close of $53.06** and rebuilds the scenario grid on primary Q2 2026 data. The result is **constructive with low conviction**: the 30/40/30 grid weights to **$71.48 per share**, **+34.7%** against $53.06, or **+14.2% annualized** over 2.248 years (2026-10-02 to 2028-12-31, 821 days), 6.2 points above the 8% hurdle; but cutting every exit P/E by two turns takes it to +3.9%, which is why conviction is only low. The grid, sensitivity and reverse tables are in the 2026-10-02 subsection at the end of §8; the conclusion and the upgrade/downgrade triggers open §10.
+## Update — October 28, 2026 (Q3 2026 results · primary-source 8-K · Mode A, no re-anchor)
 
-> Historical valuation basis: **Price and market-cap re-anchor (verified from two handles):** PYPL closed at **$53.06** on **2026-10-01** (Nasdaq historical-quote API; the CNBC quote API also shows $53.06 dated 2026-10-01), 1.12% below the 2026-08-28 anchor. On the 855,460,874 shares on the Form 10-Q cover (as of 2026-07-22), market capitalization is **$45,390.8M**; after $1,865M of corporate net cash (cash, cash equivalents and investments of $15,265M less debt of $13,400M at 2026-06-30), enterprise value is **$43,525.8M**. TTM (Q3'25-Q2'26) non-GAAP diluted EPS of $5.29 gives a P/E of **10.03x**; the FY2026 non-GAAP EPS guide of about $5.38 gives **9.86x**; TTM free cash flow of $6,586M gives a **14.51%** yield.
+> **Event:** On **2026-10-27** PayPal reported **Q3 2026 results (quarter ended September 30, 2026)** in an [8-K](https://www.sec.gov/Archives/edgar/data/1633917/000163391726000086/pypl-20261027.htm) with [Exhibit 99.1](https://www.sec.gov/Archives/edgar/data/1633917/000163391726000086/pypl3q-26earningsrelease.htm); the Q3 10-Q was filed the same day after the close ~~and was not read in this pass~~ (**Update (2026-12-28):** it has since been read).
 
-> **Freshness check (2026-08-29 to 2026-10-02):** the SEC EDGAR filing list shows **no 8-K from PayPal after 2026-07-28**: no filing on leadership changes, guidance, M&A or the buyback authorization. The only filings are Forms 4 and 144. The 2026-09-01 and 2026-09-15 Forms 4 are restricted-stock vesting and tax withholding (codes M/F). On 2026-09-03 three executives made small sales (Kereere 3,379 shares, Keller 4,612 shares, Natali 552 shares, at about $54.53-56.71), 8,543 shares in total, with no open-market purchases. The company newsroom has carried only product news since 08-29 (09-16 Venmo NIL, 09-30 holiday-spending survey). Per the trade press, PaymentExpert (2026-09-23) and The Paypers (2026-09-24), PayPal announced on 2026-09-22 a partnership with Meta letting users check out at PayPal merchants through Meta's Muse AI agent; no financial terms were disclosed, so this report records it as a fact and keeps it out of the valuation. The Q3 2026 results date has **not been announced by the issuer**: third parties expect 2026-10-27 (unverified), and PayPal reported Q3 2025 on 2025-10-28.
+> **Q3'26 key figures (primary source):** net revenues **$8,584M (+2%; +1% FX-neutral)**; TM$ **$3,950M (+2%)**, TM$ excluding interest on customer balances **$3,661M (+3%)**; GAAP operating income $1,402M (16.3% margin, -173 bps); non-GAAP operating income $1,613M (18.8%, +16 bps); **GAAP EPS $1.25 (-4%), non-GAAP EPS $1.45 (+8%)**; TPV $487.1B (+6%; +7% FXN); active accounts 440M (+0.6%). Free cash flow $1,431M and adjusted free cash flow $2,047M; cash, cash equivalents and investments $15.1B and debt $13.5B at September 30; about 28M shares repurchased for $1.5B in Q3; quarterly dividend $0.14.
 
-> Historical valuation basis: **Sources:** price: Nasdaq `api.nasdaq.com/api/quote/PYPL/historical` and the CNBC quote API (2026-10-01 close of $53.06); balance sheet, income statement and cash-flow statement: [2Q'26 earnings release, Exhibit 99.1](https://www.sec.gov/Archives/edgar/data/1633917/000163391726000080/pypl2q-26earningsrelease.htm); the FY2026 guidance for $6B of buybacks, adjusted FCF of $6B+ and TM$ of about $15.6B, plus branded-checkout and Venmo TPV growth and the quarterly FCF table: [2Q'26 earnings presentation](https://s205.q4cdn.com/875401827/files/doc_financials/2026/q2/PYPL-2Q-26-Earnings-Presentation.pdf); Q1'26 and Q4'25 quarterly EPS: [1Q'26 earnings release](https://www.sec.gov/Archives/edgar/data/1633917/000163391726000065/pypl1q-26earningsrelease.htm) and [4Q'25 earnings release](https://www.sec.gov/Archives/edgar/data/1633917/000163391726000021/pypl4q-25earningsrelease.htm); filing list and Forms 4: SEC EDGAR (CIK 1633917).
+> **Guidance (primary source):** FY'26 non-GAAP EPS raised to **~$5.60** (July: ~$5.38); FY'26 GAAP EPS ~$5.07; Q4'26 non-GAAP EPS ~$1.43 and GAAP ~$1.37. The company says it also raised full-year non-GAAP TM$ guidance; ~~that figure, branded-checkout and Venmo growth, and the adjusted-FCF guide are in the earnings presentation, which was not read in this pass.~~ **Update (2026-12-28):** the slides give FY'26 TM$ of about $15.7B (about $14.6B excluding interest on customer balances), adjusted FCF of $6.5B or more and $6B of repurchases; Q3 online branded checkout grew +1% and Venmo TPV +14%, both FX-neutral.
+
+> Historical valuation basis: **Monitoring readings:** Q3 non-GAAP EPS $1.45 is above the $1.27 downgrade line and FY'26 guidance moved up, not below $5.25; TM$ ex-interest +3% is neither negative nor at the +5% upgrade condition; quarterly repurchases stayed at or above $1.0B. **Valuation boundary:** ~~the scenario grid, multiples and the constructive / low-conviction stance remain on the **2026-10-02 backfill basis** (2026-10-01 close of $53.06; 855,460,874 shares; Q2 balance sheet). Q3 actuals and the raised guide change the denominators; current price, share count and net cash await Mode B recomputation, and the stance was not re-adjudicated in this pass.~~ **Update (2026-12-28):** the grid, multiples, share count and net cash have been recalculated at the 2026-12-24 close; see the update at the top.
+
+---
+
+## Update — October 2, 2026 (stance backfill · price anchor reset to the 2026-10-01 close; historical, superseded on 2026-12-28)
+
+> Historical valuation basis: **[Superseded by the December 28, 2026 update]** **Stance backfill:** this report previously carried only a text stance (neutral / medium conviction) and never had a scenario grid. Under the rule that the stance is always re-derived at the current price, this pass re-anchors to the **2026-10-01 close of $53.06** and rebuilds the scenario grid on primary Q2 2026 data. The result is **constructive with low conviction**: the 30/40/30 grid weights to **$71.48 per share**, **+34.7%** against $53.06, or **+14.2% annualized** over 2.248 years (2026-10-02 to 2028-12-31, 821 days), 6.2 points above the 8% hurdle; but cutting every exit P/E by two turns takes it to +3.9%, which is why conviction is only low. The grid, sensitivity and reverse tables are in the 2026-10-02 subsection at the end of §8; the conclusion and the upgrade/downgrade triggers open §10.
+
+> Historical valuation basis: **[Superseded by the December 28, 2026 update]** **Price and market-cap re-anchor (verified from two handles):** PYPL closed at **$53.06** on **2026-10-01** (Nasdaq historical-quote API; the CNBC quote API also shows $53.06 dated 2026-10-01), 1.12% below the 2026-08-28 anchor. On the 855,460,874 shares on the Form 10-Q cover (as of 2026-07-22), market capitalization is **$45,390.8M**; after $1,865M of corporate net cash (cash, cash equivalents and investments of $15,265M less debt of $13,400M at 2026-06-30), enterprise value is **$43,525.8M**. TTM (Q3'25-Q2'26) non-GAAP diluted EPS of $5.29 gives a P/E of **10.03x**; the FY2026 non-GAAP EPS guide of about $5.38 gives **9.86x**; TTM free cash flow of $6,586M gives a **14.51%** yield.
+
+> **Freshness check (2026-08-29 to 2026-10-02):** the SEC EDGAR filing list shows **no 8-K from PayPal after 2026-07-28**: no filing on leadership changes, guidance, M&A or the buyback authorization. The only filings are Forms 4 and 144. The 2026-09-01 and 2026-09-15 Forms 4 are restricted-stock vesting and tax withholding (codes M/F). On 2026-09-03 three executives made small sales (Kereere 3,379 shares, Keller 4,612 shares, Natali 552 shares, at about $54.53-56.71), 8,543 shares in total, with no open-market purchases. The company newsroom has carried only product news since 08-29 (09-16 Venmo NIL, 09-30 holiday-spending survey). Per the trade press, PaymentExpert (2026-09-23) and The Paypers (2026-09-24), PayPal announced on 2026-09-22 a partnership with Meta letting users check out at PayPal merchants through Meta's Muse AI agent; no financial terms were disclosed, so this report records it as a fact and keeps it out of the valuation. The Q3 2026 results date has **not been announced by the issuer**: third parties expect 2026-10-27 (unverified), and PayPal reported Q3 2025 on 2025-10-28. **Update (2026-12-28):** PayPal reported Q3 on 2026-10-27, and has filed two further 8-Ks (2026-11-20 and an 8-K/A on 2026-11-24) since then.
+
+> Historical valuation basis: **[Superseded by the December 28, 2026 update]** **Sources:** price: Nasdaq `api.nasdaq.com/api/quote/PYPL/historical` and the CNBC quote API (2026-10-01 close of $53.06); balance sheet, income statement and cash-flow statement: [2Q'26 earnings release, Exhibit 99.1](https://www.sec.gov/Archives/edgar/data/1633917/000163391726000080/pypl2q-26earningsrelease.htm); the FY2026 guidance for $6B of buybacks, adjusted FCF of $6B+ and TM$ of about $15.6B, plus branded-checkout and Venmo TPV growth and the quarterly FCF table: [2Q'26 earnings presentation](https://s205.q4cdn.com/875401827/files/doc_financials/2026/q2/PYPL-2Q-26-Earnings-Presentation.pdf); Q1'26 and Q4'25 quarterly EPS: [1Q'26 earnings release](https://www.sec.gov/Archives/edgar/data/1633917/000163391726000065/pypl1q-26earningsrelease.htm) and [4Q'25 earnings release](https://www.sec.gov/Archives/edgar/data/1633917/000163391726000021/pypl4q-25earningsrelease.htm); filing list and Forms 4: SEC EDGAR (CIK 1633917).
 
 ---
 
@@ -37,11 +55,11 @@ Disclaimer: This report is for informational and research purposes only. It does
 
 > **⚠️ Developing event; press-sourced, no issuer confirmation.** Per **Bloomberg (2026-08-28)** and an independent [Axios confirmation](https://www.axios.com/2026/08/28/stripe-advent-end-paypal-pursuit), **the consortium of Advent International and Stripe has abandoned its plan to acquire PayPal**. As reported: PayPal's board considered the $60.50/share price inadequate and raised concerns over regulatory approval and financing, negotiations stalled, and the consortium withdrew. **Evidence grade, stated plainly:** as of 2026-08-29 PayPal has filed no 8-K on this; its newsroom's most recent item is dated 2026-08-19 and is unrelated; neither Stripe nor Advent has issued a public statement. This entry sits at **exactly the same evidence grade** as this report's 2026-07-15 registration of the offer itself — press reporting, no issuer confirmation — and is therefore recorded on the same basis, as a **factual entry** rather than a confirmed disclosure.
 
-> **What this does to the report's framework (read carefully):** the July 17 update below states that "until the situation clarifies, the report's prior fundamentals-based fair-value framework … should be treated as wholly superseded by M&A dynamics." Those M&A dynamics ended on 2026-08-28, so **the precondition for that suspension is gone**. But to be explicit: **the withdrawal does not restore the old fundamental framework.** The old fair-value range ($65-75), the bull/bear scenario target prices in the body, and the 6/22 FCF/PE observations all **remain void** — the reason changes from "superseded by the then-live M&A dynamics" to "built on a pre-Q2-2026 basis and not yet rebuilt." **This report offers no fair-value conclusion at present.** A complete Q2-basis valuation package is still required before a fair-value conclusion can return; the missing inputs are the post-Q2 segment-margin path and capital-return (buyback cadence) assumptions. Until that separate full-cycle rebuild is complete, the old fair-value range and scenario targets remain unavailable. **Update (2026-10-02):** a scenario grid on primary Q2 2026 data has been rebuilt at the end of §8 (a probability-weighted range of scenarios, not a price target); the old fair-value range and the body's bull/bear targets remain void.
+> **What this does to the report's framework (read carefully):** the July 17 update below states that "until the situation clarifies, the report's prior fundamentals-based fair-value framework … should be treated as wholly superseded by M&A dynamics." Those M&A dynamics ended on 2026-08-28, so **the precondition for that suspension is gone**. But to be explicit: **the withdrawal does not restore the old fundamental framework.** The old fair-value range ($65-75), the bull/bear scenario target prices in the body, and the 6/22 FCF/PE observations all **remain void** — the reason changes from "superseded by the then-live M&A dynamics" to "built on a pre-Q2-2026 basis and not yet rebuilt." **This report offers no fair-value conclusion at present.** A complete Q2-basis valuation package is still required before a fair-value conclusion can return; the missing inputs are the post-Q2 segment-margin path and capital-return (buyback cadence) assumptions. Until that separate full-cycle rebuild is complete, the old fair-value range and scenario targets remain unavailable. **Update (2026-10-02):** a scenario grid on primary Q2 2026 data has been rebuilt at the end of §8 (a probability-weighted range of scenarios, not a price target); the old fair-value range and the body's bull/bear targets remain void. **Update (2026-12-28):** the grid was rebuilt again at the 2026-12-24 close; it is still a range of scenarios, not a price target.
 
-> Historical valuation basis: **[Historical snapshot, updated 2026-10-02; for the current anchor see the October 2 update at top]** **Price and market-cap re-anchor (verified from two handles):** PYPL closed at **$53.66** on **2026-08-28** (Nasdaq completed regular session, labelled "Closed at Aug 28, 2026 4:00 PM ET"), **−12.71%** on the day; second handle: adding back the $7.81 net decline gives $61.47, which reconciles to the 2026-08-27 close. Over five sessions the move is **−12.82%** (against the 2026-08-21 close of $61.55). On the **855,460,874 shares** disclosed on the Form 10-Q cover (as of 2026-07-22), market cap is approximately **$45.9B**. Against FY2025 reported free cash flow of $5.6B the yield is about **12.2%**; against adjusted free cash flow of $6.4B it is about **13.9%**; against the FY2026 non-GAAP EPS guide of about **$5.38** raised at Q2, the forward P/E is about **10.0x**. **The stock still sits roughly 17% above the ~$46 pre-bid level of 2026-07-15** — the bid premium has not been fully given back.
+> Historical valuation basis: **[Historical snapshot, updated 2026-10-02 and 2026-12-28; for the current anchor see the December 28 update at top]** **Price and market-cap re-anchor (verified from two handles):** PYPL closed at **$53.66** on **2026-08-28** (Nasdaq completed regular session, labelled "Closed at Aug 28, 2026 4:00 PM ET"), **−12.71%** on the day; second handle: adding back the $7.81 net decline gives $61.47, which reconciles to the 2026-08-27 close. Over five sessions the move is **−12.82%** (against the 2026-08-21 close of $61.55). On the **855,460,874 shares** disclosed on the Form 10-Q cover (as of 2026-07-22), market cap is approximately **$45.9B**. Against FY2025 reported free cash flow of $5.6B the yield is about **12.2%**; against adjusted free cash flow of $6.4B it is about **13.9%**; against the FY2026 non-GAAP EPS guide of about **$5.38** raised at Q2, the forward P/E is about **10.0x**. **The stock still sits roughly 17% above the ~$46 pre-bid level of 2026-07-15** — the bid premium has not been fully given back.
 
-> Historical valuation basis: **Stance:** ~~**NEUTRAL / MEDIUM conviction is maintained; the stance does not change because the stock fell.**~~ **Update (2026-10-02):** the stance is backfilled as **constructive with low conviction**, based on the scenario grid rebuilt at the 2026-10-01 close of $53.06 (weighted +14.2% annualized); see the October 2 update at top. The original August 29 text follows: the withdrawal removes a valuation overlay, not a judgement about the business; the Q2 operating facts (revenue +5% to $8.7B, TPV +10% to $486.4B, FY2026 non-GAAP EPS guidance of about $5.38) are untouched by this event. Whether the stance needs re-adjudicating is a question for after the fundamental framework is rebuilt, not one this single day's price should decide.
+> Historical valuation basis: **Stance:** ~~**NEUTRAL / MEDIUM conviction is maintained; the stance does not change because the stock fell.**~~ **Update (2026-10-02):** the stance is backfilled as **constructive with low conviction**, based on the scenario grid rebuilt at the 2026-10-01 close of $53.06 (weighted +14.2% annualized); see the October 2 update at top. The original August 29 text follows: the withdrawal removes a valuation overlay, not a judgement about the business; the Q2 operating facts (revenue +5% to $8.7B, TPV +10% to $486.4B, FY2026 non-GAAP EPS guidance of about $5.38) are untouched by this event. Whether the stance needs re-adjudicating is a question for after the fundamental framework is rebuilt, not one this single day's price should decide. **Update (2026-12-28):** the stance is still constructive with low conviction, now on the grid rebuilt at $57.17 (weighted +9.9% annualized).
 
 > **Sources:** Bloomberg, 2026-08-28, [carried by Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/paypal-shares-fall-reported-acquisition-100923514.html), and [independently confirmed by Axios](https://www.axios.com/2026/08/28/stripe-advent-end-paypal-pursuit); share count from the [PayPal FY2026 Q2 Form 10-Q cover page (accession 0001633917-26-000082)](https://www.sec.gov/Archives/edgar/data/1633917/000163391726000082/pypl-20260630.htm), filed 2026-07-28; PYPL close 2026-08-28 (Nasdaq completed regular session).
 
@@ -225,27 +243,27 @@ The February 9 and February 17 updates below are retained as historical audit tr
 
 > **2026-07-31 price check (untracked-coverage review).** PYPL closed at **$58.35** on **2026-07-29**, the last completed US session, versus the **$56.56** anchor dated 2026-07-17 — a **+3.2%** move. The dated figures below therefore remain accurate to within that margin and the valuation frame and stance are unchanged. The stock continues to trade between the ~$46 pre-bid level and the $60.50 Stripe/Advent offer, so it still prices deal-completion probability rather than fundamentals; the report's suspension of its fundamentals-based fair-value framework stood at that time. **[2026-08-29 update]** The precondition for that suspension — a live offer — ended when the consortium withdrew on 2026-08-28; the old framework is not restored by that, see the August 29 update at the top. **[Tracking status corrected 2026-08-10]** This note originally recorded that the report had no `priceSymbol` and therefore no automatic price ledger or drift alert; `priceSymbol: PYPL` and the 2026-07-17 anchor are now wired into the automatic price ledger, so that statement no longer holds.
 
-Historical valuation basis: **Investment Verdict:** ~~**NEUTRAL** with **MEDIUM** conviction~~ **Update (2026-10-02): constructive, low conviction** (anchor: the 2026-10-01 close of $53.06; market cap $45,390.8M, TTM non-GAAP P/E 10.03x, TTM FCF yield 14.51%). The 30/40/30 scenario grid weights to $71.48 per share, +14.2% annualized, 6.2 points above the 8% hurdle; but cutting every exit P/E by two turns takes it to +3.9%, so conviction is low. This is a valuation-and-skew judgment, not a claim that branded checkout is fixed.
-- **Update (2026-10-02) monitoring window:** 3-15 months; the first test is the Q3 2026 print (expected late October 2026; date not yet announced by the issuer), checking branded checkout growth, TM$ excluding interest on customer balances, and the FY2026 non-GAAP EPS guide of about $5.38.
-- **Key Catalyst:** ~~New CEO Enrique Lores (effective March 1, 2026) must demonstrate ability to reverse branded checkout deceleration and restore investor confidence in 2026-2027 growth trajectory~~ **June 22 update:** Lores is now in the execution phase; the key evidence will be Q2/Q3 branded checkout growth, Venmo monetization, Fastlane penetration, and whether the reorganization/cost program improves EPS quality.
+**Investment Verdict:** ~~**NEUTRAL** with **MEDIUM** conviction~~ ~~**Update (2026-10-02): constructive, low conviction** (anchor: the 2026-10-01 close of $53.06; market cap $45,390.8M, TTM non-GAAP P/E 10.03x, TTM FCF yield 14.51%). The 30/40/30 scenario grid weights to $71.48 per share, +14.2% annualized, 6.2 points above the 8% hurdle; but cutting every exit P/E by two turns takes it to +3.9%, so conviction is low.~~ **Update (2026-12-28): constructive, low conviction** (anchor: the 2026-12-24 close of $57.17; market cap $47,488.7M, TTM non-GAAP P/E 10.59x, TTM FCF yield 13.26%). The 30/40/30 scenario grid weights to $69.22 per share, +9.9% annualized, 1.9 points above the 8% hurdle; cutting every exit P/E by one turn takes it to +4.6%, so conviction is low. The $60.13 downgrade condition was met on November 4 (see the top update). This is a valuation-and-skew judgment, not a claim that branded checkout is fixed.
+- ~~**Update (2026-10-02) monitoring window:** 3-15 months; the first test is the Q3 2026 print (expected late October 2026; date not yet announced by the issuer), checking branded checkout growth, TM$ excluding interest on customer balances, and the FY2026 non-GAAP EPS guide of about $5.38.~~ **Update (2026-12-28) monitoring window:** the next test is the Q4 2026 results and call on February 2, 2027 (8:00 a.m. ET), checking branded checkout growth (about 1% to 2% expected by the company on October 27), formal FY2027 guidance against the verbal target, and TM$ excluding interest on customer balances (guided on October 27 to be slightly positive).
+- **Key Catalyst:** ~~New CEO Enrique Lores (effective March 1, 2026) must demonstrate ability to reverse branded checkout deceleration and restore investor confidence in 2026-2027 growth trajectory~~ **June 22 update:** Lores is now in the execution phase; the key evidence will be Q2/Q3 branded checkout growth, Venmo monetization, Fastlane penetration, and whether the reorganization/cost program improves EPS quality. **Update (2026-12-28):** branded checkout grew +2% in Q2 and +1% in Q3; the next evidence is Q4 and the FY2027 guidance.
 - **Timeline:** 6-12 months to assess new leadership's strategic direction and execution capability
 
 **Quick Stats:**
 
 | Metric | Value |
 |--------|-------|
-| Historical valuation basis: Market Cap | ~~$39-41 billion (Feb 2026)~~ ~~$37.5B (June 18, 2026)~~ ~~$49–50B ($56.56, 2026-07-17)~~ ~~offer implies ~$53B ($60.50)~~ ~~about $45.9B ($53.66 close, 2026-08-28; 855,460,874 shares per the 10-Q cover as of 2026-07-22)~~ **Update (2026-10-02): $45,390.8M ($53.06 close, 2026-10-01; 855,460,874 shares per the 10-Q cover as of 2026-07-22)** |
-| Historical valuation basis: Stock Price | ~~$41-42 (down ~25% from Jan 2026 highs)~~ ~~$42.51 (June 18, 2026)~~ ~~$56.56 (2026-07-17)~~ ~~$53.66 (2026-08-28 close)~~ **Update (2026-10-02): $53.06 (2026-10-01 close); the Stripe/Advent $60.50 offer was withdrawn on 2026-08-28 (press-sourced)** |
-| Historical valuation basis: P/E (TTM) | ~~10.5x~~ ~~latest TTM figure requires official filing/market-data refresh~~ **Update (2026-10-02): 10.03x ($53.06 ÷ TTM non-GAAP diluted EPS of $5.29, Q3'25-Q2'26; TTM GAAP EPS is also $5.29)** |
-| Historical valuation basis: P/E (Forward) | ~~9.2x~~ ~~roughly around 8x if 2026 adjusted EPS remains in a $5.0-$5.5 framework~~ ~~about 10.0x ($53.66 ÷ the ~$5.38 FY2026 non-GAAP EPS guide, 2026-08-28)~~ **Update (2026-10-02): 9.86x ($53.06 ÷ the ~$5.38 FY2026 non-GAAP EPS guide)** |
+| Market Cap | ~~$39-41 billion (Feb 2026)~~ ~~$37.5B (June 18, 2026)~~ ~~$49–50B ($56.56, 2026-07-17)~~ ~~offer implies ~$53B ($60.50)~~ ~~about $45.9B ($53.66 close, 2026-08-28; 855,460,874 shares per the 10-Q cover as of 2026-07-22)~~ ~~**Update (2026-10-02): $45,390.8M ($53.06 close, 2026-10-01; 855,460,874 shares per the 10-Q cover as of 2026-07-22)**~~ **Update (2026-12-28): $47,488.7M ($57.17 close, 2026-12-24; 830,658,298 shares per the Q3 10-Q cover as of 2026-10-21)** |
+| Stock Price | ~~$41-42 (down ~25% from Jan 2026 highs)~~ ~~$42.51 (June 18, 2026)~~ ~~$56.56 (2026-07-17)~~ ~~$53.66 (2026-08-28 close)~~ ~~**Update (2026-10-02): $53.06 (2026-10-01 close)**~~ **Update (2026-12-28): $57.17 (2026-12-24 close); the Stripe/Advent $60.50 offer was withdrawn on 2026-08-28 (press-sourced)** |
+| P/E (TTM) | ~~10.5x~~ ~~latest TTM figure requires official filing/market-data refresh~~ ~~**Update (2026-10-02): 10.03x ($53.06 ÷ TTM non-GAAP diluted EPS of $5.29, Q3'25-Q2'26; TTM GAAP EPS is also $5.29)**~~ **Update (2026-12-28): 10.59x ($57.17 ÷ TTM non-GAAP diluted EPS of $5.40, Q4'25-Q3'26; 10.91x on TTM GAAP EPS of $5.24)** |
+| P/E (Forward) | ~~9.2x~~ ~~roughly around 8x if 2026 adjusted EPS remains in a $5.0-$5.5 framework~~ ~~about 10.0x ($53.66 ÷ the ~$5.38 FY2026 non-GAAP EPS guide, 2026-08-28)~~ <del>**Update (2026-10-02): 9.86x ($53.06 ÷ the ~$5.38 FY2026 non-GAAP EPS guide)**</del> **Update (2026-12-28): 10.21x ($57.17 ÷ the FY2026 non-GAAP EPS guide of about $5.60)** |
 | Revenue (2025) | $33.2B (+4% YoY) |
 | Operating Margin | 18.0% (2025) |
 | FCF (2025) | $5.6B |
-| Historical valuation basis: FCF Yield | ~~14%~~ ~~15%-17% using ~$37.5B market cap~~ ~~old basis superseded by the then-live takeover dynamics; 11%-13% at the $56.56 close~~ ~~about 12.2% on FY2025 reported FCF ($5.6B) and ~13.9% on adjusted FCF ($6.4B), at the $53.66 close and ~$45.9B market cap (2026-08-28)~~ **Update (2026-10-02): 14.51% TTM (Q3'25-Q2'26 FCF of $6,586M); 12.3% on FY2025 reported FCF and 14.1% on adjusted FCF; at the $53.06 close and $45,390.8M market cap** |
+| FCF Yield | ~~14%~~ ~~15%-17% using ~$37.5B market cap~~ ~~old basis superseded by the then-live takeover dynamics; 11%-13% at the $56.56 close~~ ~~about 12.2% on FY2025 reported FCF ($5.6B) and ~13.9% on adjusted FCF ($6.4B), at the $53.66 close and ~$45.9B market cap (2026-08-28)~~ ~~**Update (2026-10-02): 14.51% TTM (Q3'25-Q2'26 FCF of $6,586M); 12.3% on FY2025 reported FCF and 14.1% on adjusted FCF; at the $53.06 close and $45,390.8M market cap**~~ **Update (2026-12-28): 13.26% TTM (Q4'25-Q3'26 FCF of $6,299M); 11.7% on FY2025 reported FCF and 13.5% on adjusted FCF; at the $57.17 close and $47,488.7M market cap** |
 | Debt/EBITDA | ~1.5x |
-| Net cash / enterprise value (added 2026-10-02) | Net cash $1,865M (cash, cash equivalents and investments of $15,265M less debt of $13,400M at 2026-06-30); enterprise value $43,525.8M; EV / TTM non-GAAP operating income 7.06x |
-| Capital return (added 2026-10-02) | FY2026 buyback guidance of $6B (13.22% of market cap) plus a $0.14 quarterly dividend (1.06% yield); Q2'26 repurchases of about 33M shares for $1.5B |
-| Historical valuation basis: Probability-weighted annualized return (added 2026-10-02) | **+14.2%** (30/40/30, 2026-10-02 to 2028-12-31), 6.2 points above the 8% hurdle; stance constructive, low conviction |
+| Net cash / enterprise value (added 2026-10-02) | ~~Net cash $1,865M (cash, cash equivalents and investments of $15,265M less debt of $13,400M at 2026-06-30); enterprise value $43,525.8M; EV / TTM non-GAAP operating income 7.06x~~ **Update (2026-12-28):** net cash $1,593M (cash, cash equivalents and investments of $15,065M less debt of $13,472M at 2026-09-30; about −$135M on the 10-Q liquidity measure, which excludes strategic investments); enterprise value $45,895.7M; EV / TTM non-GAAP operating income 7.39x |
+| Capital return (added 2026-10-02) | ~~FY2026 buyback guidance of $6B (13.22% of market cap) plus a $0.14 quarterly dividend (1.06% yield); Q2'26 repurchases of about 33M shares for $1.5B~~ **Update (2026-12-28):** FY2026 buyback guidance of $6B (12.63% of market cap) plus a $0.14 quarterly dividend (0.98% yield); Q3'26 repurchases of about 28M shares for $1.5B |
+| Probability-weighted annualized return (added 2026-10-02) | ~~**+14.2%** (30/40/30, 2026-10-02 to 2028-12-31), 6.2 points above the 8% hurdle; stance constructive, low conviction~~ **Update (2026-12-28): +9.9%** (30/40/30, 2026-12-25 to 2028-12-31), 1.9 points above the 8% hurdle; stance constructive, low conviction |
 
 **Key Takeaway:** PayPal trades at a significant discount to historical multiples (10-year low P/E) despite solid free cash flow generation and improving profitability. However, the discount reflects real concerns: slowing branded checkout growth (1% in Q4 2025), intensifying competition from Apple Pay/Google Pay, and leadership transition uncertainty. The bull case hinges on successful monetization of Venmo, Fastlane adoption, and margin expansion. The bear case centers on structural market share loss in core branded checkout and inability to compete with device-native wallets.
 
@@ -479,7 +497,7 @@ Gross Payment Volume (GPV)
 
 **Capital Allocation (2025-2026):**
 - **Share Buybacks:** $6B planned for 2026 (15% of market cap)
-- **Dividends:** None (company does not pay dividend)
+- **Dividends:** ~~None (company does not pay dividend)~~ **Correction (2026-12-28):** PayPal pays a quarterly dividend of $0.14 per share, first paid in the fourth quarter of 2025
 - **M&A:** Minimal; focus on organic growth
 - **Debt Paydown:** Not a priority given low leverage
 
@@ -509,14 +527,14 @@ Gross Payment Volume (GPV)
 - [ ] **Frequent "one-time" adjustments** - ⚠️ MODERATE (stock-based comp adjustments)
 - [ ] **Declining audit quality or auditor changes** - NO (PwC, stable)
 - [ ] **Related party transactions** - NO (none disclosed)
-- [x] **Excessive stock-based compensation** - YES ($2.8B in 2025, ~8.5% of revenue)
+- [ ] **Excessive stock-based compensation** - <del>YES ($2.8B in 2025, ~8.5% of revenue)</del> **Correction (2026-12-28):** the cash-flow statement in the [Q4 2025 release](https://www.sec.gov/Archives/edgar/data/1633917/000163391726000021/pypl4q-25earningsrelease.htm) shows $1,002M in 2025, about 3.0% of revenue, down from $1,230M in 2024; the earlier figure does not match it
 - [ ] **Goodwill > 30% of assets** - NO (~$8B goodwill, 10% of assets)
 
 **Key Concern: Stock-Based Compensation**
-- 2025 SBC: $2.8B (8.5% of revenue)
+- 2025 SBC: ~~$2.8B (8.5% of revenue)~~ **Correction (2026-12-28):** $1,002M (about 3.0% of revenue)
 - 2024 SBC: $1.2B (3.9% of revenue)
-- **Issue:** SBC nearly doubled YoY, diluting shareholders
-- **Context:** New CEO equity grants and retention packages
+- **Issue:** ~~SBC nearly doubled YoY, diluting shareholders~~ **Correction (2026-12-28):** SBC fell about 19% in 2025; it was $767M in the first nine months of 2026 against $792M a year earlier
+- **Context:** ~~New CEO equity grants and retention packages~~ **Correction (2026-12-28):** this explained an increase that the filing does not show
 - **Monitoring:** Watch if SBC normalizes in 2026-2027
 
 ### Earnings Quality Assessment
@@ -528,7 +546,7 @@ Gross Payment Volume (GPV)
 4. ✅ **Transparent segment reporting**
 
 **Concerns:**
-1. ⚠️ **High SBC** (dilutes per-share metrics)
+1. ⚠️ **High SBC** (dilutes per-share metrics) **Correction (2026-12-28):** 2025 SBC was $1,002M, not $2.8B
 2. ⚠️ **Non-GAAP adjustments** (adjusted EPS vs GAAP EPS gap)
 3. ⚠️ **Transaction loss normalization** (fraud losses increasing)
 
@@ -589,7 +607,7 @@ Gross Payment Volume (GPV)
 **Capital Allocation (2020-2025):**
 - **Share Buybacks:** ~$15B+ (aggressive)
 - **M&A:** Minimal (Honey acquisition in 2020, Paidy in 2021)
-- **Dividends:** $0 (no dividend policy)
+- **Dividends:** ~~$0 (no dividend policy)~~ **Correction (2026-12-28):** PayPal began paying a quarterly dividend in the fourth quarter of 2025 ($130M paid in 2025)
 - **Organic Investment:** Moderate R&D spend (~8-9% of revenue)
 
 **Execution vs Guidance:**
@@ -619,7 +637,7 @@ Gross Payment Volume (GPV)
 **Alignment Assessment:**
 - ⚠️ **Low insider ownership:** Management has minimal "skin in the game"
 - ✅ **Equity-heavy comp:** Aligns with long-term shareholder value
-- ❌ **High SBC:** Dilutes existing shareholders significantly
+- ❌ **High SBC:** Dilutes existing shareholders significantly **Correction (2026-12-28):** 2025 SBC was $1,002M, not $2.8B; this point is weaker than stated
 - ⚠️ **Recent selling:** Some insider selling during stock weakness
 
 **Grade: C (Weak alignment due to low ownership)**
@@ -648,19 +666,19 @@ Gross Payment Volume (GPV)
 
 ### Core Thesis
 
-Historical valuation basis: PayPal is a deeply undervalued cash-generating machine trading at low multiples ~~(9-10x forward P/E, 16% FCF yield)~~ **[2026-07-17; re-anchored 2026-08-29] old-basis multiples/yield, superseded by the then-live takeover situation and still unrebuilt after its 2026-08-28 withdrawal; ~~at $56.56 the FCF yield is 11%-13%~~ ~~at the 2026-08-28 close of $53.66 it is about 12.2% on reported FCF and about 13.9% on adjusted FCF~~** **Update (2026-10-02):** at the 2026-10-01 close of $53.06 the TTM FCF yield is 14.51% and the TTM non-GAAP P/E 10.03x; the current scenario grid is at the end of §8. The original thesis continues: due to temporary execution issues and market overreaction. The company retains dominant market share (43-45% globally), has multiple growth vectors (Fastlane, Venmo, BNPL), and can drive significant shareholder value through aggressive buybacks and margin expansion even with modest revenue growth.
+PayPal is a deeply undervalued cash-generating machine trading at low multiples ~~(9-10x forward P/E, 16% FCF yield)~~ **[2026-07-17; re-anchored 2026-08-29] old-basis multiples/yield, superseded by the then-live takeover situation and still unrebuilt after its 2026-08-28 withdrawal; ~~at $56.56 the FCF yield is 11%-13%~~ ~~at the 2026-08-28 close of $53.66 it is about 12.2% on reported FCF and about 13.9% on adjusted FCF~~** ~~**Update (2026-10-02):** at the 2026-10-01 close of $53.06 the TTM FCF yield is 14.51% and the TTM non-GAAP P/E 10.03x; the current scenario grid is at the end of §8.~~ **Update (2026-12-28):** at the 2026-12-24 close of $57.17 the TTM FCF yield is 13.26% and the TTM non-GAAP P/E 10.59x; the current scenario grid is the 2026-12-28 subsection of §8. The original thesis continues: due to temporary execution issues and market overreaction. The company retains dominant market share (43-45% globally), has multiple growth vectors (Fastlane, Venmo, BNPL), and can drive significant shareholder value through aggressive buybacks and margin expansion even with modest revenue growth.
 
 ### Supporting Evidence
 
 **1. Valuation is Historically Cheap (High Conviction)**
 
 **Data:**
-- Historical valuation basis: ~~Forward P/E: 9.2x vs 10-year average of 25-30x~~ **[2026-07-17; re-anchored 2026-08-29] historical February basis. ~~The takeover situation ended on 2026-08-28 and the Q2 model is still pending rebuild; at the 2026-08-28 close of $53.66 against the ~$5.38 FY2026 non-GAAP EPS guide the forward P/E is about 10.0x — an arithmetic reading, not a re-rating conclusion.~~** **Update (2026-10-02):** at the 2026-10-01 close of $53.06 the ~$5.38 FY2026 non-GAAP EPS guide gives a forward P/E of 9.86x and the TTM non-GAAP P/E is 10.03x; the Q2-basis scenario grid has been rebuilt in §8.
+- ~~Forward P/E: 9.2x vs 10-year average of 25-30x~~ **[2026-07-17; re-anchored 2026-08-29] historical February basis. ~~The takeover situation ended on 2026-08-28 and the Q2 model is still pending rebuild; at the 2026-08-28 close of $53.66 against the ~$5.38 FY2026 non-GAAP EPS guide the forward P/E is about 10.0x — an arithmetic reading, not a re-rating conclusion.~~** <del>**Update (2026-10-02):** at the 2026-10-01 close of $53.06 the ~$5.38 FY2026 non-GAAP EPS guide gives a forward P/E of 9.86x and the TTM non-GAAP P/E is 10.03x; the Q2-basis scenario grid has been rebuilt in §8.</del> **Update (2026-12-28):** at the 2026-12-24 close of $57.17 the FY2026 non-GAAP EPS guide of about $5.60 gives a forward P/E of 10.21x and the TTM non-GAAP P/E is 10.59x; the grid in §8 is on the Q3 basis.
 - ~~P/S Ratio: 1.2x vs historical 5-8x~~ **[2026-07-17] historical February basis, not a current comparison.**
-- Historical valuation basis: ~~FCF Yield: 16% vs S&P 500 average of 3-4%~~ **[2026-07-17; re-anchored 2026-08-29] old basis; ~~at $56.56 the rough yield is 11%-13%~~ ~~at the 2026-08-28 close of $53.66 the yield is about 12.2% on FY2025 reported FCF and about 13.9% on adjusted FCF, pending a Q2 rebuild~~, and not presented as downside protection.** **Update (2026-10-02):** at the 2026-10-01 close of $53.06 the TTM FCF ($6,586M) yield is 14.51%, 12.3% on FY2025 reported FCF and 14.1% on adjusted; most of it goes to buybacks, so any downside protection depends on buybacks continuing (see the `buyback-capacity` monitoring item in §9).
+- ~~FCF Yield: 16% vs S&P 500 average of 3-4%~~ **[2026-07-17; re-anchored 2026-08-29] old basis; ~~at $56.56 the rough yield is 11%-13%~~ ~~at the 2026-08-28 close of $53.66 the yield is about 12.2% on FY2025 reported FCF and about 13.9% on adjusted FCF, pending a Q2 rebuild~~, and not presented as downside protection.** ~~**Update (2026-10-02):** at the 2026-10-01 close of $53.06 the TTM FCF ($6,586M) yield is 14.51%, 12.3% on FY2025 reported FCF and 14.1% on adjusted; most of it goes to buybacks, so any downside protection depends on buybacks continuing (see the `buyback-capacity` monitoring item in §9).~~ **Update (2026-12-28):** at the 2026-12-24 close of $57.17 the TTM FCF ($6,299M) yield is 13.26%, 11.7% on FY2025 reported FCF and 13.5% on adjusted. In the first nine months of 2026 repurchases and dividends exceeded FCF by $814M, so any downside protection depends on buybacks continuing (see the `buyback-capacity` monitoring item in §9).
 - ~~EV/EBITDA: ~6-7x vs historical 15-20x~~ **[2026-07-17] historical February estimate, not a current comparison.**
 
-Historical valuation basis: **Argument:** Even if PayPal never grows again, a high FCF yield ~~(16%, old basis)~~ provides attractive returns. The market is pricing in permanent structural decline, but PayPal still processes $1.79T annually with 438M active accounts. ~~A reversion to even 15x P/E (still below historical average) implies 50%+ upside from $41 to $60+.~~ **[2026-07-17; re-anchored 2026-08-29] the old 16% FCF yield and the price-upside math are stale — the fundamental frame was superseded by the then-live takeover situation and remains unrebuilt after its 2026-08-28 withdrawal; ~~at $56.56 the FCF yield is 11%-13%~~ ~~at the 2026-08-28 close of $53.66 it is about 12.2% on reported FCF and about 13.9% on adjusted FCF~~.** **Update (2026-10-02):** at the 2026-10-01 close of $53.06 the TTM FCF yield is 14.51%.
+**Argument:** Even if PayPal never grows again, a high FCF yield ~~(16%, old basis)~~ provides attractive returns. The market is pricing in permanent structural decline, but PayPal still processes $1.79T annually with 438M active accounts. ~~A reversion to even 15x P/E (still below historical average) implies 50%+ upside from $41 to $60+.~~ **[2026-07-17; re-anchored 2026-08-29] the old 16% FCF yield and the price-upside math are stale — the fundamental frame was superseded by the then-live takeover situation and remains unrebuilt after its 2026-08-28 withdrawal; ~~at $56.56 the FCF yield is 11%-13%~~ ~~at the 2026-08-28 close of $53.66 it is about 12.2% on reported FCF and about 13.9% on adjusted FCF~~.** ~~**Update (2026-10-02):** at the 2026-10-01 close of $53.06 the TTM FCF yield is 14.51%.~~ **Update (2026-12-28):** at the 2026-12-24 close of $57.17 the TTM FCF yield is 13.26%.
 
 **2. Venmo Monetization is Early Innings (Medium Conviction)**
 
@@ -686,10 +704,10 @@ Historical valuation basis: **Argument:** Even if PayPal never grows again, a hi
 
 **Data:**
 - Operating Margin: 18.0% (2025) vs Visa 65%+, Mastercard 55%+
-- SBC: $2.8B (2025) - if normalized to $1.5B, adds 400bps to margins
+- SBC: ~~$2.8B (2025) - if normalized to $1.5B, adds 400bps to margins~~ **Correction (2026-12-28):** $1,002M in 2025, so there is no such normalization gain
 - Operating leverage: Revenue growing faster than OpEx
 
-**Argument:** PayPal's 18% operating margin is far below payment network peers (Visa 65%, Mastercard 55%). While PayPal has different business model (merchant acquiring vs network), there's still significant margin expansion potential. If PayPal can reach 22-25% operating margins over 3-5 years through scale, automation, and SBC normalization, EPS could grow 10-15% annually even with 4-5% revenue growth.
+**Argument:** PayPal's 18% operating margin is far below payment network peers (Visa 65%, Mastercard 55%). While PayPal has different business model (merchant acquiring vs network), there's still significant margin expansion potential. If PayPal can reach 22-25% operating margins over 3-5 years through scale, automation, and SBC normalization, EPS could grow 10-15% annually even with 4-5% revenue growth. **Correction (2026-12-28):** SBC normalization is no longer part of this argument.
 
 **5. Buyback Math is Compelling (High Conviction)**
 
@@ -725,7 +743,7 @@ Historical valuation basis: **Argument:** Even if PayPal never grows again, a hi
 - Shares Outstanding: 650M (30% reduction from buybacks)
 - EPS: $10.30
 - P/E Multiple: 15x (still below historical average)
-- Historical valuation basis: ~~**Target Price: $155 (3.7x upside from $41)**~~ **[2026-07-17; updated 2026-08-29] stale bull-case target — superseded by the then-live takeover situation and still unrebuilt after its 2026-08-28 withdrawal, not a current target** **Update (2026-10-02):** the current price is $53.06 (2026-10-01 close); the current bull scenario is in the 2026-10-02 grid in §8 (FY2028 non-GAAP EPS of $7.84 × 13x, $103.24 per share), and the February scenario here is still not a current conclusion.
+- ~~**Target Price: $155 (3.7x upside from $41)**~~ **[2026-07-17; updated 2026-08-29] stale bull-case target — superseded by the then-live takeover situation and still unrebuilt after its 2026-08-28 withdrawal, not a current target** ~~**Update (2026-10-02):** the current price is $53.06 (2026-10-01 close); the current bull scenario is in the 2026-10-02 grid in §8 (FY2028 non-GAAP EPS of $7.84 × 13x, $103.24 per share), and the February scenario here is still not a current conclusion.~~ **Update (2026-12-28):** the current price is $57.17 (2026-12-24 close); the current bull scenario is in the 2026-12-28 grid in §8 (FY2028 non-GAAP EPS of $7.58 × 13x, $99.64 per share including dividends), and the February scenario here is still not a current conclusion.
 
 **Catalysts:**
 - Fastlane adoption exceeds expectations (5,000+ merchants by end 2026)
@@ -807,6 +825,7 @@ PayPal's "PayPal Everywhere" strategy to compete in physical retail is 5+ years 
 - No FDIC insurance: PayPal balances not protected like bank deposits
 - "Debanking" concerns: CFPB scrutinizing account closures
 - 2015 CFPB action: PayPal paid $25M for illegal sign-ups
+- **Update (2026-12-28):** the Q3 10-Q says PayPal received an FTC civil investigative demand in September 2026 on whether it engaged in deceptive, unfair or otherwise unlawful practices in the advertising, marketing, sale, issuance or management of fees and purchase protection for financial products and services. It is an investigation, not a lawsuit. PayPal says amounts accrued for legal and regulatory proceedings were not material at September 30. No penalty is modeled in the scenario grid. The Q3 10-Q also says the IRS completed its examination of PayPal's 2015-2018 federal income tax returns in September 2026 and proposed several adjustments to taxable income. PayPal disagrees, will contest them through IRS Appeals and does not expect that to conclude within 12 months. It says adequate amounts are reserved for its open examinations; the note gives no amount for these adjustments, and the scenario grid includes none. [Source](https://www.sec.gov/Archives/edgar/data/1633917/000163391726000088/pypl-20260930.htm)
 
 **Argument:** PayPal operates in a regulatory gray zone—not a bank but handling billions in consumer funds. The CFPB is increasing oversight, which could lead to:
 1. Higher compliance costs (reducing margins)
@@ -938,15 +957,15 @@ While not an immediate threat, regulatory risk is asymmetric—downside is signi
 
 **6. What is the True Earnings Power Excluding Stock-Based Compensation?**
 
-**Why It Matters:** SBC nearly doubled from $1.2B (2024) to $2.8B (2025), distorting profitability. If SBC stays elevated, true shareholder returns are lower.
+**Why It Matters:** ~~SBC nearly doubled from $1.2B (2024) to $2.8B (2025), distorting profitability.~~ **Correction (2026-12-28):** SBC was $1,230M in 2024 and $1,002M in 2025 per the cash-flow statement; the question below was built on the wrong 2025 figure. If SBC stays elevated, true shareholder returns are lower.
 
 **When We'll Know More:**
 - Q1/Q2 2026 filing disclosures and updated compensation commentary
-- If SBC normalizes to $1.5-2.0B, it was one-time CEO transition cost
-- If SBC stays at $2.5B+, it's the new normal
+- ~~If SBC normalizes to $1.5-2.0B, it was one-time CEO transition cost~~ (withdrawn 2026-12-28)
+- ~~If SBC stays at $2.5B+, it's the new normal~~ (withdrawn 2026-12-28)
 
 **What to Watch:**
-- SBC as % of revenue (currently 8.5%, historically 4-5%)
+- SBC as % of revenue ~~(currently 8.5%, historically 4-5%)~~ (about 3.0% in 2025 and 3.9% in 2024)
 - New CEO equity grants
 - Employee retention packages
 
@@ -972,7 +991,7 @@ While not an immediate threat, regulatory risk is asymmetric—downside is signi
 
 ## 8. Valuation Context
 
-> **June 22, 2026 update:** The valuation tables in this section are retained as the February 2026 historical framework, not as a current price target. The latest retrievable Nasdaq quote was $42.51 on June 18, 2026, with market cap around $37.5B. Because Q1 only modestly improved branded checkout and the company is now in a CEO/reorganization execution phase, the DCF, peer multiple, and fair-value range below should be rebuilt after Q2 and official filing data are available.
+> **June 22, 2026 update:** The valuation tables in this section are retained as the February 2026 historical framework, not as a current price target. The latest retrievable Nasdaq quote was $42.51 on June 18, 2026, with market cap around $37.5B. Because Q1 only modestly improved branded checkout and the company is now in a CEO/reorganization execution phase, the DCF, peer multiple, and fair-value range below should be rebuilt after Q2 and official filing data are available. **Update (2026-12-28):** the current valuation is the 2026-12-28 subsection below.
 
 ### Multi-Method Valuation Summary
 
@@ -984,7 +1003,7 @@ While not an immediate threat, regulatory risk is asymmetric—downside is signi
 | **FCF Yield** | $55 | $75 | $120 | High |
 | **Historical P/E** | $52 | $72 | $105 | Medium |
 
-Historical valuation basis: **Current Price (Feb 4, 2026):** ~~$41-42~~ historical February quote; **June 18, 2026 Nasdaq quote: $42.51** (historical); **Update (2026-10-02): $53.06 (2026-10-01 close)**
+**Current Price (Feb 4, 2026):** ~~$41-42~~ historical February quote; **June 18, 2026 Nasdaq quote: $42.51** (historical); ~~**Update (2026-10-02): $53.06 (2026-10-01 close)**~~ **Update (2026-12-28): $57.17 (2026-12-24 close)**
 
 **Implied Upside/Downside:**
 - **To Base Case ($70):** ~~+68% upside~~ historical February scenario, not a current target
@@ -1039,7 +1058,7 @@ Historical valuation basis: **Current Price (Feb 4, 2026):** ~~$41-42~~ historic
 | Mastercard | 32x | 25x | 18x | 3.0% |
 | Block (Square) | 18x | 12x | 2.5x | 5.5% |
 | Fiserv | 22x | 14x | 4.5x | 4.0% |
-| Historical valuation basis: **PayPal** | **~~9.2x~~ ~~roughly around 8x if 2026 adjusted EPS stays near $5.0-$5.5~~ ~~about 10.0x ($53.66 ÷ the ~$5.38 FY2026 non-GAAP EPS guide, 2026-08-28)~~ Update (2026-10-02): 9.86x forward / 10.03x TTM non-GAAP at $53.06** | **6.5x historical estimate** | **1.2x historical estimate** | **~~roughly 15%-17% using June 2026 market cap~~ ~~11%-13% at the $56.56 close~~ ~~about 12.2% on reported FCF and about 13.9% on adjusted FCF at the 2026-08-28 close of $53.66~~ Update (2026-10-02): 14.51% TTM FCF yield at $53.06** |
+| **PayPal** | **~~9.2x~~ ~~roughly around 8x if 2026 adjusted EPS stays near $5.0-$5.5~~ ~~about 10.0x ($53.66 ÷ the ~$5.38 FY2026 non-GAAP EPS guide, 2026-08-28)~~ ~~Update (2026-10-02): 9.86x forward / 10.03x TTM non-GAAP at $53.06~~ Update (2026-12-28): 10.21x forward / 10.59x TTM non-GAAP at $57.17** | **6.5x historical estimate** | **1.2x historical estimate** | **~~roughly 15%-17% using June 2026 market cap~~ ~~11%-13% at the $56.56 close~~ ~~about 12.2% on reported FCF and about 13.9% on adjusted FCF at the 2026-08-28 close of $53.66~~ ~~Update (2026-10-02): 14.51% TTM FCF yield at $53.06~~ Update (2026-12-28): 13.26% TTM FCF yield at $57.17** |
 
 **Analysis:** PayPal trades at a 50-70% discount to payment processor peers. Even applying a conservative 15x P/E (half of Visa/Mastercard) implies $80+ per share.
 
@@ -1054,7 +1073,7 @@ Historical valuation basis: **Current Price (Feb 4, 2026):** ~~$41-42~~ historic
 
 **3. FCF Yield Valuation**
 
-Historical valuation basis: **Current FCF Yield:** ~~16% ($6.4B FCF / $40B market cap)~~ ~~roughly 15%-17% using ~$37.5B market cap~~ ~~11%-13% at the $56.56 close~~ old bases superseded; ~~about 12.2% on FY2025 reported FCF ($5.6B) and about 13.9% on adjusted FCF ($6.4B) at the 2026-08-28 close of $53.66 (about $45.9B market cap), pending a Q2 rebuild~~. **Update (2026-10-02):** 14.51% on TTM FCF of $6,586M, 12.3% on FY2025 reported FCF and 14.1% on adjusted FCF, at the 2026-10-01 close of $53.06 ($45,390.8M market cap).
+**Current FCF Yield:** ~~16% ($6.4B FCF / $40B market cap)~~ ~~roughly 15%-17% using ~$37.5B market cap~~ ~~11%-13% at the $56.56 close~~ old bases superseded; ~~about 12.2% on FY2025 reported FCF ($5.6B) and about 13.9% on adjusted FCF ($6.4B) at the 2026-08-28 close of $53.66 (about $45.9B market cap), pending a Q2 rebuild~~. ~~**Update (2026-10-02):** 14.51% on TTM FCF of $6,586M, 12.3% on FY2025 reported FCF and 14.1% on adjusted FCF, at the 2026-10-01 close of $53.06 ($45,390.8M market cap).~~ **Update (2026-12-28):** 13.26% on TTM FCF of $6,299M, 11.7% on FY2025 reported FCF and 13.5% on adjusted FCF, at the 2026-12-24 close of $57.17 ($47,488.7M market cap).
 
 **Comparable FCF Yields:**
 - S&P 500 Average: 3-4%
@@ -1076,7 +1095,7 @@ Historical valuation basis: **Current FCF Yield:** ~~16% ($6.4B FCF / $40B marke
 **PayPal Historical P/E Range (2015-2025):**
 - Peak (2021): 70x P/E
 - Average (2015-2020): 25-30x P/E
-- Historical valuation basis: Current (2026): ~~9.2x P/E (10-year low)~~ historical February estimate; June 2026 forward P/E is roughly around 8x under a $5.0-$5.5 adjusted-EPS framework, pending filing/estimate refresh. **Update (2026-10-02):** 10.03x TTM non-GAAP P/E and 9.86x the FY2026 guide at the 2026-10-01 close of $53.06.
+- Current (2026): ~~9.2x P/E (10-year low)~~ historical February estimate; June 2026 forward P/E is roughly around 8x under a $5.0-$5.5 adjusted-EPS framework, pending filing/estimate refresh. ~~**Update (2026-10-02):** 10.03x TTM non-GAAP P/E and 9.86x the FY2026 guide at the 2026-10-01 close of $53.06.~~ **Update (2026-12-28):** 10.59x TTM non-GAAP P/E and 10.21x the FY2026 guide at the 2026-12-24 close of $57.17.
 
 **Reversion Scenarios:**
 - Conservative (12x P/E): $69/share
@@ -1091,13 +1110,128 @@ Historical valuation basis: **Current FCF Yield:** ~~16% ($6.4B FCF / $40B marke
 
 **Fair Value Range: ~~$65-75~~ historical February range, not a current target**
 
-Historical valuation basis: **Current Price:** ~~$41-42~~ ~~$42.51 (June 18, 2026)~~ ~~$56.56 (2026-07-17, on the takeover offer)~~ ~~$53.66 (2026-08-28 close)~~ the older values are historical snapshots; **Update (2026-10-02): $53.06 (2026-10-01 close)**
+**Current Price:** ~~$41-42~~ ~~$42.51 (June 18, 2026)~~ ~~$56.56 (2026-07-17, on the takeover offer)~~ ~~$53.66 (2026-08-28 close)~~ the older values are historical snapshots; ~~**Update (2026-10-02): $53.06 (2026-10-01 close)**~~ **Update (2026-12-28): $57.17 (2026-12-24 close)**
 
-Historical valuation basis: **Implied Upside:** ~~55-80% to fair value~~ ~~stale until the valuation model is rebuilt with Q1/Q2 and official filing data.~~ **Update (2026-10-02):** the 30/40/30 scenario grid rebuilt at the 2026-10-01 close of $53.06 weights to $71.48 per share, +14.2% annualized; stance constructive, low conviction. The old upside and the old fair-value range remain void as targets, and the grid below is not a price target either.
+**Implied Upside:** ~~55-80% to fair value~~ ~~stale until the valuation model is rebuilt with Q1/Q2 and official filing data.~~ ~~**Update (2026-10-02):** the 30/40/30 scenario grid rebuilt at the 2026-10-01 close of $53.06 weights to $71.48 per share, +14.2% annualized; stance constructive, low conviction. The old upside and the old fair-value range remain void as targets, and the grid below is not a price target either.~~ **Update (2026-12-28):** the 30/40/30 scenario grid rebuilt at the 2026-12-24 close of $57.17 weights to $69.22 per share, +9.9% annualized; stance constructive, low conviction. The old upside and the old fair-value range remain void as targets, and the grid below is not a price target either.
 
-**Key Takeaway:** ~~PayPal is trading at a significant discount to intrinsic value across multiple valuation methods. Even conservative assumptions (5% revenue growth, 20% margins, 12x P/E) imply 60%+ upside.~~ **[2026-07-17; updated 2026-08-29] the old "60%+ upside" intrinsic-value math is stale — the fundamental valuation frame was superseded by the then-live takeover situation and, after that offer was withdrawn on 2026-08-28, remains unrebuilt rather than restored (see the August 29 update).** The discount reflects real risks: branded checkout decline, competitive pressure, and execution uncertainty. The stock is cheap for a reason, but may be oversold.
+**Key Takeaway:** ~~PayPal is trading at a significant discount to intrinsic value across multiple valuation methods. Even conservative assumptions (5% revenue growth, 20% margins, 12x P/E) imply 60%+ upside.~~ **[2026-07-17; updated 2026-08-29] the old "60%+ upside" intrinsic-value math is stale — the fundamental valuation frame was superseded by the then-live takeover situation and, after that offer was withdrawn on 2026-08-28, remains unrebuilt rather than restored (see the August 29 update).** The discount reflects real risks: branded checkout decline, competitive pressure, and execution uncertainty. The stock is cheap for a reason, but may be oversold. **Update (2026-12-28):** the current scenario grid is below.
 
-### 2026-10-02 Valuation Rebuild: Current Multiples, Scenario Grid, Sensitivity and Reverse Test (anchor: 2026-10-01 close of $53.06) (historical valuation basis)
+### 2026-12-28 Valuation Rebuild: Current Multiples, Scenario Grid, Sensitivity and Reverse Test (anchor: 2026-12-24 close of $57.17)
+
+**Method.** Unchanged from October: FY2028 non-GAAP diluted EPS × an exit P/E, plus dividends, with buybacks entering through the share count. PayPal's non-GAAP measures do not exclude ordinary stock-based compensation. These are scenario ranges, not a price target. Balance-sheet data are from the Q3 2026 release and 10-Q (September 30, 2026).
+
+**Current multiples:**
+
+| Method | 2026-12-24 ($57.17) | 2026-10-01 ($53.06) | Basis |
+|--------|------|------|------------|
+| Market capitalization | $47,488.7M | $45,390.8M | 830,658,298 shares (Q3 10-Q cover, 2026-10-21) |
+| Corporate net cash | $1,593M | $1,865M | Cash, cash equivalents and investments of $15,065M ($7,160M + $3,120M + $4,785M) less debt of $13,472M ($2,533M + $10,939M) at 2026-09-30 |
+| Net cash excluding strategic investments | about −$135M | about +$130M | The 10-Q liquidity table shows $13,337M, which excludes about $1.7B of strategic investments ($13,530M at June 30) |
+| Enterprise value | $45,895.7M | $43,525.8M | Market cap less corporate net cash |
+| P/E, TTM non-GAAP EPS of $5.40 | **10.59x** | 10.03x | $1.23 + $1.34 + $1.38 + $1.45 |
+| P/E, TTM GAAP EPS of $5.24 | 10.91x | 10.03x | $1.53 + $1.21 + $1.25 + $1.25 |
+| P/E, FY2026 non-GAAP EPS guide of about $5.60 | **10.21x** | 9.86x | Guidance raised on 2026-10-27 |
+| EV / TTM revenue ($34,295M) | 1.34x | 1.28x | Q4'25-Q3'26 |
+| EV / TTM non-GAAP operating income ($6,211M) | 7.39x | 7.06x | $1,550M + $1,541M + $1,507M + $1,613M |
+| TTM FCF yield ($6,299M) | **13.26%** (P/FCF 7.54x) | 14.51% (6.89x) | $2,190M + $903M + $1,775M + $1,431M; TTM adjusted FCF of $7,694M gives 16.20% |
+| FY2026 buyback guide / dividend yield | 12.63% / 0.98% | 13.22% / 1.06% | $6B of buybacks; $0.14 quarterly dividend |
+
+In the first nine months of 2026 PayPal generated $4,109M of FCF and spent $4,553M on repurchases and $370M on dividends, $814M more than FCF. The 10-Q shows $1,250M of debt principal due in the rest of 2026; repaying it lowers cash and debt together, so net cash does not change. No debt offering or acquisition announced after the 10-Q was found.
+
+**The October assumptions at today's price.** With the same end point (2028-12-31), 2.018 years left (737 days from 2026-12-25) and one $0.14 dividend already paid:
+
+| Scenario | October value less the paid dividend | Versus $57.17 | Annualized |
+|----------|------|------|------|
+| Bull | $103.10 | +80.3% | +33.9% |
+| Base | $70.12 | +22.7% | +10.6% |
+| Bear | $41.19 | −28.0% | −15.0% |
+| **Weighted (30/40/30)** | **$71.34** | **+24.8%** | **+11.6%** |
+
+**What changed in the assumptions:**
+
+| Input | October | December 28 | Reason | Type |
+|------|------|------|------------|------|
+| FY2026 starting EPS (bull / base / bear) | $5.45 / $5.38 / $5.25 | $5.65 / $5.60 / $5.55 | Guidance raised to about $5.60 on 2026-10-27; three quarters totaling $4.17 are reported, so the range is narrower | $5.60 is from the source; the ±$0.05 is a research assumption |
+| FY2026 average diluted shares | 868M | 873M | Q1-Q3 non-GAAP net income of $1,234M, $1,219M and $1,245M plus an estimated $1,192M in Q4, divided by $5.60 | Derived from reported figures |
+| 2027 non-GAAP net income growth | +7% / +1% / −6% | **+1% / −5% / −12%** | Management's verbal 2027 EPS target of 2026-10-27 (see below) | Base case solved from the target; the bull and bear spreads are unchanged research assumptions |
+| 2028 non-GAAP net income growth | +8% / +3% / −5% | Unchanged | On October 27 management said 2027 investment is meant to "drive stronger growth in 2028 and beyond" but gave no figure; "sustainable double-digit EPS growth in the midterm" has no year attached. That is not enough to quantify, so the assumption stays; the sensitivity table shows the effect of 3 points either way | Research assumption |
+| Average buyback price | $65 / $57 / $45 | $70 / $61 / $48 | Moved up in line with the 7.7% higher price anchor | Research assumption |
+| Basic shares at end-2026 | 813.6M | 812.5M | 830.66M less about $1.15B of remaining Q4 buybacks at $57, plus 2M shares issued. The $6B guide less $4.55B in the first nine months leaves about $1.45B; the share count fell by about 6.3M from October 1 to 21, or about $0.35B at the price then of about $56, leaving about $1.1B. The grid uses $1.15B; using $1.1B instead lowers the weighted value by only $0.08 and leaves the return at about +9.9% | Research estimate |
+| Diluted less basic shares | 5M | 7M | 887M diluted against 880M basic for the first nine months of 2026 | From the source |
+| FCF conversion; gross issuance; exit P/E; weights | 1.25 / 1.15 / 1.00; 12M a year; 13x / 10x / 7x; 30/40/30 | Unchanged | No new fact supports a change. FCF conversion was 1.11 for the first nine months, inside the range. The TTM figure of 1.30 is above the bull case's 1.25, and FY2025 was 1.08. One TTM reading does not show that 1.30 can hold through 2027-2028, so the old range stays. Conversion 0.15 higher in every case would give $70.92 and +11.3% | Research assumption |
+
+**Why 2027 growth is lower.** This is the change that matters most. On the October 27 call the CEO said: "We are targeting 2027 non-GAAP EPS growth similar to this year". The CFO said it was "a little too early" for 2027 guidance and that it would come on the next call in February. It is a verbal target, not formal guidance. "This year" is about $5.60 ÷ $5.31, or +5.5%. That growth comes entirely from the share count: by this report's estimate, FY2026 non-GAAP net income is about $4,890M, 4.9% below FY2025's $5,142M, while average diluted shares fall about 9.8%. With the grid's buybacks cutting average shares by about another 10% in 2027, EPS growth of about 5.5% corresponds to net income falling about 5%. The old +1% would imply 2027 EPS growth of about 13%, well above the company's own target, so it no longer works as a base case. The bull case (2027 EPS +12.4%) needs PayPal to beat its target by a wide margin, as it did in 2026: guidance started the year at a low-single-digit decline to slightly positive and is now about +5.5%. In the bear case 2027 EPS falls 2.2%. [Call transcript](https://s205.q4cdn.com/875401827/files/content_files/PYPL-3Q-26-Earnings-Transcript.pdf) · [Q3 release](https://www.sec.gov/Archives/edgar/data/1633917/000163391726000086/pypl3q-26earningsrelease.htm)
+
+**Scenario grid (holding period 2026-12-25 to 2028-12-31, 737 days = 2.018 years):**
+
+| Scenario | FY2026 starting EPS / 2027, 2028 non-GAAP net income growth / FY2028 net income | FCF conversion; buyback price | Exit shares / exit net cash | FY2027 → FY2028 non-GAAP EPS | Exit P/E | Value per share (incl. $1.12 dividends) | Versus $57.17 | Annualized | Weight |
+|----------|------|------|------|------|------|------|------|------|------|
+| Bull | $5.65 / +1%, +8% / $5,380M | 1.25; $70 | 663.9M / $1,593M | $6.35 → $7.58 | **13x** | **$99.64** | +74.3% | **+31.7%** | 30% |
+| Base | $5.60 / −5%, +3% / $4,784M | 1.15; $61 | 673.1M / $1,593M | $5.91 → $6.68 | **10x** (slightly below today's 10.59x TTM) | **$67.96** | +18.9% | **+8.9%** | 40% |
+| Bear | $5.55 / −12%, −5% / $4,051M | 1.00; $48 | 681.5M / $1,593M | $5.43 → $5.62 | **7x** | **$40.48** | −29.2% | **−15.7%** | 30% |
+| **Weighted** | - | - | - | - | - | **$69.22** | **+21.1%** | **+9.9%** | **100%** |
+
+**The weighted return of +9.9% is 1.9 points above the 8% hurdle and just below 10%.** The price at which it falls to 8% is **$59.26**, 3.7% above the current price.
+
+**Cash is not counted twice.** Value per share is FY2028 EPS × the exit P/E plus eight dividends of $0.14. The $1,593M of net cash is not added. FCF in 2027 and 2028 goes to buybacks and dividends, so it shows up only in the lower share count, and net cash stays flat. The grid leaves out restructuring cash costs ($107M of severance was still unpaid at September 30), acquisitions, fines and a credit-loss cycle.
+
+**From the old result to the new one:**
+
+| Step | Weighted value per share | Annualized |
+|------|------|------|
+| October assumptions at $57.17 | $71.34 | +11.6% |
+| + new FY2026 starting EPS, average shares and year-end shares | $75.55 | +14.8% |
+| + higher buyback prices | $74.54 | +14.0% |
+| + 7M rather than 5M dilutive shares | $74.33 | +13.9% |
+| + lower 2027 net income growth | **$69.22** | **+9.9%** |
+
+**Sensitivity:**
+
+| Test | Weighted value per share | Annualized | Clears 8%? |
+|------|------|------|------|
+| New grid | $69.22 | +9.9% | Yes |
+| Exit multiples −1 turn (12x / 9x / 6x) | $62.59 | +4.6% | **No** |
+| Exit multiples −2 turns | $55.95 | −1.1% | **No** |
+| Exit multiples −3 turns | $49.32 | −7.1% | **No** |
+| Exit multiples +2 turns | $82.49 | +19.9% | Yes |
+| Slower growth (2027/2028: bull −3%/+4%, base −9%/−2%, bear −16%/−9%) | $62.97 | +4.9% | **No** |
+| Faster growth (bull +4%/+11%, base −2%/+6%, bear −9%/−2%) | $73.95 | +13.6% | Yes |
+| Slower growth plus exit multiples −2 turns | $50.93 | −5.6% | **No** |
+| Weights 20/40/40 | $63.30 | +5.2% | **No** |
+| Weights 20/30/50 | $60.56 | +2.9% | **No** |
+| FCF conversion 0.15 lower in every case | $67.60 | +8.7% | Yes |
+| 2028 net income growth of +5% / 0% / −8% | $67.12 | +8.3% | Yes, barely |
+| 2028 net income growth of +11% / +6% / −2% | $71.32 | +11.6% | Yes |
+| Ignoring the 2027 target (+7% / +1% / −6%) | $74.33 | +13.9% | Yes |
+| Applying the 2027 target to the base case only | $72.30 | +12.3% | Yes |
+| Buyback prices kept at $65 / $57 / $45 | $70.09 | +10.6% | Yes |
+
+**The margin over the hurdle is thin.** In October the grid still cleared 8% with slower growth or 20/40/40 weights. It no longer does: slower growth gives +4.9%, 20/40/40 weights give +5.2%, and one turn off the exit multiples gives +4.6%. With base-case operations fixed, an exit at 7x gives $47.91 (−8.4% annualized), 8x $54.59 (−2.3%), 9x $61.27 (+3.5%), 10x $67.96 (+8.9%) and 11x $74.64 (+14.1%).
+
+**At the November 4 price.** At the $60.20 close that met the downgrade condition, the same new assumptions, with nine dividends and 2.155 years left at that date, give **about +6.8% annualized, below 8%**. The 8% price on that date would have been $58.76. The October grid gave +8.3% at that close.
+
+**What is priced in.** The table solves for the constant 2027-2028 net income growth needed from the $4,889M FY2026 base, using base-case conversion, buyback price and issuance. End-2028 value must be $66.77 for 8% and $69.29 for 10%, including $1.12 of dividends.
+
+| Exit P/E | Break-even: growth per year | 8%: FY2028 net income / EPS / growth per year | 10%: FY2028 net income / EPS / growth per year |
+|----------|------|------|------|
+| 7x | +6.9% | $6,401M / $9.38 / **+14.4%** | $6,611M / $9.74 / **+16.3%** |
+| 10x | −8.8% | $4,687M / $6.57 / **−2.1%** | $4,846M / $6.82 / **−0.4%** |
+| 13x | −19.0% | $3,703M / $5.05 / **−13.0%** | $3,832M / $5.24 / **−11.5%** |
+
+**The expectations gap in one sentence:** at $57.17, if the exit P/E is about 10x, non-GAAP net income can fall by up to about 2.1% a year (about 4.2% over two years) and still earn 8%; the base case falls about 2.2% over the two years, so the gap is still positive but small.
+
+**Base-case path, old against new:**
+
+| Item | October | December 28 | Change |
+|------|------|------|------|
+| FY2026 non-GAAP EPS / net income | $5.38 / $4,670M | $5.60 / $4,889M | +4.1% / +4.7% |
+| FY2028 non-GAAP net income | $4,858M | $4,784M | −1.5% |
+| FY2028 non-GAAP EPS | $6.90 | $6.68 | −3.1% |
+| Base-case value per share (eight dividends) | $70.12 | $67.96 | −3.1% |
+
+The start is higher but the end is lower, so this report does not treat it as an upward revision of the base-case path.
+
+### 2026-10-02 Valuation Rebuild: Current Multiples, Scenario Grid, Sensitivity and Reverse Test (anchor: 2026-10-01 close of $53.06) (historical, superseded by the 2026-12-28 subsection above)
 
 **Choice of method.** PayPal's non-GAAP measures do not exclude stock-based compensation (Q2'26 non-GAAP operating-income adjustments were only $80M against $275M of SBC in the quarter), and capex is light, so the exit basis is **FY2028 non-GAAP diluted EPS × an exit P/E**, with buybacks entering through the share count. This section gives no price target; what follows are assumption ranges.
 
@@ -1126,13 +1260,13 @@ Common mechanics:
 | Historical valuation basis: Scenario | FY2026 starting EPS / 2027, 2028 non-GAAP net income growth / FY2028 net income | FCF conversion (FCF ÷ non-GAAP net income); buyback price | Exit shares / exit net cash | FY2028 non-GAAP EPS | Exit P/E | Value per share (incl. $1.26 dividends) | Versus $53.06 | Annualized | Weight |
 |----------|------|------|------|------|------|------|------|------|------|
 | Bull | $5.45 / +7%, +8% / $5,467M | 1.25; $65 | 648.5M / $1,865M | $7.84 | **13x** | **$103.24** | +94.6% | **+34.5%** | 30% |
-| Base | $5.38 / +1%, +3% / $4,858M | 1.15; $57 | 659.7M / $1,865M | $6.90 | **10x** (today's TTM level, no re-rating assumed) | **$70.26** | +32.4% | **+13.3%** | 40% |
+| Base | $5.38 / +1%, +3% / $4,858M | 1.15; $57 | 659.7M / $1,865M | $6.90 | **10x** (~~today's TTM level, no re-rating assumed~~ the TTM level on 2026-10-01) | **$70.26** | +32.4% | **+13.3%** | 40% |
 | Bear | $5.25 / −6%, −5% / $4,069M | 1.00; $45 | 671.3M / $1,865M | $5.72 | **7x** (the 52-week low of $38.46 was about 7.2x FY2025 non-GAAP EPS) | **$41.33** | −22.1% | **−10.5%** | 30% |
 | Historical valuation basis: **Weighted** | - | - | - | - | - | **$71.48** | **+34.7%** | **+14.2%** | **100%** |
 
 Conversion reference points: FY2025 reported FCF of $5,564M ÷ non-GAAP net income of about $5.1B ≈ 1.08, about 1.25 on adjusted FCF; TTM FCF of $6,586M against TTM non-GAAP net income of about $4.9B ≈ 1.35. The base case's 1.15 sits in the lower middle of that range.
 
-Historical valuation basis: **The probability-weighted annualized return of +14.2% is 6.2 points above the 8% hurdle and 4.2 points above 10%.**
+Historical valuation basis: ~~**The probability-weighted annualized return of +14.2% is 6.2 points above the 8% hurdle and 4.2 points above 10%.**~~ **Superseded (2026-12-28):** now +9.9%, 1.9 points above 8% and just below 10%.
 
 **Sensitivity test (this is what sets conviction at low):**
 
@@ -1148,7 +1282,7 @@ Historical valuation basis: **The probability-weighted annualized return of +14.
 | Re-weighted toward bear | 20/40/40 | $65.28 | +9.7% | Yes |
 | Heavily bear-weighted | 20/30/50 | $62.39 | +7.5% | **No (just)** |
 
-**The positive skew holds at central assumptions but is not robust.** It survives slower growth and a 20/40/40 weighting, but not a two-turn compression of every exit multiple (+3.9%), nor slower growth combined with lower multiples (−0.3%). The price at which the weighted annualized return falls to 8% is **$60.13**, close to the withdrawn Stripe/Advent offer of $60.50 (press-sourced).
+~~**The positive skew holds at central assumptions but is not robust.** It survives slower growth and a 20/40/40 weighting, but not a two-turn compression of every exit multiple (+3.9%), nor slower growth combined with lower multiples (−0.3%). The price at which the weighted annualized return falls to 8% is **$60.13**, close to the withdrawn Stripe/Advent offer of $60.50 (press-sourced).~~ **Superseded (2026-12-28):** the grid no longer clears 8% with slower growth (+4.9%) or 20/40/40 weights (+5.2%), and one turn off the exit multiples gives +4.6%. The 8% price is now $59.26. The stance trigger still uses the fixed $60.13 line.
 
 Historical valuation basis: **What is priced in: the expectations gap.** Working backwards, to earn 8% (10%) annualized the shares must be worth $63.08 ($65.74) at the end of 2028; merely holding today's price requires $53.06. For each exit multiple, the table solves for the constant 2027-2028 non-GAAP net income growth rate (applied to the FY2026 base of $4,670M). FCF, buybacks and the share count move with the path: 1.15 FCF conversion, buybacks equal to FCF less dividends at an average $57, and 12M shares a year of gross issuance.
 
@@ -1160,7 +1294,7 @@ Historical valuation basis: **What is priced in: the expectations gap.** Working
 
 Holding the base-case operating path fixed and varying only the exit multiple: 9x gives $63.36 (+8.2% annualized), 8x gives $56.46 (+2.8%) and 7x gives $49.56 (−3.0%).
 
-Historical valuation basis: **The expectations gap in one sentence:** at $53.06, if the exit P/E holds at today's roughly 10x, non-GAAP net income can fall by up to about 2.9% a year in 2027-2028 and still earn the 8% hurdle (holding value tolerates about −10.3% a year), because about $5-6B a year of buybacks takes the share count to about 659.7M by end-2028 (about 23% below 855.46M); only if the market compresses the multiple further to 7x does it take about 13.5% annual growth. Our base case is +1%/+3% at 10x: **we agree growth is weak; we disagree that the multiple must compress further from about 10x.**
+Historical valuation basis: **The expectations gap in one sentence:** ~~at $53.06, if the exit P/E holds at today's roughly 10x, non-GAAP net income can fall by up to about 2.9% a year in 2027-2028 and still earn the 8% hurdle (holding value tolerates about −10.3% a year), because about $5-6B a year of buybacks takes the share count to about 659.7M by end-2028 (about 23% below 855.46M); only if the market compresses the multiple further to 7x does it take about 13.5% annual growth. Our base case is +1%/+3% at 10x: **we agree growth is weak; we disagree that the multiple must compress further from about 10x.**~~ **Superseded (2026-12-28):** at $57.17 and a 10x exit, net income can fall by up to about 2.1% a year and still earn 8%; the base case is now −5%/+3%.
 
 ---
 
@@ -1176,7 +1310,11 @@ Q3 2026 transaction margin dollars excluding interest on customer balances were 
 
 Q3 2026 repurchases were about US$1.5B, as in Q2. Cash, cash equivalents and investments of US$15.1B less debt of US$13.5B at September 30 imply net cash of about US$1.6B (calculated). FY2026 guidance is US$6.5B or more of adjusted free cash flow and US$6B of repurchases. Both quarterly repurchase amounts exceed US$1B, the adjusted cash-flow guide is above US$6B and the net cash measure is positive.
 
-This update records factual monitoring. The published historical valuation basis, stance and conviction still apply. [Issuer slides](https://s205.q4cdn.com/875401827/files/content_files/PYPL-3Q-26-Earnings-Presentation.pdf) [Results release](https://www.sec.gov/Archives/edgar/data/1633917/000163391726000086/pypl3q-26earningsrelease.htm)
+This update records factual monitoring. ~~The published historical valuation basis, stance and conviction still apply.~~ **Update (2026-12-28):** the valuation has since been rebuilt (§8); stance and conviction are unchanged. [Issuer slides](https://s205.q4cdn.com/875401827/files/content_files/PYPL-3Q-26-Earnings-Presentation.pdf) [Results release](https://www.sec.gov/Archives/edgar/data/1633917/000163391726000086/pypl3q-26earningsrelease.htm)
+
+**2026-12-28 · Next dated event: Q4 2026 results on February 2, 2027 (8:00 a.m. ET)**
+
+PayPal plans to give formal FY2027 guidance and an update on its three-year strategy on that call. Four readings matter most: whether online branded checkout growth falls below +1% (on October 27 the company expected about 1% to 2%, still close to the line); whether TM$ excluding interest on customer balances turns negative year over year (guided on October 27 to be slightly positive; the full-year guide of about $14.6B less $10,816M in the first three quarters implies about $3.78B in Q4, only about 1% above the prior-year $3,741M, and the rounding in "about $14.6B" is as large as that gap); whether FY2027 non-GAAP EPS guidance confirms the verbal target of growth similar to 2026, about +5.5%, or reaches the +8% upgrade condition (about $6.05 on a $5.60 base); and the size of the 2027 buyback. Press reports of December 8 remarks on the first two are in the top update; the original remarks have not been checked. [Q4 call page](https://investor.pypl.com/news-and-events/events/event-details/2027/PayPals-Fourth-Quarter-2026-Earnings-Call/default.aspx) · [November 20 release](https://www.sec.gov/Archives/edgar/data/1633917/000119312526469335/d196713dex991.htm)
 
 ### Near-Term Catalysts (0-6 Months)
 
@@ -1190,6 +1328,8 @@ This update records factual monitoring. The published historical valuation basis
 - **Bull Signal:** Branded checkout moves toward mid-single-digit growth while Venmo and margins continue to improve.
 - **Bear Signal:** Branded checkout remains stuck at 1-2%, guidance deteriorates, or cost savings offset weakening revenue quality.
 - **Impact:** High - this will determine whether Q1 was stabilization or just a pause in the deceleration.
+
+- **Update (2026-12-28):** Q2 and Q3 are reported. Branded checkout grew +2% and +1%, which fits this item's bear signal, while full-year EPS and TM$ guidance rose.
 
 **CEO Reorganization and Cost Program Execution**
 - **What to Watch:** Evidence that the three-unit reorganization and roughly $1.5B gross savings plan improve execution speed and EPS quality without starving growth products.
@@ -1265,49 +1405,86 @@ This update records factual monitoring. The published historical valuation basis
 - **Bear Signal:** Market grows but PayPal share declines
 - **Impact:** High - rising tide lifts all boats, but share matters
 
-### Monitoring Checklist (2026-10-02; corresponds one-to-one with monitoring[] in reports.json)
+### Monitoring Checklist (updated 2026-12-28; corresponds one-to-one with monitoring[] in reports.json)
 
 1. **`branded-checkout-growth`** (demand / either)
    - Metric: Branded checkout (online) TPV growth, FX-neutral, year over year (PayPal branded checkout, Pay with Venmo and eBay)
    - Trigger: Below +1% in any quarter (downgrade trigger); at or above +4% for two consecutive quarters (one of the upgrade conditions)
-   - Latest reading: Per the 2Q'26 earnings presentation: +2% in Q2 2026 (Q1 2026 +2%, Q2 2025 +5%), 28% of total TPV; about +1% in Q4 2025 (February 2026 reporting). The company says branded checkout further stabilized, but growth remains well below the mid-single digits the bull case needs.
-   - Next check: Q3 2026 results and earnings presentation (expected late October 2026; date not yet announced by the issuer) (2026-10)
+   - Latest reading (2026-12-28): Per the Q3 2026 earnings deck, online branded checkout TPV rose 1% FX-neutral (Q2 +2%; prior-year quarter +5%), at 27% of total TPV. As disclosed, that is exactly on the +1% line; no unrounded figure was found, so whether it was below +1% is unknown. On the October 27 call the company put the total drag from EU tariff changes at about 70 basis points and expected online branded growth of about 1% to 2% in the fourth quarter. Press reports also have the CEO saying on December 8 that fourth-quarter growth would be closer to 1% than 2%; this report has not checked the original remarks and does not count them in this reading.
+   - Previous reading (2026-10-02, historical): Per the 2Q'26 earnings presentation: +2% in Q2 2026 (Q1 2026 +2%, Q2 2025 +5%), 28% of total TPV; about +1% in Q4 2025 (February 2026 reporting). The company says branded checkout further stabilized, but growth remains well below the mid-single digits the bull case needs.
+   - Next check: ~~Q3 2026 results and earnings presentation (expected late October 2026; date not yet announced by the issuer) (2026-10)~~ Q4 2026 results and call (issuer-confirmed: February 2, 2027, 8:00 a.m. ET) (2027-02)
 2. **`venmo-momentum`** (demand / bull)
    - Metric: Venmo TPV growth, FX-neutral, year over year
    - Trigger: Below +10% in any quarter
-   - Latest reading: Per the 2Q'26 earnings presentation: Q2 2026 Venmo TPV of $93,806M, +14% FX-neutral (Q1 2026 also +14%, Q2 2025 +12%); Venmo debit card monthly active accounts grew more than 50% and Pay with Venmo monthly active accounts about 30%.
-   - Next check: Q3 2026 results and earnings presentation (expected late October 2026; date not yet announced by the issuer) (2026-10)
+   - Latest reading (2026-12-28): Q3 2026 Venmo TPV was US$96.810B, up 14% year over year on an FX-neutral basis (Q2 +14%), and accounted for 20% of total TPV. The definition includes Venmo P2P, Pay with Venmo and Venmo debit.
+   - Previous reading (2026-10-02, historical): Per the 2Q'26 earnings presentation: Q2 2026 Venmo TPV of $93,806M, +14% FX-neutral (Q1 2026 also +14%, Q2 2025 +12%); Venmo debit card monthly active accounts grew more than 50% and Pay with Venmo monthly active accounts about 30%.
+   - Next check: ~~Q3 2026 results and earnings presentation (expected late October 2026; date not yet announced by the issuer) (2026-10)~~ Q4 2026 results and call (issuer-confirmed: February 2, 2027, 8:00 a.m. ET) (2027-02)
 3. **`tm-dollar-ex-interest`** (pricing / either)
    - Metric: Transaction margin dollars (TM$) excluding interest on customer balances, year-over-year growth, and transaction margin
    - Trigger: Negative year over year in any quarter (downgrade trigger); up 5% or more year over year in a quarter (one of the upgrade conditions)
-   - Latest reading: Q2 2026 TM$ excluding interest of $3,619M, +3% year over year; TM$ of $3,900M, +1%; transaction margin 44.9% (Q2 2025: 46.4%); interest on customer balances $281M (Q2 2025: $318M). FY2026 guidance: TM$ about $15.6B, about $14.5B excluding interest; Q3 guidance: TM$ slightly positive, ex-interest slightly positive to low single digits.
-   - Next check: Q3 2026 results and earnings presentation (expected late October 2026; date not yet announced by the issuer) (2026-10)
+   - Latest reading (2026-12-28): Q3 2026 transaction margin dollars excluding interest on customer balances were US$3.661B (+3% YoY); transaction margin was 46.0% (prior-year quarter 46.0%) and interest on customer balances US$289M (prior-year quarter US$321M). The full-year guide is about US$15.7B for total transaction margin dollars and US$14.6B excluding that interest. On October 27 the company guided this measure to be slightly positive year over year in the fourth quarter. Q3 benefited from credit-loss reserve releases: the 10-Q shows a net release of $45M in the quarter ($4M a year earlier), including reserves released when certain Japan installment loans were reclassified to held for sale. Excluding the release in both periods, growth was about 2% by this report's arithmetic. A press report also has the CEO saying on December 8 that fourth-quarter transaction margin would be roughly flat, without saying whether that means dollars or the margin rate, or whether interest is excluded; this report has not checked the original remarks and does not count them in this reading.
+   - Previous reading (2026-10-02, historical): Q2 2026 TM$ excluding interest of $3,619M, +3% year over year; TM$ of $3,900M, +1%; transaction margin 44.9% (Q2 2025: 46.4%); interest on customer balances $281M (Q2 2025: $318M). FY2026 guidance: TM$ about $15.6B, about $14.5B excluding interest; Q3 guidance: TM$ slightly positive, ex-interest slightly positive to low single digits.
+   - Next check: ~~Q3 2026 results and earnings presentation (expected late October 2026; date not yet announced by the issuer) (2026-10)~~ Q4 2026 results and call (issuer-confirmed: February 2, 2027, 8:00 a.m. ET) (2027-02)
 4. **`eps-guidance-delivery`** (execution / either)
    - Metric: Non-GAAP diluted EPS against guidance
    - Trigger: Q3 2026 non-GAAP EPS below $1.27, or FY2026 non-GAAP EPS guidance cut below $5.25 (downgrade trigger); an FY2027 outlook implying non-GAAP EPS growth of 8% or more (one of the upgrade conditions)
-   - Latest reading: Q2 2026 non-GAAP EPS of $1.38 (−1% year over year, against a May guide of about −9%), GAAP EPS $1.25; FY2026 non-GAAP EPS guidance raised to about $5.38 (FY2025: $5.31), excluding potential second-half transformation charges; FY2026 GAAP EPS guided to a mid-single-digit decline; Q3 non-GAAP EPS guided to a low-single-digit decline (Q3 2025: $1.34).
-   - Next check: Q3 2026 results and earnings presentation (expected late October 2026; date not yet announced by the issuer) (2026-10)
+   - Latest reading (2026-12-28): Q3 2026 non-GAAP EPS was $1.45 (+8% year over year; Q3 2025: $1.34), above the $1.27 downgrade line; GAAP EPS was $1.25 (−4%). FY2026 non-GAAP EPS guidance was raised to about $5.60 (July: about $5.38; FY2025: $5.31), with GAAP EPS about $5.07; Q4 non-GAAP EPS is guided to about $1.43 (Q4 2025: $1.23) and GAAP to about $1.37. Neither downgrade leg has fired. Formal FY2027 guidance is not due until February; on the October 27 call management gave a verbal target of 2027 non-GAAP EPS growth similar to this year, about +5.5% by this report's arithmetic, below the +8% upgrade condition.
+   - Previous reading (2026-10-02, historical): Q2 2026 non-GAAP EPS of $1.38 (−1% year over year, against a May guide of about −9%), GAAP EPS $1.25; FY2026 non-GAAP EPS guidance raised to about $5.38 (FY2025: $5.31), excluding potential second-half transformation charges; FY2026 GAAP EPS guided to a mid-single-digit decline; Q3 non-GAAP EPS guided to a low-single-digit decline (Q3 2025: $1.34).
+   - Next check: ~~Q3 2026 results and earnings presentation (expected late October 2026; date not yet announced by the issuer) (2026-10)~~ Q4 2026 results and call (issuer-confirmed: February 2, 2027, 8:00 a.m. ET) (2027-02)
 5. **`buyback-capacity`** (leverage-solvency / bull)
    - Metric: Quarterly repurchases, free cash flow and corporate net cash (cash, cash equivalents and investments minus debt)
    - Trigger: Quarterly repurchases below $1.0B for two consecutive quarters, or FY2026 adjusted FCF guidance cut below $6B, or corporate net cash turning negative
-   - Latest reading: Q2 2026 repurchases of about 33M shares for $1.5B (treasury-stock outflow of $1,552M in the cash-flow statement); trailing twelve months about 111M shares for $6.0B. H1 2026 FCF of $2,678M against repurchases of $3,052M and dividends of $252M, an excess of $626M over FCF, while debt rose by about $1.8B; corporate net cash fell from about $3.2B at 2025-12-31 ($14.8B − $11.6B) to $1,865M at 2026-06-30 ($15,265M − $13,400M). FY2026 guidance: $6B of repurchases, adjusted FCF of $6B+, capex of about $1B.
-   - Next check: Q3 2026 10-Q cash-flow statement and balance sheet (2026-10)
+   - Latest reading (2026-12-28): Q3 2026 repurchases were $1,501M, after $1,552M in Q2. At September 30, cash, cash equivalents and investments of $15,065M less debt of $13,472M give corporate net cash of $1,593M ($1,865M at June 30). The 10-Q liquidity measure, which excludes about $1.7B of strategic investments, is $13,337M, or about −$135M after debt. Free cash flow for the first nine months was $4,109M against $4,553M of repurchases and $370M of dividends, an excess of $814M. FY2026 guidance: adjusted free cash flow of $6.5B or more and $6B of repurchases.
+   - Previous reading (2026-10-02, historical): Q2 2026 repurchases of about 33M shares for $1.5B (treasury-stock outflow of $1,552M in the cash-flow statement); trailing twelve months about 111M shares for $6.0B. H1 2026 FCF of $2,678M against repurchases of $3,052M and dividends of $252M, an excess of $626M over FCF, while debt rose by about $1.8B; corporate net cash fell from about $3.2B at 2025-12-31 ($14.8B − $11.6B) to $1,865M at 2026-06-30 ($15,265M − $13,400M). FY2026 guidance: $6B of repurchases, adjusted FCF of $6B+, capex of about $1B.
+   - Next check: ~~Q3 2026 10-Q cash-flow statement and balance sheet (2026-10)~~ Q4 2026 results and the 10-K cash-flow statement and balance sheet (results issuer-confirmed: February 2, 2027) (2027-02)
 6. **`valuation-skew`** (valuation / either)
    - Metric: Share price against the scenario grid's weighted annualized return
    - Trigger: A close above $60.13, the price at which the weighted annualized return falls below 8%, without an upward revision to the base-case path
-Historical valuation basis:    - Latest reading: 2026-10-01 close of $53.06; TTM non-GAAP P/E of 10.03x; 30/40/30 weighted value of $71.48 per share, +14.2% annualized; 52-week intraday range $38.46-$79.22 (CNBC).
-   - Next check: daily price ledger (2026-10)
+   - Latest reading (2026-12-28): The condition was met on November 4: PYPL closed at $60.20, above $60.13, with no upward revision to this report's base case. It is the only such close among those recorded in this site's price ledger since October. The December 24 close of $57.17 is back below the line. Recalculated on 2026-12-28: TTM non-GAAP P/E of 10.59x; 30/40/30 weighted value of $69.22 per share, +9.9% annualized; the price at which that return falls to 8% is $59.26. At the November 4 close of $60.20 the same new assumptions give about +6.8%, below 8%. A downgrade needs both a met trigger and a recalculated return below 8% at the current price. At $57.17 the return is +9.9%, so the stance is unchanged.
+   - Previous reading (2026-10-02, historical): 2026-10-01 close of $53.06; TTM non-GAAP P/E of 10.03x; 30/40/30 weighted value of $71.48 per share, +14.2% annualized; 52-week intraday range $38.46-$79.22 (CNBC).
+   - Next check: ~~daily price ledger (2026-10)~~ daily price ledger; recalculate on FY2027 guidance after Q4 2026 results (issuer-confirmed: February 2, 2027) (2027-02)
 7. **`strategic-optionality`** (optionality / either)
    - Metric: M&A and strategic actions (takeover proposals, definitive agreements, strategic reviews)
    - Trigger: PayPal discloses a takeover proposal, a definitive agreement or a strategic review in an 8-K (triggers a re-run of the grid; not tied directly to a stance change)
-   - Latest reading: The unsolicited Stripe/Advent proposal of about $60.50 per share was reported on 2026-07-15 and its withdrawal on 2026-08-28 (Bloomberg, Axios), both press-sourced with no 8-K; PayPal filed no 8-K between 2026-07-28 and 2026-10-02. The 2026-09-22 checkout partnership with Meta's Muse AI agent comes from trade-press reports, with no financial terms disclosed.
-   - Next check: SEC EDGAR 8-K filings (continuous) (2026-10)
+   - Latest reading (2026-12-28): PayPal has filed three 8-Ks since July 28: October 27 (results), November 20 (executive and board changes) and an 8-K/A on November 24 (correcting the CFO signing bonus). None discloses a takeover proposal, a definitive agreement or a strategic review. On the October 27 call the CEO said the company will objectively analyze any option presented to it and that the alternative it is choosing now is to execute its own plan; that is not an 8-K disclosure. The earlier unsolicited Stripe/Advent proposal of about $60.50 per share was reported on 2026-07-15 and its withdrawal on 2026-08-28 (Bloomberg, Axios), both press-sourced with no 8-K. Separately, Axios reported on December 16, citing people with knowledge of the matter, that PayPal is weighing strategic alternatives, including a sale, for Zettle, its in-person payments business. This report has read only the preview outside Axios's paywall and a summary by Börse Express, and found no company announcement or 8-K, so the trigger is not met and nothing is included in the valuation. [Axios](https://www.axios.com/pro/all-deals/2026/12/16/paypal-sale-zettle-weinberg-perella) · [Börse Express](https://www.boerse-express.com/news/articles/paypal-aktie-verkauf-von-zettle-wird-geprueft-972447)
+   - Previous reading (2026-10-02, historical): The unsolicited Stripe/Advent proposal of about $60.50 per share was reported on 2026-07-15 and its withdrawal on 2026-08-28 (Bloomberg, Axios), both press-sourced with no 8-K; PayPal filed no 8-K between 2026-07-28 and 2026-10-02. The 2026-09-22 checkout partnership with Meta's Muse AI agent comes from trade-press reports, with no financial terms disclosed.
+   - Next check: ~~SEC EDGAR 8-K filings (continuous) (2026-10)~~ SEC EDGAR 8-K filings (continuous); three-year strategy update on the Q4 call (issuer-confirmed: February 2, 2027) (2027-02)
 
 ---
 
 ## 10. Conclusion
 
-### 2026-10-02 Stance Backfill: Expectations Gap, Stance and Triggers
+### 2026-12-28 Stance Review: Expectations Gap, Stance and Trigger Readings
+
+**(1) The expectations gap.** At $57.17 and a 10x exit P/E, non-GAAP net income can fall by up to about 2.1% a year in 2027-2028 and still earn 8%. The base case (−5%, then +3%) falls about 2.2% in total over the two years, against about 4.2% that 8% would tolerate. The gap is positive but much smaller than in October.
+
+**(2) Stance: constructive, low conviction, unchanged in this update.** A downgrade needs both a met trigger and a recalculated return below 8% at the current price. At $57.17 the return is +9.9%, so the stance is unchanged.
+- **What supports it:** the grid (bull $99.64 / base $67.96 / bear $40.48) weights to $69.22, +9.9% annualized against an 8% hurdle. The base case earns +8.9% with an exit multiple slightly below today's. Corporate net cash is positive and the TTM FCF yield is 13.26%.
+- **What argues against it:** the $60.13 downgrade condition was met on November 4, and at that day's $60.20 close the same assumptions give about +6.8%, below 8%. The margin today is 1.9 points and comes with a lower price: a rise of 3.7% to $59.26, one turn off the exit multiples (+4.6%), slower growth (+4.9%) or 20/40/40 weights (+5.2%) would take the return to 8% or below.
+- **Why conviction is low:** the return depends on the exit multiple and on buybacks. In the first nine months of 2026 repurchases and dividends exceeded FCF by $814M, and corporate net cash fell from $1,865M at June 30 to $1,593M (about −$135M excluding strategic investments). Non-GAAP net income is falling and branded checkout grew only 1% in Q3.
+
+**(3) Trigger readings.** The wording of both triggers is unchanged; it is quoted in the October subsection below and remains in force.
+
+| Downgrade condition (any one is enough) | Reading | Status |
+|------|------------|------|
+| Branded checkout (online) TPV growth, FX-neutral, below +1% in any quarter | Q3 +1% as disclosed (Q2 +2%); no unrounded figure found. On October 27 the company expected about 1% to 2% in Q4 | **Unknown** (exactly on the line) |
+| TM$ excluding interest on customer balances negative year over year | Q3 $3,661M, +3%; about +2% excluding credit-loss reserve releases in both periods. Guided on October 27 to be slightly positive in Q4 | Not met |
+| Q3 2026 non-GAAP EPS below $1.27 | $1.45 | Not met |
+| FY2026 non-GAAP EPS guidance cut below $5.25 | Raised to about $5.60 | Not met |
+| Quarterly repurchases below $1.0B for two consecutive quarters | Q2 $1,552M, Q3 $1,501M | Not met |
+| FY2026 adjusted FCF guidance cut below $6B | $6.5B or more | Not met |
+| Corporate net cash turning negative | $1,593M (cash, cash equivalents and investments less debt) | Not met |
+| A close above $60.13 without an upward revision to the base-case path | $60.20 on 2026-11-04; base case not raised | **Met on 2026-11-04**; $57.17 on 2026-12-24 |
+
+| Upgrade condition (all required) | Reading | Status |
+|------|------------|------|
+| Branded checkout growth at or above +4% for two consecutive quarters | +2%, +1% | Not met |
+| TM$ excluding interest up 5% or more in a quarter | +3% | Not met |
+| FY2027 outlook implying non-GAAP EPS growth of 8% or more | No formal outlook yet; verbal target of about +5.5% | Not met; next reading 2027-02-02 |
+
+**This is a valuation and capital-return judgment, not a claim that branded checkout is fixed, and it is not a price target.**
+
+### 2026-10-02 Stance Backfill: Expectations Gap, Stance and Triggers (historical; parts 1 and 2 superseded on 2026-12-28, the triggers in part 3 remain in force)
 
 Historical valuation basis: **(1) The expectations gap in one sentence.** At $53.06, if the exit P/E holds at today's roughly 10x, non-GAAP net income can fall by up to about 2.9% a year in 2027-2028 and still earn the 8% hurdle (holding value tolerates about −10.3% a year), because about $5-6B a year of buybacks takes the share count to about 659.7M by end-2028 (about 23% below 855.46M); only if the market compresses the multiple further to 7x does it take about 13.5% annual growth. Our base case is +1%/+3% at 10x: **we agree growth is weak; we disagree that the multiple must compress further from about 10x.**
 
@@ -1328,7 +1505,7 @@ Historical valuation basis: **(1) The expectations gap in one sentence.** At $53
 
 ### Investment Summary
 
-PayPal Holdings (PYPL) presents a **classic value trap vs deep value debate**. The company trades at low multiples ~~(9x forward P/E, 16% FCF yield)~~ **[2026-07-17; updated 2026-08-29] old-basis multiples/yield — superseded by the then-live takeover situation and still unrebuilt after its 2026-08-28 withdrawal (see the August 29 update)** despite generating $5.6B of FY2025 reported free cash flow ($6.4B adjusted) and maintaining 43-45% global market share in online payments. However, the discount reflects legitimate concerns: core branded checkout growth decelerated to 1% in Q4 2025, competition from Apple Pay and Google Pay is intensifying, and a sudden CEO change creates execution uncertainty.
+PayPal Holdings (PYPL) presents a **classic value trap vs deep value debate**. The company trades at low multiples ~~(9x forward P/E, 16% FCF yield)~~ **[2026-07-17; updated 2026-08-29] old-basis multiples/yield — superseded by the then-live takeover situation and still unrebuilt after its 2026-08-28 withdrawal (see the August 29 update)** despite generating $5.6B of FY2025 reported free cash flow ($6.4B adjusted) and maintaining 43-45% global market share in online payments. However, the discount reflects legitimate concerns: core branded checkout growth decelerated to 1% in Q4 2025, competition from Apple Pay and Google Pay is intensifying, and a sudden CEO change creates execution uncertainty. **Update (2026-12-28):** current multiples are 10.59x TTM non-GAAP EPS and a 13.26% TTM FCF yield at $57.17.
 
 **June 22 update:** the "value trap vs deep value" framing still holds, but the inputs have shifted. Branded checkout reportedly improved only modestly to roughly 2% growth in Q1, Venmo remains a positive offset, and the CEO change has moved from event risk to execution risk. The stock still screens cheap at $42.51 and roughly $37.5B market cap, but the old $65-$75 valuation range is stale until the model is rebuilt.
 
@@ -1340,11 +1517,11 @@ PayPal is a deeply undervalued cash machine that can drive 15-20% annual EPS gro
 
 PayPal is experiencing structural market share loss as device-native wallets (Apple Pay with 92% of U.S. mobile wallet transactions) and modern processors (Stripe with 45% of U.S. market) capture the next generation of payments. The 1% branded checkout growth in Q4 2025 is not temporary—it's the beginning of terminal decline. Fastlane is 10 years too late to compete with Stripe, Venmo monetization will alienate users, and even aggressive buybacks cannot offset revenue erosion. The stock deserves a low multiple as a melting ice cube.
 
-### Our View: ~~Neutral with Medium Conviction~~ Constructive with Low Conviction (Update 2026-10-02)
+### Our View: Constructive with Low Conviction (Update 2026-12-28; previously Neutral with Medium Conviction)
 
-~~Neutral with medium conviction~~ **Update (2026-10-02):** the stance is now constructive with low conviction; the derivation is in the 2026-10-02 subsection at the start of this section. The "Why Not Bullish / Why Not Bearish" reasons below are kept as the historical February-to-August argument, most of which still holds.
+~~Neutral with medium conviction~~ **Update (2026-10-02):** the stance is now constructive with low conviction; ~~the derivation is in the 2026-10-02 subsection at the start of this section.~~ the current derivation is in the 2026-12-28 subsection at the start of this section. The "Why Not Bullish / Why Not Bearish" reasons below are kept as the historical February-to-August argument, most of which still holds.
 
-We rate PayPal **NEUTRAL** because:
+~~We rate PayPal **NEUTRAL** because:~~ **Reasons for the earlier neutral stance (February to August 2026, historical):**
 
 **Why Not Bullish:**
 1. ❌ Branded checkout deceleration (1% in Q4, roughly 2% in Q1) remains deeply concerning
@@ -1353,8 +1530,8 @@ We rate PayPal **NEUTRAL** because:
 4. ❌ Fastlane adoption (1,000 merchants) is too early to validate
 
 **Why Not Bearish:**
-1. Historical valuation basis: ✅ Valuation screens cheap on a rough cash-flow basis. ~~(about 15%-17% FCF yield using the 2025 FCF range and June 2026 market cap)~~ **[2026-07-17; re-anchored 2026-08-29] old-basis FCF yield; ~~at the $56.56 close it is 11%-13%~~ ~~at the 2026-08-28 close of $53.66 it is about 12.2% on reported FCF and about 13.9% on adjusted FCF, and the fundamental frame is still pending a Q2 rebuild~~** **Update (2026-10-02):** at the 2026-10-01 close of $53.06 the TTM FCF yield is 14.51% and the Q2-basis grid has been rebuilt in §8
-2. ✅ Fortress balance sheet with $6B annual FCF and minimal debt
+1. ✅ Valuation screens cheap on a rough cash-flow basis. ~~(about 15%-17% FCF yield using the 2025 FCF range and June 2026 market cap)~~ **[2026-07-17; re-anchored 2026-08-29] old-basis FCF yield; ~~at the $56.56 close it is 11%-13%~~ ~~at the 2026-08-28 close of $53.66 it is about 12.2% on reported FCF and about 13.9% on adjusted FCF, and the fundamental frame is still pending a Q2 rebuild~~** ~~**Update (2026-10-02):** at the 2026-10-01 close of $53.06 the TTM FCF yield is 14.51% and the Q2-basis grid has been rebuilt in §8~~ **Update (2026-12-28):** at the 2026-12-24 close of $57.17 the TTM FCF yield is 13.26%, on the grid rebuilt in §8
+2. ✅ Fortress balance sheet with $6B annual FCF and minimal debt **Update (2026-12-28):** debt was $13,472M at September 30, against $15,065M of cash, cash equivalents and investments
 3. ✅ Buybacks and cost discipline can support per-share economics if revenue does not deteriorate
 4. ✅ Multiple growth vectors (Venmo, BNPL, Fastlane) could surprise
 
@@ -1402,6 +1579,7 @@ PayPal is at an inflection point. The next 6-12 months will determine whether th
 - Stripe/Advent takeover offer for PayPal (~$60.50/share, ~$53B): Reuters/CNBC/Bloomberg/Axios/TechCrunch, 2026-07-15; PYPL market quote $56.56, 2026-07-17 (historical anchor, superseded)
 - Historical valuation basis: Advent/Stripe consortium abandons the acquisition plan: Bloomberg, 2026-08-28 (carried by Yahoo Finance), independently confirmed by Axios; share count 855,460,874 from the PayPal FY2026 Q2 Form 10-Q cover page (SEC EDGAR accession 0001633917-26-000082, filed 2026-07-28); PYPL close $53.66, 2026-08-28 (Nasdaq completed regular session; historical anchor, updated 2026-10-02)
 - Historical valuation basis: October 2, 2026 update (stance backfill): PYPL close of $53.06 on 2026-10-01 (Nasdaq historical-quote API cross-checked with the CNBC quote API); Q2 2026 balance sheet, income statement and cash-flow statement from the 2Q'26 earnings release, Exhibit 99.1 (SEC accession 0001633917-26-000080); the FY2026 guidance for $6B of buybacks, adjusted FCF of $6B+ and TM$ of about $15.6B, plus branded-checkout and Venmo TPV growth and the quarterly FCF / adjusted FCF table, from the 2Q'26 earnings presentation (investor.pypl.com); Q1'26 and Q4'25 quarterly EPS from the 1Q'26 and 4Q'25 earnings releases (accessions 0001633917-26-000065 / -000021); filing list and Forms 4 from SEC EDGAR (CIK 1633917); the Meta Muse checkout partnership from trade-press reports by PaymentExpert (2026-09-23) and The Paypers (2026-09-24); the 2026-10-27 Q3 2026 results date is a third-party expectation, not confirmed by the issuer
+- December 28, 2026 update (valuation rebuild): PYPL close of $57.17 on 2026-12-24 and $60.20 on 2026-11-04 (this site's price ledger); balance sheet, income statement, cash flow and guidance from the [Q3 2026 release](https://www.sec.gov/Archives/edgar/data/1633917/000163391726000086/pypl3q-26earningsrelease.htm) (accession 0001633917-26-000086); share count, liquidity table, debt maturities, credit-loss reserves, restructuring, income taxes and legal proceedings from the [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/1633917/000163391726000088/pypl-20260930.htm) (accession 0001633917-26-000088); TM$, adjusted FCF and buyback guidance and branded-checkout and Venmo growth from the [Q3 2026 slides](https://s205.q4cdn.com/875401827/files/content_files/PYPL-3Q-26-Earnings-Presentation.pdf); the 2027 EPS target, the remarks on 2028 and the Q4 branded-checkout and TM$ outlook from the [October 27 call transcript](https://s205.q4cdn.com/875401827/files/content_files/PYPL-3Q-26-Earnings-Transcript.pdf), prepared by FactSet and hosted on PayPal's investor site; leadership changes from the [November 20 8-K](https://www.sec.gov/Archives/edgar/data/1633917/000119312526469335/d196713d8k.htm), the [November 24 8-K/A](https://www.sec.gov/Archives/edgar/data/1633917/000119312526476056/d182608d8ka.htm) and the [chief product officer release](https://investor.pypl.com/news-and-events/news-details/2026/PayPal-Appoints-Meron-Colbeci-as-Chief-Product-Officer/default.aspx); executive sales from Forms 4 ([Keller 10-28](https://www.sec.gov/Archives/edgar/data/1633917/000200641626000021/xslF345X06/edgardoc.xml) · [Kereere 11-18](https://www.sec.gov/Archives/edgar/data/1633917/000189608626000022/xslF345X06/edgardoc.xml) · [Bedi 12-01](https://www.sec.gov/Archives/edgar/data/1633917/000119312526485513/xslF345X06/ownership.xml) · [Kereere 12-03](https://www.sec.gov/Archives/edgar/data/1633917/000119312526488406/xslF345X06/ownership.xml) · [Natali 12-03](https://www.sec.gov/Archives/edgar/data/1633917/000119312526488404/xslF345X06/ownership.xml) · [Keller 12-03](https://www.sec.gov/Archives/edgar/data/1633917/000119312526488403/xslF345X06/ownership.xml)); a proposed sale from the [Webster Form 144 of 12-03](https://www.sec.gov/Archives/edgar/data/1633917/000195004726011854/xsl144X01/primary_doc.xml); the Zettle review only from press reports ([Axios](https://www.axios.com/pro/all-deals/2026/12/16/paypal-sale-zettle-weinberg-perella) preview, [Börse Express](https://www.boerse-express.com/news/articles/paypal-aktie-verkauf-von-zettle-wird-geprueft-972447)), with no company announcement found; the December 8 remarks only from press reports ([Stocktwits](https://stocktwits.com/news-articles/markets/equity/pay-pal-ceo-signals-multi-year-turnaround-as-branded-checkout-growth-tracks-near-1/cN5jFc6R9v8), [Defense World](https://www.defenseworld.net/2026/12/10/paypal-sees-q4-growth-near-low-end-as-ceo-outlines-multiyear-turnaround.html)), original remarks not checked; Q4 results date from [PayPal's event page](https://investor.pypl.com/news-and-events/events/event-details/2027/PayPals-Fourth-Quarter-2026-Earnings-Call/default.aspx); 2025 stock-based compensation and dividends from the [Q4 2025 release](https://www.sec.gov/Archives/edgar/data/1633917/000163391726000021/pypl4q-25earningsrelease.htm) (accession 0001633917-26-000021)
 - Analyst estimates and ratings from Wall Street research
 
 **June 2026 Update Sources:**
@@ -1425,7 +1603,7 @@ PayPal is at an inflection point. The next 6-12 months will determine whether th
 - WACC: 10%
 - Terminal Growth: 3%
 - Share buybacks: $6B annually (15% of market cap)
-- **Update (2026-10-02):** the assumptions above are the February framework's and are historical. The current base case is the 2026-10-02 grid in §8: FY2026 non-GAAP EPS of about $5.38 as the start, 2027 and 2028 non-GAAP net income +1%/+3%, 1.15 FCF conversion, buybacks equal to FCF less dividends at an average $57, 12M shares a year of gross issuance, and a 10x exit P/E.
+- **Update (2026-10-02):** the assumptions above are the February framework's and are historical. ~~The current base case is the 2026-10-02 grid in §8: FY2026 non-GAAP EPS of about $5.38 as the start, 2027 and 2028 non-GAAP net income +1%/+3%, 1.15 FCF conversion, buybacks equal to FCF less dividends at an average $57, 12M shares a year of gross issuance, and a 10x exit P/E.~~ **Update (2026-12-28):** the current base case is the 2026-12-28 grid in §8: FY2026 non-GAAP EPS of about $5.60 as the start, 2027 and 2028 non-GAAP net income −5%/+3%, 1.15 FCF conversion, buybacks equal to FCF less dividends at an average $61, 12M shares a year of gross issuance, and a 10x exit P/E.
 
 **Peer Comparison:**
 - Payment processors: Visa, Mastercard, Block, Fiserv
@@ -1447,4 +1625,4 @@ This report was generated using publicly available information and AI-assisted r
 ---
 
 **Report Completed:** February 4, 2026
-**Next Update:** ~~Post Q2 2026 earnings and official filing cross-check~~ **Update (2026-10-02):** after the Q3 2026 results (expected late October 2026)
+**Next Update:** ~~Post Q2 2026 earnings and official filing cross-check~~ ~~**Update (2026-10-02):** after the Q3 2026 results (expected late October 2026)~~ **Update (2026-12-28):** after the Q4 2026 results on February 2, 2027

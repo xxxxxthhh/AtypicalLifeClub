@@ -3,6 +3,1618 @@
   "mode": "live",
   "entries": [
     {
+      "id": "mp-20261231",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-31",
+      "type": "facts",
+      "reportId": "mp-2026",
+      "signalId": "mp-q3-valuation-20261231",
+      "company": "MP Materials",
+      "ticker": "MP",
+      "title": {
+        "zh": "Materials 分部没有价格下限付款，调整后 EBITDA 也为正，但股价要求更多",
+        "en": "Materials has positive adjusted EBITDA without the price-floor payment, but the share price asks for more"
+      },
+      "change": {
+        "zh": "按 12 月 29 日收盘价 $42.77 重建估值，加权每股价值 $23.5，低 45%。其中大部分是方法改变：补上可转债稀释、到 2029 年底的投入和 11% 折现。只更新股价和资产负债表的 7 月假设为 $39.7，低 7.3%。立场维持中性观察、中确信度。",
+        "en": "Valuation was rebuilt at the December 29 close of $42.77. The weighted value is $23.5 per share, 45% lower. Most of that is a change of method: it now counts convertible-note dilution, spending through 2029 and an 11% discount rate. The July assumptions with only the price and balance sheet updated give $39.7, 7.3% lower. The stance stays neutral-watch with medium conviction."
+      },
+      "meaning": {
+        "zh": "剔除政府价格下限付款后，Materials 分部调整后 EBITDA Q2 为 +$14.9M、Q3 为 +$39.7M，7 月“没有下限就亏钱”的判断在当前价格下已不成立。其中每季仍含 $8-9M 的联邦 45X 抵免。但股价要求 2030 年 EBITDA 达到约 $941M，基准假设只有 $525M。",
+        "en": "Without the government price-floor payment, the Materials segment earned $14.9M of adjusted EBITDA in Q2 and $39.7M in Q3, so the July finding that it loses money without the floor no longer holds at current prices. Each quarter still includes $8-9M of federal 45X credits. The share price, however, needs about $941M of 2030 EBITDA against $525M in the base case."
+      },
+      "next": {
+        "zh": "Q4 业绩（估计 2027 年 2 月，日期未公布）：看是否确认首笔成品磁体收入、2027 年资本开支指引，以及流动性离 10 亿美元还有多远。",
+        "en": "Q4 results (estimated February 2027, date not announced): whether the first finished-magnet revenue is recognized, the 2027 capital spending guide, and how far liquidity stays above $1.0B."
+      }
+    },
+    {
+      "id": "msft-20261231",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-31",
+      "type": "facts",
+      "reportId": "microsoft-2026",
+      "signalId": "microsoft-q1-fy2027-valuation-20261231",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "title": {
+        "zh": "Azure 更快，自由现金流更少",
+        "en": "Azure is growing faster while free cash flow shrinks"
+      },
+      "change": {
+        "zh": "按 12 月 29 日收盘价 $461.84 重建估值。按 7 月假设，加权价值高出现价 2.6%；计入新业绩为 5.2%；改用 FY2027 EPS 并计入股息后，到 2027 年 7 月底为 8.1%。最后一步来自方法改变。立场维持中性观察、中确信。",
+        "en": "Valuation was rebuilt at the December 29 close of $461.84. The weighted value is 2.6% above the price on July assumptions and 5.2% above with new results. Using FY2027 EPS and counting dividends makes it 8.1% by the end of July 2027, and that step is a change of method. The stance stays neutral-watch with medium conviction."
+      },
+      "meaning": {
+        "zh": "Q1 Azure 增长 48%，高于 44%–45% 的可比指引。但 TTM 自由现金流降到 $59.957B，7 月“走平在约 $60–70B”的假设不再成立。Microsoft 在 11 月发债 $25B，尚未起租的租约达 $364.6B。9 月末 OpenAI 占 RPO 的比例没有披露。",
+        "en": "Azure grew 48% in Q1 against a comparable 44–45% guide. TTM free cash flow fell to $59.957B, so July's assumption of a flat $60–70B no longer holds. Microsoft sold $25B of notes in November and has $364.6B of leases not yet started. The September OpenAI share of RPO is not disclosed."
+      },
+      "next": {
+        "zh": "FY2027 Q2 财报（2027 年 1 月下旬，日期未公布）：看 Azure 能否达到 49%–50%、资本开支超过 $50B 后 RPO 是否跟上、12 月 TTM 自由现金流离 $50B 还有多远。另看 2027-02-13 前的英国 CMA 决定。",
+        "en": "FY2027 Q2 results (late January 2027; date not announced): whether Azure reaches 49–50%, whether RPO keeps up with capex above $50B, and how close December TTM free cash flow is to $50B. Also the UK CMA decision due by February 13, 2027."
+      }
+    },
+    {
+      "id": "eqix-20261231",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-31",
+      "type": "facts",
+      "reportId": "eqix-2026",
+      "signalId": "equinix-q3-valuation-20261231",
+      "company": "Equinix",
+      "ticker": "EQIX",
+      "title": {
+        "zh": "AFFO 增速低于股价要求，差距不大",
+        "en": "AFFO growth falls a little short of what the price requires"
+      },
+      "change": {
+        "zh": "按 12 月 29 日收盘价 $1,072.01 重建估值，情景第一次有了数值，加权价值 $1,038，比股价低 3.2%。沿用 7 月的指引和方法是 $958，低 10.6%；差别大部分来自补计股息，新事实只加 $14。立场维持中性观察、中确信。",
+        "en": "Valuation was rebuilt at the December 29 close of $1,072.01, with numbers on the scenarios for the first time. The weighted value is $1,038, 3.2% below the price. The July guide and method give $958, 10.6% below; most of the difference comes from counting dividends, and new facts add only $14. The stance stays neutral watch with medium conviction."
+      },
+      "meaning": {
+        "zh": "股价要求 AFFO/share 每年增长 13.2%。Q3 剔除 atNorth 费用后的增速是 12%，公司 2027–2029 年展望是 9–12%。7 月“Q2 实绩明显高于要求”的判断撤回，因为 Q2 的 19% 含一次性 xScale 费用。互联收入和 MRR/单柜收益的增速按报告口径放慢，固定汇率口径不能定论。结论很依赖倍数会不会从 24.6 倍回到 20 倍。",
+        "en": "The price needs 13.2% annual AFFO/share growth. Q3 growth excluding the atNorth fee was 12%, and the 2027–2029 outlook is 9–12%. The July finding that Q2 growth was comfortably above the requirement is withdrawn, because the 19% included one-time xScale fees. Growth in interconnection revenue and MRR/cabinet yield slowed as reported; constant-currency figures do not settle it. The result depends heavily on whether the multiple falls from 24.6x to 20x."
+      },
+      "next": {
+        "zh": "2026 全年业绩（日期未公布，估计 2027 年 2 月）：看 2027 年 AFFO/share 指引、AI 相关交易占比和 Hampton 容量。另看三件与电力和审批有关的事：ERCOT 恢复通电批准的进度、约 2027 年 3 月的 FERC 输电定价提案，以及 Loudoun 县暂停申请是否影响 Equinix 的项目，后者目前只有媒体报道。",
+        "en": "FY2026 results (date not announced; estimated February 2027): the 2027 AFFO/share guide, the AI-related deal share and Hampton capacity. Also three power and permitting items: ERCOT approvals to energize sites, a FERC transmission pricing proposal due about March 2027, and whether the Loudoun County pause affects Equinix projects, which so far rests on a media report."
+      }
+    },
+    {
+      "id": "dlr-20261230",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-30",
+      "type": "facts",
+      "reportId": "digital-realty-2026",
+      "signalId": "digital-realty-revaluation-20261230",
+      "company": "Digital Realty",
+      "ticker": "DLR",
+      "title": {
+        "zh": "股价回落、指引上修，Digital Realty 接近合理估值",
+        "en": "After a lower price and a higher guide, Digital Realty is close to fair value"
+      },
+      "change": {
+        "zh": "按 12 月 28 日收盘 $175.67 重建估值，比 7 月锚点低 9.1%。倍数由 23.6x 降至 21.1x，股价要求的 Core FFO/share 年增速由约 18.3% 降至 13.9%。加权价值 $182.4（+3.8%）：牛市 $213.6、基准 $179.7、熊市 $142.1；7 月的假设放到现价为 +3.7%。同时更正 7 月的市值和企业价值。下调条件按文字已满足，但重算的情景不指向谨慎，立场维持 neutral-watch、中确信。",
+        "en": "The valuation was rebuilt at the December 28 close of $175.67, 9.1% below the July anchor. The multiple falls from 23.6x to 21.1x and the Core FFO/share growth the price requires from about 18.3% to 13.9% a year. The weighted value is $182.4 (+3.8%): bull $213.6, base $179.7, bear $142.1. July's assumptions give +3.7% at this price. July's market cap and enterprise value are also corrected. The downgrade condition is met as worded, but the repriced scenarios do not point to cautious, so the stance stays neutral-watch with medium conviction."
+      },
+      "meaning": {
+        "zh": "7 月的负预期差大部分收敛，但不计股息仍为 −3.4%，没有安全边际。Q3 签约和 backlog 创纪录；续租价差由 +25.4% 降至 +11.8%，新签租约滞后由 9 个月增至 17 个月，股份增加使每股增速由 13.9% 放缓到 11.1%。",
+        "en": "July's negative gap has mostly closed, but the result is −3.4% without dividends, so there is no margin of safety. Q3 bookings and backlog were records. The cash renewal spread fell from +25.4% to +11.8%, the lag on new leases rose from nine to 17 months, and a higher share count slowed per-share growth from 13.9% to 11.1%."
+      },
+      "next": {
+        "zh": "Q4 财报（本站估计 2027 年 2 月，公司未公布日期）：看 2026 年剩余的 $371M 能否开租、续租价差是否继续收窄，以及 2027 年 Core FFO/share 指引。",
+        "en": "Q4 results (site estimate February 2027; no company date yet): whether the remaining $371M due in 2026 has commenced, whether renewal spreads narrow again, and the 2027 Core FFO/share guide."
+      }
+    },
+    {
+      "id": "ceg-20261230",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-30",
+      "type": "facts",
+      "reportId": "constellation-energy-2026",
+      "signalId": "constellation-energy-revaluation-20261230",
+      "company": "Constellation Energy",
+      "ticker": "CEG",
+      "title": {
+        "zh": "Constellation 盈利追上部分股价，预期回报仍偏薄",
+        "en": "Constellation's earnings catch up with part of the price, but the expected return stays thin"
+      },
+      "change": {
+        "zh": "按 12 月 28 日收盘 $275.06 重建估值，比 7 月锚点高 4.4%。2026 年指引升至 $12.50–12.80，倍数由 22.9x 降至 21.7x；旧假设放到新价格为 23.9x。首次量化情景：加权价值 $301.7（含股息），年化约 +4.7%；牛市 $402.3、基准 $291.0、熊市 $177.6。按公司示意口径计入 3 月以来的新签长约后，加权年化约 +5.5% 到 +6.8%。基准再计入本站估算的 2028 年自由现金流，加权年化约 +6.6% 到 +8.1%。立场维持中性观察、中确信。同日更正：Q1 的 $2.74 是调整后运营 EPS，GAAP EPS 为 $4.49。",
+        "en": "The valuation was rebuilt at the December 28 close of $275.06, 4.4% above the July anchor. With the 2026 guide up to $12.50–12.80, the multiple falls from 22.9x to 21.7x; July's assumptions give 23.9x at this price. The scenarios now have numbers: a weighted value of $301.7 including dividends, about +4.7% a year, with bull $402.3, base $291.0 and bear $177.6. Adding contracts signed since March on the company's illustrative figures gives about +5.5% to +6.8% a year. Counting our estimate of 2028 free cash flow in the base case as well gives a weighted +6.6% to +8.1% a year. The stance stays neutral watch with medium conviction. Also corrected: Q1's $2.74 was adjusted operating EPS; GAAP EPS was $4.49."
+      },
+      "meaning": {
+        "zh": "公司说的“20%+”增速只指基础 EPS。本站推算 2027 年总 EPS 约 $11.7–12.8，与 2026 年指引大致持平。PJM 电厂 $5.0B 和 Brazos Valley $860M 是交割调整前的签约价，到账现金没有披露，估值没有扣减净债务。",
+        "en": "The company's \"20%+\" growth refers to base EPS only. We calculate total EPS of about $11.7–12.8 in 2027, roughly level with the 2026 guide. The $5.0B for the PJM plants and $860M for Brazos Valley are prices before closing adjustments. The cash received is not disclosed, so net debt is not reduced for it."
+      },
+      "next": {
+        "zh": "Q4 财报和 10-K（本站估计 2027 年 2 月，没有找到公司公布的日期）：看资产出售到账现金和年末债务。2027 年展望可能另外公布，今年的展望是 3 月 31 日单独公布的。PJM 请 FERC 在 1 月 29 日前就兜底采购方案作出裁定；若获接受，拟于 5 月 10 日公布结果。",
+        "en": "Q4 results and the 10-K (site estimate February 2027; no company date found): asset-sale cash and year-end debt. The 2027 outlook may come separately, as this year's did on March 31. PJM asked FERC to rule on its backstop procurement plan by January 29. If FERC accepts it, PJM proposes to publish the result on May 10."
+      }
+    },
+    {
+      "id": "be-20261230",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-30",
+      "type": "facts",
+      "reportId": "bloom-energy-2026",
+      "signalId": "bloom-energy-revaluation-20261230",
+      "company": "Bloom Energy",
+      "ticker": "BE",
+      "title": {
+        "zh": "Bloom 增长快于股价，但预期回报按本站假设仍为负",
+        "en": "Bloom's growth outran its price, but our expected return is still negative"
+      },
+      "change": {
+        "zh": "按 12 月 28 日收盘 $214.14 重建估值，比 7 月锚点高 3.4%。FY2026 收入指引升至 $4.4–4.6B，倍数由 15.1x 降至 14.1x；7 月假设放到新价格为 15.6x。首次量化 2028 年情景：牛市 $306、基准 $167、熊市 $46，加权 $146.45，年化 −17.2%。立场维持观望中性、中确信。",
+        "en": "The valuation was rebuilt at the December 28 close of $214.14, 3.4% above the July anchor. With FY2026 revenue guidance up to $4.4–4.6B, the multiple falls from 15.1x to 14.1x; July's assumptions give 15.6x at this price. The 2028 scenarios now have numbers: bull $306, base $167 and bear $46, a weighted $146.45, or −17.2% a year. The stance stays neutral-watch with medium conviction."
+      },
+      "meaning": {
+        "zh": "结果为负主要来自首次量化时选用的增速、利润率和倍数，不是消息变差：只把起点收入、利润率和现金由 7 月的数换成现在的数，加权价值提高约 10%。SpaceX 约 4.3 GW 的许可申请不是订单，没有计入，但同等规模的确定订单可能改变结论。压力在现金和客户：Q3 自由现金流 −$180.6M，前九个月 +$41.6M；前两大客户占前九个月收入 66%。",
+        "en": "The negative result comes mainly from the growth, margin and multiple inputs chosen when first putting numbers on the scenarios, not from worse news: changing only starting revenue, margin and cash from July's figures to today's raises the weighted value by about 10%. SpaceX's permit application for about 4.3 GW is not an order and is not counted, though a firm order of that size could change the conclusion. The strain is in cash and customers. Free cash flow was −$180.6M in Q3 and +$41.6M over nine months, and the top two customers were 66% of nine-month revenue."
+      },
+      "next": {
+        "zh": "Q4 财报和 10-K（没有找到公司公布的日期，本站财报日历估计 2027 年 1 月，也可能在 2 月初）：看合同资产能否转成现金、客户集中度，以及是否给出 2 GW 计划的实际产量。",
+        "en": "Q4 results and the 10-K (no company date found; this site's earnings calendar estimates January 2027, possibly early February): whether contract assets turn into cash, customer concentration, and any figure for actual output against the 2 GW plan."
+      }
+    },
+    {
+      "id": "tsm-20261229",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-29",
+      "type": "facts",
+      "reportId": "tsmc-2026",
+      "signalId": "tsmc-q3-valuation-20261229",
+      "company": "TSMC",
+      "ticker": "TSM",
+      "title": {
+        "zh": "收入高于预期框架，估值仍取决于退出倍数",
+        "en": "Revenue beat the old frame; the valuation still depends on the exit multiple"
+      },
+      "change": {
+        "zh": "按 12 月 28 日收盘价 $348.03 重建估值。2026 年收入口径由 $158B 改为 $176.1B，企业价值约为收入的 9.8 倍。情景首次换成每股数值，加权 $514。立场维持偏多、中确信度。",
+        "en": "Valuation was rebuilt at the December 28 close of $348.03. The 2026 revenue basis moves from $158B to $176.1B, and enterprise value is about 9.8 times that. The scenarios carry per-share values for the first time, $514 weighted. The stance stays constructive with medium conviction."
+      },
+      "meaning": {
+        "zh": "$514 是研究假设的结果，不是目标价。基准情景的 10 倍退出倍数没有外部依据；三档都按 8 倍退出时加权为 $395，按 7 倍时为 $348，与现价相当。7 月写的 12.8 倍也已更正为 11.8 倍，当时漏用了公司上调后的指引。",
+        "en": "The $514 is the output of research assumptions, not a price target. The 10x base-case exit has no outside support: if every scenario exits at 8x the weighted value is $395, and at 7x it is $348, about the current price. The 12.8x published in July is also corrected to 11.8x, because it missed the raised company guidance."
+      },
+      "next": {
+        "zh": "1 月 8 日看 12 月营收是否在约 $17.0–19.0B；1 月 14 日财报看 2027 年收入指引和海外厂毛利稀释。同时留意公司是否说明 11 月 19 日美国新规的影响，规则涉及为中国设计公司生产的 16/14 纳米及以下逻辑芯片。",
+        "en": "On January 8, check whether December revenue is about $17.0–19.0B. On January 14, look for 2027 revenue guidance and overseas margin dilution. Also watch for any company comment on the November 19 US rule covering 16/14nm-and-below logic chips for China-based designers."
+      }
+    },
+    {
+      "id": "mu-20261229",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-29",
+      "type": "facts",
+      "reportId": "micron-2026",
+      "signalId": "mu-revaluation-20261229",
+      "company": "Micron Technology",
+      "ticker": "MU",
+      "title": {
+        "zh": "美光股价回到中周期价值附近，NAND 合约价先转弱",
+        "en": "Micron is priced near its mid-cycle value, and NAND contract prices have weakened first"
+      },
+      "change": {
+        "zh": "按 12 月 28 日收盘 $746.26 重建估值，比 7 月锚点低 14.7%。加权约 $730（−2.2%）：牛市 $1,283、基准 $743、熊市 $338；7 月的假设放到现价为 −4.1%。2027 年 HBM 已售罄，毛利率约 87%；较旧的 MLC NAND 基准合约价 11 月下跌 8.0%，12 月 DDR5 现货价也在下跌。立场维持谨慎、中确信。",
+        "en": "The valuation was rebuilt at the December 28 close of $746.26, 14.7% below the July anchor. The weighted value is about $730 (−2.2%): bull $1,283, base $743, bear $338. July's assumptions give −4.1% at this price. 2027 HBM is sold out and gross margin is near 87%, while the benchmark contract price for MLC NAND, an older product, fell 8.0% in November and DDR5 spot prices fell in December. The stance stays cautious with medium conviction."
+      },
+      "meaning": {
+        "zh": "估值不再偏贵，也没有安全边际。股价假设盈利大致减半；加上现有净现金为 +4.2%。谨慎的依据改为：毛利率处在高位，SCA 收入占比、价格下限执行和供给纪律还无法确认。",
+        "en": "The stock no longer looks expensive on this frame, but it offers no margin of safety. The price assumes earnings roughly halve; adding today's net cash gives +4.2%. Caution now rests on peak margins and on what cannot be confirmed: SCA revenue mix, price-floor execution and supply discipline."
+      },
+      "next": {
+        "zh": "12 月 DRAM/NAND 合约价：NAND 再跌要立即复核下调条件。FY2027 Q2 业绩（本站估计 3 月，公司未公布日期）核对约 87% 的毛利率指引。",
+        "en": "December DRAM and NAND contract prices: a second NAND fall would call for an immediate review of the downgrade condition. Fiscal Q2 results (site estimate March; no company date yet) test the 87% gross-margin guide."
+      }
+    },
+    {
+      "id": "mrvl-20261229",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-29",
+      "type": "facts",
+      "reportId": "marvell-2026",
+      "signalId": "marvell-revaluation-20261229",
+      "company": "Marvell Technology",
+      "ticker": "MRVL",
+      "title": {
+        "zh": "展望上调、股价下跌，Marvell 估值接近合理",
+        "en": "A higher outlook and a lower price bring Marvell close to fair value"
+      },
+      "change": {
+        "zh": "按 12 月 28 日收盘 $161.91 重建估值，比 7 月锚点低 11.7%。EV $150.4B，为 FY2028E 收入的 6.8x，7 月更正后为 10.2x。情景首次给出每股数值，属于研究假设：加权并折现后约 $154（−5%）。同时更正 7 月漏计的优先股和摊薄。立场维持谨慎、中确信。",
+        "en": "The valuation was rebuilt at the December 28 close of $161.91, 11.7% below the July anchor. EV is $150.4B, or 6.8x FY2028E sales, against 10.2x in July as corrected. Scenarios now carry per-share values, as research assumptions: about $154 weighted and discounted (−5%). Preferred stock and dilution left out in July are also corrected. The stance stays cautious with medium conviction."
+      },
+      "meaning": {
+        "zh": "方向主要取决于退出倍数：统一用现价的 18.0x P/E 是 +3%，16x 是 −8%，10x 是 −43%。FY2028 收入展望升到超过 $22B，但增量来自互连和网络，定制芯片项目仍没有按客户得到证实。",
+        "en": "The direction depends mainly on the exit multiple: today's 18.0x P/E for every case gives +3%, 16x gives −8% and 10x gives −43%. The FY2028 revenue outlook rose to more than $22B, but the increase came from interconnect and networking, and custom-chip programs are still not confirmed by customer."
+      },
+      "next": {
+        "zh": "2027 年 2 月 9 日看两家公司股东对 Lumentum 并购的投票，以及 FTC 审查进展。公司还没有公布 Q4 业绩日期，届时核对 $3.900B ±5% 的收入指引。",
+        "en": "Watch the February 9, 2027 stockholder votes on the Lumentum merger and progress in the FTC review. The company has not announced a date for Q4 results, which will test the $3.900B ±5% revenue guide."
+      }
+    },
+    {
+      "id": "pypl-close-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-11-04",
+      "type": "facts",
+      "reportId": "paypal-2026",
+      "signalId": "pypl-close-above-60-13-20261104",
+      "company": "PayPal Holdings, Inc.",
+      "ticker": "PYPL",
+      "title": {
+        "zh": "PayPal 11 月 4 日收于 $60.20，高于下调条件中的 $60.13",
+        "en": "PayPal closed at $60.20 on November 4, above the $60.13 downgrade line"
+      },
+      "change": {
+        "zh": "PYPL 11 月 4 日收于 $60.20，高于 $60.13，是本站价格账本 10 月以来有记录的收盘价中唯一一次；12 月 24 日收于 $57.17。本报告的基准路径自 10 月 2 日起没有上修，按字面已满足这一条件，而报告的下调规则是任一条成立即可。公司 10 月 27 日把 FY2026 非 GAAP EPS 指引从约 $5.38 上调至约 $5.60，这是公司指引的变化，不是本报告基准路径的上修。",
+        "en": "PYPL closed at $60.20 on November 4, above $60.13. It is the only such close among those recorded in this site's price ledger since October; the December 24 close was $57.17. This report had not revised its base-case path upward since October 2, so the condition is met as written, and under the report's downgrade rule any one condition is enough. On October 27 the company raised FY2026 non-GAAP EPS guidance from about $5.38 to about $5.60; that is a change in company guidance, not an upward revision of this report's base case."
+      },
+      "meaning": {
+        "zh": "下调条件在 11 月 4 日按字面满足。股价此后回到线下，不抹去这一读数。12 月 28 日重算后，按现价年化 +9.9%，按 $60.20 约 +6.8%。下调立场除了要有触发条件成立，按现价重算的年化也要低于 8%；按 $57.17 计算是 +9.9%，所以立场不变。",
+        "en": "The downgrade condition was met as written on November 4, and the later move back below the line does not undo that reading. The December 28 recalculation gives +9.9% annualized at the current price and about +6.8% at $60.20. A downgrade needs both a met trigger and a recalculated return below 8% at the current price. At $57.17 the return is +9.9%, so the stance is unchanged."
+      },
+      "next": {
+        "zh": "每日看收盘价是否再次高于 $60.13；Q4 业绩后按 FY2027 指引重算。",
+        "en": "Watch the daily close for another move above $60.13, and recalculate on FY2027 guidance after Q4 results."
+      }
+    },
+    {
+      "id": "pypl-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "paypal-2026",
+      "signalId": "pypl-q3-valuation-20261228",
+      "company": "PayPal Holdings, Inc.",
+      "ticker": "PYPL",
+      "title": {
+        "zh": "按新价格和 2027 年目标重新估值，年化回报降至 +9.9%",
+        "en": "Valuation rebuilt on the new price and 2027 target; annualized return falls to +9.9%"
+      },
+      "change": {
+        "zh": "按 12 月 24 日收盘价 $57.17 重建估值，为 TTM 非 GAAP 盈利的 10.59 倍。30/40/30 加权每股价值 $69.22，到 2028 年末年化 +9.9%；10 月的假设放到同一价格为 +11.6%。主要变化是管理层 10 月 27 日在电话会上口头表示，目标是 2027 年非 GAAP EPS 增速与今年相近（约 +5.5%），基准情景的 2027 年净利润增速因此由 +1% 改为 −5%。立场维持偏多、低确信。",
+        "en": "Valuation was rebuilt at the December 24 close of $57.17, 10.59 times TTM non-GAAP earnings. The 30/40/30 weighted value is $69.22 per share, +9.9% annualized to the end of 2028; the October assumptions at the same price give +11.6%. The main change is management's verbal target, given on the October 27 call, of 2027 non-GAAP EPS growth similar to this year (about +5.5%), which moves base-case 2027 net income growth from +1% to −5%. The stance stays constructive with low conviction."
+      },
+      "meaning": {
+        "zh": "高出 8% 门槛的余量只有 1.9 个百分点：股价涨到 $59.26，或各情景退出倍数同时低 1 倍（+4.6%），都会跌到门槛或以下。11 月 4 日满足的 $60.13 下调条件仍然记录在案；按当天 $60.20 计算，同一套假设只有约 +6.8%。",
+        "en": "The margin over the 8% hurdle is only 1.9 points. A price of $59.26 takes the return down to the hurdle, and one turn off every exit multiple (+4.6%) takes it below. The $60.13 downgrade condition met on November 4 stays on record; at that day's $60.20 the same assumptions give only about +6.8%."
+      },
+      "next": {
+        "zh": "2027 年 2 月 2 日 Q4 业绩：看品牌结账增速是否低于 +1%（公司 10 月 27 日预计约 1%–2%），剔除客户余额利息的 TM$ 是否同比转负（公司同日预计小幅为正），以及正式的 FY2027 指引是否与口头目标一致，再据此重算。",
+        "en": "At Q4 results on February 2, 2027, check whether branded checkout growth falls below +1% (on October 27 the company expected about 1% to 2%), whether TM$ excluding interest on customer balances turns negative year over year (guided the same day to be slightly positive), and whether formal FY2027 guidance matches the verbal target, then recalculate."
+      }
+    },
+    {
+      "id": "nvda-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "nvidia-2026",
+      "signalId": "nvidia-q3-valuation-20261228",
+      "company": "NVIDIA",
+      "ticker": "NVDA",
+      "title": {
+        "zh": "按新价格重新估值后维持偏多",
+        "en": "The constructive stance is held after a rebuilt valuation"
+      },
+      "change": {
+        "zh": "按 12 月 24 日收盘价 $141.83 重建估值，约为 FY2027E 非 GAAP 盈利的 14.8 倍。FY2028 年末加权每股价值 $162.75，年化约 +13.3%。立场维持偏多，确信度仍为中。监测读数有三项变化：中国由 unclear 改为 breached，循环融资由 unclear 改为 breached，AI 资本开支由 unclear 改为 within。",
+        "en": "Valuation was rebuilt at the December 24 close of $141.83, about 14.8 times FY2027E non-GAAP earnings. The weighted value at the end of FY2028 is $162.75 per share, about +13.3% annualized. The stance stays constructive with medium conviction. Three monitor readings change: China and circular financing move from unclear to breached, and AI-capex durability from unclear to within."
+      },
+      "meaning": {
+        "zh": "股价比 7 月锚点低 27.3%，营收和公司的增长展望更高，但毛利率展望更低。风险也更重：内控缺陷与政府调查、$118.0B 担保敞口、出口管制收紧和 Broadcom AI 收入快速增长。熊市情景下跌约 43%，各情景退出倍数同时低约 1.5 倍，加权回报就降到零。",
+        "en": "The stock is 27.3% below the July anchor while revenue and the company's growth outlook are higher, though its margin outlook is lower. Risks are also heavier: control weaknesses and government investigations, $118.0B of guarantee exposure, tighter export controls and fast growth in Broadcom's AI revenue. The bear case loses about 43%, and about 1.5 turns off every exit multiple take the weighted return to zero."
+      },
+      "next": {
+        "zh": "Q4 FY2027 财报核对营收是否落在 $130.0B±3%，FY2028 约 75% 的增长展望是否维持，以及内控缺陷是否补救；另核对 S. 6088 是否在 1 月初成为法律（总统 12 月 27 日称不签署但会让它继续推进），以及对区域云服务商保留系统所有权的计划怎样影响收入确认。",
+        "en": "With Q4 FY2027 results, check whether revenue lands within $130.0B ±3%, whether the FY2028 growth outlook of about 75% holds, and whether the control weaknesses are remediated. Also check whether S. 6088 becomes law in early January (the President said on December 27 that he will not sign it but will allow it to move forward), and how the plan to keep ownership of systems supplied to regional cloud providers affects revenue recognition."
+      }
+    },
+    {
+      "id": "crdo-close-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-24",
+      "type": "facts",
+      "reportId": "crdo-2026",
+      "signalId": "crdo-close-below-134-review-20261224",
+      "company": "Credo",
+      "ticker": "CRDO",
+      "title": {
+        "zh": "Credo 11 月 5 日首次收于 $134 复核线以下，12 月 24 日收于 $94.15",
+        "en": "Credo first closed below its $134 review line on November 5 and ended December 24 at $94.15"
+      },
+      "change": {
+        "zh": "CRDO 11 月 5 日收于 $112.33，是 10 月 16 日估值锚点以来首次不高于 $134；11 月 11 日和 12 日曾回到线上，11 月 13 日至 12 月 24 日每个有记录的收盘价都在线下，12 月 14 日收于 $83.70，12 月 24 日收于 $94.15。触及时情景取值没有变，已满足上调至中性观察的复核条件。",
+        "en": "CRDO closed at $112.33 on November 5, its first close at or below $134 since the October 16 valuation anchor. It was back above the line on November 11 and 12. Every recorded close from November 13 through December 24 was below the line, including $83.70 on December 14 and $94.15 on December 24. Scenario values were unchanged when the line was reached, so the condition for reviewing an upgrade to neutral-watch was met."
+      },
+      "meaning": {
+        "zh": "价格条件要求复核是否上调，客户集中度条件（最大终端客户占 Q2 收入 51%，高于 40%）要求复核是否下调。12 月 28 日重算年化 +24.3%，支持上调方向，立场已上调至中性观察。",
+        "en": "The price condition calls for an upgrade review, while the customer condition (the largest end customer was 51% of Q2 revenue, above 40%) calls for a downgrade review. The December 28 rebuild gives +24.3% annualized, which supports the upgrade direction, and the stance has moved to neutral-watch."
+      },
+      "next": {
+        "zh": "看每日收盘价；按重建后的情景，年化降到 10% 的价格是 $132.62，收盘高于 $132 时复核是否下调。",
+        "en": "Watch the daily close; on the rebuilt scenarios, the return falls to 10% at $132.62, and a close above $132 calls for a downgrade review."
+      }
+    },
+    {
+      "id": "crdo-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "stance",
+      "reportId": "crdo-2026",
+      "signalId": "crdo-q2-valuation-20261228",
+      "company": "Credo",
+      "ticker": "CRDO",
+      "title": {
+        "zh": "Credo 重新估值，立场上调至中性观察：年化 +24.3%，但很依赖退出倍数",
+        "en": "Credo valuation rebuilt and stance raised to neutral-watch: +24.3% annualized, but it leans on the exit multiple"
+      },
+      "change": {
+        "zh": "按 12 月 24 日收盘价 $94.15 重建估值，EV 为自估 FY2027E 收入（$2.38B，低于公司电话会口径对应的约 $2.47B，据第三方转写）的 7.12 倍，10 月为 14.16 倍。20/45/35 加权终值 $173.34，到 2029 年 10 月年化 +24.3%；10 月的假设放到同一价格为 +25.8%。因最大终端客户占 Q2 收入 51%，熊市权重由 30% 提高到 35%。立场由谨慎上调至中性观察，确信度仍为中。",
+        "en": "Valuation was rebuilt at the December 24 close of $94.15. EV is 7.12 times this report's FY2027E revenue, against 14.16 times in October; the $2.38B estimate is below the roughly $2.47B implied by the company's call outlook, per a third-party transcript. The 20/45/35 weighted terminal value is $173.34, +24.3% annualized to October 2029; October's assumptions at the same price give +25.8%. The bear weight rises from 30% to 35% because the largest end customer supplied 51% of Q2 revenue. The stance moves from cautious to neutral-watch, with medium conviction."
+      },
+      "meaning": {
+        "zh": "股价已回到能给出门槛以上回报的位置，但余量靠倍数撑着。牛市和基准的退出倍数高于今天，封顶后年化 +16.8%；所有倍数 -2x 且权重 10/45/45 时只有 +4.5%；DCF 中点 $84.84 低于现价。上调和下调复核条件各有一条已满足。",
+        "en": "The price now allows a return above the hurdle, but the margin rests on multiples. Bull and base exit multiples are above today's; capping them gives +16.8%, and taking 2x off every multiple with 10/45/45 weights gives only +4.5%. The DCF midpoint of $84.84 is below the current price. One review condition has been met in each direction."
+      },
+      "next": {
+        "zh": "FY2027 Q3 业绩（季度截至 2027 年 1 月 30 日）：看收入是否达到 $645M—$655M，非 GAAP 毛利率是否守住 65%，FCF-SBC 是否连续第二季为正，最大终端客户占比是否回落，其他客户收入是否再次环比下降。",
+        "en": "At FY2027 Q3 results (quarter ending January 30, 2027), check revenue against $645M-$655M, non-GAAP gross margin against 65%, whether FCF-SBC is positive for a second quarter, whether the largest end customer's share falls, and whether revenue from other customers declines again."
+      }
+    },
+    {
+      "id": "vrt-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "vertiv-2026",
+      "signalId": "vertiv-q3-valuation-20261228",
+      "company": "Vertiv",
+      "ticker": "VRT",
+      "title": {
+        "zh": "股价跌了三成多，价格不再是谨慎的理由",
+        "en": "After a 36.5% fall, price is no longer the reason for caution"
+      },
+      "change": {
+        "zh": "按 12 月 24 日收盘 $185.55 重建估值，前瞻倍数由约 43.6x 降到 26.0x。三年情景加权 $289，年化 +15.9%；8 月假设套用新指引为 +25.7%。立场维持谨慎、中确信。",
+        "en": "The valuation was rebuilt at the December 24 close of $185.55, and the forward multiple fell from about 43.6x to 26.0x. The weighted three-year value is $289, +15.9% annualized, against +25.7% on August's assumptions and the new guide. The stance stays cautious with medium conviction."
+      },
+      "meaning": {
+        "zh": "有机订单增长逾 100%，但公司没有给出 Q3 的 book-to-bill 和 backlog 余额，份额提升也没有找到可证实的数据，所以上调条件没有全部满足。客户现金在变紧，熊市情景仍亏 20%。",
+        "en": "Organic orders grew more than 100%, but Vertiv gave no Q3 book-to-bill or backlog balance and we found no data to confirm share gains, so the upgrade condition is not fully met. Customers' cash is tighter and the bear case still loses 20%."
+      },
+      "next": {
+        "zh": "Q4 业绩与 FY2026 10-K 核对年末 backlog 是否高于 $15.0B，以及 2027 年的数字指引。",
+        "en": "Q4 results and the FY2026 10-K should show whether year-end backlog is above $15.0B and give numeric 2027 guidance."
+      }
+    },
+    {
+      "id": "snps-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "synopsys-2026",
+      "signalId": "synopsys-fy2026-valuation-20261228",
+      "company": "Synopsys",
+      "ticker": "SNPS",
+      "title": {
+        "zh": "回报仍为正，但近期可确认的积压没有增长",
+        "en": "The expected return is still positive, but near-term backlog did not grow"
+      },
+      "change": {
+        "zh": "按 12 月 24 日收盘 $425.73 重新估值，股价比 7 月锚点高 14.3%。2028 年底加权价值每股 $556.50，年化约 +14.2%。FY2026 自由现金流 $3.036B，高于约 $2.6B 的指引。立场维持偏多、中确信。",
+        "en": "Synopsys was revalued at the December 24 close of $425.73, 14.3% above the July anchor. The weighted end-2028 value is $556.50 a share, about +14.2% a year. FY2026 free cash flow was $3.036B, above the guide of about $2.6B. The stance stays constructive with medium conviction."
+      },
+      "meaning": {
+        "zh": "积压总额升到约 $14.0B，但剔除客户尚未选定产品的承诺后，12 个月内可确认的约 $4.16B，与一年前大致持平；增量多为尚未选定产品、或 12 个月以后才确认的承诺。结果也很依赖两年后的市盈率：低 3 倍，年化就降到 +7.1%。",
+        "en": "Total backlog rose to about $14.0B. Excluding commitments for products customers have not yet chosen, about $4.16B is expected within 12 months, roughly flat on a year ago; most of the increase is in commitments with no product chosen yet, or due later than 12 months. The result also depends heavily on the P/E two years out: three turns lower cuts the return to +7.1% a year."
+      },
+      "next": {
+        "zh": "12 月 15 日起，背面供电芯片的设计软件向全球出口都须取得美国许可。看 Q1 FY2027 财报是否说明影响、收入是否达到 $2.825-2.875B 的指引、是否维持全年指引，发布日尚未公布。",
+        "en": "Since December 15, design software for chips with backside power needs a U.S. license worldwide. Watch whether Q1 FY2027 results, not yet scheduled, disclose the effect, reach the $2.825-2.875B revenue guide and keep the full-year guide."
+      }
+    },
+    {
+      "id": "spot-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-24",
+      "type": "stance",
+      "reportId": "spotify-2026",
+      "signalId": "spotify-ev-operating-income-above-35x-20261224",
+      "company": "Spotify",
+      "ticker": "SPOT",
+      "title": {
+        "zh": "股价上涨 26.5% 后回报不足，从 constructive 下调至中性观察",
+        "en": "A 26.5% price rise leaves too little return; the stance moves from constructive to neutral-watch"
+      },
+      "change": {
+        "zh": "以 2026-12-24 收盘价 $621.60 和当天 ECB 参考汇率 1 欧元兑 1.0695 美元计，企业价值约 €110,017M，为 TTM 营业利润 €2,743M（Q4 2025 €701M、Q1 2026 €715M、Q2 €655M、Q3 €672M）的 40.1 倍。净现金 €9,436M，9 月 30 日流通股 205,525,454 股；计入 10 月 1 日至 21 日的 €80M 回购后仍约 40.1 倍。30/40/30 情景加权每股 $602.33，到 2028 年底年化 −1.6%；10 月的假设只换新价格为 +1.7%。经营假设、退出倍数和权重没有改。",
+        "en": "At the 2026-12-24 close of $621.60 and that day's ECB reference rate of 1.0695 USD per EUR, enterprise value is about €110,017M, or 40.1x TTM operating income of €2,743M (Q4 2025 €701M, Q1 2026 €715M, Q2 €655M, Q3 €672M). Net cash is €9,436M on 205,525,454 shares outstanding at September 30; including €80M of repurchases from October 1 to 21 still gives about 40.1x. The 30/40/30 weighted value is $602.33 per share, −1.6% annualized to the end of 2028; the October assumptions at the new price give +1.7%. Operating assumptions, exit multiples and weights are unchanged."
+      },
+      "meaning": {
+        "zh": "“EV / TTM 营业利润高于 35 倍”是已发布的下调条件之一，现在已经满足（35 倍约对应 $549），单独一条就足以下调至中性观察；重算的回报低于 8% 门槛，方向相同。LTM 自由现金流 €3,190M 也跌破约 €3.3B 的监测线，但它不是立场条件。其余下调条件没有成立。立场由 constructive 下调至 neutral-watch，确信度仍为低。没有调得更低，因为加权回报接近零、经营达到或略高于指引，并且公司有净现金。",
+        "en": "\"EV / TTM operating income above 35x\" is one of the published downgrade conditions and is now met (35x corresponds to about $549); it is enough on its own for a move to neutral-watch, and the recalculated return, below the 8% hurdle, points the same way. LTM free cash flow of €3,190M has also fallen below the monitoring line of about €3.3B, which is not a stance condition. No other downgrade condition is met. The stance moves from constructive to neutral-watch, and conviction stays low. It goes no lower because the weighted return is close to zero, operations met or slightly beat guidance, and the company holds net cash."
+      },
+      "next": {
+        "zh": "Q4 2026 业绩（财报日历估计为 2027 年 2 月）：核对营业利润与 €820M 指引的差额有多少来自重组费用和社保费用、广告恒定汇率增速，以及 FY2027 的说法。",
+        "en": "Q4 2026 results (the earnings calendar estimates February 2027): check how much of any gap to the €820M operating-income guide comes from restructuring and social charges, FX-neutral advertising growth, and what is said about FY2027."
+      }
+    },
+    {
+      "id": "smh-export-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-25",
+      "type": "facts",
+      "reportId": "smh-2026",
+      "signalId": "smh-remote-access-rule-nvda-10q-20261209",
+      "company": "SMH (VanEck Semiconductor ETF)",
+      "ticker": "SMH",
+      "title": {
+        "zh": "美国先进算力出口新规生效，没有查到前十大持仓说重大影响已经发生",
+        "en": "U.S. export rule on advanced compute takes effect; no top-10 holding was found saying a material effect has occurred"
+      },
+      "change": {
+        "zh": "美国商务部的暂行最终规则 11 月 19 日生效：海外数据中心向总部位于中国等受限国家的企业大量远程提供先进算力时，相关产品的出口须取得许可；向巴西、印尼、马来西亚、新加坡和泰国出口受管制先进计算产品也须许可（有例外）；同时撤销了此前的 AI Diffusion 规则。规则还收紧了代工厂和封测厂代工先进芯片的要求。“出台新规”这一条件已满足。第一大持仓 NVIDIA 在 12 月 9 日提交的 10-Q 中说，这些要求限制了受管制产品的销售和部署，这些和未来的变化“可能”使部分市场在商业上无法进入，并对收入和盈利造成重大不利影响。NVIDIA 在 11 月 17 日电话会上说，需求远大于供给，预计新规出台后业绩仍会强劲。公司同时说还需要时间研究这些新规。Micron 在 12 月 17 日的电话会准备稿中，把出口许可列为已经影响其需求展望的几个因素之一，主要影响近期 NAND 需求，但没有点名这项新规，也没有说影响重大。Micron 12 月 18 日提交的 10-Q 只说新的和拟议的出口管制“可能”限制销售和先进计算系统的部署，也没有点名这项新规。国会 12 月 21 日把 S. 6088 法案送交总统，到 12 月 28 日没有查到签署记录，不算新规；ASML 12 月 22 日就其中的 MATCH Act 部分发表声明，说正在评估对客户的影响，国会表决本身不会立即改变其运营，但该法可能削弱它在中国履行服务义务的能力，并扰乱供应链，没有说影响重大。本站只有在持仓公司说重大影响已经发生时，才算“称其为重大”。Broadcom 和 Analog Devices 新规之后的 10-K 没有找到提及新规的文字；TSMC、AMD、ASML、SK hynix、Texas Instruments 和 Qualcomm 在新规生效后还没有提交定期报告，所以整项读数为不明。另外，美国商务部 2025 年 9 月把实体清单限制扩大到被列名方持股 50% 及以上企业的规则目前暂停。据 Marvell 的 10-Q，暂停到 2027-01-10，不再延长就可能恢复；Micron 的 10-Q 也提到这条规则。暂停期间本站不把它算作新规；恢复后，同样要有持仓公司说重大影响已经发生才算满足。中国商务部 12 月 24 日宣布，中美同意把两国经贸联合安排延到 2027-07-10，双方还要各自发布公告；到 12 月 28 日没有查到美国商务部延长这项暂停的文件。12 月 15 日生效的另一项美国规则对背面供电芯片的设计软件和技术等设置了全球许可要求，也没有查到前十大持仓称其为重大。中国一侧没有做完整排查：两批管制公告的暂停将于 2027-01-10 和 2027-01-27 到期，不再延长就会恢复实施；中国商务部 12 月 25 日说会对收紧芯片出口管制的美国法案采取反制。",
+        "en": "A U.S. Commerce Department interim final rule took effect on November 19. It requires export licenses for products going to overseas data centers that remotely supply large amounts of advanced compute to companies headquartered in China and other restricted countries; requires licenses for covered advanced computing products going to Brazil, Indonesia, Malaysia, Singapore and Thailand (with exclusions); and rescinds the earlier AI Diffusion rule. The rule also tightens requirements on foundries and packaging companies that make advanced chips. The new-rule condition is met. NVIDIA, the largest holding, said in its 10-Q filed December 9 that the requirements restrict covered sales and deployments, and that these and future changes \"may\" make certain markets commercially inaccessible and materially adversely affect revenue and profitability. On its November 17 call NVIDIA said that, with demand far exceeding supply, it expects its performance to remain strong despite the new controls. It also said it still needs time to study them. Micron's prepared remarks of December 17 list export-control licensing among several factors that have affected its demand outlook, mainly near-term NAND, but do not name this rule or call the effect material. Its 10-Q filed December 18 says only that new and proposed export controls could restrict sales and the deployment of advanced computing systems, and does not name this rule either. Congress sent S. 6088 to the president on December 21; no signature had been found by December 28, so it is not counted as a new rule. ASML's December 22 statement on the MATCH Act part of that bill says it is assessing the implications for customers and that the vote does not in itself change its operations immediately, but that the act could weaken its ability to meet servicing obligations in China and disrupt supply chains; it does not call the effect material. This site counts the rule as described as material only when a holding says a material effect has already occurred. No mention of the rule was found in the later 10-Ks of Broadcom and Analog Devices; TSMC, AMD, ASML, SK hynix, Texas Instruments and Qualcomm have not filed a periodic report since it took effect, so the overall reading is unclear. Separately, the Commerce Department's September 2025 rule extending Entity List restrictions to companies owned 50% or more by listed parties is suspended. According to Marvell's 10-Q, the suspension runs through January 10, 2027, and the rule may resume after that unless it is extended; Micron's 10-Q also refers to it. This site does not count it as a new rule while it is suspended; if it resumes, a holding must likewise say that a material effect has already occurred. China's commerce ministry announced on December 24 that the two countries agreed to extend their joint trade arrangements to July 10, 2027, with each side still to issue its own announcement; no Commerce Department document extending this suspension had been found by December 28. Another U.S. rule, effective December 15, sets worldwide license requirements for items including design software and technology for chips with backside power delivery; no top-10 holding was found describing it as material either. The Chinese side was not fully checked: the suspensions of two sets of control notices end on January 10 and January 27, 2027, and the controls would resume unless extended; China's commerce ministry said on December 25 that it will take countermeasures against the U.S. bill tightening chip export controls."
+      },
+      "meaning": {
+        "zh": "下调条件要求新规出台并被前十大持仓称为重大。前半已满足，后半没有得到证实，读数为不明，立场不变。",
+        "en": "The downgrade condition needs both a new rule and a top-10 holding describing it as material. The first part is met and the second is not established, so the reading is unclear and the stance is unchanged."
+      },
+      "next": {
+        "zh": "先看美国“50% 持股”规则的暂停在 1 月 10 日到期时是否延长，再看 ASML 1 月 27 日的 Q4 业绩和 2 月 24 日的年报，再核对其余前十大持仓的 Q4 申报，看是否有公司说新规的重大影响已经发生。",
+        "en": "First check whether the suspension of the U.S. 50% ownership rule is extended when it ends on January 10, then ASML's Q4 results on January 27 and annual report on February 24, and the Q4 filings of the other top-10 holdings, for any statement that a material effect from the rule has already occurred."
+      }
+    },
+    {
+      "id": "smh-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "smh-2026",
+      "signalId": "smh-revaluation-20261228",
+      "company": "SMH (VanEck Semiconductor ETF)",
+      "ticker": "SMH",
+      "title": {
+        "zh": "SMH 重新估值：年化 +14.8%，立场仍为中性观察",
+        "en": "SMH revalued: +14.8% annualized, stance still neutral-watch"
+      },
+      "change": {
+        "zh": "按 12 月 24 日收盘 $448.65 重建情景，30/40/30 加权每份额 $592.14，到 2028 年底年化 +14.8%；10 月的假设放到同一价格为 $758.33、+29.8%。退出市盈率由 26x / 22x / 18x 降为 22x / 17x / 12x，因为基金 trailing 市盈率已从 37.21x 降到 22.70x；熊市 CY2028 每份额盈利由 $21.95 降为 $20.51。本次没有取得整个基金的一致预期，改用 13 家持仓（69.20% 权重）的公司指引折成年化，约 15.5x。",
+        "en": "Scenarios were rebuilt at the December 24 close of $448.65. The 30/40/30 weighted value is $592.14 per unit, +14.8% annualized to the end of 2028; the October assumptions at the same price give $758.33 and +29.8%. Exit P/Es were lowered from 26x / 22x / 18x to 22x / 17x / 12x because the fund's trailing P/E has fallen from 37.21x to 22.70x, and bear-case CY2028 earnings per unit from $21.95 to $20.51. Fund-level consensus was not obtained this time, so annualized company guidance from 13 holdings (69.20% of weight) is used instead, at about 15.5x."
+      },
+      "meaning": {
+        "zh": "回报高于 8-10% 门槛，但两个上调条件都要用到整个基金的一致预期，本次没有取得，所以立场不变。余量也不稳：各情景退出倍数同时低 3 倍，年化降到 +4.8%；按全部 25 只股票计算，Micron 和 SK hynix 约占指引年化盈利的 31%，权重却不到 10%。",
+        "en": "The return is above the 8-10% hurdle, but both upgrade conditions need fund-level consensus, which was not obtained this time, so the stance is unchanged. The margin is also fragile: three turns off every exit multiple gives +4.8%, and, counting all 25 stocks, Micron and SK hynix supply about 31% of run-rate earnings on less than 10% of weight."
+      },
+      "next": {
+        "zh": "先看美国“50% 持股”规则的暂停在 1 月 10 日到期时是否延长，再看 1 月 27 日 ASML Q4 业绩的收入指引；取得整个基金的 CY2027 和 CY2028 一致预期后，重新判断上调条件。",
+        "en": "First check whether the suspension of the U.S. 50% ownership rule is extended when it ends on January 10, then ASML's revenue guidance at its January 27 Q4 results, and reassess the upgrade conditions once fund-level CY2027 and CY2028 consensus is obtained."
+      }
+    },
+    {
+      "id": "skhynix-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "sk-hynix-2026",
+      "signalId": "sk-hynix-q3-valuation-20261228",
+      "company": "SK hynix",
+      "ticker": "000660",
+      "title": {
+        "zh": "SK hynix 股价已计入利润减半，HBM4 差距仍无法核实",
+        "en": "SK hynix's price assumes profit halves, and the HBM4 gap still cannot be verified"
+      },
+      "change": {
+        "zh": "按 12 月 24 日收盘 ₩1,178,000 重建估值，比 7 月锚点低 31.4%，为 TTM 收入的 3.0 倍。情景改用 FY2028 数字，加权约 ₩1,351,000（+15%），扣除已欠税款和 Kioxia 跌幅后约 +10%，区间 −58% 到 +113%。7 月漏算 ADS 新股，已更正。立场维持观望中性、中确信。",
+        "en": "The valuation was rebuilt at the December 24 close of ₩1,178,000, 31.4% below the July anchor and 3.0 times trailing sales. The grid now uses FY2028 numbers, with a weighted value of about ₩1,351,000 (+15%), about +10% after taxes already owed and the fall in Kioxia's shares, and a range of −58% to +113%. July's share count left out the new ADS shares and is corrected. The stance stays neutral-watch with medium conviction."
+      },
+      "meaning": {
+        "zh": "现价假设 2028 年营业利润约为现在的一半。Q3 营业利润率 80%，长期协议覆盖 2027 年和 2028 年一半以上产能；但 DRAM 总份额降到 25.6%，涨价放缓，2027 年投资还要大增。Q3 净利润下降主要是 ₩32.60 万亿净财务损失，不是经营变差。",
+        "en": "The price assumes 2028 operating profit of about half today's level. Q3 operating margin was 80% and agreements cover more than half of 2027 and 2028 capacity. Against that, total DRAM share fell to 25.6%, price increases slowed and 2027 investment is set to rise significantly. The Q3 drop in net profit came mainly from a ₩32.60T net finance loss, not weaker operations."
+      },
+      "next": {
+        "zh": "Q4 2026 业绩（公司还没有公布日期）：利润率能否维持在 80% 附近，HBM4 是否超过 HBM3E，以及 2027 年投资计划。另看 2027 年度在华设备许可。",
+        "en": "Q4 2026 results, not yet dated by the company: whether margin holds near 80%, whether HBM4 passes HBM3E, and the 2027 investment plan. Also the 2027 U.S. equipment license for the China fabs."
+      }
+    },
+    {
+      "id": "stx-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "stance",
+      "reportId": "seagate-2026",
+      "signalId": "seagate-q1-valuation-20261228",
+      "company": "Seagate Technology",
+      "ticker": "STX",
+      "title": {
+        "zh": "股价跌破原上调价位，Seagate 由谨慎上调至中性观察",
+        "en": "The price fell below the upgrade line; Seagate's stance moves from cautious to neutral-watch"
+      },
+      "change": {
+        "zh": "按 12 月 24 日收盘价 $601.03 重建估值，为 Q2 指引年化盈利的 16.3 倍，9 月为 31.5 倍。25/50/25 加权每股价值 $739.65，到 2029 年年中年化 +9.0%；9 月的假设放到同一价格为 +8.5%。经营假设上调，被较低的退出倍数和较小的牛市权重抵消。立场由谨慎调整为中性观察，确信度仍为中。",
+        "en": "Valuation was rebuilt at the December 24 close of $601.03, 16.3 times annualized Q2 guided earnings against 31.5 times in September. The 25/50/25 weighted value is $739.65 per share, +9.0% annualized to mid-2029; September's assumptions at the same price give +8.5%. Higher operating assumptions are offset by lower exit multiples and a smaller bull weight. The stance moves from cautious to neutral-watch, and conviction stays medium."
+      },
+      "meaning": {
+        "zh": "9 月支撑谨慎的负偏斜在这个价格上不再成立，约 $650 的原上调价位也已在 10 月 16 日到达，期间基本面没有恶化。但余量不厚，所以没有转为偏多：基准单独年化 +6.8%，退出倍数低 4 倍就转为 -3.2%。沿用 9 月权重为 +12.1%，计入累积现金约 +11.0% 至 +12.9%。Q1 毛利率 57.8%，仍低于 WDC 的 58.1%，改善主要靠涨价。",
+        "en": "The negative skew behind September's cautious stance no longer holds at this price, and the roughly $650 upgrade price was reached on October 16 without a deterioration in fundamentals. The margin is thin, so the stance does not become constructive: the base case alone returns +6.8% a year, and exit multiples 4x lower turn the result to -3.2%. September's weights would give +12.1%, and counting accumulated cash about +11.0% to +12.9%. Q1 gross margin of 57.8% was still below WDC's 58.1%, and the gain came mainly from pricing."
+      },
+      "next": {
+        "zh": "Q2 财报（日期尚未找到）：看非 GAAP 毛利率是否连续第二季不低于 57%，近线 EB 是否如公司预期明显回升，以及 2026 年末 HAMR 是否约占近线一半。",
+        "en": "At Q2 results (no date found yet), check whether non-GAAP gross margin stays at or above 57% for a second quarter, whether nearline exabytes step up as the company expects, and whether HAMR was about half of nearline at the end of 2026."
+      }
+    },
+    {
+      "id": "salesforce-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "salesforce-2026",
+      "signalId": "salesforce-revaluation-q4-guidance-20261228",
+      "company": "Salesforce",
+      "ticker": "CRM",
+      "title": {
+        "zh": "Salesforce 加权价值比现价高 27%，但公司预计 Q4 cRPO 增速降到约 9%",
+        "en": "Salesforce’s weighted value is 27% above the price, but Q4 cRPO growth is guided down to about 9%"
+      },
+      "change": {
+        "zh": "按 12 月 24 日收盘价 $156.67 重新估值，股价较 8 月锚点低 37.8%。剔除投资收益的预期市盈率由 18.38 倍降到 11.31 倍。三种情景为每股 $128 / $213 / $292，加权 $199。立场维持看多、中确信度。",
+        "en": "Revalued at the December 24 close of $156.67, 37.8% below the August anchor. Forward P/E without investment gains fell from 18.38x to 11.31x. Three scenarios give $128 / $213 / $292 per share, $199 weighted. The stance stays constructive with medium conviction."
+      },
+      "meaning": {
+        "zh": "按报告口径，上调确信度的四个条件都已满足，但公司指引显示，未来 12 个月待确认的合同收入（cRPO）增速会由 14% 降到约 9%，低于下调条件里的 12%。上行空间大多要靠市盈率回升：如果倍数一直偏低，加权价值只比现价高 4%。",
+        "en": "On reported figures, all four parts of the condition for raising conviction are met. But guidance has growth in contracted revenue due within 12 months (cRPO) slowing from 14% to about 9%, below the 12% line in the downgrade condition. Most of the upside needs a higher P/E: if multiples stay low, the weighted value is only 4% above the price."
+      },
+      "next": {
+        "zh": "看 FY2027 Q4 的 cRPO 实际增速、GAAP 经营利润率（上年同期 16.7%）和全年自由现金流；没有找到公司公布的业绩日期。",
+        "en": "In FY2027 Q4 results, check actual cRPO growth, GAAP operating margin (16.7% a year earlier) and full-year free cash flow; we found no company date for the results."
+      }
+    },
+    {
+      "id": "nrg-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "nrg-2026",
+      "signalId": "nrg-q3-2026-valuation-20261228",
+      "company": "NRG Energy",
+      "ticker": "NRG",
+      "title": {
+        "zh": "股价跌了 18%，溢价基本消化，还没有折价",
+        "en": "Down 18%, the premium is mostly gone but there is no discount yet"
+      },
+      "change": {
+        "zh": "按 12 月 24 日收盘 $109.45 重估，并纳入 Q3 财报、2027 年指引和 $4B 的资产出售。股价为 2027 年调整后 EBITDA 指引中点的 8.1 倍，情景加权每股 $105.4（−3.7%）。预期差由温和偏负变为接近零，立场维持谨慎、中确信。按本报告口径，净债务为 2026 年指引中点的 4.12 倍，几乎没有下降，杠杆监测项由不明改为触发。",
+        "en": "Re-valued at the December 24 close of $109.45, with Q3 results, 2027 guidance and the $4B asset sale included. The stock trades at 8.1x the 2027 adjusted EBITDA midpoint, and the weighted scenario value is $105.4 per share (−3.7%). The expectation gap moves from mildly negative to close to zero. The stance stays cautious with medium conviction. Net debt is 4.12x the 2026 guidance midpoint on our measure, little changed, so the leverage monitor moves from unclear to breached."
+      },
+      "meaning": {
+        "zh": "上行需要 1.2GW 数据中心项目签下最终合同，下行只需要倍数降低。净债务约为 EBITDA 的四倍，会放大两个方向的变动。结论对基准倍数很敏感：由 8.0 倍改为 8.5 倍，加权结果就变为 +2.0%。",
+        "en": "The upside needs a final contract for the 1.2GW data-center project; the downside needs only a lower multiple. Net debt of about four times EBITDA magnifies both. The result is sensitive to the base multiple: moving it from 8.0x to 8.5x turns the weighted figure to +2.0%."
+      },
+      "next": {
+        "zh": "2027 年 2 月 28 日看 FERC 对 PJM 兜底采购的后续安排；另外关注 1.2GW 项目的最终合同、ERCOT 定于 2027 年 10 月 8 日发布的并网研究报告，以及资产出售能否按目标在 2027 年第二季度交割。",
+        "en": "On February 28, 2027, check what follows FERC's suspension of the PJM procurement. Also watch for a final 1.2GW contract, ERCOT's grid study report due on October 8, 2027, and whether the asset sale closes in Q2 2027 as targeted."
+      }
+    },
+    {
+      "id": "nrg-20261230",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-30",
+      "type": "facts",
+      "reportId": "nrg-2026",
+      "signalId": "nrg-1200mw-ppa-signed-20261230",
+      "company": "NRG Energy",
+      "ticker": "NRG",
+      "title": {
+        "zh": "1.2GW 得州项目签约，客户没有具名",
+        "en": "The 1.2GW Texas project is signed, with the customer unnamed"
+      },
+      "change": {
+        "zh": "12 月 29 日，NRG 与一家投资级云和 AI 超大规模厂商签订长期购电协议，计划建设 1.2GW 燃气电厂，服务约 1GW 数据中心负荷。公司预计投资约 $3.2B，2029 年底首台机组投运，全面运营后每年约 $500M 调整后 EBITDA。",
+        "en": "On December 29 NRG signed a long-term power purchase agreement with an investment-grade cloud and AI hyperscaler. It plans a 1.2GW gas plant serving about 1GW of data-center load. NRG expects about $3.2B of investment, a first unit in late 2029 and about $500M of annual adjusted EBITDA at full operation."
+      },
+      "meaning": {
+        "zh": "“合同仍停留在 optionality”这条下调条件不再成立。上调要求具名合同，还没有满足，监测读数维持不明。12 月 28 日的估值没有计入这个项目，本次没有重算，立场不变。",
+        "en": "The downgrade condition that contracts remain only optionality no longer holds. The upgrade asks for a named contract, which is still missing, so the reading stays unclear. The December 28 valuation gives the project no value and was not recalculated; the stance is unchanged."
+      },
+      "next": {
+        "zh": "看客户是否具名（NRG 与客户预计 2027 年 1 月公布更多社区安排）、从价税协议、ERCOT 并网研究结果，以及另外 2.4GW 能否签约。",
+        "en": "Watch for the customer's name (NRG and the customer expect to announce more community details in January 2027), the ad valorem tax agreements, ERCOT's grid-study result, and whether the other 2.4GW is signed."
+      }
+    },
+    {
+      "id": "nebius-microsoft-delay-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-11-12",
+      "type": "facts",
+      "reportId": "nebius-2026",
+      "signalId": "nebius-microsoft-delay-partnership-revenue-20261112",
+      "company": "Nebius Group",
+      "ticker": "NBIS",
+      "title": {
+        "zh": "微软剩余产能推到 2027 年二季度，三季度经营利润靠一次性合作收入",
+        "en": "Microsoft's remaining capacity slips to 2Q27, and Q3 operating profit rested on one-off partnership revenue"
+      },
+      "change": {
+        "zh": "公司 11 月 12 日说，微软新泽西产能年底前预计交付一半以上，其余改到 2027 年二季度。三季度收入 $980.8M 中有 $325.1M 是非经常性战略合作收入，扣除后经营结果约 −$275M，披露值为 +$50.4M。",
+        "en": "On November 12 the company said it expects to deliver more than half of Microsoft's New Jersey capacity by year-end, with the rest moved to 2Q27. Of $980.8M of Q3 revenue, $325.1M was non-recurring strategic-partnership revenue; without it the operating result would be about −$275M instead of the reported +$50.4M."
+      },
+      "meaning": {
+        "zh": "“微软或 Meta 放量延迟”这条降级条件的微软部分按字面已满足。按 11 月 12 日收盘 $128.64 计算，加权值低 36%；按现价 $95.17 只低 12%，所以立场不变。",
+        "en": "The downgrade condition \"Microsoft or Meta ramps are delayed\" is met as written for Microsoft. At the November 12 close of $128.64 the weighted value was 36% below the price; at $95.17 it is only 12% below, so the stance is unchanged."
+      },
+      "next": {
+        "zh": "2027 年 2 月 ARR 是否超过 $7B；二季度新泽西剩余批次是否交付；有没有关于终止权或延迟违约金的披露。",
+        "en": "Whether February 2027 ARR exceeds $7B, whether the remaining New Jersey tranches arrive in 2Q27, and any disclosure on termination rights or late-delivery damages."
+      }
+    },
+    {
+      "id": "nebius-valuation-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "nebius-2026",
+      "signalId": "nebius-q3-valuation-20261228",
+      "company": "Nebius Group",
+      "ticker": "NBIS",
+      "title": {
+        "zh": "按 $95.17 重新估值，加权每股约 $84，低于现价 12%",
+        "en": "Revalued at $95.17: about $84 weighted, 12% below the price"
+      },
+      "change": {
+        "zh": "按 12 月 24 日收盘 $95.17 重建估值，改用 323.2M 稀释股数和 9 月 30 日财务数据。企业价值约 $34.7B；乐观、基准、悲观情景折到今天为 $179、$76 和约 $0，按 30/40/30 加权约 $84。同时更正 7 月少算约 25% 的市值。立场维持谨慎、中确信。",
+        "en": "Valuation was rebuilt at the December 24 close of $95.17, using 323.2M diluted shares and September 30 financials. Enterprise value is about $34.7B. The bull, base and bear scenarios are worth $179, $76 and about $0 today, or about $84 weighted 30/40/30. The July market cap, about 25% too low, is corrected. The stance stays cautious with medium conviction."
+      },
+      "meaning": {
+        "zh": "现价比加权值高，但差距小于一项假设小幅变动的影响：倍数加 1 倍，加权值就到 $111。价值主要取决于 2027 年 $40B–$45B 资本开支能否换来足够的 2028 年盈利。",
+        "en": "The price is above the weighted value, but the gap is smaller than the effect of one modest assumption change: one more turn on the multiple gives $111. Most of the value depends on whether $40B–$45B of 2027 capex produces enough earnings in 2028."
+      },
+      "next": {
+        "zh": "四季度业绩（公司尚未公布日期）：看扣除合作收入后的经营结果、预付款到账情况和花旗额度是否提款，再重算。",
+        "en": "At Q4 results (date not yet announced), check the operating result without partnership revenue, prepayments collected and any drawing on the Citi facility, then recalculate."
+      }
+    },
+    {
+      "id": "minimax-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "minimax-2026",
+      "signalId": "minimax-valuation-cash-burn-20261228",
+      "company": "MiniMax Group",
+      "ticker": "0100.HK",
+      "title": {
+        "zh": "收入接近上年同期的四倍，但花钱更快；立场维持谨慎",
+        "en": "Revenue nearly quadrupled, but cash went out faster; the stance stays cautious"
+      },
+      "change": {
+        "zh": "按 12 月 24 日收盘价 HK$259.0 重建估值，加权约每股 HK$301（+16%）。上半年收入 US$116.573M，经营现金流出 US$318.106M，另购置设备 US$187.626M。立场维持谨慎、低确信。",
+        "en": "The valuation was rebuilt at the December 24 close of HK$259.0 and weights to about HK$301 per share (+16%). First-half revenue was US$116.573M, operating cash outflow US$318.106M, and equipment purchases a further US$187.626M. The stance stays cautious with low conviction."
+      },
+      "meaning": {
+        "zh": "预设下调条件里的“现金消耗继续超过收入 200%”按字面成立，但估值没有指向更低立场。估值也不稳：退出倍数从 40 倍毛利降到 25 倍，结果就从 +16% 变成 -28%。",
+        "en": "The pre-set downgrade clause on cash burn staying above 200% of revenue is met on its wording, but the valuation does not point to a lower stance. The valuation is also fragile: an exit at 25x instead of 40x gross profit turns +16% into -28%."
+      },
+      "next": {
+        "zh": "看 2026 全年的毛利率和现金流，公司还没有公布业绩日期；可转债 2027 年 5 月 15 日起可再次转股，7 月 14 日前后到期。另看公司会不会披露美国远程算力规则的影响。",
+        "en": "Watch full-year 2026 gross margin and cash flow; the company has not given a results date. The convertible bond can be converted again from May 15, 2027 and matures around July 14. Also watch for any disclosure on the US remote-computing rule."
+      }
+    },
+    {
+      "id": "meta-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-24",
+      "type": "stance",
+      "reportId": "meta-2026",
+      "signalId": "meta-revaluation-margin-commitments-20261224",
+      "company": "Meta Platforms",
+      "ticker": "META",
+      "title": {
+        "zh": "Meta 重新估值后，从中性观察下调至谨慎：加权约 $663，比现价低 10.0%",
+        "en": "Meta lowered from neutral-watch to cautious after revaluation: about $663 weighted, 10.0% below the price"
+      },
+      "change": {
+        "zh": "以 2026-12-24 收盘 $736.89 计，2027 年每股收益情景为牛市 $37.64、基准 $31.06、熊市 $23.89，对应 $903 / $621 / $406，30/50/20 加权约 $663。7 月假设只换新价格为约 $602，低 18.3%。不可撤销合同承诺由 6 月 30 日的 $349.31B 增至 9 月 30 日的 $454.52B，其中 2027 年到期 $121.41B。Q3 10-Q 还披露，新墨西哥州法院 10 月 21 日判处 $25B 民事罚款，公司将上诉。",
+        "en": "At the 2026-12-24 close of $736.89, 2027 EPS scenarios of $37.64 bull, $31.06 base and $23.89 bear give $903 / $621 / $406 and a 30/50/20 weighted value of about $663. The July assumptions at the new price give about $602, 18.3% below. Non-cancelable contractual commitments rose from $349.31B at June 30 to $454.52B at September 30, with $121.41B due in 2027. The Q3 10-Q also discloses a $25B civil penalty imposed by a New Mexico court on October 21, which Meta will appeal."
+      },
+      "meaning": {
+        "zh": "下调条件中“利润率明显放缓”一支按本站解读已满足：Q3 营业利润率 20.1%，上年同期 40.1%，剔除诉讼费用后 35.4%。偏差的大小取决于本站补的基准倍数 18–22x，改用 22–26x 时只低 1.6%。$25B 罚款没有计入，全额约合每股 $9.6。重算结果同向，立场由 neutral-watch 下调为谨慎，确信度仍为中。",
+        "en": "The margin leg of the downgrade trigger is met on this site’s reading: Q3 operating margin was 20.1% against 40.1% a year earlier, or 35.4% excluding the legal charge. The size of the skew depends on the 18–22x base multiple this site added; 22–26x would leave the value only 1.6% below the price. The $25B penalty is not included and is worth about $9.6 per share in full. The revaluation points the same way, so the stance moves from neutral-watch to cautious; conviction stays medium."
+      },
+      "next": {
+        "zh": "Q4 业绩和电话会（没有找到公司公布的日期）：看 2027 年资本开支和费用指引，以及 Q4 利润率相对隐含中点 33% 的位置。",
+        "en": "Q4 results and call (no company date found): watch 2027 capex and expense guidance, and where the Q4 margin lands against the implied 33% midpoint."
+      }
+    },
+    {
+      "id": "lite-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "lumentum-2026",
+      "signalId": "lumentum-q1-valuation-20261228",
+      "company": "Lumentum",
+      "ticker": "LITE",
+      "title": {
+        "zh": "股价跌了，回报变高，但现金没有跟上",
+        "en": "A lower price lifts the return, but cash has not kept up"
+      },
+      "change": {
+        "zh": "按 12 月 24 日收盘 $632.33 重建独立公司估值。加权每股价值 $942.50，年化 +17.2%；沿用 10 月假设为年化 +20.3%。净现金一季减少 $520.0M，降到 $571.3M。立场维持中性观察、低确信。",
+        "en": "The standalone valuation was rebuilt at the December 24 close of $632.33. The weighted value is $942.50 per share, +17.2% annualized, against +20.3% on the October assumptions. Net cash fell $520.0M in one quarter to $571.3M. The stance stays neutral-watch with low conviction."
+      },
+      "meaning": {
+        "zh": "股价已低于约 $740 的复核线，但现金假设变差，上调条件没有完整满足。退出倍数再各降 4 倍，年化就只有 +8.0%。与 Marvell 的合并也没有完成，12 月 21 日又收到 FTC 的 Second Request；一旦完成，持有人拿到的是 4.500 股 Marvell。",
+        "en": "The price is below the review line of about $740, but cash assumptions worsened, so the upgrade condition is not fully met. Four further turns off the exit multiples leave only +8.0% annualized. The Marvell merger has not closed either, and an FTC Second Request arrived on December 21. If it closes, holders receive 4.500 Marvell shares."
+      },
+      "next": {
+        "zh": "2027 年 2 月 9 日看双方股东表决；Q2 FY2027 财报核对收入是否达到 $1.575B，以及扣除 RSU 代扣税后的自由现金流是否转正。",
+        "en": "Watch both stockholder votes on February 9, 2027. Q2 FY2027 results will show whether revenue reaches $1.575B and whether free cash flow after RSU withholding tax turns positive."
+      }
+    },
+    {
+      "id": "lrcx-export-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "lam-research-2026",
+      "signalId": "lrcx-s6088-passed-congress-20261224",
+      "company": "Lam Research",
+      "ticker": "LRCX",
+      "title": {
+        "zh": "美国国会通过设备出口管制法案，点名硅通孔刻蚀和沉积设备",
+        "en": "U.S. Congress passes a chip-equipment export bill that names through-silicon-via etch and deposition tools"
+      },
+      "change": {
+        "zh": "国会 12 月 21 日完成 S. 6088 的表决并送交总统。总统 12 月 27 日发帖称不会签署，但会让法案继续推进；截至 12 月 28 日没有成为法律的官方记录。第 3 节将要求美国公司生产的关键设备对华出口须经许可并推定拒绝，总部在受关注国家以外的公司拥有并运营的现有工厂除外；还将禁止向受管制设施（包括中国企业运营的先进制程晶圆厂）销售受美国出口规则管辖的物项，在这些设施内维护也须许可。",
+        "en": "Congress completed passage of S. 6088 on December 21 and sent it to the President. He posted on December 27 that he will not sign it but will allow it to move forward; as of December 28 no official record shows it has become law. Section 3 would require licenses, with a presumption of denial, for exports to China of key equipment made by U.S. companies, except to existing fabs owned and operated by companies headquartered outside countries of concern. It would also prohibit sales of items subject to U.S. export rules to covered facilities, including advanced-node fabs run by Chinese companies, and require licenses for servicing there."
+      },
+      "meaning": {
+        "zh": "Lam 9 月季度有 35% 的收入来自中国，但没有查到公司说明多少会受影响。地区结构读数仍为不明。估值的熊市情景假设中国收入少一半，这是本站的假设，不是法案影响的估计。",
+        "en": "China was 35% of Lam's September-quarter revenue, but we found no company figure for how much would be affected. The regional-mix reading stays unclear. The bear case removes half of China revenue; that is our assumption, not an estimate of the bill's effect."
+      },
+      "next": {
+        "zh": "核对法案是否成为法律、商务部的设备认定，以及 12 月季度财报中的中国收入和指引。",
+        "en": "Check whether the bill becomes law, the Commerce Department's equipment determinations, and China revenue and guidance in the December-quarter results."
+      }
+    },
+    {
+      "id": "lrcx-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "lam-research-2026",
+      "signalId": "lrcx-q1-valuation-20261228",
+      "company": "Lam Research",
+      "ticker": "LRCX",
+      "title": {
+        "zh": "9 月季度大增近八成来自中国，估值上行要靠倍数回升",
+        "en": "China drove nearly four-fifths of the September-quarter jump, and the upside needs a higher multiple"
+      },
+      "change": {
+        "zh": "按 12 月 24 日收盘 $179.05 重建估值，比 7 月锚点低 39.9%。企业价值为 12 月季度指引年化收入的 6.4 倍，7 月按 6 月季度收入为 13.8 倍。情景加权每股 $231（+29%）。立场维持中性观察、中确信。",
+        "en": "The valuation was rebuilt at the December 24 close of $179.05, 39.9% below the July anchor. Enterprise value is 6.4 times annualized December-quarter guided revenue, against 13.8 times June-quarter revenue in July. The weighted value is $231 per share (+29%). The stance stays neutral watch with medium conviction."
+      },
+      "meaning": {
+        "zh": "上行来自倍数，不来自收入：倍数不变时加权为 −3%；牛市封顶在 2020 到 2025 年六个 12 月季度的最高点 8.9 倍、基准用现在的 6.4 倍时为 +4%。9 月季度收入环比增量的 78% 来自中国，管理层预计 12 月季度中国占比显著下降。",
+        "en": "The upside comes from the multiple, not from revenue. At today's multiple the weighted result is -3%; with the bull case capped at 8.9 times, the highest of the six December quarters from 2020 to 2025, and the base held at today's 6.4 times, it is +4%. China supplied 78% of the September quarter's sequential revenue increase, and management expects a significantly lower China share in December."
+      },
+      "next": {
+        "zh": "12 月季度业绩：其他地区能否补上中国占比的下降，收入是否达到 $8.60B 中点。发布日期公司还没有公布。",
+        "en": "December-quarter results, not yet dated by the company: whether other regions offset a lower China share, and whether revenue reaches the $8.60B midpoint."
+      }
+    },
+    {
+      "id": "klac-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "kla-2026",
+      "signalId": "kla-valuation-20261228",
+      "company": "KLA",
+      "ticker": "KLAC",
+      "title": {
+        "zh": "股价跌了 23%，现在大致合理，还不算便宜",
+        "en": "Down 23%, KLA is about fairly priced but not cheap"
+      },
+      "change": {
+        "zh": "按 12 月 24 日收盘 $138.60 重估：2027 年情景加权折到今天每股 $131，比现价低 5.8%；旧权重为 $123，低 11.4%。EV/年化收入由 16.2x 降到 11.0x，约三分之二来自股价下跌。现金回报和 2026 年展望两项读数由 unclear 改为 within。立场维持观望中性、中确信。",
+        "en": "Re-valued at the December 24 close of $138.60: the weighted 2027 scenarios are worth $131 per share today, 5.8% below the price, or $123 with the old weights, 11.4% below. EV/annualized revenue fell from 16.2x to 11.0x, about two-thirds of it from the lower share price. The cash-return and 2026-outlook readings move from unclear to within. The stance stays neutral-watch with medium conviction."
+      },
+      "meaning": {
+        "zh": "收入、利润率和指引都比 7 月强，6 月 30 日 backlog 同比增加 60%。但最近一季的收入环比增量有 98% 来自中国，中国以外只增 0.3%。国会通过的 S. 6088 可能限制对华销售，官方状态文件（更新到 12 月 24 日）没有成为法律的记录；本站测算，失去四分之一中国收入，每股价值约减少 $9。",
+        "en": "Revenue, margin and guidance are stronger than in July, and backlog at June 30 was up 60% from a year earlier. But 98% of the latest sequential revenue increase came from China, and revenue elsewhere rose only 0.3%. S. 6088, passed by Congress, could restrict sales to China; the official status file (last updated December 24) shows no record of enactment. By our estimate, losing a quarter of China revenue would cut value by about $9 per share."
+      },
+      "next": {
+        "zh": "先看 S. 6088 是否成为法律：总统不签署也不退回时，约 1 月 1 日至 2 日自动生效，国会休会使法案无法退回时除外。之后看 12 月季业绩（日期待公布）：收入是否接近 $4.7B，中国以外是否恢复环比增长。",
+        "en": "First, whether S. 6088 becomes law: unsigned and not returned, it would do so around January 1-2, unless adjournment prevents its return. Then December-quarter results (date not yet announced): whether revenue is near $4.7B and whether revenue outside China grows again from the prior quarter."
+      }
+    },
+    {
+      "id": "kioxia-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "kioxia-2026",
+      "signalId": "kioxia-q2-valuation-20261228",
+      "company": "Kioxia Holdings",
+      "ticker": "285A",
+      "title": {
+        "zh": "股价腰斩后，铠侠不再明显偏贵；加权价值高于现价 8.9%",
+        "en": "After its price halved, Kioxia is no longer clearly expensive; weighted value is 8.9% above the price"
+      },
+      "change": {
+        "zh": "按 12 月 25 日收盘价 ¥8,847 重建估值，比 9 月锚点低 50.2%，为过去十二个月利润的 5.25 倍。10/50/40 加权每股价值 ¥9,636；9 月的假设放到同一价格为高 9.6%，9 月时是低 45.4%。立场维持谨慎、中确信。",
+        "en": "Valuation was rebuilt at the December 25 close of ¥8,847, 50.2% below the September anchor and 5.25 times trailing twelve-month earnings. The 10/50/40 weighted value is ¥9,636 per share. September's assumptions at the same price are 9.6% above it, against 45.4% below in September. The stance stays cautious with medium conviction."
+      },
+      "meaning": {
+        "zh": "“明显太贵”不再成立，但余量取决于方法：结果在 -11.2% 到 +30.1% 之间，熊市情形比现价低 51.0%。TrendForce 预测 2027 年供给增速明显快于需求，铠侠则称短缺贯穿全年。另有更正：贝恩没有完全退出，其顾问的基金 9 月 30 日仍间接持有 14.53%。",
+        "en": "\"Clearly too expensive\" no longer holds, but the margin depends on the method: results run from -11.2% to +30.1%, and the bear case is 51.0% below the price. TrendForce forecasts 2027 supply growth significantly outpacing demand, while Kioxia expects shortages all year. One correction: Bain has not fully exited, and a fund it advises still indirectly held 14.53% on September 30."
+      },
+      "next": {
+        "zh": "公司预定 2027 年 1 月 29 日 15:30（日本时间）发布 Q3 业绩：看营业利润率是否守住 75.43% 以上，以及 ¥2.2 万亿回购的执行进度和 ADS 条款。",
+        "en": "Kioxia has scheduled Q3 results for January 29, 2027 at 15:30 JST. Check whether operating margin stays above 75.43%, how much of the ¥2.2T buyback has been executed, and the ADS terms."
+      }
+    },
+    {
+      "id": "jinpan-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "jinpan-2026",
+      "signalId": "jinpan-valuation-receivables-20261228",
+      "company": "金盘科技",
+      "ticker": "688676.SH",
+      "title": {
+        "zh": "订单增长快于利润，重新估值后仍是中性观察",
+        "en": "Orders are outgrowing profit; still neutral watch after a rebuilt valuation"
+      },
+      "change": {
+        "zh": "按 12 月 25 日收盘 47.88 元重建估值，加权每股价值 55.2 元（+15.4%），沿用 7 月权重为 56.7 元（+18.4%）。前三季数据中心收入 +146.24%，归母净利 +12.02%，经营现金流只有净利的 16.68%。应收账款同比 +17.83%，与营收增速接近。立场维持中性观察、中确信。",
+        "en": "The valuation was rebuilt at the December 25 close of RMB 47.88. The weighted value is RMB 55.2 per share (+15.4%); July's weights give RMB 56.7 (+18.4%). In nine months data-center revenue rose 146.24%, net profit rose 12.02%, and operating cash flow was only 16.68% of net profit. Trade receivables rose 17.83% YoY, close to revenue growth. The stance stays at neutral watch with medium conviction."
+      },
+      "meaning": {
+        "zh": "股价便宜了，但加权的正收益主要来自乐观情景；基准 P/E 降到 25x，就只剩 6.6%。SST 只有一个没有金额的原型系统项目，还不能算大额订单。报告同时更正了 2024 年经营现金流和应收账款的旧错误。",
+        "en": "The shares are cheaper, but most of the positive weighted return comes from the bull case; a base P/E of 25x leaves only 6.6%. SST has one prototype-system project with no amount, which does not count as a large order. The report also corrects old errors in 2024 operating cash flow and receivables."
+      },
+      "next": {
+        "zh": "2026 年年报：看全年经营现金流能否回到净利的 70% 以上、AIDC 订单是否开始交付，以及 SST 有没有合同金额。",
+        "en": "The 2026 annual report: check whether full-year operating cash flow is back above 70% of net profit, whether AIDC orders have started to be delivered, and whether an SST contract amount is given."
+      }
+    },
+    {
+      "id": "innolight-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "innolight-2026",
+      "signalId": "innolight-valuation-redemption-20261228",
+      "company": "中际旭创",
+      "ticker": "300308.SZ",
+      "title": {
+        "zh": "股价跌六成后估值不再贵，立场等年报确认",
+        "en": "The valuation is no longer the problem after a 60% fall; the stance waits for the annual report"
+      },
+      "change": {
+        "zh": "按 12 月 25 日收盘 361.74 元重建估值，加权年化 +18.5% 至 +20.5%；沿用 9 月假设为 +43.4% 至 +45.8%。9 月 30 日净现金 465.70 亿元。公司 12 月 23 日称，个别客户下调了 2027 年 800G 和 1.6T 指引中尚未下单的部分，已下达订单未见变动，两大客户上调了 NPO 需求。立场维持谨慎、中确信。",
+        "en": "The valuation was rebuilt at the December 25 close of RMB 361.74. The weighted return is +18.5% to +20.5% annualized, against +43.4% to +45.8% on the September assumptions. Net cash was RMB 46.570B at September 30. On December 23 the company said a few customers had lowered 2027 guidance for 800G and 1.6T orders not yet placed, that placed orders were unchanged, and that two major customers had raised NPO demand. The stance stays cautious with medium conviction."
+      },
+      "meaning": {
+        "zh": "回报已高于 8%–10% 的要求，但主要靠牛市情景；权重改为 15/35/50 时只有 +6.2% 至 +8.3%。预设的上调条件要由年报确认，现在没有满足。赎回负债监测项按字面触发，但只增加 0.12%，离下调条件很远。",
+        "en": "The return is above the 8%–10% requirement but leans on the bull case; weights of 15/35/50 give only +6.2% to +8.3%. The pre-set upgrade condition needs the annual report and is not met today. The redemption-liability monitor is met on its wording, but the increase is only 0.12% and far from the downgrade condition."
+      },
+      "next": {
+        "zh": "2026 年年报，本报告预计在 2027 年 4 月前后披露，公司还没有公布日期：看模块毛利率是否仍在 44% 以上、销量是否继续翻倍，以及赎回负债附注。",
+        "en": "The 2026 annual report, which we expect around April 2027 (the company has not given a date): check whether module gross margin is still above 44%, whether unit sales kept doubling, and the redemption-liability note."
+      }
+    },
+    {
+      "id": "igv-holdings-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-24",
+      "type": "facts",
+      "reportId": "igv-2026",
+      "signalId": "igv-q3-guidance-holdings-20261224",
+      "company": "iShares Expanded Tech-Software Sector ETF",
+      "ticker": "IGV",
+      "title": {
+        "zh": "IGV 五家席位制公司只有 Intuit 下调全年收入指引，集中度和加密敞口都在线内",
+        "en": "Intuit is the only one of IGV's five seat-based companies to cut full-year revenue guidance; concentration and crypto exposure are within limits"
+      },
+      "change": {
+        "zh": "10 月至 12 月的财报季里，ServiceNow、Workday、Salesforce 上调全年收入（或订阅收入）指引。Intuit 把 FY27 收入指引从 $23,279M–$23,512M 下调到 $23,081M–$23,365M，变动全部在 Credit Karma。Adobe 给出 FY27 首次指引 $27.90B–$28.10B，并预计期末 ARR 增约 3%。12 月 24 日的持仓文件显示，前 10 大合计 61.77%，最大持仓 PLTR 为 9.10%；名单内的加密资产关联持仓合计 2.34%，9 月 30 日为 4.47%。AppLovin 和 Circle 已不在持仓中。",
+        "en": "In the October to December season, ServiceNow, Workday and Salesforce raised full-year revenue or subscription revenue guidance. Intuit cut its FY27 revenue guide from $23,279M-$23,512M to $23,081M-$23,365M, all of it in Credit Karma. Adobe gave a first FY27 guide of $27.90B-$28.10B and expects ending ARR to grow about 3%. The December 24 holdings file shows the top 10 at 61.77% and the largest holding, PLTR, at 9.10%; the tracked crypto-linked holdings total 2.34%, against 4.47% on September 30. AppLovin and Circle are no longer held."
+      },
+      "meaning": {
+        "zh": "下调条件要求五家里有两家或以上在同一财报季下调，目前一家。集中度的线是前 10 大 65%、单一持仓 10%，加密敞口的线是 6%，都没有超过。CrowdStrike 已签约以全股票方式收购 Zscaler，两家合计占 9.83%，完成后最大单一持仓的权重可能上升。",
+        "en": "The downgrade condition needs two or more cuts among the five in the same season; there is one. The limits of 65% for the top 10, 10% for a single holding and 6% for crypto-linked names are not exceeded. CrowdStrike has agreed to buy Zscaler in an all-stock deal; the two are 9.83% together, so completion could lift the largest single-holding weight."
+      },
+      "next": {
+        "zh": "看 12 月 31 日的持仓文件、五家公司下一轮的全年指引，以及 Intuit 在 Mailchimp 出售完成时更新的指引。",
+        "en": "Check the December 31 holdings file, the five companies' next full-year guidance, and the update Intuit plans when its Mailchimp sale closes."
+      }
+    },
+    {
+      "id": "igv-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-24",
+      "type": "facts",
+      "reportId": "igv-2026",
+      "signalId": "igv-forward-pe-price-check-20261224",
+      "company": "iShares Expanded Tech-Software Sector ETF",
+      "ticker": "IGV",
+      "title": {
+        "zh": "按 $104.87 重新估值，IGV 加权年化约为零；远期 P/E 的读数仍不明",
+        "en": "IGV revalued at $104.87: weighted annualized return of about zero, with the forward P/E reading still unclear"
+      },
+      "change": {
+        "zh": "IGV 12 月 24 日收于 $104.87，较 10 月 1 日的 $108.23 下跌 3.1%。更新后的 CY2027 一致预期，本次没有取得可引用的来源，所以新网格改从最大 18 家软件持仓的业绩和指引出发（占权重 77.17%，外推到 100%）：现价为 CY2026 调整后盈利的 27.5 倍、最近四季 GAAP 盈利的 39.2 倍。30/40/30 加权每份额 $104.78，到 2028 年末年化约为零；10 月的假设在同一价格下为 +2.9%。11 月 17 日至 12 月 16 日有 13 个有记录的收盘价低于 $98.24，也就是按 10 月 EPS $3.275 计算低于 30 倍。",
+        "en": "IGV closed at $104.87 on December 24, down 3.1% from $108.23 on October 1. No citable source for refreshed CY2027 consensus was obtained, so the new grid starts from the results and guidance of the 18 largest software holdings (77.17% of weight, extrapolated to 100%): the price is 27.5x adjusted CY2026 earnings and 39.2x GAAP earnings of the last four quarters. The 30/40/30 weighted value is $104.78 per unit, about 0% annualized to the end of 2028; the October assumptions at the same price give +2.9%. Between November 17 and December 16, 13 recorded closes were below $98.24, which is below 30x on the October EPS of $3.275."
+      },
+      "meaning": {
+        "zh": "两套网格都低于 8% 门槛。上调条件要求远期 P/E 在 30 倍或以下，而且 EPS 未较 $3.275 下降 5% 或以上。后一部分无法核对，所以那 13 天条件是否成立未知。按未更新的 EPS，现价为 32.0 倍，不在 30 倍或以下。如果 EPS 降到 $3.111，现价为 33.7 倍，下调条件第一条就会成立，这同样无法核对。两项读数记为不明，立场维持谨慎、中确信。",
+        "en": "Both grids are below the 8% hurdle. The upgrade condition needs a forward P/E at or below 30x and EPS that has not fallen 5% or more from $3.275. The second part could not be checked, so whether the condition was met on those 13 days is unknown. On the unrefreshed EPS the price is now 32.0x, not at or below 30x. If EPS had fallen to $3.111 the price would be 33.7x and the first downgrade condition would be met; that cannot be checked either. Both readings are unclear, and the stance stays cautious with medium conviction."
+      },
+      "next": {
+        "zh": "取得可引用的一致预期来源后，重算每份额 CY2027 盈利和远期 P/E；下一轮财报后更新 18 家持仓的自下而上盈利。",
+        "en": "Recompute per-unit CY2027 earnings and the forward P/E once a citable consensus source is available, and update the bottom-up earnings of the 18 holdings after the next reporting season."
+      }
+    },
+    {
+      "id": "hims-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "hims-2026",
+      "signalId": "hims-q3-valuation-20261228",
+      "company": "Hims & Hers",
+      "ticker": "HIMS",
+      "title": {
+        "zh": "估值已经便宜，但改立场的条件还没到",
+        "en": "The valuation is now cheap, but the condition for a stance change is not met"
+      },
+      "change": {
+        "zh": "按 12 月 24 日收盘 $13.26 重建估值，加权每股 $25.82，年化 +39.3%；10 月的经营假设在新价格下为 +55.8%。立场维持回避、低确信度，与估值结果方向相反。",
+        "en": "The valuation was rebuilt at the December 24 close of $13.26. The weighted value is $25.82 per share, +39.3% annualized, against +55.8% on October's operating assumptions at the new price. The stance stays bearish-avoid with low conviction, opposite to the direction of the valuation."
+      },
+      "meaning": {
+        "zh": "回到谨慎要求毛利率、订阅用户和指引兑现在同一季度全部达标，Q3 毛利率只有 57.19%，要求是 62%。Q3 自由现金流 $26.0M 也含出售应收账款收到的 $433.3M。若退出倍数、增速和利润率同时变差，年化会降到 +3.8%。",
+        "en": "The return to cautious needs gross margin, subscribers and guidance delivery all to pass in the same quarter; Q3 gross margin was 57.19% against the required 62%. Q3 free cash flow of $26.0M also includes $433.3M from selling receivables. If exit multiples, growth and margins all worsen together, the return falls to +3.8% a year."
+      },
+      "next": {
+        "zh": "先核对 FTC 案第二次驳回动议的听证日期；Q4 财报核对毛利率是否不低于 62%、订阅用户是否高于 278.8 万、收入与调整后 EBITDA 是否不低于 $875M 和 $70M。",
+        "en": "First, confirm the hearing date for the second motion to dismiss the FTC case. Q4 results should then show whether gross margin is at least 62%, subscribers are above 2.788M, and revenue and Adjusted EBITDA are at least $875M and $70M."
+      }
+    },
+    {
+      "id": "gevernova-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-24",
+      "type": "facts",
+      "reportId": "gevernova-2026",
+      "signalId": "gevernova-revaluation-datacenter-orders-20261224",
+      "company": "GE Vernova",
+      "ticker": "GEV",
+      "title": {
+        "zh": "GE Vernova 按新价格重新估值：加权年化约 +10.1%，预期差由偏负转为大致平衡",
+        "en": "GE Vernova revalued at the new price: about +10.1% a year weighted, with the skew now roughly balanced"
+      },
+      "change": {
+        "zh": "以 2026-12-24 收盘 $813.74 计，2028 年末情景为牛市 $1,501、基准 $1,093、熊市 $469，20/50/30 加权约 $988。EV/2026E 调整后 EBITDA 为 30.9x，7 月约 44x。计入了 10 月上调的 2026 年指引，并扣除 $9.0B 的 Trench 收购款。Electrification 分部 Q3 数据中心订单约 $1.4B，低于 Q2。",
+        "en": "At the 2026-12-24 close of $813.74, end-2028 scenarios are $1,501 bull, $1,093 base and $469 bear, about $988 weighted 20/50/30. EV/2026E adjusted EBITDA is 30.9x against about 44x in July. The figures use the 2026 guidance raised in October and deduct the $9.0B Trench purchase. Q3 Electrification data-center orders were roughly $1.4B, below Q2."
+      },
+      "meaning": {
+        "zh": "回报主要靠期末倍数：基准由 22.5x 降到 20x，年化只有 +6.8%。前九个月经营现金流 $16.7B，营运资本流入就有 $17.0B，主要是客户预付款。下调条件中“数据中心订单放缓”按本站解读已满足（只限 Electrification 分部，燃气部分未知），但重算的估值不支持下调；上调还缺 Wind 减亏和 Q4 读数。立场和确信度不变，仍为谨慎 / 中确信。",
+        "en": "The return rests mainly on the exit multiple: cutting the base from 22.5x to 20x leaves +6.8% a year. Nine-month operating cash flow was $16.7B, and working capital contributed a $17.0B inflow, mainly customer down payments. The “data-center orders slow” branch of the downgrade condition is met on this site’s reading, for Electrification only (the gas part is unknown), but the new valuation does not support a downgrade. An upgrade still lacks a clear Wind loss reduction and a Q4 reading. Stance and conviction are unchanged at cautious / medium."
+      },
+      "next": {
+        "zh": "2027-01-27 的 Q4 业绩：看 backlog 是否超过 $200B、燃气合同量是否达到 130 GW、数据中心订单、Wind Q4 盈利是否落在 $85–185M，以及 2027 年指引。",
+        "en": "Q4 results on 2027-01-27: watch backlog against $200B, gas under contract against 130 GW, data-center orders, whether Wind earns $85–185M in Q4, and the 2027 guide."
+      }
+    },
+    {
+      "id": "glw-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "corning-2026",
+      "signalId": "corning-q3-valuation-20261228",
+      "company": "Corning",
+      "ticker": "GLW",
+      "title": {
+        "zh": "光通信 Q3 增长 44%；股价只有 6 月的一半，估值接近合理",
+        "en": "Optical grew 44% in Q3; at half its June price, the stock is close to fair value"
+      },
+      "change": {
+        "zh": "按 12 月 24 日收盘 $107.11 重建估值。2026E 核心市盈率由 6 月的约 71 倍降到 31.7 倍。2027 年底加权价值 $112.5，加股息比现价高 6.1%。立场维持中性观察、中确信。",
+        "en": "The valuation was rebuilt at the December 24 close of $107.11. The multiple on 2026E core EPS fell from about 71x in June to 31.7x. The weighted end-2027 value is $112.5, 6.1% above the price with dividends. The stance stays neutral-watch with medium conviction."
+      },
+      "meaning": {
+        "zh": "$200 亿年化运行率提前一个季度达到，自由现金流也在改善，但现价已经在为每年约 19% 的增长付费。熊市情景为 $50。太阳能出现亏损，公司还设立了最多 $20 亿的增发计划，截至 9 月 30 日没有动用。",
+        "en": "The $20B annualized run rate came one quarter early and free cash flow is improving, but the price already pays for growth of about 19% a year. The bear case is $50. Solar is losing money, and the company set up a program to sell up to $2B of stock, unused as of September 30."
+      },
+      "next": {
+        "zh": "Q4 财报看光通信是否再增长约 30% 或以上，这是上调条件里唯一还没有数据的部分；同时看增发计划是否动用。",
+        "en": "Q4 results will show whether Optical again grows around 30% or more, the only part of the upgrade condition still without data, and whether the stock program has been used."
+      }
+    },
+    {
+      "id": "coreweave-valuation-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "coreweave-2026",
+      "signalId": "coreweave-q3-valuation-20261228",
+      "company": "CoreWeave",
+      "ticker": "CRWV",
+      "title": {
+        "zh": "按 $57.05 重新估值，加权每股约 $63，高于现价约 10%",
+        "en": "Revalued at $57.05: about $63 weighted, some 10% above the price"
+      },
+      "change": {
+        "zh": "按 12 月 24 日收盘 $57.05 重建估值，用 617.5M 普通股等价和三季度财务数据。计入 12 月发行后，含经营租赁的净义务约 $59.1B。乐观、基准、悲观情景折到今天约 $119、$71、$27，按 20/40/40 加权约 $63。同时更正 7 月漏掉 B 类股的市值。立场维持回避、中确信。",
+        "en": "Valuation was rebuilt at the December 24 close of $57.05 with 617.5M common-equivalent shares and Q3 financials. Net obligations including operating leases are about $59.1B after the December offering. The bull, base and bear scenarios are worth about $119, $71 and $27 today, or about $63 weighted 20/40/40. The July market cap, which left out Class B shares, is corrected. The stance stays bearish-avoid with medium conviction."
+      },
+      "meaning": {
+        "zh": "需求证据变强：收入增速快于 backlog，前两大客户占比降到 54%，公司还说旧 GPU 在涨价。但债务和股数增加得也快。情景表不再显示负的预期差，但对倍数很敏感：退出时 EV/EBITDA 低 0.25 倍，加权值就等于现价，低 0.8 倍约 $44。估值与立场方向相反；立场不动，是因为升级条件没有满足。",
+        "en": "Demand evidence is stronger: revenue grew faster than backlog, the top two customers fell to 54% of revenue, and the company says older GPUs are rising in price. Debt and share count grew quickly too. The scenarios no longer show a negative gap, but the result is very sensitive to the multiple: an exit EV/EBITDA 0.25 turns lower brings the weighted value down to the price, and 0.8 turns lower gives about $44. The valuation points the other way from the stance, which stays because the upgrade trigger is not met."
+      },
+      "next": {
+        "zh": "四季度业绩（公司尚未公布日期）：看逾 $10.5B 预付款是否到账、DDTL 4.5 提了多少款、年末年化收入是否达到 $20–21B。",
+        "en": "At Q4 results (date not yet announced), check whether the more than $10.5B of prepayments arrived, how much of DDTL 4.5 was drawn, and whether year-end annualized revenue reached $20–21B."
+      }
+    },
+    {
+      "id": "copx-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "stance",
+      "reportId": "copx-2026",
+      "signalId": "copx-section-232-copper-20261228",
+      "company": "COPX (Global X Copper Miners ETF)",
+      "ticker": "COPX",
+      "title": {
+        "zh": "COPX 按 $61.24 重估，偏斜大致持平，从偏多下调至中性观察；精炼铜关税没有找到决定原文",
+        "en": "COPX revalued at $61.24: skew is roughly flat and the stance moves from constructive to neutral-watch; no refined-copper decision text found"
+      },
+      "change": {
+        "zh": "按 12 月 24 日收盘 $61.24 重估，比 7 月锚点低 23.0%。30/45/25 加权 $62.5，12 个月 +2.1%（不含分派）；沿用 7 月权重为 $65.2（+6.4%）。同期 COMEX 铜价跌 15.4% 至每吨 $12,026；按 1.5 倍盈利弹性假设，这基本解释了跌幅。立场由偏多下调至中性观察，中确信。触发的是原下调条件“库存持续上升”：三大交易所合计比 7 月 24 日多 14.2%，四个阶段读数逐次升高，本站据此认为满足。",
+        "en": "Revalued at the December 24 close of $61.24, 23.0% below the July anchor. The 30/45/25 grid weights to $62.5, +2.1% over 12 months before distributions; July's weights give $65.2 (+6.4%). COMEX copper fell 15.4% to $12,026 per tonne over the same period, which explains nearly all of the drop assuming earnings move 1.5 times as much as copper. The stance moves from constructive to neutral-watch with medium conviction. The condition met is \"inventories keep rising\" in the previous downgrade trigger: the three-exchange total is up 14.2% since July 24 and four staged readings rise in sequence, which this site treats as meeting it."
+      },
+      "meaning": {
+        "zh": "价格低了，但铜价也低了：按 1.5 倍盈利弹性假设，COPX 约为现货铜价口径盈利的 14.7 倍，和 7 月大致相同；弹性取 1.2 时为 14.2 倍，低于 7 月的 15.1 倍。六家持仓公司（占基金约 31%）披露，铜价变动 10%，盈利约变动 10-14%，低于报告原先写的 20-30%+。反方理由有两条：若要求每周不间断上升，库存条件不满足，最近一周少了 332 吨；两家政府机构预计 2027 年铜均价 $13,483 和约 $13,117，对应 +14% 到 +19%，所以没有降到谨慎。",
+        "en": "The price is lower, but so is copper: assuming earnings move 1.5 times as much as copper, COPX trades at about 14.7 times spot-copper earnings, about the same as in July; at 1.2 it is 14.2 times, down from 15.1. Six holdings (about 31% of the fund) disclose that a 10% copper move changes earnings by about 10-14%, not the 20-30%+ this report used to state. There are two counter-arguments. If a rise in every single week were required, the inventory condition would not be met, as the latest week was down 332 tonnes. And two government agencies forecast 2027 copper averages of $13,483 and about $13,117, which would mean +14% to +19%, so the stance does not move to cautious."
+      },
+      "next": {
+        "zh": "2027 年 1 月 1 日看精炼铜 15% 关税是否生效；三大交易所库存连续 8 周上升且同比为正，或 COMEX 铜价连续 5 个交易日收于 $11,000 以下，会再下调至谨慎。LME 月均价连续两个月不低于 $13,000、库存回落且重算回报不低于 10%，会上调至偏多。除息日为 12 月 30 日（Global X 12 月 14 日估计每份 $0.9411），$61.24 的锚点没有为此调整。",
+        "en": "On January 1, 2027, check whether a 15% refined-copper duty takes effect. Eight straight weekly rises in three-exchange stocks with the total above a year earlier, or five straight COMEX closes below $11,000, would lower the stance to cautious. Two straight months of LME averages at or above $13,000, with lower stocks and a recalculated return of at least 10%, would raise it to constructive. The ex-distribution date was December 30 (Global X's December 14 estimate: $0.9411 per unit); the $61.24 anchor is not adjusted for it."
+      }
+    },
+    {
+      "id": "cbrs-close-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-11-25",
+      "type": "facts",
+      "reportId": "cerebras-2026",
+      "signalId": "cbrs-close-below-94-review-20261125",
+      "company": "Cerebras Systems",
+      "ticker": "CBRS",
+      "title": {
+        "zh": "Cerebras 11 月多次收于 $94 以下，复核已补做",
+        "en": "Cerebras closed below $94 several times in November; the review is now done"
+      },
+      "change": {
+        "zh": "CBRS 11 月 4 日收于 $91.85，首次不高于 $94；11 月 5 日收于 $81.71，为上市以来最低收盘；11 月 4 日至 25 日共有八个收盘价不高于 $94。其中 11 月 4、5、6、10 日的四个早于 11 月 12 日的 Q3 业绩，当时情景没有变，已满足复核条件。本报告当时没有复核，12 月 28 日补做。12 月 24 日收于 $131.31。",
+        "en": "CBRS closed at $91.85 on November 4, its first close at or below $94, and at $81.71 on November 5, its lowest close since listing. Eight closes from November 4 to 25 were at or below $94. The four on November 4, 5, 6 and 10 came before the November 12 Q3 results, while the scenarios were unchanged, so the review condition was met. This report did not review it then and did so on December 28. The December 24 close was $131.31."
+      },
+      "meaning": {
+        "zh": "10 月情景在 11 月 4 日收盘价下年化 +11.41%，在 11 月 5 日为 +15.92%，当时都高于 10% 门槛。按现价，新旧情景分别为 -1.53% 和 -1.34%，不支持上调。立场不变。",
+        "en": "The October scenarios gave +11.41% annualized at the November 4 close and +15.92% at November 5, both above the 10% hurdle. At the current price the new and old scenarios give -1.53% and -1.34%, which does not support an upgrade. The stance is unchanged."
+      },
+      "next": {
+        "zh": "每日看收盘价是否再次不高于 $94；按新情景，10% 年化对应的价格是 $94.19。",
+        "en": "Watch the daily close for another move to $94 or below; under the new scenarios the price that returns 10% a year is $94.19."
+      }
+    },
+    {
+      "id": "cbrs-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "cerebras-2026",
+      "signalId": "cbrs-q3-valuation-20261228",
+      "company": "Cerebras Systems",
+      "ticker": "CBRS",
+      "title": {
+        "zh": "按 $131.31 重新估值，维持谨慎",
+        "en": "Revalued at $131.31; cautious is held"
+      },
+      "change": {
+        "zh": "按 12 月 24 日收盘 $131.31 重建估值：市值 $31.9B、EV $25.4B，为 33.58x TTM GAAP 收入。20/50/30 加权每股 $125.38，三年年化 -1.53%；10 月的假设放到同一价格为 -1.34%。Q3 core 收入 $230.9M（+70%），全年 core 指引上调到 $940M—$960M，基准 FY2030E core 收入由 $7.5B 改为 $8.0B；同时 Q3 FCF 为 -$838.6M，首次披露的未起租租约总额约 $8.5B。立场维持谨慎、低确信。",
+        "en": "Valuation was rebuilt at the December 24 close of $131.31: a $31.9B market cap and $25.4B EV, or 33.58x TTM GAAP revenue. The 20/50/30 weighted value is $125.38 per share, -1.53% annualized over three years; the October assumptions at the same price give -1.34%. Q3 core revenue was $230.9M (+70%) and full-year core guidance rose to $940M-$960M, which moves base-case FY2030E core revenue from $7.5B to $8.0B. Q3 FCF was -$838.6M and the first disclosed total of leases not commenced was about $8.5B. The stance stays cautious with low conviction."
+      },
+      "meaning": {
+        "zh": "现价要求 FY2030E core 收入达到 $8.47B 才保本，要获得 10% 年化需 $11.49B。对 OpenAI 的容量交付已低于合同约定，缺口满 90 天的批次双方都可终止；截至 12 月 28 日没有找到终止公告；据第三方转写，CEO 在 11 月 12 日称当时没有收到取消；现在的状态未知。12 月 1 日与 NVIDIA 的合作扩大了采用面，但没有金额；同日 Amazon 发布自研 SRAM 推理芯片，多了一个替代方案。12 月公布的一起 IPO 证券集体诉讼质疑晶圆寿命和折旧年限，指控未经证实，公司此前已在博客中否认寿命只有约两年。",
+        "en": "The price needs $8.47B of FY2030E core revenue just to break even and $11.49B for a 10% annual return. Capacity delivered to OpenAI is already below the contract quantity, and either side can terminate a tranche still short after 90 days; no termination announcement had been found by December 28; per a third-party transcript, the CEO said on November 12 that no cancellations had been received at that point; the current status is unknown. The December 1 NVIDIA collaboration broadens adoption without a disclosed amount, and Amazon's own SRAM-based inference chip, announced the same day, adds a substitute. An IPO securities class action announced in December challenges wafer life and the depreciation period; the allegations are unproven, and the company had already rejected a roughly two-year life in a blog post."
+      },
+      "next": {
+        "zh": "看 OpenAI 各批次是否出现终止公告；Q4／FY2026 业绩（没有找到已公布的日期）核对 FY2026 core 收入是否不低于 $885M、Q4 core 毛利率是否不低于 45%；首份 10-K（期限 2027 年 3 月 31 日）看内控缺陷是否仍在。",
+        "en": "Watch for any termination announcement on the OpenAI tranches. At Q4/FY2026 results (no announced date found), check whether FY2026 core revenue is at least $885M and Q4 core gross margin at least 45%. The first 10-K, due by March 31, 2027, will show whether material weaknesses remain."
+      }
+    },
+    {
+      "id": "cdns-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "cadence-2026",
+      "signalId": "cadence-q3-valuation-20261228",
+      "company": "Cadence Design Systems",
+      "ticker": "CDNS",
+      "title": {
+        "zh": "估值降到 33 倍，回报为正但还不够",
+        "en": "At 33 times earnings, the expected return is positive but still short"
+      },
+      "change": {
+        "zh": "按 12 月 24 日收盘 $279.62 重新估值，股价比 7 月锚点低 16.0%。对照 10 月上修的全年指引，non-GAAP 市盈率由 41.1 倍降到 33.3 倍。2028 年底加权价值每股 $300.25，年化约 +3.6%。立场维持中性观察、中确信。",
+        "en": "Cadence was revalued at the December 24 close of $279.62, 16.0% below the July anchor. On the full-year guide raised in October, the non-GAAP P/E fell to 33.3x from 41.1x. The weighted end-2028 value is $300.25 a share, about +3.6% a year. The stance stays neutral-watch with medium conviction."
+      },
+      "meaning": {
+        "zh": "Q3 收入增长 22.0%，两年都计入收购来的 Hexagon 设计与工程业务，则为 16.9%。IP 增速由超过 40% 放缓到 24%，收购也拉低了 GAAP 营业利润率。下调条件按字面有部分成立，但按现价重算不支持下调；这取决于 12 月 22 日股价单日下跌 13.9%。",
+        "en": "Q3 revenue grew 22.0%, or 16.9% with the acquired Hexagon design and engineering business in both years. IP growth slowed to 24% from more than 40%, and acquisitions lowered GAAP operating margin. Parts of the downgrade condition are met as worded, but the numbers at the current price do not support a downgrade. That depends on the 13.9% one-day price fall on December 22."
+      },
+      "next": {
+        "zh": "Q4 财报看 2027 年指引和 IP 增速，发布日尚未公布。另看 12 月 15 日生效的背面供电设计软件许可规则对收入有多大影响。",
+        "en": "Q4 results, not yet scheduled, should bring 2027 guidance and the next IP growth rate. Also watch how much revenue falls under the license rule for backside-power design software that took effect on December 15."
+      }
+    },
+    {
+      "id": "asml-export-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "asml-2026",
+      "signalId": "asml-match-act-passed-congress-20261224",
+      "company": "ASML Holding",
+      "ticker": "ASML",
+      "title": {
+        "zh": "美国国会通过涉及浸没式 DUV 的出口管制法案，对华销售和服务可能受限",
+        "en": "U.S. Congress passes an export bill covering immersion DUV; China sales and servicing could be limited"
+      },
+      "change": {
+        "zh": "国会 12 月 21 日完成 S. 6088 的表决并送交总统，截至 12 月 28 日没有成为法律的官方记录。第 3 节将禁止向中国的受管制设施供应适用物项（包括含任何美国成分的外国产品），在这些设施内维护也须许可。若盟友供应国被认定未对齐，美国的许可要求还会延伸到该国生产并销往中国的浸没式 DUV。",
+        "en": "Congress completed passage of S. 6088 on December 21 and sent it to the President; as of December 28 no official record shows it has become law. Section 3 would ban supplying applicable items (including foreign-made items with any U.S. content) to covered facilities in China and require licenses for servicing there. If an allied supplier country is found not aligned, U.S. license requirements would also extend to immersion DUV made there and sold to China."
+      },
+      "meaning": {
+        "zh": "ASML 称表决本身不会立即改变运营，但可能削弱其履行中国服务义务的能力，没有给出金额。中国占 Q3 系统销售 23%。没有查到出货或服务下调的披露，读数为不明。",
+        "en": "ASML says the vote does not in itself change operations immediately but could weaken its ability to meet China servicing obligations; it gave no amount. China was 23% of Q3 system sales. No cut to shipments or service was found, so the reading is unclear."
+      },
+      "next": {
+        "zh": "核对法案是否成为法律、荷兰是否实施一致的管制，以及 1 月 27 日业绩中的中国销售与服务。",
+        "en": "Check whether the bill becomes law, whether the Netherlands adopts harmonized controls, and China sales and service in the January 27 results."
+      }
+    },
+    {
+      "id": "asml-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "asml-2026",
+      "signalId": "asml-q3-valuation-20261228",
+      "company": "ASML Holding",
+      "ticker": "ASML",
+      "title": {
+        "zh": "更正过期分母后为 10.5 倍销售，情景加权 +3.6%",
+        "en": "With an outdated denominator corrected, ASML trades at 10.5 times sales and the grid weights to +3.6%"
+      },
+      "change": {
+        "zh": "按 12 月 24 日收盘 $1,344.54 重建估值，比 7 月锚点低 18.6%。企业价值为 2026 年销售指引中点的 10.5 倍。7 月写的 14.6 倍用了过期的指引，按当时有效的指引约为 12.6 倍。情景加权每股 $1,393（+3.6%）。立场维持中性观察、中确信。",
+        "en": "The valuation was rebuilt at the December 24 close of $1,344.54, 18.6% below the July anchor. Enterprise value is 10.5 times the midpoint of 2026 sales guidance. July's 14.6 times used an outdated guide; on the guide then in force it was about 12.6 times. The weighted value is $1,393 per share (+3.6%). The stance stays neutral watch with medium conviction."
+      },
+      "meaning": {
+        "zh": "公司预计现有计划供给不足以完全满足 2027 和 2028 年需求，但没有给出季度订单金额。牛市 +45%，熊市 −41%，上下行大致均衡。用 7 月的倍数乘 2027 年销售为 +17%；这次用的倍数更低，是本报告的判断，不是依据新事实。",
+        "en": "ASML expects planned 2027 and 2028 supply not to fully meet demand, but it gave no quarterly order amount. The bull case is +45% and the bear case -41%, so the skew is roughly balanced. July's multiples on 2027 sales would give +17%; the lower multiples used here are this report's judgment, not based on a new fact."
+      },
+      "next": {
+        "zh": "2027-01-27 的 Q4 和全年业绩：2027 年指引是否高于现价需要的约 €49.4B，以及中国销售占比。",
+        "en": "Q4 and full-year results on January 27, 2027: whether 2027 guidance exceeds the roughly €49.4B today's price needs, and China's share of sales."
+      }
+    },
+    {
+      "id": "asx-spil-nvidia-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-11-17",
+      "type": "facts",
+      "reportId": "ase-technology-2026",
+      "signalId": "nvidia-spil-advanced-packaging-agreement-20261117",
+      "company": "ASE Technology Holding",
+      "ticker": "ASX",
+      "title": {
+        "zh": "NVIDIA 出资支持 SPIL 扩充专属先进封装产能",
+        "en": "NVIDIA funds more dedicated advanced-packaging capacity at ASE's SPIL"
+      },
+      "change": {
+        "zh": "NVIDIA 11 月 17 日宣布，与日月光子公司 SPIL 按多年期协议扩充台湾先进封装，由 NVIDIA 提供数十亿美元资金支持，专属产能到 2029 年中增加。新产线覆盖凸块、中介层晶圆制造、组装和测试。",
+        "en": "On November 17 NVIDIA said it and ASE's SPIL are expanding advanced packaging in Taiwan under a multiyear agreement supported by multibillion-dollar NVIDIA funding, with dedicated capacity increasing by mid-2029. New lines cover bumping, interposer wafer fabrication, assembly and testing."
+      },
+      "meaning": {
+        "zh": "这是本报告收录的第一个点名客户的专属先进封装产能，加强了第三方封测厂参与 AI 封装的证据。新闻稿没有写确切金额、加速器项目、是否双来源或定价，还不能说明日月光拥有独立定价的封装份额。",
+        "en": "This is the first dedicated advanced-packaging capacity in this report tied to a named customer, and it strengthens the evidence that outsourced packagers take part in AI packaging. The release gives no exact amount, accelerator program, dual sourcing or pricing, so it does not show that ASE owns an independently priced share."
+      },
+      "next": {
+        "zh": "等待日月光或 NVIDIA 披露资金形式、确切金额、对应的加速器项目和投产时间。",
+        "en": "Look for ASE or NVIDIA to disclose the form and exact amount of funding, the accelerator program and production timing."
+      }
+    },
+    {
+      "id": "asx-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "ase-technology-2026",
+      "signalId": "ase-technology-q3-valuation-20261228",
+      "company": "ASE Technology Holding",
+      "ticker": "ASX",
+      "title": {
+        "zh": "日月光估值略偏正，但退出倍数低 1 倍，余量就没有了",
+        "en": "ASE's valuation turns mildly positive, but one turn off the exit multiple erases it"
+      },
+      "change": {
+        "zh": "按 12 月 24 日收盘价 $30.89 重建估值，EV 为 Q3 年化 EBITDA 的 10.7-10.9 倍，8 月为 15.2-15.6 倍。新网格首次扣除资本开支和股利，加权后 2029 年每 ADS 为 $43.40（含股利），按 8% 折现比现价高 11.5%。立场维持中性观察、中确信。",
+        "en": "Valuation was rebuilt at the December 24 close of $30.89. Enterprise value is 10.7-10.9 times annualized Q3 EBITDA, against 15.2-15.6 times in August. The new grid charges capex and dividends for the first time and weights to $43.40 per ADS in 2029 including dividends, 11.5% above the price after an 8% discount. The stance stays neutral watch with medium conviction."
+      },
+      "meaning": {
+        "zh": "偏正来自股价下跌和 Q3 抬高的盈利，不是调高增速。退出倍数低 1 倍，余量就没有了；退出 EBITDA 停在 8 月按 Q2 起算的水平，折现值比现价低 12.4%。扩产也在消耗资产负债表：净债务一个季度增加 50%，达 NT$298.5B。",
+        "en": "The positive gap comes from a lower price and Q3's higher earnings, not from faster assumed growth. One turn off the exit multiple removes it, and exit EBITDA held at August's Q2-based levels puts the value 12.4% below the price. The build is also using the balance sheet: net debt rose 50% in one quarter to NT$298.5B."
+      },
+      "next": {
+        "zh": "Q4 业绩（公司尚未给出具体日期）：看 ATM 经营利润率能否连续第二季高于 17%，以及自由现金流出是否收窄。",
+        "en": "At Q4 results (no exact company date found), check whether ATM operating margin stays above 17% for a second quarter and whether the free cash outflow narrows."
+      }
+    },
+    {
+      "id": "anet-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "arista-2026",
+      "signalId": "anet-q3-valuation-20261228",
+      "company": "Arista Networks",
+      "ticker": "ANET",
+      "title": {
+        "zh": "业绩两次超过指引，股价已上涨 37%",
+        "en": "Two guidance beats, and a price 37% higher since July"
+      },
+      "change": {
+        "zh": "Q3 收入 $3.66B，同比 +58.5%，比指引高约 10.8%；非 GAAP 营业利润率 49.1%。按 12 月 24 日收盘 $234.54 重新估值，股价较 7 月锚点高 37.1%，企业价值为过去十二个月收入的 23.7 倍，7 月为 20.9 倍。情景加权每股 $222，比现价低 5.4%。这里基准按 12 倍收入退出；按 7 月基准的十几倍（15 倍）退出，加权为 $248，比现价高 5.8%。立场维持中性观察、中等确信。",
+        "en": "Q3 revenue was $3.66B, up 58.5% and about 10.8% above guidance, with a 49.1% non-GAAP operating margin. The valuation was rebuilt at the December 24 close of $234.54, 37.1% above the July anchor. Enterprise value is 23.7 times trailing twelve-month revenue, against 20.9 times in July. The weighted value is $222 per share, 5.4% below the price, with a base-case exit of 12 times revenue. At July's mid-teens base multiple (15 times), it is $248, 5.8% above. The stance stays neutral watch with medium conviction."
+      },
+      "meaning": {
+        "zh": "业绩变好，股价要求也变高。按 12 倍收入退出和每年 8% 回报，2026 到 2029 年收入每年要增长约 31%，基准为 28%；按 15 倍退出为 21.5%。选哪个倍数没有新事实可以决定，结论的正负取决于它。同时现金没有跟上销售：Q3 经营现金流低于上年同期，存货和采购承诺都在上升。",
+        "en": "Results improved, and so did what the price requires. At an exit of 12 times revenue and an 8% annual return, revenue has to grow about 31% a year from 2026 to 2029; the base case has 28%. At 15 times, the need is 21.5%. No new fact decides between the multiples, and the sign of the result depends on it. Cash also lagged sales: Q3 operating cash flow was below a year earlier while inventories and purchase commitments rose."
+      },
+      "next": {
+        "zh": "Q4 业绩能否达到 $3.9–4.0B 收入和 48%–49% 非 GAAP 营业利润率；FY2026 10-K 里前两大客户占比是否高于 26% 和 16%。没有找到已公布的日期。",
+        "en": "Whether Q4 delivers $3.9-4.0B of revenue and a 48%-49% non-GAAP operating margin, and whether the FY2026 10-K shows the top two customers above 26% and 16%. We found no announced dates."
+      }
+    },
+    {
+      "id": "amat-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "applied-materials-2026",
+      "signalId": "amat-fy2026-valuation-20261228",
+      "company": "Applied Materials",
+      "ticker": "AMAT",
+      "title": {
+        "zh": "股价跌了 44%，便不便宜要看用哪套倍数",
+        "en": "Down 44%, and whether it is cheap depends on the multiple"
+      },
+      "change": {
+        "zh": "按 12 月 24 日收盘 $297.52 重估。用本报告的倍数区间，加权每股 $418.65（+40.7%）；用公司 FY2017-FY2025 的历史倍数，加权 $205.91（-30.8%）。积压订单由 $15.0B 增至 $25.8B，供应链读数改为 within；公司预计 2026 年 HBM 封装收入超过 $1B，产品结构读数也改为 within；中国/台湾读数改为 breached。立场维持观望中性、中确信。",
+        "en": "Re-valued at the December 24 close of $297.52. This report's multiple band gives a weighted $418.65 per share (+40.7%); Applied's FY2017-FY2025 multiples give $205.91 (-30.8%). Backlog rose from $15.0B to $25.8B, moving the supply-chain reading to within. Applied expects more than $1B of HBM packaging revenue in 2026, moving the product-mix reading to within as well. The China/Taiwan reading moves to breached. The stance stays neutral-watch with medium conviction."
+      },
+      "meaning": {
+        "zh": "经营比 8 月更强，倍数却降了约 45%。两套倍数得出相反的方向，没有新事实能判定哪一套对。公司自己说出口管制对收入造成了不利影响，所以中国这一条成立，但没有美元金额，也不是新情况，FY2026 中国收入还增长了 9.4%。积压订单的增幅里可能有一部分是客户提前下单。国会通过的 S. 6088 还没有签署记录。",
+        "en": "Operations are stronger than in August, yet the multiple fell by about 45%. The two sets of multiples point in opposite directions and no new fact settles which is right. Applied itself says export controls hurt revenue, so the China condition is met, but there is no dollar amount, it is not new, and FY2026 China revenue rose 9.4%. Part of the backlog increase may be customers ordering earlier. S. 6088, passed by Congress, has no signature on record."
+      },
+      "next": {
+        "zh": "如果总统不签署也不退回，S. 6088 在送交十天后（星期日不计）自动成为法律，约为 1 月 1 日至 2 日；国会休会使法案无法退回时除外。1 月 10 日 BIS 关联方规则暂停到期。FY2027 Q1 财报核对收入是否接近 $11.1B、积压订单和中国收入。",
+        "en": "If the President neither signs nor returns S. 6088, it becomes law ten days after presentment, Sundays excepted, around January 1-2, unless adjournment prevents its return. The BIS affiliates-rule suspension ends January 10. Q1 FY2027 results will show revenue against the $11.1B guide, backlog and China revenue."
+      }
+    },
+    {
+      "id": "amzn-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-24",
+      "type": "facts",
+      "reportId": "amzn-2026",
+      "signalId": "amazon-revaluation-ai-stakes-cash-20261224",
+      "company": "Amazon",
+      "ticker": "AMZN",
+      "title": {
+        "zh": "Amazon 按新价格重新估值：加权约 $284，比现价高 3.5%，差距全部来自 AI 实验室股权",
+        "en": "Amazon revalued at the new price: about $284 weighted, 3.5% above, with the whole gap from AI-lab stakes"
+      },
+      "change": {
+        "zh": "以 2026-12-24 收盘 $274.21 计，牛市 $345–385、基准 $280–310、熊市 $180–195，30/40/30 加权约 $284。7 月假设只换新价格约为 $259，低 5.6%。本次首次计入 Anthropic 和 OpenAI 股权，不计入时约为 $263，低 4.0%。Q3 AWS 收入 $45.984B（+39.3%），利润率 38.7%；TTM 自由现金流降至 −$42.357B，长期债务升至 $173.125B。",
+        "en": "At the 2026-12-24 close of $274.21, $345–385 bull, $280–310 base and $180–195 bear give a 30/40/30 weighted value of about $284. The July assumptions at the new price give about $259, 5.6% below. This version counts the Anthropic and OpenAI stakes for the first time; without them the value is about $263, 4.0% below. Q3 AWS revenue was $45.984B (+39.3%) at a 38.7% margin. TTM free cash flow fell to −$42.357B and long-term debt rose to $173.125B."
+      },
+      "meaning": {
+        "zh": "经营比 7 月更好，现金更差。上调和下调条件都没有成立，立场和确信度不变，仍为偏多 / 中确信，但 3.5% 的余量很薄。基准情景假设自由现金流 2026 年末约 −$40B、2027 年约 −$50B；若长期债务继续增长，下调条件最早在 Q4 现金流量表公布时就可能成立。",
+        "en": "Operations are better than in July and cash is worse. Neither the upgrade nor the downgrade condition is met. Stance and conviction are unchanged at constructive / medium, but a 3.5% gap is thin. The base case assumes free cash flow of about −$40B at the end of 2026 and about −$50B in 2027; if long-term debt keeps growing, the downgrade condition could be met as early as the Q4 cash-flow statement."
+      },
+      "next": {
+        "zh": "Q4 业绩（没有找到公司公布的日期）：看追溯自由现金流是否高于 −$42.357B、长期债务是否继续增长，以及 2027 年资本开支数字有没有拆分价格与产能。",
+        "en": "Q4 results (no company date found): check whether trailing free cash flow is above −$42.357B, whether long-term debt kept growing, and whether the 2027 capex figure separates price from capacity."
+      }
+    },
+    {
+      "id": "amkr-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "amkr-2026",
+      "signalId": "amkor-q3-valuation-20261228",
+      "company": "Amkor Technology",
+      "ticker": "AMKR",
+      "title": {
+        "zh": "股价跌三分之一后倍数很低，但 Amkor 的建设账单多了约 $50 亿",
+        "en": "Amkor's multiple is low after a one-third price fall, but the build now costs about $5B more"
+      },
+      "change": {
+        "zh": "按 12 月 24 日收盘价 $30.58 重建估值，为追溯盈利的 12.3 倍，7 月为 21.6 倍。30/40/30 加权现值每股 $29.6，比现价低 3%；整套沿用 7 月假设为 +20%，差距一半以上来自改低熊市倍数，这是研究判断，背后没有新的公司事实。亚利桑那计划投资由 $70 亿升到约 $120 亿，2029 年底完工。立场维持中性观察、中确信。",
+        "en": "Valuation was rebuilt at the December 24 close of $30.58, 12.3 times trailing earnings against 21.6 times in July. The 30/40/30 weighted present value is $29.6 per share, 3% below the price; keeping every July assumption gives +20%, and more than half of that gap comes from a lower bear-case multiple, a research judgment with no new company fact behind it. The planned Arizona investment rose from $7B to about $12B, completing at the end of 2029. The stance stays neutral watch with medium conviction."
+      },
+      "meaning": {
+        "zh": "低倍数不等于低门槛。客户预付款要用服务偿还，按类债务算，到 2028 年末净债务加预付款可能有 $25-62 亿（研究假设），按 7 倍计，EBITDA 要比今天高 9% 到 44%，股东才有每年 8% 的回报。另一面，Q3 计算收入同比 +37%，NVIDIA 又为韩国产能签了约 $13 亿。",
+        "en": "A low multiple is not a low bar. Prepayments are repaid in services, so counting them with debt, liabilities could reach $2.5-6.2B by the end of 2028 (research assumption), and EBITDA would need to be 9% to 44% higher than today to support an 8% annual return at 7 times. Against that, Q3 computing revenue rose 37% and NVIDIA signed a further agreement of about $1.3B for Korean capacity."
+      },
+      "next": {
+        "zh": "Q4 业绩（公司尚未公布日期）：FY2027 资本开支指引超过约 $25 亿会满足一条下调条件；同时看毛利率是否落在 18.0-19.0%。",
+        "en": "At Q4 results (date not yet announced), FY2027 capex guidance above about $2.5B would meet a downgrade condition. Also check whether gross margin lands in the 18.0-19.0% guide."
+      }
+    },
+    {
+      "id": "almonty-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "stance",
+      "reportId": "almonty-2026",
+      "signalId": "almonty-revaluation-sangdong-plan-20261228",
+      "company": "Almonty Industries",
+      "ticker": "ALM",
+      "title": {
+        "zh": "Sangdong 首年产量低于申报计划，从谨慎下调至回避",
+        "en": "Sangdong misses its filed first-year plan; the stance moves from cautious to bearish-avoid"
+      },
+      "change": {
+        "zh": "按 12 月 24 日收盘价 $9.35 重新估值，股价较 8 月锚点低 42.8%。新的现金流模型给出牛市、基准、熊市每股 $9.41 / $3.24 / $0.21，加权 $3.88，比现价低 59%。Sangdong 放量读数由不明确改为触发：申报计划的首年矿石为 574.3 千吨，而选矿厂 6 月才投料，到年底最多 462 千吨。立场由谨慎调整为回避，确信度仍为中。",
+        "en": "Revalued at the December 24 close of $9.35, 42.8% below the August anchor. A new cash-flow model gives $9.41 / $3.24 / $0.21 per share in the bull, base and bear cases, $3.88 weighted, 59% below the price. The Sangdong ramp reading moves from unclear to breached: the filed plan has 574.3 kt of ore in the first year, but the plant only began feeding ore in June and can reach at most 462 kt by year-end. The stance moves from cautious to bearish-avoid with medium conviction."
+      },
+      "meaning": {
+        "zh": "现价要求钨的基准价格（APT）连续 14 年保持约 US$2,650/MTU，且产量和成本达到计划；CEO 12 月 20 日给出的报价是 US$2,765。目前几乎全部收入来自葡萄牙的 Panasqueira，不是 Sangdong。产量对照用的是年度信息表里的排产，公司没有把它称为指引。",
+        "en": "The price needs the benchmark tungsten price (APT) to hold at about US$2,650/MTU for 14 years with output and costs on plan; the CEO quoted US$2,765 on December 20. Almost all revenue today comes from Panasqueira in Portugal, not Sangdong. The output comparison uses the schedule in the Annual Information Form, which the company has not called guidance."
+      },
+      "next": {
+        "zh": "下次业绩看 Sangdong 的处理吨数、回收率和单位现金成本，以及对 GTP 的首批交付和收款；没有找到公司公布的业绩日期。",
+        "en": "At the next results, check tonnes processed, recovery and unit cash cost at Sangdong, plus first deliveries to GTP and payment; we found no company date for the results."
+      }
+    },
+    {
+      "id": "aehr-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-28",
+      "type": "facts",
+      "reportId": "aehr-2026",
+      "signalId": "aehr-revaluation-openlight-20261228",
+      "company": "Aehr Test Systems",
+      "ticker": "AEHR",
+      "title": {
+        "zh": "Aehr 股价回落后，负回报收窄到年化 -2.9%，立场维持谨慎",
+        "en": "After Aehr's pullback the negative return narrows to -2.9% a year; the stance stays cautious"
+      },
+      "change": {
+        "zh": "按 12 月 24 日收盘价 $50.70 重新估值，较 11 月锚点低 16.7%。情景假设没有改，加权每股价值仍是 $48.47，年化由 -12.8% 收窄到 -2.9%。零回报所需的 FY2028 收入由约 $310M 降到约 $278M，基准是 $230M。立场维持谨慎、低确信。",
+        "en": "Revalued at the December 24 close of $50.70, 16.7% below the November anchor. Scenario assumptions are unchanged and the weighted value is still $48.47 per share, so the annualized return narrows from -12.8% to -2.9%. The FY2028 revenue needed for a zero return falls from about $310M to about $278M, against a $230M base case. The stance stays cautious with low conviction."
+      },
+      "meaning": {
+        "zh": "负偏斜已经很薄：牛市、基准退出倍数由 35、28 倍提到 39、32 倍就转正。11 月 20 日至 12 月 15 日有 10 个收盘日不高于 $46，满足过股价上调条件，现在不满足。12 月 1 日的 OpenLight 首单没有写金额，也不是来自正在评估的那家客户。",
+        "en": "The negative skew is thin: raising the bull and base exit multiples from 35x and 28x to 39x and 32x turns it positive. Ten closes from November 20 to December 15 were at or below $46 and met the price condition for an upgrade, which is not met now. The December 1 OpenLight order gives no amount and is not from the customer evaluating the system."
+      },
+      "next": {
+        "zh": "看 Q2 FY2027 业绩（没有找到公司公布的日期，按历史间隔推算约 2 月上旬）的预订是否达到 $60M，以及 2027 年初评估单元是否按期安装。",
+        "en": "At Q2 FY2027 results (no company date found; about early February based on past timing), check whether bookings reach $60M, and whether the evaluation cell is installed on schedule in early 2027."
+      }
+    },
+    {
+      "id": "rddt-20261225",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-17",
+      "type": "facts",
+      "reportId": "reddit-2026",
+      "signalId": "reddit-google-licensing-final-window-20261217",
+      "company": "Reddit",
+      "ticker": "RDDT",
+      "title": {
+        "zh": "Google 数据授权协议即将进入最后 120 天，续签与否未说明",
+        "en": "Google data-licensing agreement nears its final 120 days; renewal is not addressed"
+      },
+      "change": {
+        "zh": "Reddit 12 月 17 日称，与 Google 的现有协议即将进入最后 120 天，期间条款继续有效、Google 继续付款，双方对话仍在继续。",
+        "en": "Reddit said on December 17 that its existing agreement with Google is about to enter a final 120-day period. Terms stay in effect, Google keeps paying, and conversations are ongoing."
+      },
+      "meaning": {
+        "zh": "公司点名给出了 Google 协议的时间窗口，但没有确认续签或不续签，下调条件未满足，立场不变。",
+        "en": "The company has now given a time window for the Google agreement by name. It confirms neither renewal nor non-renewal, so the downgrade condition is not met and the stance is unchanged."
+      },
+      "next": {
+        "zh": "关注续签公告；推算窗口不早于 2027 年 4 月中旬结束。",
+        "en": "Watch for a renewal announcement; by this report's arithmetic the window ends no earlier than mid-April 2027."
+      }
+    },
+    {
+      "id": "vst-20261225",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-02",
+      "type": "facts",
+      "reportId": "vistra-2026",
+      "signalId": "vistra-west-texas-data-center-jv-20261202",
+      "company": "Vistra",
+      "ticker": "VST",
+      "title": {
+        "zh": "合资为西得州数据中心供电 486 MW，购电价格未披露",
+        "en": "Joint venture to supply 486 MW to a West Texas data center; the power price is undisclosed"
+      },
+      "change": {
+        "zh": "Vistra 与 Diamondback、Helix 成立合资公司，为西得州一处数据中心园区供电。一期 486 MW 燃气发电，15 年购电协议，三方合计投资约 $2.3B，目标 2027 年第四季度投运。",
+        "en": "Vistra formed a joint venture with Diamondback and Helix to power a West Texas data center campus. Phase one is 486 MW of gas generation under a 15-year power purchase agreement, about $2.3B of combined investment, and a fourth-quarter 2027 start target."
+      },
+      "meaning": {
+        "zh": "数据中心直接签约燃气电源，但公告没有给出电价、Vistra 的持股比例和出资份额，收益无法估算。监测读数和立场不变。",
+        "en": "A data center contracted directly for gas power, but the release gives no power price, ownership share or Vistra investment, so returns cannot be estimated. The monitoring reading and stance are unchanged."
+      },
+      "next": {
+        "zh": "在 2026 年年报中核对出资份额、持股比例和资本开支指引。",
+        "en": "Check the investment share, ownership and capital spending guidance in the 2026 annual report."
+      }
+    },
+    {
+      "id": "alab-20261228",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-01",
+      "type": "facts",
+      "reportId": "alab-2026",
+      "signalId": "alab-marvell-ethernet-scale-up-20261201",
+      "company": "Astera Labs",
+      "ticker": "ALAB",
+      "title": {
+        "zh": "Marvell 称专用 UAL 交换芯片已无市场，并与多家一线客户洽谈以太网机架内交换；没有点名 Astera Labs",
+        "en": "Marvell says there is no longer a market for dedicated UAL switches and is in talks with several Tier 1 customers on Ethernet scale-up switching; it did not name Astera Labs"
+      },
+      "change": {
+        "zh": "Marvell 首席执行官在 12 月 1 日电话会上说，主要客户已明确转向以太网架构做机架内互连，专用 UAL 交换芯片不再有市场（UAL 协议会以 UAL over Ethernet 的形式继续支持）；UAL 和 ESUN 实际上是 PCIe 网络的后继者。公司正与多家一线客户深入洽谈，以太网机架内交换收入最早可能明年出现，但没有公布机架内交换芯片的设计导入，也没有点名交换芯片客户。本报告把 UALink 交换列为 Astera Labs 2027 年的增长选项之一，这一说法对该选项不利。他还说，PCIe 做机架内互连已接近极限，只能连接数百颗加速器，更先进的方案要连接数千到数万颗。Astera Labs 已量产的 Scorpio X 走的正是 PCIe 路线（依据 Astera Labs 业绩稿，不是 Marvell 的说法）。他还说，为加速器配套的定制芯片项目覆盖美国四大超大规模云厂商，通常是在替换 Marvell 自己不供应的商用方案；列出的品类是内存扩展、存储控制器、网卡，以及新增的管理协处理器和推理卸载，没有列出 retimer 或 PCIe 交换芯片，但内存扩展与 Astera Labs 的 Leo 内存控制器属于同类用途（本报告的推断，Marvell 没有说替换的是 Leo）。其中一个项目见 8 月的 8-K，客户是 Google。他没有点名 Astera Labs。Astera Labs 自己的 Q3 10-Q（11 月 4 日）把收入增长主要归因于 Scorpio、Aries 和 Taurus 需求带动的出货量上升，以及平均售价上升。",
+        "en": "On the December 1 call, Marvell's CEO said leading customers have decisively shifted to Ethernet-based architectures for scale-up networking and that there is no longer a market for dedicated UAL switches (it will keep supporting the UAL protocol as UAL over Ethernet); he called UAL and ESUN effectively successors to PCIe-based networks. Marvell is in advanced discussions with multiple Tier 1 customers and sees potential Ethernet scale-up switching revenue as early as next year, but it announced no scale-up switch design win and named no switch customer. This report counts UALink switches among Astera Labs' 2027 growth options, so the comment is adverse for that option. He also said PCIe is basically at the end of the line for scaling accelerators, connecting hundreds of them versus thousands or tens of thousands with more advanced solutions. Astera Labs' Scorpio X, already in volume production, is built on PCIe (per Astera Labs' own release, not Marvell). He also said its custom XPU-attached programs span all four U.S. hyperscalers and typically replace merchant solutions Marvell does not supply. The categories listed are memory expansion, storage controllers and NICs, now expanding to management coprocessors and inference offload; retimers and PCIe switches were not listed, but memory expansion is the same type of use as Astera Labs' Leo memory controllers (this report's inference; Marvell did not say it is replacing Leo). One of the programs is described in an August 8-K, where the customer is Google. He did not name Astera Labs. Astera Labs' own Q3 10-Q (November 4) attributes revenue growth primarily to higher unit shipments on demand for Scorpio, Aries and Taurus, and to higher average selling prices."
+      },
+      "meaning": {
+        "zh": "这是对机架内交换插槽不利的竞争线索。所查文件（Marvell 电话会、其 8 月 8-K，以及 Astera Labs 的 Q3 业绩稿和 10-Q）没有具名确认哪家大客户放弃独立 retimer 或 PCIe 交换，也没有确认 Marvell 在 Astera Labs 现有客户处拿下交换设计；Broadcom 一侧没有核对。读数维持不明。估值、立场和确信度不变。",
+        "en": "This is adverse competitive evidence for the scale-up switch socket. The documents checked (the Marvell call, its August 8-K, and the Astera Labs Q3 release and 10-Q) contain no named confirmation that a major customer is dropping standalone retimers or PCIe switches, nor that Marvell has won a switch design at an existing Astera Labs customer; Broadcom was not checked. The reading stays unclear. Valuation, stance and conviction are unchanged."
+      },
+      "next": {
+        "zh": "核对 Broadcom 12 月 9 日财年四季报，以及 AWS 等大客户下一代加速器平台的互连方案；核对 Astera Labs 对 UALink 路线图的公开回应，并跟踪 Marvell 以太网机架内交换的首个设计导入。",
+        "en": "Check Broadcom's December 9 fiscal Q4 report and the interconnect choices on next-generation accelerator platforms at AWS and other large customers; check Astera Labs' own public statements on its UALink roadmap, and track Marvell's first Ethernet scale-up switch design win."
+      }
+    },
+    {
+      "id": "axti-20261225",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-25",
+      "type": "facts",
+      "reportId": "axti-2026",
+      "signalId": "axti-inp-scarcity-retest-mode-b-20261225",
+      "company": "AXT Inc",
+      "ticker": "AXTI",
+      "title": {
+        "zh": "对手签约并扩产，AXT 估值下调；维持观望中性",
+        "en": "Rivals sign contracts and expand; AXT value lowered, neutral-watch held"
+      },
+      "change": {
+        "zh": "报告重测了 InP 衬底会稀缺到 2028 年的假设。FY2028 基准收入由 $5 亿下调为 $4.6 亿，牛市权重由 25% 降为 20%。按 12 月 23 日收盘价 $36.60，加权价值由 $45.24 降为 $40.43，年化由约 11.1% 降为约 5.1%。",
+        "en": "The report retested the assumption that InP substrates stay scarce into 2028. Base FY2028 revenue falls from $500M to $460M and the bull weight from 25% to 20%. At the December 23 close of $36.60, the weighted value falls from $45.24 to $40.43, and the annualized return from about 11.1% to about 5.1%."
+      },
+      "meaning": {
+        "zh": "2027 年供给偏紧有合同与预付款支持；2028 年有争议，因为 AOI 已与 AXT 的对手签约，Coherent 据报道签了另一家的意向协议，对手也在扩产。预期回报低于 8% 门槛，通美私募结果也仍未公布，因此维持观望中性、低确信。上调价位随之改为约 $34.5，下调价位改为约 $45。",
+        "en": "Tight supply in 2027 is supported by contracts and prepayments; 2028 is contested because AOI has signed a contract with an AXT rival, Coherent has reportedly signed a letter of intent with another supplier, and rivals are expanding. The expected return is below the 8% hurdle and the Tongmei placement outcome is still unpublished, so the stance stays neutral-watch / low conviction. The upgrade price moves to about $34.5 and the downgrade price to about $45."
+      },
+      "next": {
+        "zh": "等待发行人披露私募结果；随后核对 Coherent 与先锐科技是否签署最终协议、对手扩产审批，以及 AXT 的 Q4 业绩。",
+        "en": "Wait for the issuer to disclose the placement outcome, then check whether Coherent and Xianrui sign a final agreement, approvals for rival expansion, and AXT's Q4 results."
+      }
+    },
+    {
+      "id": "sndk-20261225",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-25",
+      "type": "facts",
+      "reportId": "sandisk-2026",
+      "signalId": "sandisk-q1-valuation-20261225",
+      "company": "SanDisk",
+      "ticker": "SNDK",
+      "title": {
+        "zh": "股价跌去六成后，估值偏向上行，但上调条件仍缺两条",
+        "en": "After a 61% price fall, the valuation leans upward but two upgrade conditions are open"
+      },
+      "change": {
+        "zh": "按 12 月 23 日收盘价 $87.315（一股拆八股后）重建估值，并纳入 Q1 FY2027 财报。加权每股价值 $113.55，累计 +30.0%。立场维持观望中性、中确信。",
+        "en": "Valuation was rebuilt at the December 23 close of $87.315, after the eight-for-one split, using Q1 FY2027 results. The weighted value is $113.55 per share, +30.0% in total. The stance stays neutral-watch with medium conviction."
+      },
+      "meaning": {
+        "zh": "股价已不再要求顶峰盈利。但回报中约 20 个百分点来自未来五个季度的现金，熊市情景仍亏损 44.8%。长约客户在价格下跌时是否履约，还没有证据。",
+        "en": "The price no longer asks for peak earnings. But about 20 points of the return is cash from the next five quarters, and the bear case still loses 44.8%. There is no evidence yet on whether contract customers perform when prices fall."
+      },
+      "next": {
+        "zh": "Q2 FY2027 财报（估计 1 月，日期未公布）核对收入是否落在 $122-126 亿、非 GAAP 毛利率是否在 84.5-85.5%，并看长约覆盖与扩产计划。",
+        "en": "In Q2 FY2027 results (estimated January, date not announced), check revenue against $12.2-12.6B and non-GAAP gross margin against 84.5-85.5%, plus contract coverage and capacity plans."
+      }
+    },
+    {
+      "id": "oklo-20261225",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-25",
+      "type": "facts",
+      "reportId": "oklo-2026",
+      "signalId": "oklo-q3-valuation-20261225",
+      "company": "Oklo Inc.",
+      "ticker": "OKLO",
+      "title": {
+        "zh": "股价跌去一半以上，重估后仍维持偏多、低确信",
+        "en": "After a fall of more than half, a rebuilt valuation keeps the constructive, low-conviction stance"
+      },
+      "change": {
+        "zh": "按 12 月 23 日收盘价 $20.48 重建估值，市值约 $4.00B，其中约 80% 有现金及有价债务证券对应。2030 年末加权每股价值 $29.37，年化约 +9.4%。首座电厂目标由 2028 年改为 2028–2029 年，时间线监测项转为已突破。立场不变。",
+        "en": "Valuation was rebuilt at the December 23 close of $20.48, a market cap of about $4.00B, about 80% of it matched by cash and marketable debt securities. The weighted year-end 2030 value is $29.37 per share, about +9.4% annualized. The first-powerhouse target moved from 2028 to 2028-2029, so the timeline item moves to breached. The stance is unchanged."
+      },
+      "meaning": {
+        "zh": "回报为正，但依赖牛市情景：把 10 个百分点权重从牛市移到熊市，年化只剩约 +3.0%。首座电厂的成本仍未披露，也未见约束性供电合同的披露。",
+        "en": "The return is positive but leans on the bull case: moving 10 points of weight from bull to bear leaves about +3.0% a year. First-plant cost is still undisclosed and no binding power contract has been disclosed."
+      },
+      "next": {
+        "zh": "用 Q4 业绩和 10-K 核对 11 月 4 日之后的股数与 ATM 销售，并跟踪 Idaho 时间表、电厂成本和首份约束性供电合同。",
+        "en": "Use Q4 results and the 10-K to check the share count and ATM sales after November 4, and track the Idaho schedule, plant cost and the first binding power contract."
+      }
+    },
+    {
+      "id": "app-20261225",
+      "publishedDate": "2026-12-31",
+      "evidenceDate": "2026-12-25",
+      "type": "stance",
+      "reportId": "applovin-2026",
+      "signalId": "applovin-q3-valuation-20261225",
+      "company": "AppLovin",
+      "ticker": "APP",
+      "title": {
+        "zh": "股价大涨后加权回报转负，从偏多下调至中性观察",
+        "en": "After the price rise the weighted return is negative; the stance moves from constructive to neutral-watch"
+      },
+      "change": {
+        "zh": "按 12 月 23 日收盘价 $496.49 重建估值，纳入 Q3 实绩与 Q4 指引。加权每股价值 $412.66，年化 −8.7%；10 月旧假设按新价格为年化 −11.0%。立场由偏多调整为中性观察，确信度仍低。",
+        "en": "Valuation was rebuilt at the December 23 close of $496.49 with Q3 actuals and the Q4 guide. The weighted value is $412.66 per share, or −8.7% annualized; October's assumptions give −11.0% at the new price. The stance moves from constructive to neutral-watch, and conviction stays low."
+      },
+      "meaning": {
+        "zh": "业务好于 10 月假设，但股价涨了 76.5%，只有牛市情景高于 8% 门槛。圣迭戈县 10 月 5 日的起诉，按本报告的解读也满足了“监管机构对公司采取执法行动”这一下调条件；条件没有界定该词，财务影响无法估算。",
+        "en": "The business beat October's assumptions, but the price rose 76.5% and only the bull case clears the 8% hurdle. On this report's reading, San Diego County's October 5 suit also meets the downgrade condition on a regulator's enforcement action. The condition does not define the term, and the financial effect cannot be sized."
+      },
+      "next": {
+        "zh": "Q4 财报核对收入是否不低于 $2,365M、Q1 指引中值是否不低于 $2,395M，并按届时股价重算加权回报是否达到 8%；同时跟踪圣迭戈县一案的结果。",
+        "en": "With Q4 results, check revenue against $2,365M, whether the Q1 guide midpoint is at least $2,395M, and whether the weighted return reaches 8% at the price then current. Track the outcome of the San Diego County suit."
+      }
+    },
+    {
       "id": "aaoi-20261226",
       "publishedDate": "2026-12-26",
       "evidenceDate": "2026-12-25",
