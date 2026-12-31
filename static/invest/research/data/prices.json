@@ -18,11 +18,11 @@
       "symbol": "SMH",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-10-01",
-      "basePrice": 617.81,
+      "baseDate": "2026-12-24",
+      "basePrice": 448.65,
       "lastDate": "2026-12-29",
       "lastClose": 444.03,
-      "changePct": -28.1,
+      "changePct": -1.0,
       "currency": "USD"
     },
     {
@@ -30,11 +30,11 @@
       "symbol": "ASML",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-07-30",
-      "basePrice": 1651.4399,
+      "baseDate": "2026-12-24",
+      "basePrice": 1344.54,
       "lastDate": "2026-12-29",
       "lastClose": 1375.28,
-      "changePct": -16.7,
+      "changePct": 2.3,
       "currency": "USD"
     },
     {
@@ -42,11 +42,11 @@
       "symbol": "AMAT",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-08-13",
-      "basePrice": 534.54,
+      "baseDate": "2026-12-24",
+      "basePrice": 297.52,
       "lastDate": "2026-12-29",
       "lastClose": 298.04,
-      "changePct": -44.2,
+      "changePct": 0.2,
       "currency": "USD"
     },
     {
@@ -54,11 +54,11 @@
       "symbol": "LRCX",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-07-30",
-      "basePrice": 297.72,
+      "baseDate": "2026-12-24",
+      "basePrice": 179.05,
       "lastDate": "2026-12-29",
       "lastClose": 181.22,
-      "changePct": -39.1,
+      "changePct": 1.2,
       "currency": "USD"
     },
     {
@@ -66,11 +66,11 @@
       "symbol": "KLAC",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-07-30",
-      "basePrice": 180.33,
+      "baseDate": "2026-12-24",
+      "basePrice": 138.6,
       "lastDate": "2026-12-29",
       "lastClose": 139.43,
-      "changePct": -22.7,
+      "changePct": 0.6,
       "currency": "USD"
     },
     {
@@ -78,11 +78,11 @@
       "symbol": "SNPS",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-07-30",
-      "basePrice": 372.33,
+      "baseDate": "2026-12-24",
+      "basePrice": 425.73,
       "lastDate": "2026-12-29",
       "lastClose": 419.66,
-      "changePct": 12.7,
+      "changePct": -1.4,
       "currency": "USD"
     },
     {
@@ -90,11 +90,11 @@
       "symbol": "CDNS",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-07-30",
-      "basePrice": 332.82,
+      "baseDate": "2026-12-24",
+      "basePrice": 279.62,
       "lastDate": "2026-12-29",
       "lastClose": 279.02,
-      "changePct": -16.2,
+      "changePct": -0.2,
       "currency": "USD"
     },
     {
@@ -102,11 +102,11 @@
       "symbol": "NRG",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-07-30",
-      "basePrice": 133.97,
+      "baseDate": "2026-12-24",
+      "basePrice": 109.45,
       "lastDate": "2026-12-29",
       "lastClose": 107.61,
-      "changePct": -19.7,
+      "changePct": -1.7,
       "currency": "USD"
     },
     {
@@ -114,11 +114,11 @@
       "symbol": "EQIX",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-07-30",
-      "basePrice": 1047.53,
+      "baseDate": "2026-12-29",
+      "basePrice": 1072.01,
       "lastDate": "2026-12-29",
       "lastClose": 1072.01,
-      "changePct": 2.3,
+      "changePct": 0.0,
       "currency": "USD"
     },
     {
@@ -126,11 +126,11 @@
       "symbol": "NBIS",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-07-30",
-      "basePrice": 188.43,
+      "baseDate": "2026-12-24",
+      "basePrice": 95.17,
       "lastDate": "2026-12-29",
       "lastClose": 91.11,
-      "changePct": -51.6,
+      "changePct": -4.3,
       "currency": "USD"
     },
     {
@@ -138,11 +138,11 @@
       "symbol": "ANET",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-07-30",
-      "basePrice": 171.02,
+      "baseDate": "2026-12-24",
+      "basePrice": 234.54,
       "lastDate": "2026-12-29",
       "lastClose": 232.72,
-      "changePct": 36.1,
+      "changePct": -0.8,
       "currency": "USD"
     },
     {
@@ -150,11 +150,11 @@
       "symbol": "CRWV",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-07-30",
-      "basePrice": 73.9,
+      "baseDate": "2026-12-24",
+      "basePrice": 57.05,
       "lastDate": "2026-12-29",
       "lastClose": 56.46,
-      "changePct": -23.6,
+      "changePct": -1.0,
       "currency": "USD"
     },
     {
@@ -162,11 +162,11 @@
       "symbol": "VRT",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-08-17",
-      "basePrice": 292.43,
+      "baseDate": "2026-12-24",
+      "basePrice": 185.55,
       "lastDate": "2026-12-29",
       "lastClose": 183.45,
-      "changePct": -37.3,
+      "changePct": -1.1,
       "currency": "USD"
     },
     {
@@ -174,11 +174,11 @@
       "symbol": "GLW",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-07-30",
-      "basePrice": 135.22,
+      "baseDate": "2026-12-24",
+      "basePrice": 107.11,
       "lastDate": "2026-12-29",
       "lastClose": 105.91,
-      "changePct": -21.7,
+      "changePct": -1.1,
       "currency": "USD"
     },
     {
@@ -186,11 +186,11 @@
       "symbol": "NVDA",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-07-30",
-      "basePrice": 195.04,
+      "baseDate": "2026-12-24",
+      "basePrice": 141.83,
       "lastDate": "2026-12-29",
       "lastClose": 140.11,
-      "changePct": -28.2,
+      "changePct": -1.2,
       "currency": "USD"
     },
     {
@@ -210,11 +210,11 @@
       "symbol": "GEV",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-07-30",
-      "basePrice": 981.98,
+      "baseDate": "2026-12-24",
+      "basePrice": 813.74,
       "lastDate": "2026-12-29",
       "lastClose": 809.29,
-      "changePct": -17.6,
+      "changePct": -0.5,
       "currency": "USD"
     },
     {
@@ -222,11 +222,11 @@
       "symbol": "SNDK",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-08-17",
-      "basePrice": 223.3562,
+      "baseDate": "2026-12-23",
+      "basePrice": 87.315,
       "lastDate": "2026-12-29",
       "lastClose": 86.52,
-      "changePct": -61.3,
+      "changePct": -0.9,
       "splitEvents": [
         {
           "date": "2026-11-20",
@@ -253,11 +253,11 @@
       "symbol": "000660.KS",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-07-31",
-      "basePrice": 1718000.0,
+      "baseDate": "2026-12-24",
+      "basePrice": 1178000.0,
       "lastDate": "2026-12-30",
       "lastClose": 1124000.0,
-      "changePct": -34.6,
+      "changePct": -4.6,
       "currency": "KRW"
     },
     {
@@ -265,11 +265,11 @@
       "symbol": "ALM",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-08-17",
-      "basePrice": 16.36,
+      "baseDate": "2026-12-24",
+      "basePrice": 9.35,
       "lastDate": "2026-12-29",
       "lastClose": 9.58,
-      "changePct": -41.4,
+      "changePct": 2.5,
       "currency": "USD"
     },
     {
@@ -277,11 +277,11 @@
       "symbol": "IGV",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-10-01",
-      "basePrice": 108.23,
+      "baseDate": "2026-12-24",
+      "basePrice": 104.87,
       "lastDate": "2026-12-29",
       "lastClose": 104.66,
-      "changePct": -3.3,
+      "changePct": -0.2,
       "currency": "USD"
     },
     {
@@ -301,11 +301,11 @@
       "symbol": "HIMS",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-10-01",
-      "basePrice": 29.3,
+      "baseDate": "2026-12-24",
+      "basePrice": 13.26,
       "lastDate": "2026-12-29",
       "lastClose": 12.6,
-      "changePct": -57.0,
+      "changePct": -5.0,
       "currency": "USD"
     },
     {
@@ -313,11 +313,11 @@
       "symbol": "BE",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-07-30",
-      "basePrice": 207.12,
+      "baseDate": "2026-12-28",
+      "basePrice": 214.14,
       "lastDate": "2026-12-29",
       "lastClose": 208.51,
-      "changePct": 0.7,
+      "changePct": -2.6,
       "currency": "USD"
     },
     {
@@ -325,11 +325,11 @@
       "symbol": "CRM",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-08-27",
-      "basePrice": 252.05,
+      "baseDate": "2026-12-24",
+      "basePrice": 156.67,
       "lastDate": "2026-12-29",
       "lastClose": 156.29,
-      "changePct": -38.0,
+      "changePct": -0.2,
       "currency": "USD"
     },
     {
@@ -349,11 +349,11 @@
       "symbol": "AMZN",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-07-30",
-      "basePrice": 235.5,
+      "baseDate": "2026-12-24",
+      "basePrice": 274.21,
       "lastDate": "2026-12-29",
       "lastClose": 273.99,
-      "changePct": 16.3,
+      "changePct": -0.1,
       "currency": "USD"
     },
     {
@@ -373,11 +373,11 @@
       "symbol": "SPOT",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-10-01",
-      "basePrice": 491.4,
+      "baseDate": "2026-12-24",
+      "basePrice": 621.6,
       "lastDate": "2026-12-29",
       "lastClose": 624.92,
-      "changePct": 27.2,
+      "changePct": 0.5,
       "currency": "USD"
     },
     {
@@ -397,11 +397,11 @@
       "symbol": "COPX",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-07-30",
-      "basePrice": 79.5,
+      "baseDate": "2026-12-24",
+      "basePrice": 61.24,
       "lastDate": "2026-12-29",
       "lastClose": 59.8,
-      "changePct": -24.8,
+      "changePct": -2.4,
       "currency": "USD"
     },
     {
@@ -421,11 +421,11 @@
       "symbol": "688676.SS",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-07-31",
-      "basePrice": 64.3,
+      "baseDate": "2026-12-25",
+      "basePrice": 47.88,
       "lastDate": "2026-12-30",
       "lastClose": 47.65,
-      "changePct": -25.9,
+      "changePct": -0.5,
       "currency": "CNY"
     },
     {
@@ -433,11 +433,11 @@
       "symbol": "PYPL",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-10-01",
-      "basePrice": 53.06,
+      "baseDate": "2026-12-24",
+      "basePrice": 57.17,
       "lastDate": "2026-12-29",
       "lastClose": 56.49,
-      "changePct": 6.5,
+      "changePct": -1.2,
       "currency": "USD"
     },
     {
@@ -445,11 +445,11 @@
       "symbol": "OKLO",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-08-07",
-      "basePrice": 48.42,
+      "baseDate": "2026-12-23",
+      "basePrice": 20.48,
       "lastDate": "2026-12-29",
       "lastClose": 20.23,
-      "changePct": -58.2,
+      "changePct": -1.2,
       "currency": "USD"
     },
     {
@@ -469,11 +469,11 @@
       "symbol": "TSM",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-07-30",
-      "basePrice": 403.31,
+      "baseDate": "2026-12-28",
+      "basePrice": 348.03,
       "lastDate": "2026-12-29",
       "lastClose": 342.59,
-      "changePct": -15.1,
+      "changePct": -1.6,
       "currency": "USD"
     },
     {
@@ -481,11 +481,11 @@
       "symbol": "MU",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-07-30",
-      "basePrice": 874.66,
+      "baseDate": "2026-12-28",
+      "basePrice": 746.26,
       "lastDate": "2026-12-29",
       "lastClose": 712.35,
-      "changePct": -18.6,
+      "changePct": -4.5,
       "currency": "USD"
     },
     {
@@ -493,11 +493,11 @@
       "symbol": "CEG",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-07-30",
-      "basePrice": 263.56,
+      "baseDate": "2026-12-28",
+      "basePrice": 275.06,
       "lastDate": "2026-12-29",
       "lastClose": 278.82,
-      "changePct": 5.8,
+      "changePct": 1.4,
       "currency": "USD"
     },
     {
@@ -541,11 +541,11 @@
       "symbol": "MSFT",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-07-30",
-      "basePrice": 451.1,
+      "baseDate": "2026-12-29",
+      "basePrice": 461.84,
       "lastDate": "2026-12-29",
       "lastClose": 461.84,
-      "changePct": 2.4,
+      "changePct": 0.0,
       "currency": "USD"
     },
     {
@@ -553,11 +553,11 @@
       "symbol": "META",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-07-30",
-      "basePrice": 539.03,
+      "baseDate": "2026-12-24",
+      "basePrice": 736.89,
       "lastDate": "2026-12-29",
       "lastClose": 722.07,
-      "changePct": 34.0,
+      "changePct": -2.0,
       "currency": "USD"
     },
     {
@@ -577,11 +577,11 @@
       "symbol": "MRVL",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-07-30",
-      "basePrice": 183.3,
+      "baseDate": "2026-12-28",
+      "basePrice": 161.91,
       "lastDate": "2026-12-29",
       "lastClose": 159.62,
-      "changePct": -12.9,
+      "changePct": -1.4,
       "currency": "USD"
     },
     {
@@ -601,11 +601,11 @@
       "symbol": "DLR",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-07-30",
-      "basePrice": 193.19,
+      "baseDate": "2026-12-28",
+      "basePrice": 175.67,
       "lastDate": "2026-12-29",
       "lastClose": 171.59,
-      "changePct": -11.2,
+      "changePct": -2.3,
       "currency": "USD"
     },
     {
@@ -613,11 +613,11 @@
       "symbol": "0100.HK",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-08-17",
-      "basePrice": 333.8,
+      "baseDate": "2026-12-24",
+      "basePrice": 259.0,
       "lastDate": "2026-12-30",
       "lastClose": 191.0,
-      "changePct": -42.8,
+      "changePct": -26.3,
       "currency": "HKD"
     },
     {
@@ -637,11 +637,11 @@
       "symbol": "MP",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-07-30",
-      "basePrice": 41.66,
+      "baseDate": "2026-12-29",
+      "basePrice": 42.77,
       "lastDate": "2026-12-29",
       "lastClose": 42.77,
-      "changePct": 2.7,
+      "changePct": 0.0,
       "currency": "USD"
     },
     {
@@ -661,11 +661,11 @@
       "symbol": "AMKR",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-07-30",
-      "basePrice": 48.26,
+      "baseDate": "2026-12-24",
+      "basePrice": 30.58,
       "lastDate": "2026-12-29",
       "lastClose": 30.24,
-      "changePct": -37.3,
+      "changePct": -1.1,
       "currency": "USD"
     },
     {
@@ -673,11 +673,11 @@
       "symbol": "285A.T",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-07-31",
-      "basePrice": 15500.0,
+      "baseDate": "2026-12-25",
+      "basePrice": 8847.0,
       "lastDate": "2026-12-30",
       "lastClose": 9081.0,
-      "changePct": -41.4,
+      "changePct": 2.6,
       "splitEvents": [
         {
           "date": "2026-09-29",
@@ -704,11 +704,11 @@
       "symbol": "ASX",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-08-07",
-      "basePrice": 37.39,
+      "baseDate": "2026-12-24",
+      "basePrice": 30.89,
       "lastDate": "2026-12-29",
       "lastClose": 30.85,
-      "changePct": -17.5,
+      "changePct": -0.1,
       "currency": "USD"
     },
     {
@@ -716,11 +716,11 @@
       "symbol": "300308.SZ",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-09-09",
-      "basePrice": 908.9,
+      "baseDate": "2026-12-25",
+      "basePrice": 361.74,
       "lastDate": "2026-12-30",
       "lastClose": 368.25,
-      "changePct": -59.5,
+      "changePct": 1.8,
       "currency": "CNY"
     },
     {
@@ -752,11 +752,11 @@
       "symbol": "STX",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-09-22",
-      "basePrice": 919.84,
+      "baseDate": "2026-12-24",
+      "basePrice": 601.03,
       "lastDate": "2026-12-29",
       "lastClose": 602.76,
-      "changePct": -34.5,
+      "changePct": 0.3,
       "currency": "USD"
     },
     {
@@ -776,11 +776,11 @@
       "symbol": "APP",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-10-01",
-      "basePrice": 281.31,
+      "baseDate": "2026-12-23",
+      "basePrice": 496.49,
       "lastDate": "2026-12-29",
       "lastClose": 493.94,
-      "changePct": 75.6,
+      "changePct": -0.5,
       "currency": "USD"
     },
     {
@@ -788,11 +788,11 @@
       "symbol": "CRDO",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-10-16",
-      "basePrice": 169.7,
+      "baseDate": "2026-12-24",
+      "basePrice": 94.15,
       "lastDate": "2026-12-29",
       "lastClose": 89.53,
-      "changePct": -47.2,
+      "changePct": -4.9,
       "currency": "USD"
     },
     {
@@ -800,11 +800,11 @@
       "symbol": "LITE",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-10-16",
-      "basePrice": 824.13,
+      "baseDate": "2026-12-24",
+      "basePrice": 632.33,
       "lastDate": "2026-12-29",
       "lastClose": 626.93,
-      "changePct": -23.9,
+      "changePct": -0.9,
       "currency": "USD"
     },
     {
@@ -812,11 +812,11 @@
       "symbol": "CBRS",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-10-16",
-      "basePrice": 127.21,
+      "baseDate": "2026-12-24",
+      "basePrice": 131.31,
       "lastDate": "2026-12-29",
       "lastClose": 118.96,
-      "changePct": -6.5,
+      "changePct": -9.4,
       "currency": "USD"
     },
     {
@@ -836,11 +836,11 @@
       "symbol": "AEHR",
       "status": "carried-forward",
       "attemptedAt": "2026-12-31",
-      "baseDate": "2026-11-04",
-      "basePrice": 60.84,
+      "baseDate": "2026-12-24",
+      "basePrice": 50.7,
       "lastDate": "2026-12-29",
       "lastClose": 46.98,
-      "changePct": -22.8,
+      "changePct": -7.3,
       "currency": "USD"
     },
     {

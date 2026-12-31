@@ -6,11 +6,403 @@
     <description>Company research updates from Atypical Life Club.</description>
     <language>zh-CN</language>
     <item>
+      <title>MP Materials 深度研究报告 - 稀土磁材对 AI 基建的约束检验与政府托底的真实代价 / MP Materials Deep Research Report - Rare-Earth Magnets as an AI-Buildout Constraint, and What the Government Floor Actually Cost</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=mp-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=mp-2026#mp-2026@2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-31 估值更新：维持中性观察／中确信。按 12 月 29 日收盘价 $42.77 重建估值，加权每股价值 $23.5，比股价低 45%（折现前 $32.2）。差距大部分来自方法：7 月报告没有扣除可转债稀释、到 2029 年底的投入，也没有折现；沿用 7 月假设、只更新股价和资产负债表，加权为 $39.7（−7.3%），7 月以来的新事实只加 $0.7。若把 7 月的倍数理解为当天的倍数，只补稀释，加权为 $36.8（−14%）。经营面变好：Materials 分部剔除价格下限（PPA）收入后，Q2 为 +$14.9M、Q3 为 +$39.7M；Q3 即使扣掉 $31.6M 一次性重稀土销售的全部收入仍为 +$8.1M，但两季各含 $8-9M 联邦 45X 抵免，再扣掉它 Q3 约为零。9 月 30 日现金及短期投资 $1,337.9M；按本报告基准路径，2027 年年中前后会低于 10 亿美元，2028 年底约 $393M。更正：10X 工厂年产能为 7,000 吨，加上 Independence 的 3,000 吨才是 10,000 吨。预设的下调条件没有一条成立，上调条件还缺成品磁体收入，且参考价未高于 $110/公斤。下一次检查是 Q4 2026 业绩和 2026 财年 10-K，估计在 2027 年 2 月。</description>
+    </item>
+    <item>
+      <title>Microsoft 深度研究报告 - Azure AI 收入与 capex 吸收的需求锚 / Microsoft Deep Research Report - Demand Anchor for Azure AI Revenue vs Capex Absorption</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=microsoft-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=microsoft-2026#microsoft-2026@2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-31 估值更新：维持中性观察／中确信。按 12 月 29 日收盘价 $461.84，MSFT 为追溯非 GAAP EPS 的 25.6x、EV/自由现金流 56.7x（7 月为 26.1x 和 49x）。按 7 月假设只换价格，30/40/30 加权每股价值 $473.7（+2.6%）；计入新业绩为 $485.9（+5.2%）；再改为三个情景都用 FY2027 EPS 并计入股息，2027 年 7 月底为 $499.4（+8.1%），按每年 10% 折现到今天为 $472.4（+2.3%）。最后一步来自方法改变，不是基本面改善。FY2027 Q1 收入 $92.279B（+19%），Azure +48%，可比指引 44%–45%；公司口径资本开支 $45.2B，日历 2026 年预期约 $170B。TTM 自由现金流 $59.957B，7 月“走平在约 $60–70B”的假设已不成立，我们的基准路径在 2027 年 3 月季度跌破 $50B。11 月发行 $25B 票据，尚未起租的租约 $364.6B。9 月末 OpenAI 占 RPO 的比例没有披露。更正：非 GAAP EPS 只剔除 OpenAI 影响，$3.2B 的 Anthropic 收益仍在其中。</description>
+    </item>
+    <item>
+      <title>Equinix 深度研究报告 - AI 数据中心设施层的互联溢价仪表盘 / Equinix Deep Research Report - The Interconnection-Premium Dashboard for AI Data-Center Facilities</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=eqix-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=eqix-2026#eqix-2026@2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-31 估值更新：维持中性观察／中确信。按 12 月 29 日收盘价 $1,072.01，EQIX 为 2026 年 AFFO/share 的 24.6 倍。本次第一次给情景配上数值（研究假设），加权价值 $1,038，比股价低 3.2%。沿用 7 月的指引和方法是 $958（−10.6%）；新事实加 $14，补计股息这一方法改变加 $66。7 月“Q2 实绩明显高于要求”的判断撤回，因为 Q2 含一次性 xScale 费用。Q3 标准化 AFFO/share 增速为 12%，股价要求 13.2%。互联收入和 MRR/单柜收益的增速按报告口径放慢，固定汇率口径不能定论。9 月 30 日净债务 $21.6B，为 Q3 调整后 EBITDA 年化的 4.1 倍；11 月和 12 月又发行 €2.5B 和 $750M 票据。atNorth 已在 9 月 2 日出资 $869M，不合并。8 月签下 Hampton 的 20 年 take-or-pay 式电力合同，金额未披露。得州和 Loudoun 县的暂停措施、12 月 3 日的联邦新法都涉及电力和审批，没有找到公司说项目因此延后；据 Bisnow 分析，Loudoun 涉及 Equinix 三个项目。</description>
+    </item>
+    <item>
+      <title>三星电子（005930）深度研究报告 - 存储利润还能维持多久 / Samsung Electronics (005930) Deep Research Report - How long can memory profits hold?</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=samsung-electronics-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=samsung-electronics-2026#samsung-electronics-2026@2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-25 事实更新：美国《2026 年出口管制现代化法案》（S. 6088）12 月 20 日经参议院一致同意通过，12 月 21 日以 331–0 经众议院通过，并于当天送交总统。截至 12 月 24 日更新的官方状态文件和同日的白宫公告页，都没有签署记录；据 ABC News 报道（二手来源），总统 12 月 24 日表示会签署，但他 12 月 27 日发帖称不会签署，会让法案继续推进；截至 12 月 28 日更新的官方状态文件，没有成为法律的记录，按本报告计算，十天签署期限到 2027 年 1 月 1 日，期满未签署也未退回一般会成为法律。法案第 3 节若成为法律，美国公司生产的关键芯片设备对华出口须经许可并推定拒绝（总部在受关注国家以外的公司拥有并运营的现有工厂不受这项限制），还将禁止向受管制设施（包括中国企业运营的先进制程晶圆厂）供货。本报告的解读是，三星在华现有工厂不在新管制之内，但条文没有明确经中国子公司持有的工厂如何认定；美国给三星的 2026 年设备许可 12 月底到期（二手来源），没有查到 2027 年许可的公告。 中性观察，确信度中。2026-12-11 普通股收盘 ₩175,900，优先股 ₩147,800，两类合计市值约 ₩1,122.90T，过去十二个月归母利润的 5.28x。Q3 存储产品销售增量超过集团收入增量，DS 营业利润率 72.4%。低倍数能否成立取决于价格回落后能保留多少利润。</description>
+    </item>
+    <item>
+      <title>Alphabet 深度研究报告 - TPU 外部化与 capex 融资质量的架构校验 / Alphabet Deep Research Report - Architecture Check on TPU Externalization and Capex Funding Quality</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=alphabet-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=alphabet-2026#alphabet-2026@2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-30 补记：欧盟 7 月 23 日按《数字市场法》对 Google 搜索和 Play 罚款共 €8.9 亿；Alphabet 已于 10 月上诉，$1.0B 费用已计入 Q3 业绩。2026-12-29 事实更新：Alphabet 在 8-K 第 1.05 项披露，12 月 24 日和 25 日一个托管 Gemini 模型的独立云端测试环境遭入侵，Gemini 4 Hydrogen 和 Gemini 4 Carbon 部分版本的代码被复制。公司称没有迹象显示客户、用户或训练数据被未经授权访问，产品和运营照常。公告没有说明是否涉及模型权重，也没有量化影响。另外，Google 于 12 月 16 日与 FTC 就 Gemini 儿童隐私指控达成 $1B 拟议和解，待法院批准。 2026-11-29 复评为谨慎 / 中确信。Q3 实际动用 ATM 净筹 $12.4B，满足原下调触发器的融资分句。Q3 自由现金流 −$9.065B，TTM 仍为 +$19.747B。Cloud 收入同比 +102.6%，积压 $560.8B，分部利润率 36.2%，为下调的反向证据。以 11 月 27 日 GOOG 收盘 $272.44 和最新申报资本结构计，按股类市值 $3,366.299B，基准 EV $3,336.953B，对应 7.15x TTM 收入、21.26x EV/营业利润及 168.99x EV/FCF。基准情景 $255–285，变数集中在 2027 年资本开支、TPU 变现、现金流及股权融资。 2026-12-05 事实补充：Alphabet 在三季度电话会上称 AI Mode 变现较低是搜索收入增速放缓的因素之一；可比单次查询收入仍待披露。</description>
+    </item>
+    <item>
+      <title>NRG Energy 深度研究报告 - AI 电力需求是否穿透到 merchant gas 与零售电力 / NRG Energy Deep Research Report - Does AI Power Demand Reach Merchant Gas and Retail Power?</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=nrg-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=nrg-2026#nrg-2026@2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-30 事实更新：NRG 于 12 月 29 日为 1.2GW 得州燃气项目签订长期购电协议，客户是一家未具名的投资级云和 AI 超大规模厂商；预计 2029 年底首台机组投运，总投资约 $3.2B，全面运营后每年约 $500M 调整后 EBITDA。另有 2.4GW 在商谈。“合同仍停留在 optionality”这条下调条件不再成立；上调要求的具名合同仍未满足。估值没有重算，立场不变。2026-12-28 估值更新：维持谨慎 / 中确信。按 12 月 24 日收盘 $109.45（较 7 月锚点低 18.3%），市值 $22,987M，企业价值 $46,586M，为 2026、2027 年调整后 EBITDA 指引中点的 8.4 倍和 8.1 倍（7 月为 2026 年的 9.3 倍）。情景首次给出每股价值：牛市 $150.2、基准 $106.7、熊市 $73.3，按 20/50/30 加权 $105.4（−3.7%），预期差由温和偏负变为接近零。结论对基准倍数很敏感：8.5 倍为 +2.0%，沿用 7 月的 9.3 倍为 +11.1%。情景没有计入 1.2GW 数据中心项目；按本报告口径，9 月 30 日净债务为 2026 年指引中点的 4.12 倍，几乎没有下降。PJM 2029/30 年度价格高 4.0%、出清量少 9.3%，推算容量收入少约 5.7%；PJM 数据中心容量采购被 FERC 暂缓到 2027 年 2 月 28 日。Q3 10-Q 披露，FERC 对 PJM 需求响应的调查已扩大范围，涉及 CPower。Q3 2026 调整后 EBITDA $2,013M；2027 指引 $5,500–6,000M，未计以 $4B 向 LS Power 出售 4.9GW 燃气电厂（HSR 等待期已于 12 月 3 日提前结束，目标 2027 Q2 交割）。</description>
+    </item>
+    <item>
+      <title>ASML 深度研究报告 - EUV / High-NA 作为设备层公共约束 / ASML Deep Research Report - EUV / High-NA as the Equipment-Layer Common Constraint</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=asml-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=asml-2026#asml-2026@2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 估值更新：维持中性观察、中确信。按 12 月 24 日收盘 $1,344.54（较 7 月锚点低 18.6%）重建估值：市值约 $513B、企业价值约 $502B，为 2026 年销售指引中点的 10.5x。7 月写的 14.6x 用了过期的 €36-40B 指引，按当时有效的 €43-45B 约为 12.6x。30/40/30 情景按 2027 年销售 €57.0B/€52.5B/€42.0B 和 12x/9.5x/6.5x，得到牛市 $1,947、基准 $1,427、熊市 $794，加权 $1,393（+3.6%）。沿用 7 月的倍数乘 2026 年指引为 $1,356（+0.9%），乘新的 2027 年销售为 $1,573（+17%）；新倍数是本报告的判断，不是依据新事实。Q3 销售 €11.662B、毛利率 57.5%，服务与选件 €3.289B（同比 +67.6%）；2026 年指引 €44-45B、毛利率约 56%。公司预计现有计划供给不足以完全满足 2027 和 2028 年需求，但没有给出季度订单或 backlog 金额。国会已通过涉及对华浸没式 DUV 的出口管制法案 S. 6088，总统 12 月 27 日称不会签署但会放行，截至 12 月 28 日没有成为法律的官方记录，公司没有给出影响金额。SK 海力士 12 月 30 日披露，决定向 ASML 购买约 €65.3 亿 DUV 光刻机，2028 年底前交付；没有找到 ASML 的公告，估值没有因此重算。升级和降级条件都没有得到证实。下次检查：2027-01-27 业绩。</description>
+    </item>
+    <item>
+      <title>Digital Realty 深度研究报告 - AI 数据中心租赁与互联需求仪表盘 / Digital Realty Deep Research Report - Leasing and Interconnection Dashboard for AI Data Centers</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=digital-realty-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=digital-realty-2026#digital-realty-2026@2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-30 估值更新：维持 neutral-watch / 中确信，股价现在接近合理。按 2026-12-28 收盘 $175.67（比 7 月锚点低 9.1%）和上修后的 2026 年 Core FFO/share 指引 $8.30–8.35，倍数由 23.6x 降至 21.1x，股价要求的年增速由约 18.3% 降至 13.9%。股份和单位 384.962M，股权价值约 $67.6B，含合资企业份额的净债务 $20.465B，企业价值约 $89.9B。7 月的假设放到现价，加权价值 $182.2（+3.7%）；新假设为 $182.4（+3.8%）：牛市 $213.6、基准 $179.7、熊市 $142.1；不计股息为 −3.4%。下调条件用“或”连接，按文字已满足（续租价差环比收窄；股份增加使每股增速由 13.9% 降到 11.1%），但重算的情景不指向谨慎，立场不动。现金续租价差由 +25.4% 降至 +11.8%，仍为正、高于 Q1，全年指引上调。Q3 签约按 DLR 份额创纪录 $627M，backlog $1,846M；剔除收购带入的约 $380M 后仍增长约 40%–60%，但收购部分有多少已开租没有披露。Core FFO/share 同比增速由 Q2 的 13.9% 放缓到 11.1%。同日更正 7 月口径：当时市值和企业价值应约为 $72.8B 和 $89.5B，不是 $69.1B 和 $84.7B，每股倍数不受影响。12 月进展：APG 对北美稳定数据中心策略承诺 $600M；运营合伙企业为 Teraco 信贷提供担保；马来西亚 KUL12 开始场地开发；与 Goodman 各持一半的 Ackland 持有 NEXTDC 19.9% 权益，合作提议 12 月 29 日被 NEXTDC 董事会拒绝，Digital Realty 没有披露出资额，估值未计入。</description>
+    </item>
+    <item>
+      <title>Constellation Energy 深度研究报告 - AI 电力约束的核电与 Calpine 综合电力锚 / Constellation Energy Deep Research Report - Nuclear and Calpine Integrated Power Anchor for AI</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=constellation-energy-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=constellation-energy-2026#constellation-energy-2026@2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-30 估值更新：维持中性观察 / 中确信。按 2026-12-28 收盘 $275.06（比 7 月锚点高 4.4%）和 2026 年调整后运营 EPS 指引 $12.50–12.80，倍数由 22.9x 降至 21.7x；市值约 $96.7B，扣现金债务 $22.8B，企业价值约 $119.5B。旧假设放到新价格为 23.9x；7 月的情景只有文字，没有可对照的加权价值。这次首次量化情景（研究假设）：加权价值每股 $301.7（含股息），总回报 +9.7%，年化约 +4.7%；牛市 $402.3、基准 $291.0、熊市 $177.6。基准没有计入 3 月以来的新签长约；按公司示意口径计入后，基准年化由约 +2.8% 升至约 +4.5% 到 +7.0%，加权年化升至约 +5.5% 到 +6.8%。基准再计入本站估算的 2028 年自由现金流，加权年化约 +6.6% 到 +8.1%。公司“20%+”增速指基础 EPS；本站推算 2027 年调整后运营 EPS 总数约 $11.7–12.8，与 2026 年指引大致持平。Brazos Valley（$860M）和约 4.4GW PJM 电厂（$5.0B）均已交割，这两个数是交割调整前的签约价，到账现金没有披露，未从净债务扣减。上调条件未满足：合同价格未披露，债务部分不明。下调没有一项得到证实，其中杠杆和资本开支一项不明。同日更正：Q1 的 $2.74 是调整后运营 EPS，GAAP EPS 为 $4.49。</description>
+    </item>
+    <item>
+      <title>SK hynix 深度研究报告 - HBM 垄断地位与周期顶点的再定价 / SK hynix Deep Research Report - HBM Leadership and a Cyclical-Peak Repricing</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=sk-hynix-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=sk-hynix-2026#sk-hynix-2026@2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 估值更新：维持观望中性、中确信。按 2026-12-24 收盘 ₩1,178,000（较 7 月锚点低 31.4%）和流通股 6.889 亿股，市值 ₩811.5 万亿，为 TTM 收入的 3.0x、TTM 净利润的 4.3x；7 月的股数和收入放到现价为 4.4x。20/50/30 情景改为 FY2028 数字，按每年 12% 折现：牛市约 ₩2,507,000、基准 ₩1,406,000、熊市 ₩489,000，加权约 ₩1,351,000（+15%）；扣除当期所得税负债 ₩27.6 万亿和 Kioxia 自 9 月 30 日以来的跌幅后约为 +10%；权重改为 10/50/40 为 −2%。现价隐含 FY2028 营业利润约 ₩102 万亿，约为 TTM 的一半。Q3 2026 收入 ₩104.62 万亿、营业利润率 80%、净利润 ₩39.78 万亿；11 月 16 日季度报告显示，净利润低于营业利润主要因为 ₩32.60 万亿净财务损失。9 月 30 日净现金 ₩98.66 万亿，扣除期后回购和股息等约 ₩52.9 万亿。14 家客户的长期协议覆盖 2027 年和 2028 年一半以上产能，但价格随市况。反面证据：IDC 口径 DRAM 总份额由 2025 年的 34.8% 降至 2026 Q2 的 25.6%，涨价放缓，公司预计 2027 年投资大幅增加。上调条件没有全部满足：HBM 单独的价格和三星、美光的 HBM4 差距无法核实；下调条件没有得到证实。公司 12 月 27 日宣布 8 层 HBM4E 开始量产，早于原写的 2027 年，没有点名客户，也没有给出数量。国会已通过芯片设备出口管制法案 S. 6088，本站最后读到的状态文件（12 月 27 日）显示它还不是法律，本次没有重查；没有查到 2027 年度在华设备许可的公告。12 月 30 日公司披露，董事会决定以约 ₩9.31 万亿（€65.3 亿）向 ASML 购买 DUV 光刻机，最后一台预计 2028 年底到位；估值没有因此重算。更正：7 月 31 日使用的约 7.099 亿股漏掉 ADS 新股，当时市值应约 ₩1,252.2 万亿、P/S 约 6.6x。</description>
+    </item>
+    <item>
+      <title>Bloom Energy 深度研究报告 - AI电力基础设施高弹性与估值重定价 / Bloom Energy Deep Research Report - AI Power Infrastructure Upside After a Sharp Valuation Reset</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=bloom-energy-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=bloom-energy-2026#bloom-energy-2026@2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-30 估值更新：维持观望中性 / 中确信。按 2026-12-28 收盘 $214.14（比 7 月锚点高 3.4%），市值约 $63.3B，为 FY2026 收入指引中值 $4.5B 的 14.1x，7 月为 15.1x；全摊薄为 15.4x。7 月的假设放到新价格为 15.6x；7 月的情景只有文字，没有可对照的每股价值。这次首次量化 2028 年情景（研究假设）：牛市 $306、基准 $167、熊市 $46，按 20/40/40 加权 $146.45，年化 −17.2%。结果为负主要来自这些假设，不是消息变差：只把起点收入、利润率和现金由 7 月的数换成现在的数，加权价值提高约 10%。测试过的组合没有一个达到年化 8%。Q3 收入 $1.236B（同比 +138.1%），非 GAAP 经营利润率 23.1%，产品非 GAAP 毛利率 38.4%；经营现金流 −$27.1M，自由现金流 −$180.6M，前九个月自由现金流 +$41.6M。前两大客户占前九个月收入 66%，2025 年为 56%，2026 年上半年为 65%。长期采购承诺约 $5.8B。上调条件不满足；下调条件中，自由现金流和大客户两部分各有一种读法成立、另一种不成立。订单方面，2026-10-14 AEP 公布为 Google 建 702 MW 电厂，2026-11-05 NTT DATA 公布 900 MW 协议，2027 年起出货，都没有给出给 Bloom 的合同金额。SpaceX 11 月 13 日在德州的许可申请写明约 4.3 GW 的 Bloom 设备；这是申请，不是订单，没有计入情景，但同等规模的确定订单可能改变结论。Project Jupiter 的空气许可听证已取消，没有新日期。历史：2026-07-31 按 $207.12 重新裁定，由谨慎调整为观望中性。</description>
+    </item>
+    <item>
+      <title>AMD 深度研究报告 - AI时代的半导体挑战者 / AMD Deep Research Report - AI Era Semiconductor Challenger</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=amd-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=amd-2026#amd-2026@2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-25 事实更新：12 月 8 日 AMD 宣布管理层调整：Mark Papermaster 升任总裁兼首席技术官；数据中心事业部负责人 Forrest Norrod 计划 2027 年 9 月退休，由 Dan McNamara 接任；GPU 工程负责人 David Wang 计划 2027 年 3 月退休，Vamsi Boppana 领导扩大后的 AI 事业部。美国《2026 年出口管制现代化法案》（S. 6088）12 月 20 日经参议院一致同意通过，12 月 21 日以 331–0 经众议院通过，并于当天送交总统。截至 12 月 24 日更新的官方状态文件和同日的白宫公告页，都没有签署记录；据 ABC News 报道（二手来源），总统 12 月 24 日表示会签署，但他 12 月 27 日发帖称不会签署，会让法案继续推进；截至 12 月 28 日更新的官方状态文件，没有成为法律的记录，按本报告计算，十天签署期限到 2027 年 1 月 1 日，期满未签署也未退回一般会成为法律。法案第 2 节若成为法律，先进数据中心芯片对华出口须取得许可，性能更高的一档销往位于中国的实体时一律拒绝。AMD 的 MI308、MI325 对华出货已依赖出口许可，没有查到受影响收入的披露。 2026-11-05 — Q3 2026 10-Q（0000002488-26-000191，2026-11-04 申报）：AMD 分别于 2025 年 10 月和 2026 年 2 月向两家客户发行认股权证，各可购买至多 1.6 亿股；截至 2026-09-26 没有任何认股权证股份归属或可行权。10-Q 称公司只供应 Helios 所用的部分产品，不制造也不销售完整的 Helios 机架方案。 2026-11-04 — Q3 2026（季度截至 2026-09-26；8-K Ex 99.1 与演示稿，2026-11-03）收入 $13,377M（同比 +45%、环比 +16%），公司称超过指引上沿；Data Center 收入 $8,546M（同比 +97%、环比 +27%），分部营业利润 $2,882M；GAAP／非 GAAP 毛利率 54%／56%，GAAP／非 GAAP 摊薄 EPS $1.46／$2.09。Q4 2026 指引：收入约 $17B（±3%）、非 GAAP 毛利率约 55%。 公司称 Anthropic、Meta、Microsoft、OpenAI、Oracle Cloud Infrastructure 已在首批 Helios 机架上运行模型和负载，MI450 系列已上市并计入 Data Center 增长驱动；稿内没有已出货吉瓦数或 Meta 首个 1GW 的完成情况。ROCm 10 已发布。公司另称已宣布拟收购 World Labs 与 Taalas 的协议，稿内未给对价。 估值与立场仍按 2026-07-30 历史基础；Q3 实绩与新指引待 Mode B 重算，价格、估值数字、立场和确信度本包未更新。</description>
+    </item>
+    <item>
+      <title>Ondas Inc. 深度研究报告 - 用股权买来的收入增长与一台仍在运转的稀释机器 / Ondas Inc. Deep Research Report - Revenue Growth Bought with Equity and a Dilution Machine Still Running</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=onds-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=onds-2026#onds-2026@2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-29 事实更新：公司宣布 $15M 的 IRONWAVE 后续订单，2027 年第一季度开始交付，客户未点名；约为 9 月 30 日在手订单 $835M 的 1.8%。公告没有提及 FY2026 或 FY2027 收入目标，监测读数不变。 2026-12-24 估值与立场更新：维持谨慎／中确信。ONDS 12 月 23 日收于 $4.70，较 9 月 18 日研究锚低 36.4%。两年同为 11 月 10 日的 10-Q 封面股数同比增加 60.52%，超过 25% 稀释阈值，下调条件已满足。以新收盘价重算，原 30/40/30 网格加权每股价值 $5.86，年化 +7.59%；更新退出股数后为 $5.75，年化 +6.90%，已低于 8% 门槛，但仍为正。熊市情景累计损失约 71.4%，牛市约 +109%，两侧都很宽。经营证据偏正面：Q3 收入 $167.489M 高于指引，12 月 23 日和 24 日又先后披露约 $60M 的欧洲合同与上限 $500M 的美国陆军反无人机 IDIQ 合同，后者的实际收入取决于后续订单。计入稀释后，加权回报仍为正，因此维持谨慎、中等确信，不下调至回避。</description>
+    </item>
+    <item>
+      <title>TSMC 深度研究报告 - AI 基建链的先进制程与封装公共约束 / TSMC Deep Research Report - The Advanced-Node and Packaging Constraint in AI Infrastructure</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=tsmc-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=tsmc-2026#tsmc-2026@2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-29 估值更新：维持偏多／中确信。12 月 28 日收盘 $348.03，较 7 月 30 日锚点低 13.7%；市值约 $1.805T，企业价值约 $1.724T，约为 2026 年预计收入 $176.1B 的 9.8 倍。第三季收入 $46.72B，高于指引，毛利率 66.4%；第四季指引 $52.3–54.3B，公司预计全年美元收入增长约 44%。情景首次换成每股数值：牛市 $674、基准 $493、熊市 $327，加权 $514。这是研究假设的结果，不是目标价：基准的 10 倍退出倍数略高于现价倍数，没有外部依据；三档都按 8 倍退出时加权为 $395，按 7 倍时为 $348，与现价相当。更正：7 月写的 12.8x 和约 17% 隐含 CAGR，按当时已有的指引应为 11.8x 和约 14%。先进制程占比与月度收入一项由 unclear 改为 within；N3/N2 爬坡、海外厂毛利拖累仍为 unclear。11 月 19 日生效的美国规则限制为中国设计公司生产 16/14 纳米及以下逻辑芯片；总部在中国的客户占第三季收入 5.5%，估值没有计入影响。下次核对是 2027 年 1 月 8 日的 12 月营收和 1 月 14 日的第四季财报。台积电在 AI 基础设施链中是制造端的公共约束，不是芯片设计公司。</description>
+    </item>
+    <item>
+      <title>Micron Technology 深度研究报告 - AI memory 周期的 HBM/DRAM/NAND 仪表盘 / Micron Technology Deep Research Report - HBM, DRAM, and NAND Dashboard for the AI Memory Cycle</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=micron-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=micron-2026#micron-2026@2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-29 估值更新：维持谨慎 / 中确信，但 7 月所说的负预期差已经不成立。按 2026-12-28 收盘 $746.26（较 7 月锚点低 14.7%）和约 11.10 亿股，市值 $828.4B；合同负债视同债务后净现金 $68.6B、企业价值 $759.8B，为 TTM 收入的 4.5x、TTM EPS 的 6.7x、FY2027 Q2 指引年化 EPS 的 4.3x。旧假设放到现价：12–15x 隐含可持续 EPS $49.8–62.2，已包含 7 月的加权值 $53，按中点 13.5x 比现价低 4.1%。新假设用 FY2026 实际数、资本开支和折旧重建 FY2029 EPS，毛利率区间、倍数和 20/50/30 权重沿用：牛市 $1,283、基准 $743、熊市 $338，加权约 $730（−2.2%）。加上现有净现金为 $778（+4.2%）；再加上假设的到 2029 年 8 月的全部自由现金流为 $973，按每年 10% 折现是 $755，只作敏感性。FY2027 Q1 收入 $63.61B、GAAP 毛利率 86.7%、调整后 FCF $36.52B；Q2 指引收入 $68.0B ± $1.5B、毛利率约 87%。美光称 2027 日历年 HBM 已售罄，战略客户协议增至 29 份，剩余履约义务 $172B（按承诺量和最低价计，不当作收入预测）。12 月 9 日至 17 日以 $19.12B 回购 2,500 万股。反面证据：较旧的 MLC NAND 基准合约价 11 月下跌 8.0%，为 23 个月来首跌；TrendForce 称 DDR5 2Gx8 现货价从 12 月初到 12 月 22 日下跌 16%，并预计 NAND 合约价 2027 年一季度起下降、传统 DRAM 2028 年下降；美光称出口许可、数据中心监管和融资、消费疲弱已影响需求展望；指控三大厂合谋抬高 DRAM 价格的集体诉讼，撤案动议于 11 月 14 日被驳回。上调条件没有全部满足：SCA 实际收入占比、价格下限执行和行业供给纪律无法确认，NAND 基准价转弱。下调条件没有一条得到确认；客户库存有上升迹象（第三方转写的管理层说法和 TrendForce），但没有数字，写作未知。12 月 16 日美光与苹果的协议含约 $8.5B 直接财务承诺，弗吉尼亚工厂预计 2028 年开始生产；12 月 17 日计划在纽约州 Marcy 投资 $25B 建 HBM 封装基地，2031 年起支持生产。10-Q 对爱达荷第二座厂只预计 2028 年末洁净室就绪，不再给出首批晶圆时间。历史（已被取代）：2026-07-31 按 $874.66 裁定谨慎 / 中确信，理由是隐含 EPS $58–73 高于加权 $53；2026-07-02 估值锚点为 $975.56。</description>
+    </item>
+    <item>
+      <title>Marvell Technology 深度研究报告 - Broadcom 之外的 custom ASIC 与光互连架构校验 / Marvell Technology Deep Research Report - Custom ASIC and Optical Interconnect Check Beyond Broadcom</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=marvell-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=marvell-2026#marvell-2026@2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-29 重新估值：维持谨慎 / 中确信。Lumentum 并购尚未交割：FTC 于 12 月 21 日发出第二次信息要求，两家公司股东 2027 年 2 月 9 日投票，主口径按独立的 Marvell 计算。12 月 28 日收盘 $161.91（较 7 月锚点低 11.7%），按 9.22 亿股摊薄股数，EV $150.4B，为 FY2027E 收入的 12.3x、FY2028E 收入的 6.8x；7 月假设放到新价格下是 12.4x 和 8.7x。情景首次给出每股数值，是研究假设，不是目标价：2028 年 1 月牛市 $330、基准 $181、熊市 $67，加权 $177，按 14% 折现约 $154（−5%）。方向主要取决于退出倍数：三种情景都用现价的 18.0x P/E 是 $167（+3%），16x 是 $148（−8%），10x 是 $93（−43%）。FY2028 收入展望 8 月以来由 $18B 上调到超过 $22B，数据中心增速三个季度为 27%、46%、75%，但 CEO 说增量全部来自互连和网络，不来自定制芯片。上调条件缺具名客户放量和 NVLink Fusion 收入；下调条件没有一条得到确认。同时更正 7 月估值漏计的优先股和摊薄：当时应为 14.7x / 10.2x。</description>
+    </item>
+    <item>
+      <title>Aehr Test Systems 深度研究报告 - 老化工序是否前移到晶圆级 / Aehr Test Systems Deep Research Report - Whether Burn-In Moves To The Wafer</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=aehr-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=aehr-2026#aehr-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 重新估值：立场维持谨慎 / 低确信。按 2026-12-24 收盘 $50.70（较 11 月锚点 $60.84 低 16.7%）、摊薄 33.703M 股，市值 $17.09 亿，现金 $1.049 亿、无金融负债，EV $16.04 亿，对应 FY2027 指引 $150M 10.7 倍。11-05 以来没有找到足以改动情景假设的新事实，假设全部沿用：30/40/30 网格 $97.65 / $36.08 / $15.80，加权 $48.47，较现价低 4.4%，至 2028-06-30 年化 -2.9%（11 月为 -12.8%），低于 8% 要求回报。零回报需 FY2028 收入约 $278M、8% 需约 $298M，基准 $230M。负偏斜已经很薄：牛市、基准退出倍数由 35、28 倍提到 39、32 倍就是 +3.6%，熊市固定 30% 时牛市情景权重约 33.6% 就打平。股价上调条件（约 $46 以下且基本面不变）在 11-20 至 12-15 有 10 个收盘日满足，12-24 不满足。Q1 FY2027 10-Q：客户 A、B 占收入 47.5% 和 25.1%，系统收入的增长来自封装级（推导）。12-01 公布 OpenLight 首张 FOX-XP 量产订单，没有写金额；截至 12-28 没有找到评估客户的量产订单。权重是本报告的设定，不是证据。</description>
+    </item>
+    <item>
+      <title>Lumentum 深度研究报告 - 光源利润、架构迁移与增长定价 / Lumentum Deep Research Report - Laser Economics, Architecture Migration and Growth Pricing</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=lumentum-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=lumentum-2026#lumentum-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 估值更新：维持中性观察、低确信。按 12 月 24 日收盘 $632.33（较 10 月锚点低 23.3%）重建独立公司估值：2029 年 6 月加权每股价值 $942.50，年化 +17.2%；沿用 10 月假设为 $1,007.63，年化 +20.3%。回报上升来自股价下跌。退出倍数已按本站判断各降 4 倍，沿用 10 月倍数为 +25.4%，再各降 4 倍为 +8.0%；牛市不采用管理层内部预测为 +12.1%，熊市亏 54.1%。经营改善、现金转弱：Q1 FY2027 收入 $1,262.6M、非 GAAP 营业利润率 42.3%，Q2 指引 $1,575M–$1,625M、45.0%–46.0%；净现金由 $1,091.3M 降到 $571.3M，最近十二个月自由现金流为非 GAAP 净利的 30.8%。股价自 11 月 2 日起低于约 $740 的上调复核线，但现金假设恶化，条件没有完整满足。最大终端客户占收入 37%，超过 35%；工作稀释股数 101.5M，低于 104M。与 Marvell 的合并尚未完成：双方 12 月 21 日收到 FTC 的 Second Request，股东 2027 年 2 月 9 日表决，公司目标是 2027 年底前交割。若完成，每股换 4.500 股 Marvell，按 $160.61 为 $722.75；若失败，回到独立公司估值。三种结果分开列示，不求平均。</description>
+    </item>
+    <item>
+      <title>Credo 深度研究报告 - 从有源铜缆到光学的架构与每股现金流检验 / Credo Deep Research Report - Testing Architecture and Cash per Share from Copper to Optics</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=crdo-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=crdo-2026#crdo-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 重新估值：以 2026-12-24 收盘 $94.15（较 10 月锚点低 44.5%）和 189.091968M 股计，市值 $17.803B、EV $16.940B，9.09x EV/TTM 收入、7.12x 自估 FY2027E 收入（$2.38B；低于公司电话会“增长超过 85%”对应的约 $2.47B，据第三方转写）。20/45/35 情景加权 2029 年每股终值 $173.34、年化 +24.3%，高于 10% 门槛；10 月假设放到同一价格为 +25.8%。这个结果很依赖退出倍数：牛市和基准按 10x／8x 退出，高于今天的 7.12x；封顶在 7.12x 时为 +16.8%，按公司口径封顶在 6.86x 为 +15.5%，倍数各减 2x 且权重改为 10/45/45 时只有 +4.5%；DCF 中点 $84.84 低于现价。两个复核条件都已满足，方向相反：11 月 5 日收于 $112.33，首次不高于 $134（上调复核）；最大终端客户占 Q2 收入 51%，高于 40%（下调复核），上半年累计为 40%。重算只支持上调，立场由谨慎上调至中性观察，确信度仍为中。12 月 23 日公司宣布，联合创始人 Job Lam 于 12 月 17 日离开董事会，由 COO 转任亚太及中国总经理，D. Jeffrey Richardson 出任独立董事。11 月 17 日公司与 Marvell 就 AEC 专利权达成协议，条款保密。 以下为此前摘要，其中 10 月估值已被取代。 2026-12-01 FY2027 Q2：实际收入 $540.189M，高于 $525M—$535M 指引；非 GAAP 毛利率 67.6%。12 月 2 日提交的 10-Q 与 Q1 申报相减，得出 Q2 单季经营现金流 $152.729M，自由现金流 $121.827M，扣除股权激励后为正 $19.854M，Q1 为负 $5.030M。FY2027 光学组合收入实绩仍待披露。 2026-10-19 首次完整覆盖：以 2026-10-16 常规收盘 $169.70、187.951918M 股为锚，市值 $31.895B、EV $31.141B，19.57x EV/TTM 收入、14.16x 自估 FY2027E 收入。谨慎／中确信：20/50/30 情景加权 2029 年每股终值 $179.50、年化 +1.89%，低于 8% 参照及 10% 风险调整门槛；基准 FY2027—2030 CAGR 29.7%，10% 回报反需 38.3%。AEC 超过 90% 是收入增量口径，四家终端占 84%；光学超过 $500M 为公司 FY2027 预期，非 DustPhotonics 单体实际。</description>
+    </item>
+    <item>
+      <title>Cerebras 深度研究报告 - 晶圆级推理被一份 OpenAI 合同定价 / Cerebras Deep Research Report - Wafer-Scale Inference Priced by One OpenAI Contract</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=cerebras-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=cerebras-2026#cerebras-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 重新估值：按 12 月 24 日收盘 $131.31，Cerebras 市值 $31.909B、EV $25.377B，为 33.58x TTM GAAP 收入、26.71x FY2026 core 收入指引中点。20/50/30 情景加权 2029 年底每股 $125.38（牛市 $285.19、基准 $124.58、熊市 $20.17），年化 -1.53%，低于 8% 参照与 10% 门槛；10 月假设放到同一价格为 -1.34%。立场维持谨慎、低确信。“情景不变且收盘不高于 $94”这一上调复核条件在 11 月 4、5、6、10 日四个收盘价满足过（最低 $81.71），本报告当时没有复核，现已补做：10 月情景在 11 月 4 日收盘价下年化 +11.41%，但现价不支持上调。Q3 core 收入 $230.9M（+70%），FY2026 core 指引上调到 $940M—$960M；Q3 FCF -$838.6M。10-Q 披露对 OpenAI 的容量交付低于合同约定，服务抵扣自 10 月 1 日起累计，缺口满 90 天的批次双方都可终止；截至 12 月 28 日没有找到终止公告；据第三方转写，CEO 在 11 月 12 日称当时没有收到取消；现在的状态未知。RPO $26.1B，33% 在 24 个月内确认。新签 Oracle 与 Microsoft，没有找到金额。12 月 1 日宣布与 NVIDIA 多年合作（未披露金额），同日 Amazon 发布自研 SRAM 推理芯片 Trainium3SR。已签未起租租约约 $8.5B，之后又签 $217.8M。锁定期于 11 月 9 日结束，9/30 稀释代理 315.6M 股，低于 330M。重大内控缺陷仍在。12 月公布的一起 IPO 证券集体诉讼质疑晶圆寿命和折旧年限，指控未经证实，公司此前已在博客中否认寿命只有约两年。</description>
+    </item>
+    <item>
+      <title>Seagate 深度研究报告 - HAMR 领先体现在售价，还没体现在成本 / Seagate Deep Research Report - A HAMR Lead That Shows in Pricing, Not Yet in Cost</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=seagate-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=seagate-2026#seagate-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 重新估值，立场由谨慎改为中性观察，确信度仍为中：以 2026-12-24 收盘 $601.03（较 9 月锚点低 34.7%）和 10-Q 封面 229,561,109 股计，市值 $1,379.7 亿、企业价值 $1,391.0 亿，为 TTM 收入的 10.1 倍、Q2 FY2027 指引年化 EPS 的 16.3 倍。重建的 25/50/25 网格：牛市 $1,314 / 基准 $701 / 熊市 $243，加权 $739.65，2.515 年年化 +9.0%，落在 8%–10% 要求回报之内；9 月假设放到同一价格为 $730.52、+8.5%，回报改善主要来自股价下跌。基准单独年化 +6.8%，各档倍数加减 4 倍为 +19.5% / -3.2%。沿用 9 月的 30/50/20 权重为 +12.1%；网格没有计入到 2029 年年中累积的现金，计入后约为 +11.0%（只计基准）至 +12.9%（三档都计）。9 月支撑谨慎立场的负偏斜在这个价格上不再成立，但也没有明显的安全边际。原上调条件中的约 $650 价格已在 10 月 16 日到达（收盘 $639.01）；本报告把「基本面不变」解读为「没有恶化」，该条件因此满足；毛利率与 HAMR 两组条件未满足或未到期。Q1 FY2027 收入 $42.33 亿、非 GAAP 毛利率 57.8%、非 GAAP EPS $7.68；对 WDC 的毛利率交叉没有出现（WDC 58.1%），每 EB 毛利已更高（$11.12 百万对 $10.26 百万），每 EB 成本仍高约 10%。10 月 15 日再赎回 $7.50 亿票据，本金降至约 $16.3 亿。没有进一步上调至偏多，因为基准情景单独的年化低于 8%，毛利率也没有超过 WDC。</description>
+    </item>
+    <item>
+      <title>中际旭创深度研究报告 - 可插拔光模块量价拆解的架构校验 / Zhongji Innolight Deep Research Report - Architecture Check on the Volume-and-Price Decomposition of Pluggable Optics</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=innolight-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=innolight-2026#innolight-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 估值更新：维持谨慎、中确信。按 12 月 25 日收盘 361.74 元（比 9 月锚点低 60.2%）重建估值，30/40/30 加权到 2029 年末的权益价值为 7,081–7,440 亿元，年化 +18.5% 至 +20.5%，高于 8%–10% 的要求回报；沿用 9 月假设为 +43.4% 至 +45.8%。这个结果主要靠牛市情景，权重改为 15/35/50 时降到 +6.2% 至 +8.3%，熊市单独为 −25.8%。立场不变，因为预先公布的上调条件要由 2026 年年报确认，目前没有满足。本报告预计年报在 2027 年 4 月前后披露，公司还没有公布日期。按已披露的数据，没有一条下调条件成立；模块毛利率、下半年销量和 §805 的范围还读不到。Q3 归母净利 85.87 亿元，推算经营现金流转化率 72.3%；9 月 30 日净现金 465.70 亿元，占市值 11.0%。赎回负债由 50.57 亿元增至 50.63 亿元，只多 0.12%，监测项按字面触发，离下调条件的“继续大幅扩大”很远。12 月 24 日披露的记录称，个别客户下调了 2027 年需求指引中尚未下单的部分，绝大部分客户已下达全年订单，两大客户上调了 NPO 需求。模块毛利率、销量和分形态数据仍待年报。</description>
+    </item>
+    <item>
+      <title>ASE Technology Holding 深度研究报告 - 第三方 OSAT 能否拥有独立先进封装份额的架构校验 / ASE Technology Holding Deep Research Report - Architecture Check on Whether a Merchant OSAT Can Own Independent Advanced-Packaging Share</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=ase-technology-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=ase-technology-2026#ase-technology-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>按 2026-12-24 收盘价 $30.89 重建估值，立场维持中性观察、中确信。EV 为 Q3 年化 EBITDA 的 10.7-10.9 倍，8 月为 15.2-15.6 倍。新网格把资本开支和股利都从股权价值里扣除，20/50/30 加权后 2029 年每 ADS 为 $43.40（含股利），按 8% 折现为 $34.45，比现价高 11.5%。余量很薄：退出倍数各低 1 倍，折现值就回到现价附近；退出 EBITDA 停在 8 月按 Q2 起算的水平，则比现价低 12.4%。Q3 ATM 营收同比 +51.0%，计算占比 34%，经营利润率 20.0%；但设备资本开支连续两季高于 EBITDA，净债务一个季度增加 50%，达 NT$298.5B。NVIDIA 11 月 17 日宣布出资支持 SPIL（日月光子公司）扩充专属先进封装产能，没有写确切金额、加速器项目或定价。上调条件没有全部满足，按已读到的证据下调条件也没有一条满足。11 月 ATM 营收为 NT$59.914B，同比 +66.1%。</description>
+    </item>
+    <item>
+      <title>Kioxia 铠侠深度研究报告 - NAND 发明者的 AI 存储超级周期与顶峰定价 / Kioxia Deep Research Report - The NAND Inventor's AI Storage Supercycle and Peak-Cycle Pricing</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=kioxia-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=kioxia-2026#kioxia-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 重新估值：按 2026-12-25 收盘 ¥8,847（拆股后，比 9 月锚点低 50.2%）和扣库存股 1,597,905,534 股计，市值 ¥14.137 万亿，TTM P/E 5.25 倍，扣除中期股息后净现金 ¥745.5B，企业价值 ¥13.391 万亿。9 月假设原样放到新价格为 ¥15.495 万亿，高于市值 9.6%；重建的 10/50/40 网格（牛 ¥23,051 / 基准 ¥11,193 / 熊 ¥4,336）加权每股 ¥9,636，高于现价 8.9%，换方法和权重在 -11.2% 到 +30.1% 之间。股价不再明显偏贵。立场维持谨慎 / 中确信：公司仍不提供全年指引，上调条件没有满足；下调条件中，利润率和“价格转负加指引下修”两条没有满足，三星 NAND 扩产一条未核实。TrendForce 预测 1Q27 合约价下跌 0-5%、2027 年供给增速明显快于需求。更正：贝恩没有完全退出，9 月 30 日其顾问的基金仍间接持有 14.53%，东芝持有 12.43%；东芝 12 月 18 日已降至 9.40%，铠侠 12 月 28 日另有主要股东变动公告，原文没有打开。Q3 业绩预定 2027-01-29 15:30（日本时间）发布。</description>
+    </item>
+    <item>
+      <title>Amkor Technology 深度研究报告 - 先进封装的瓶颈究竟在 OSAT 还是在代工厂的架构校验 / Amkor Technology Deep Research Report - Architecture Check on Whether the Advanced-Packaging Bottleneck Sits at the OSAT or Inside the Foundry</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=amkr-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=amkr-2026#amkr-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 重新估值：以 2026-12-24 收盘 $30.58（较 7 月锚点低 36.6%）、247,810,189 股和 $91.0M 净债务计，企业价值 $76.7 亿，追溯市盈率 12.3 倍、EV/EBITDA 5.15 倍。重建的 30/40/30 网格按 2028 年末价值、10% 折现两年，牛市 $44.9 / 基准 $28.9 / 熊市 $15.3，加权 $29.6，比现价低 3%；整套沿用 7 月假设为 $36.6（+20%），差距一半以上来自改低熊市倍数，这是研究判断，背后没有新的公司事实。立场维持中性观察、中确信。亚利桑那计划投资由 $70 亿升到约 $120 亿，二期 2029 年底完工；NVIDIA 新签约 $13 亿协议用于韩国产能，客户预付已不只针对美国。Q3 计算收入同比 +37%、通信 -28%，毛利率 18.3%，低于公司 18.5-19.5% 的指引。上调条件没有满足；按已披露证据下调条件也没有一条满足，但随 Q4 业绩给出的 FY2027 资本开支指引若超过约 $25 亿，就会满足一条。</description>
+    </item>
+    <item>
+      <title>Astera Labs 深度研究报告 - 机架级 fan-out 是否构成独立瓶颈的架构校验 / Astera Labs Deep Research Report - Architecture Check on Whether Rack-Scale Fan-Out Is a Distinct Bottleneck</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=alab-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=alab-2026#alab-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 事实更新：Marvell 首席执行官在 12 月 1 日电话会上说，主要客户已明确转向以太网架构做机架内互连，专用 UAL 交换芯片不再有市场（UAL 协议会以 UAL over Ethernet 的形式继续支持）；UAL 和 ESUN 实际上是 PCIe 网络的后继者。公司正与多家一线客户深入洽谈，以太网机架内交换收入最早可能明年出现，但没有公布机架内交换芯片的设计导入，也没有点名交换芯片客户。本报告把 UALink 交换列为 Astera Labs 2027 年的增长选项之一，这一说法对该选项不利。他还说，PCIe 做机架内互连已接近极限，只能连接数百颗加速器，更先进的方案要连接数千到数万颗。Astera Labs 已量产的 Scorpio X 走的正是 PCIe 路线（依据 Astera Labs 业绩稿，不是 Marvell 的说法）。他还说，为加速器配套的定制芯片项目覆盖美国四大超大规模云厂商，通常是在替换 Marvell 自己不供应的商用方案；列出的品类是内存扩展、存储控制器、网卡，以及新增的管理协处理器和推理卸载，没有列出 retimer 或 PCIe 交换芯片，但内存扩展与 Astera Labs 的 Leo 内存控制器属于同类用途（本报告的推断，Marvell 没有说替换的是 Leo）。其中一个项目见 8 月的 8-K，客户是 Google。他没有点名 Astera Labs。Astera Labs 自己的 Q3 10-Q（11 月 4 日）把收入增长主要归因于 Scorpio、Aries 和 Taurus 需求带动的出货量上升，以及平均售价上升。这是对机架内交换插槽不利的竞争线索。所查文件（Marvell 电话会、其 8 月 8-K，以及 Astera Labs 的 Q3 业绩稿和 10-Q）没有具名确认哪家大客户放弃独立 retimer 或 PCIe 交换，也没有确认 Marvell 在 Astera Labs 现有客户处拿下交换设计；Broadcom 一侧没有核对。读数维持不明。估值、立场和确信度不变。 2026-12-24 估值与立场更新。立场由回避上调至谨慎，确信度由中降为低。10 月定为回避时，企业价值 $58.12B，20/50/30 情景终值折现后低于当时价值 34.8%。按 12 月 23 日收盘 $211.97，企业价值降至 $35.670B，同一网格折现值 $37.902B 比现价高 6.3%，三年年化约 +10.2%；把权重移到 10/50/40 则低 12.5%，年化约 +3.3%。负偏斜已不足以支持回避。没有上调更多，是因为 Q3 最大直接客户占比 53%、权证冲减占收入 3.09% 都超过已发布门槛，原“回到谨慎”条件中权证冲减回落到约 2% 以下这一项没有满足。本次调整由价格重估推动，不代表这些风险已经解除。</description>
+    </item>
+    <item>
+      <title>MiniMax Group 深度研究报告 - 应用层需求验证与高估值压力测试 / MiniMax Group Deep Research Report - Application-Layer Demand Validation and Valuation Stress Test</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=minimax-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=minimax-2026#minimax-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 估值更新：维持谨慎 / 低确信。按 12 月 24 日收盘价 HK$259.0（比 8 月锚点低 22.4%）重建估值，牛市 / 基准 / 熊市为 HK$684 / HK$286 / HK$71，按 20/50/30 加权约 HK$301（+16%）。退出倍数由 40 倍毛利降到 25 倍，加权为 -28%；下半年收入不增长，加权为 -20%。H1 2026 收入 US$116.573M、+283.1%，平台与企业服务占 63.4%；毛利率 17.9%，低于 H2 2025 推算的 33.7%；经营现金流出 US$318.106M，占收入 272.9%，另有设备购置 US$187.626M。下调条件中“现金消耗继续超过收入 200%”按字面成立，重建后的估值没有指向更低立场；上调条件不成立。形式净现金约 HK$18.47B；65 亿港元可转债 2027 年 7 月 14 日前后到期，未转股须还约 HK$6.68B。已发行 352,480,183 股。MAU、付费用户数、ARPU 仍未见披露，公司业绩新闻稿也没有给出 ARR。11 月 19 日生效的美国远程算力规则没有计入估值，已读文件没有披露它对公司的影响。</description>
+    </item>
+    <item>
+      <title>SMH 深度研究报告 - AI 半导体链条的基准篮子 / SMH Deep Research Report - Benchmark Sleeve For The AI Semiconductor Chain</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=smh-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=smh-2026#smh-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 重新估值：SMH 12 月 24 日收于 $448.65，比 10 月 1 日低 27.4%。30/40/30 情景加权每份额 $592.14（牛市 $919.38、基准 $606.23、熊市 $246.12），到 2028 年底年化 +14.8%；10 月的假设在同一价格下为 $758.33、+29.8%。差别来自退出市盈率由 26x / 22x / 18x 降为 22x / 17x / 12x，以及熊市盈利下调。立场维持 neutral-watch、确信度低：回报高于 8-10% 门槛，但两个上调条件都要用到整个基金的一致预期，本次没有取得；退出倍数同时低 3 倍，年化就降到 +4.8%。VanEck 基金 trailing 市盈率 22.70x（2026-11-30）；13 家持仓（占权重 69.20%）的指引折成年化约 15.5x；按全部 25 只股票计算，约 31% 的指引年化盈利来自权重不到 10% 的 Micron 和 SK hynix。12 月 23 日持仓前五为 NVDA 14.99%、TSM 8.74%、AVGO 7.84%、AMD 5.36%、MU 5.02%；总资产 $58.26B，总费率 0.35%。美国先进算力出口新规 11 月 19 日生效，没有查到前十大持仓说重大影响已经发生。SMH 是 AI 半导体链条的比较基准，不是 coverage-map 节点；对它的立场是绝对判断，不是相对判断。</description>
+    </item>
+    <item>
+      <title>Synopsys 深度研究报告 - AI 芯片设计的 EDA/IP 与仿真约束 / Synopsys Deep Research Report - EDA/IP And Simulation Constraint For AI Silicon Design</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=synopsys-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=synopsys-2026#synopsys-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 重新估值：维持偏多、中确信。12 月 24 日收盘 $425.73，较 7 月锚点高 14.3%；市值 $81.3B、EV $87.7B，按 FY2027 指引中值为 7.9x EV/sales、22.3x non-GAAP P/E，按 FY2026 实际数为 9.0x、27.6x（7 月同口径 8.2x、25.2x）。2028 年底情景首次写成每股价值：牛市 $684.24、基准 $569.98、熊市 $331.18，按 30/50/20 加权 $556.50，累计 +30.7%、年化 +14.2%；退出倍数低 3 倍则为 +7.1%。FY2026 收入 $9.774B（含 Ansys $3.030B）、non-GAAP EPS $15.43、自由现金流 $3.036B；FY2027 指引收入 $11.10-11.20B、non-GAAP EPS $19.04-19.12；Q1 指引收入 $2.825-2.875B。积压总额升到约 $14.0B，但剔除灵活支出账户（FSA）承诺后，预计 12 个月内确认的约 $4.16B，与上年同期约 $4.23B 大致持平；增量多为尚未选定产品、或 12 个月以后才确认的承诺。9 月 30 日公司宣布与 Amazon 签订逾 $1B 的多年期 IP 协议，没有给出逐年金额。12 月 15 日起，美国要求用于背面供电芯片的设计软件向全球出口都须取得许可，没有找到公司关于影响的披露。上调条件因此还差一条不能确认，下调条件没有一条成立。</description>
+    </item>
+    <item>
+      <title>Lam Research 深度研究报告 - AI 内存与先进逻辑的刻蚀/沉积校验 / Lam Research Deep Research Report - Etch And Deposition Check On AI Memory And Advanced Logic</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=lam-research-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=lam-research-2026#lam-research-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 估值更新：维持中性观察、中确信。按 12 月 24 日收盘 $179.05（较 7 月锚点低 39.9%）重建估值：市值 $223.7B、企业价值 $220.0B，为 12 月季度指引年化收入的 6.4x，7 月按 6 月季度收入为 13.8x。30/40/30 情景为牛市 $349、基准 $223、熊市 $123，加权 $231（+29%）。上行来自退出倍数，不来自收入：三档都用现在的 6.4x，加权为 $173（−3%）；牛市封顶在 2020 到 2025 年六个 12 月季度的最高点 8.9x、基准停在 6.4x，加权为 $186（+4%）。沿用 7 月的倍数和 6 月季度收入为 $224（+25%）。9 月季度（FY2027 Q1）收入 $8.22B（同比 +54%），Systems revenue $5.733B（环比 +34.9%），服务收入 $2.487B（环比 +0.6%），non-GAAP 营业利润率 40.2%；12 月季度指引 $8.60B +/- $400M。中国占收入 35%，占环比增量 78%，10-Q 把 foundry 占比上升归因于中国成熟制程投资的时点。上调条件六部分满足五个，缺“地区结构没有出口管制或客户节奏断点”。国会已通过涵盖芯片设备的出口管制法案 S. 6088，截至 12 月 28 日没有成为法律的官方记录，也没有查到公司给出影响金额。下调条件没有得到证实。</description>
+    </item>
+    <item>
+      <title>KLA 深度研究报告 - AI 产能的过程控制与良率仪表盘 / KLA Deep Research Report - Process-Control And Yield Dashboard For AI Capacity</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=kla-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=kla-2026#kla-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 估值更新：维持观望中性 / 中确信。按 12 月 24 日收盘 $138.60（较 7 月 30 日锚点低 23.1%），市值约 $180.6B，EV 约 $181.8B，对应 11.0x EV/FY2027 Q1 年化收入、34.6x 过去四季 GAAP EPS、2.24% LTM FCF 收益率。2027 年三种情景按 25/45/30 加权，折到今天每股 $131，比现价低 5.8%；沿用旧权重 20/40/40 为 $123，低 11.4%。EV/收入倍数的收缩约 68% 来自股价，约 32% 来自收入。FY2027 Q1（截至 2026-09-30）收入 $4.136B（环比 +13%、同比 +29%），GAAP 摊薄 EPS $1.18，GAAP 营业利润率 45.0%，FCF $1.336B，分红与回购占 92.9%；12 月季指引收入 $4.7B ± $200M。6 月 30 日 backlog $12.57B，同比 +60%。收入环比增量有 98% 来自中国，中国以外环比只增 0.3%、同比增 39.5%；中国占过去四季收入的 29.0%。限制芯片设备对华销售的 S. 6088 已获国会通过，12 月 28 日读到的官方状态文件（更新到 12 月 24 日）没有成为法律的记录；所读公司文件没有给出受影响收入的数字。现金回报和 2026 年展望两项读数由 unclear 改为 within，AI 增长向量和分部广度仍为 unclear。上调条件没有全部满足，下调条件没有一条得到确认。</description>
+    </item>
+    <item>
+      <title>Cadence Design Systems 深度研究报告 - AI 设计复杂度的 EDA/IP backlog 仪表盘 / Cadence Design Systems Deep Research Report - EDA/IP Backlog Dashboard For AI Design Complexity</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=cadence-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=cadence-2026#cadence-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 重新估值：维持 neutral-watch、中确信。12 月 24 日收盘 $279.62，较 7 月锚点低 16.0%；市值 $77.0B、EV $78.2B，按 10 月 FY2026 指引中值为 12.2x EV/sales、33.3x non-GAAP P/E（7 月为 14.8x、41.1x）。2028 年底情景首次写成每股价值：牛市 $429.01、基准 $319.03、熊市 $183.11，按 20/50/30 加权 $300.25，累计 +7.4%、年化 +3.6%，低于 8% 参考线。Q3 收入报告口径增长 22.0%，两年都计入 Hexagon D&amp;E 则为 16.9%。下调条件按字面有部分成立（IP 增速由超过 40% 放缓到 24%；近期收购拉低 GAAP 营业利润率），但按现价重算的情景表不支持下调；这取决于 12 月 22 日单日 13.9% 的下跌，按前一日收盘，加权价值比股价低 6.9%。12 月 15 日起，美国要求用于背面供电芯片的设计软件向全球出口都须取得许可，影响没有量化。</description>
+    </item>
+    <item>
+      <title>Applied Materials 深度研究报告 - AI 扩产的广谱半导体设备仪表盘 / Applied Materials Deep Research Report - Broad Semicap Dashboard For AI Capacity Buildout</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=applied-materials-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=applied-materials-2026#applied-materials-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 估值更新：维持观望中性 / 中确信。按 12 月 24 日收盘 $297.52（较 8 月锚点低 44.3%），市值 $234.2B，窄口径 EV $231.4B，FY2027 Q1 指引（14 周，按 52/14 年化）对应 5.6x EV/收入、18.4x 市盈率；8 月为 10.3x 和 33.2x。估值结论取决于退出倍数：用本报告自己的倍数区间，加权每股价值 $418.65（+40.7%）；用公司 FY2017-FY2025 的历史倍数为 $205.91（-30.8%），方向相反，没有新事实能判定哪一套正确，所以不单独采用任何一个。经营更强：FY2026 Q4 收入 $10,409M（+53%），半导体系统 $7,996M（+63.9%），non-GAAP EPS $4.16；积压订单 $25,756M，比上年 $15,002M 增加 71.7%，供应链读数改为 within。公司预计 2026 年 HBM 封装收入超过 $1B，产品结构读数也改为 within。出口管制影响中国收入这一条按公司原文成立，读数改为 breached：FY2026 10-K 称管制对收入造成了不利影响，公司 2025 年 11 月说影响约相当于 FY2024 中国市场的 10%，FY2025 超过这个数的两倍；这不是 8 月以来的新情况，没有美元金额，FY2026 中国收入增长 9.4% 至 $9,330M（仍比 FY2024 低 7.8%）。限制芯片设备对华出口的 S. 6088 已获国会通过，截至 12 月 28 日读到的官方状态没有签署或成为法律的记录。</description>
+    </item>
+    <item>
+      <title>Meta Platforms 深度研究报告 - AI 基建书的需求锚与算力外售压力测试 / Meta Platforms Deep Research Report - Demand Anchor and Compute-Resale Stress Test for the AI-Infra Book</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=meta-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=meta-2026#meta-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 重新估值：按 2026-12-24 收盘 $736.89（较 7 月 30 日 +36.7%），以 2027 年预计每股收益计，牛市 $903 / 基准 $621 / 熊市 $406，30/50/20 加权约 $663，比现价低 10.0%；7 月的假设只换新价格为低 18.3%。结论最依赖基准倍数：18–22x 是本站补的研究假设，改用 22–26x 时只低 1.6%。下调条件中“利润率明显放缓”一支已经满足（本站解读）：营业利润率 Q2 30.9%（上年 43.0%），Q3 20.1%（上年 40.1%），剔除单列的诉讼和遣散费用后为 36.8% 和 35.4%。Q3 收入 $64.60B（+26%），资本开支 $34.91B（+80%），自由现金流 −$2.12B；2026 年资本开支指引 $135–145B，Q4 收入指引 $73–76B。不可撤销合同承诺增至 $454.52B。新墨西哥州法院 10 月 21 日判处的 $25B 民事罚款没有计入估值，公司将上诉；全额约合每股 $9.6。立场由 neutral-watch 下调为谨慎（cautious），确信度仍为中。</description>
+    </item>
+    <item>
+      <title>Nebius Group 深度研究报告 - neocloud 的『干净对照组』：对 CoreWeave 风险锚的架构校验 / Nebius Group Deep Research Report - The 'Clean' Neocloud: An Architecture Check on the CoreWeave Risk Anchor</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=nebius-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=nebius-2026#nebius-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 重新估值：按 12 月 24 日收盘 $95.17，Nebius 稀释后股权价值约 $30.8B，企业价值约 $34.7B。三个情景折到今天，乐观 $179、基准 $76、悲观约 $0，按 30/40/30 加权约 $84，比现价低 12%。立场维持谨慎、中确信。三季度收入 $980.8M，GAAP 经营利润 $50.4M，但其中 $325.1M 是非经常性战略合作收入，扣除后经营结果约 −$275M。微软新泽西剩余产能推到 2027 年二季度，“微软或 Meta 放量延迟”这条降级条件的微软部分已在 11 月 12 日满足；按现价重算的差距不足以支持改变立场。资本开支指引为 2026 年约 $27B、2027 年 $40B–$45B，9 月 30 日净金融债约 $5.3B。更正：7 月的 $41.6B 市值少算约 25%，3 月 31 日租赁前净现金约 $0.8B，不是约 $5B。</description>
+    </item>
+    <item>
+      <title>Vertiv 深度研究报告 - AI 数据中心电力与散热的卖铲人（建设速度仪表盘） / Vertiv Deep Research Report - The Power &amp; Cooling Pick-and-Shovel of AI Data Centers (Buildout Dashboard)</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=vertiv-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=vertiv-2026#vertiv-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 重新估值：维持谨慎、中确信。按 12 月 24 日收盘 $185.55（较 8 月锚点 $292.43 低 36.5%）重建估值，市值 $71.4B，扣除收购 UIG 付款后备考净债务 $0.67B，EV $72.1B；前瞻倍数由约 43.6x 降到 26.0x。三年情景（20/50/30）为牛市 $419、基准 $321、熊市 $149，加权 $289，年化 +15.9%；8 月假设套用新指引为 +25.7%，差别来自去掉倍数扩张和更差的熊市。8 月转为谨慎的估值理由在现价下已不成立，但上调条件没有全部满足：调整后营业利润率和倍数回落两部分满足，订单和 backlog 方向向好但公司没有给出 Q3 的 book-to-bill 或余额，份额没有找到可证实的数据。经营强：Q3 2026 净销售额 $4,313M（+61%），调整后营业利润率 25.2%，有机订单增长逾 100%，FY2026 调整后 EPS 指引升到 $7.10–7.20。风险是客户现金变紧（Amazon 滚动十二个月自由现金流 −$42.4B），熊市情景亏 20%。</description>
+    </item>
+    <item>
+      <title>CoreWeave 深度研究报告 - AI 建设的风险锚：真实需求还是杠杆与循环融资？ / CoreWeave Deep Research Report - The AI Buildout's Risk Anchor: Real Demand or Leverage &amp; Circular Financing?</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=coreweave-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=coreweave-2026#coreweave-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 重新估值（价格 $57.05，2026-12-24 收盘；财务数据截至 2026-09-30）：普通股等价 617.5M 股，市值约 $35.2B，计入 12 月发行后净金融债约 $40.4B，含经营租赁的净义务约 $59.1B。三个情景折到今天每股约 $119、$71、$27，按 20/40/40 加权约 $63，比现价高约 10%，不再显示负的预期差。这与立场方向相反；立场不动，是因为升级条件没有满足。基准沿用现价隐含的 6.7 倍 EV/EBITDA（稀释股数、2026 年末净债）。结论对倍数很敏感：三个情景都低 0.25 倍，加权值就等于现价；低 0.8 倍约 $44。三季度收入增速快于 backlog，前两大客户占比降到 54%，但普通股等价比 9 月 30 日多 11.4%，流动性当季下降。降级条件中“收入落后 backlog”一项按字面成立，但差距在收窄。立场维持 bearish-avoid、中确信。更正：7 月的市值 $33.1B 和 EV $66.0B 漏掉了 B 类股，应约为 $40.8B 和 $73.7B。以下为历史更新，其中关于估值沿用 7 月口径的说法已被本次取代。 CoreWeave 子公司 12 月 11 日签订 DDTL 4.5 信贷协议。延迟提款额度为 43.47 亿美元，SOFR 贷款利率为日复利 SOFR 加 300 个基点，可提款至 2027 年 9 月 30 日，2032 年 12 月 11 日到期。公司 12 月 14 日披露，按当时一个月 SOFR 并计入发行折价，隐含收益率约 7.4%。 额度用于履行客户合同所需的资本开支。额度和定价已有原文证据，实际提款和 24 个月偿债压力仍待核对。 2026-12-07：12 月 7 日初步招股补充文件披露，拟发售 700 万股 A 类普通股和 4,300 万份预付认股权证，每份配一份可分离认股权证。以 5,000 万份组合、每份 60 美元复算，毛募资约 30 亿美元，发行人预计净筹资约 29.604 亿美元，未计行权款。文件还披露拟议延迟提款定期贷款金额最高约 43 亿美元，仍取决于正式文件。公司称 9 月末后签订的短期算力合同约为三至六个月，单位功率年化收入约每兆瓦 4,000 万美元。 文件明确了潜在融资来源和部分合同条款，交割、可立即动用资金、托管释放及贷款定价仍待核实。按兆瓦计算的年化收入无法确定可比 GPU 租金或利用率，现有融资条款也不足以完成 24 个月偿付压力检验。 2026-11-28 监测更新（证据日 2026-11-12）：三季度 10-Q 列示截至 2027 年末计划偿还的债务本金 134.07 亿美元、已计入租赁负债的经营及融资租赁未折现付款 33.33 亿美元（均按 2026 年余下期间和 2027 年金额加总）。2028 年只给出全年到期金额，原 24 个月偿付压力测试仍为 unclear。以下为历史更新。 2026-11-16 Q3 10-Q 事实更新（证据日 2026-11-12）：2026-11-12 提交的 Q3 10-Q 附注 2：截至 2026-09-30 的三个月，客户 A 占收入 24%、客户 B 占 30%，其余客户均不足 10%；前两大合计 24%+30%=54%，低于原触发条件约三分之二。九个月 A/B 为 33%/26%，不得与单季混用。申报明确 A-D 标签可能代表与以前期间不同的客户，不据此把 A/B 指认为微软、OpenAI 或 NVIDIA，也不按字母追踪同一客户。按原条目合取条件，集中度腿已明确不满足，故 reading=within；这不等于证明 NVIDIA 兜底已取消，也不关闭循环融资风险或其他未知腿。 同份 10-Q 附注 2 披露 2026-09-30 未履约 RPO $132.3B，其中 36% 预计在截至 2028-09-30 的头 24 个月确认、38% 在第 25-48 个月、余量在第 49-86 个月确认；RPO 不等于公司口径 revenue backlog。季度内因合约变为可取消，期初递延收入中的 $1.9B 被重分类至其他流动负债中的客户负债；这不是已发生退款、已取消订单或已确认收入的证明。原触发条件要求的供应商兜底/单一客户订单占比仍未由这张收入集中度表或附注 14 的关联交易披露闭合，real-demand-vs-financing 维持 unclear；不能仅凭 backlog/单季收入比率收窄认定转化改善。 此项更新取代 11-11 记录中“等待 Q3 10-Q 集中度/RPO”的状态。其余监测项仍保留各自证据日；到期结构与 GPU 寿命压力模型未在本包重建。估值仍锚定已发布的 2026-07-30 历史口径，当前资本与财务分母待 Mode B；已发布立场及确信度不变。 以下为原时点历史记录：2026-11-11 更新（Mode A 事实增量，无估值重锚；据 2026-11-10 的 8-K Item 2.02 与 Ex 99.1）：2026 年三季度收入 $3,661M（环比 +42.2%、同比 +168.2%），公司口径 revenue backlog 约 $132.5B（6 月约 $104B），约为单季收入 36 倍（二季度约 40 倍，推算）；营业利润 $207M、利息净支出 $846M（二季度 $640M）、净亏损 $709M。资产负债表债务账面值合计 $46,873M（推算；与 Q2 10-Q 的本金口径 $35.6B 不完全可比）、经营租赁负债 $18,697M、现金 $4,122M；FY2026 收入指引上调至 $13.0–13.3B，资本开支指引 $37–39B。Q3 10-Q 截至采集时未提交，客户集中度与到期表待核；三条监测读数维持 unclear，revenue-quality-circularity 未更新。估值未重算，立场与确信度仍为下述 2026-07-30 收盘 $73.90 的完整裁定。2026-08-13 监测更新：CoreWeave 2026 年二季度收入 $2,575M（同比 +112%），RPO $103.7B、公司口径 revenue backlog 约 $104B；总有息负债 $35.6B、经营租赁负债 $16.3B、现金 $5,524M。客户集中度明显下降，前三大客户占收入 36%／26%／10%，去年同期为单一客户 71%。收入转化改善，但 backlog 仍约为单季收入 40 倍，且 NVIDIA 需求兜底在本次申报中未被重述，因此 real-demand-vs-financing 严格判为 unclear。此次仅更新监测事实；未重算估值，bearish-avoid／中确信仍沿用 2026-07-30 收盘 $73.90 的完整裁定。</description>
+    </item>
+    <item>
+      <title>Arista Networks 深度研究报告 - AI 集群开放以太网 fabric 的系统软件卖铲人 / Arista Networks Deep Research Report - The Open Ethernet Fabric of AI Clusters</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=arista-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=arista-2026#arista-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 重新估值：维持中性观察、中等确信。按 12 月 24 日收盘 $234.54（较 7 月锚点 +37.1%），市值 $296.3B、企业价值 $282.0B，为 TTM 收入的 23.7x（7 月 20.9x）。30/50/20 情景为牛市 $298、基准 $220、熊市 $111，加权 $222（−5.4%）；加上累计自由现金流为 $237（+1.2%）。这里基准按 12x 收入退出，比 7 月更严格，没有新事实支持；按 7 月基准的十几倍（15x）退出，加权为 $248（+5.8%），所以结果的正负取决于退出倍数。按 12x 收入退出和 8% 回报，现价需要 2029 年收入约 $29.9B，即从 2026 年起每年增长 30.8%，基准为 28%。7 月的输入配同一组假设为 $163，比现价低 30.5%；基准按 15x 退出为 $182（−22.3%）。Q2、Q3 的收入和非 GAAP 营业利润率都高于指引，Q4 指引为收入 $3.9–4.0B、非 GAAP 营业利润率 48–49%。上调条件有两部分没有得到证明：开放以太网在 AI 后端的份额没有数据；Q2 10-Q 称大型终端客户的销售占比上升，但没有给出百分比，Q3 10-Q 则把产品毛利率下降主要归因于产品成本上升。下调条件没有一条得到证实。 2026-11-05 — Q3 2026 10-Q（0001596532-26-000254，2026-11-04 申报）：风险因素只重述年度客户占比（两家终端客户 2025 年 26%／16%），所读章节没有季度客户占比；Americas 收入占比 81.4%（上年同期 79.8%）；不可撤销采购承诺 $11.4B，其中 $9.3B 预计 12 个月内到货。 2026-11-04 — Q3 2026（季度截至 2026-09-30；8-K Ex 99.1，2026-11-03）收入 $3,657.6M（同比 +58.5%、环比 +20.5%），指引约 $3.3B；GAAP／非 GAAP 毛利率 63.6%／64.0%，GAAP／非 GAAP 营业利润率 44.9%／49.1%；GAAP／非 GAAP 摊薄 EPS $1.22／$1.20（GAAP 含战略投资收益 $134.5M，非 GAAP 已剔除）。递延收入合计 $6,839.5M（流动 $5,102.2M＋非流动 $1,737.3M，2025-12-31 为 $5,372.4M）；前九个月经营现金流 $3,977.4M。Q4 2026 指引：收入 $3.9–4.0B、非 GAAP 营业利润率 48–49%、非 GAAP 摊薄 EPS $1.26–1.30。 该次更新当时未改估值，已由 2026-12-28 重新估值取代。</description>
+    </item>
+    <item>
+      <title>康宁 深度研究报告 - AI 基础设施的光连接卖铲人 / Corning Deep Research Report - The Optical-Connectivity Pick-and-Shovel of AI Infrastructure</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=corning-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=corning-2026#corning-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 重新估值：维持中性观察、中确信。12 月 24 日收盘 $107.11，较 7 月锚点低 20.8%。市值 $923 亿，净债务 $56.6 亿，EV $979 亿；按 2026E 核心 EPS $3.38（九个月实际加 Q4 指引中点）为 31.7 倍，按本站 2027E $4.36 为 24.6 倍。旧预期 $3.12 / $3.86 在新价格下为 34.3 倍 / 27.7 倍，现已停用。2027 年底情景价值：牛市 $167、基准 $118、熊市 $50，按 30/40/30 加权 $112.5，加股息比现价高 6.1%。Q3 核心营收 $50.81 亿（+19%），光通信 $23.79 亿（+44%），$200 亿年化运行率提前一个季度达到；太阳能亏损 $700 万，玻璃创新销售下降 3%。上调条件五个部分有四个成立，Q4 光通信增速还没有公布；下调条件没有一项成立。</description>
+    </item>
+    <item>
+      <title>GE Vernova 深度研究报告 - AI 电力侧的卖铲人与燃气轮机超级周期 / GE Vernova Deep Research Report - The Pick-and-Shovel of AI's Power Side and the Gas-Turbine Super-Cycle</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=gevernova-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=gevernova-2026#gevernova-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 重新估值：按 2026-12-24 收盘 $813.74（较 7 月 30 日 −17.1%），2028 年末每股价值为牛市 $1,501 / 基准 $1,093 / 熊市 $469，20/50/30 加权约 $988，累计 +21.4%、年化 +10.1%，预期差由“温和偏负”变为大致平衡。企业价值约 $203.2B，为 10 月指引中值 2026E 调整后 EBITDA $6.58B 的 30.9x；7 月假设只换新价格为 36.1x。结论最依赖期末倍数：基准由 22.5x 降到 20x，年化回报只有 6.8%。Q3 订单 $29.3B（有机 +96%）、backlog $196.7B、调整后 EBITDA 利润率 15.4%；前九个月经营现金流 $16.7B，营运资本流入就有 $17.0B，主要是客户预付款。Electrification 分部 Q3 数据中心订单约 $1.4B，低于 Q2，按本站解读满足下调条件中的一支（燃气部分未知），但按现价重算的估值不支持下调。$9.0B 收购 Trench 预计 2027 年末交割，已全额扣除。立场和确信度不变，仍为谨慎 / 中确信。下一次检查是 2027-01-27 的 Q4 业绩。</description>
+    </item>
+    <item>
+      <title>NVIDIA 深度研究报告 - AI 计算中枢的高质量与高预期 / NVIDIA Deep Research Report - The AI Compute Hub, High Quality Meets High Expectations</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=nvidia-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=nvidia-2026#nvidia-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 重新估值：按 12 月 24 日收盘 $141.83，NVIDIA 市值约 $3.43T，约为 FY2027E 非 GAAP 盈利的 14.8 倍（本报告测算每股 $9.61）。FY2028 年末牛市、基准、熊市每股 $254.04、$175.75、$80.23，按 20/50/30 加权为 $162.75，较收盘价 +14.7%，年化 +13.3%。立场维持偏多、中确信。Q3 FY2027 营收 $115.8B，同比 +103%；数据中心 $107.6B，环比 +21%；Q4 指引 $130.0B±3%，仍按中国数据中心计算收入为零。公司预计 FY2028 营收增长约 75%。同时，风险比 7 月更重：10-Q 载明内控存在重大缺陷，多家政府机构正在调查；担保最高总敞口升至 $118.0B；BIS 新规自 11 月 19 日起限制部分远程访问；Broadcom 最近一季 AI 半导体收入同比 +245%。结果对退出倍数敏感，各情景倍数同时低约 1.5 倍，加权回报就降到零。国会 12 月 21 日通过 S. 6088，拟收紧先进芯片对华许可；总统 12 月 27 日称不签署但会让它继续推进，截至 12 月 28 日没有查到它已成为法律的官方记录。黄仁勋 12 月 10 日的书面声明计划对区域云服务商保留 Vera Rubin 系统的所有权，收入确认影响未披露，情景没有计入。黄仁勋 11 月 11 日因违反《行为准则》和《利益冲突政策》辞任，11 月 22 日复任，独立委员会调查仍在进行。</description>
+    </item>
+    <item>
+      <title>Almonty Industries 深度研究报告 - 西方钨供应链稀缺资产的兑现考验 / Almonty Industries Deep Research Report - Western Tungsten Scarcity Asset Execution Test</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=almonty-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=almonty-2026#almonty-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 重新估值：立场由谨慎下调至回避，确信度仍为中。按 2026-12-24 收盘 $9.35（较上次锚点 $16.36 低 42.8%）、284,968,856 股，市值约 $26.6 亿，债务按面值计 EV 约 $27.8 亿，P/S（TTM）约 31.8x、EV/Sales 约 33.2x。改用现金流模型后，牛市、基准、熊市每股 $9.41 / $3.24 / $0.21，按沿用的 30/30/40 加权 $3.88，比现价低 59%，牛市也只与现价大致相当。模型假设实收价约为 APT 的 76%，由公司 7 月的合同新闻稿推算；若用 3 月年度信息表给出的 89% 敏感度，牛市约 $11.11、加权约 $4.78。$9.35 要求 APT 连续 14 年保持约 US$2,650/MTU，且产量和成本达到计划；CEO 12 月 20 日给出的报价是 US$2,765。sangdong-ramp 由 unclear 改为 breached：3 月 19 日提交的年度信息表安排第 1 年（实际为 2026 年）处理 574.3 千吨矿石，而选矿厂 6 月才投料，到年底即使全程满负荷也只有 462 千吨。公司 8 月预计三季度完成试车，实际到 12 月才宣布结束。这是本站对申报排产表的解读，公司没有把它称为指引；此前“从未公布计划”的说法有误。原下调条款有一条因此满足，其余各条不满足或无法判断；重算的加权价值也远低于现价，所以下调立场。反方理由是缺口目前是时间上的，结果主要由 APT 假设决定。三季度收入 C$41,889 千元，99.7% 来自 Panasqueira。公司与 DRAG 就到期未还的票据和可转债打官司，内部控制仍然无效（以前年度已有的问题）。Panasqueira 的两份主要销售合同分别于 2026-12-31 和 2027-01-31 到期，在读过的文件里没有找到续签公告。11 月 17 日称打算在韩国交易所上市，待审批，没有说明是否发行新股。以下为历史记录，其中关于读数不明确、没有公布计划、沿用 8 月估值口径、立场不变或等待重建的说法均已被本条取代：2026-12-21 Almonty 于 12 月 21 日披露，截至 12 月 18 日晚，Sangdong 选矿厂已连续七天全天运转，试车结束。管理层称处理速率约为设计水平的 55%，完整设计速率为每小时 90 吨。精矿约含 58% 三氧化钨，目标为 60%。 连续运行确认了此前待核的运营节点。设计水平的 55% 对应约每小时 50 吨，仅是按管理层披露推算的速率。回收率、单位现金成本、实际交付及与同口径爬坡计划的对照仍待披露，原监测读数仍不明确。 此前披露：2026-11-22 经营监测：Almonty 管理层称 Sangdong 水处理仍制约连续运行，替换压滤机已到场。安装与持续运行尚待确认，放量读数维持 unclear。 Almonty 11 月 12 日的三季度 MD&amp;A 和报表披露，当季按加权均价 16.58 美元回购并注销 2,914,739 股，季后又回购并注销 703,053 股。公司披露的在外股数由 6 月末 288,109,013 股降至 9 月末 285,670,318 股，环比净减 2,438,695 股（0.85%）。 历史估值沿用报告注明的口径。已发布的立场及确信度维持原值。 2026-11-16 事实补充（证据日 2026-11-12）：2026-11-12 Q3 MD&amp;A 引述欧洲 APT 市场报价：2026 年 9 月末 US$2,800/MTU，11 月 6 日约 US$2,650/MTU，按两端点自算约 -5.4%。同稿亦以年初 US$862.5 为基准描述全年上涨，不能把年内上涨等同于 9 月后未回落；业绩稿的 Q3 平均价 US$2,800 不与 11-06 单日报价混比。本项旧“公开报价上涨，故 within”的当前含义由此取代：端点回落已有证据，但该跌幅是否使历史估值前提失效未获当前项目经济与估值桥验证，按原完整条件改为 unclear。报价是发行人引用的第三方 MB 市场读数，不是 Almonty 实现单价；没有借此改任何估值或立场，也不宣称 US$400 的另一独立下调门槛已触发。 以上仅为指定监测项的事实更新。下文旧期事实按其原日期保留，不代表已核实所有监测项为当前期；估值沿用已发布的 2026-08-17 历史锚，当前资本及财务分母待 Mode B，已发布立场及确信度不变。 历史摘要：2026-11-16 经营事实更新（证据日 2026-11-12）：2026-11-12 发行人三季度业绩稿披露，Sangdong 于 2026 年 9 月产出首批钨精矿；季后首个精矿集装箱在釜山港装载、拟运往海外客户。装载不等于已交付、已确认收入或已回款。同日 MD&amp;A 的项目章节仍称选矿厂在 2026 年四季度处于试车与爬坡，二期在一期运行及市场条件允许下可能于 2027 年完成。对照“矿山未按计划放量”原触发条件，首批产出和装载尚不能证明按计划达产，所核项目段没有可比季度爬坡计划、绝对产量或单位现金成本，sangdong-ramp 维持 unclear。 本次仅更新经营里程碑，不前移历史估值锚。估值仍沿用已发布的 2026-08 历史口径；当前股本、现金债务与财务分母待 Mode B 重建。已发布立场及确信度不变。除另列的钨价监测更新外，其他监测项保留各自原证据日，未认证为三季度当前读数。 以下为历史记录：2026-08-18 立场重锚：ALM 于 2026-08-17 收于 $16.36，较 2026-07-30 锚点 $11.67 上涨 40.2%。按 288,480,750 股（MD&amp;A 日期 2026-08-11，含 CDI）重算：市值约 $47.2 亿；TTM 收入 C$85,803 千元（约 US$6,180 万，按 2026-08-14 USD/CAD 1.3875），P/S（TTM）约 76x；按可转债面值口径净债务约 US$6,100 万，企业价值约 $47.8 亿、EV/Sales 约 77x（IFRS 账面口径为净现金 US$2.909 亿、EV 约 $44.3 亿、约 72x）。倍数温和上升（约 66x → 约 76x），因为二季度收入把分母顶了上去——但分部附注（附注 16）显示这笔收入几乎全部来自 Panasqueira：二季度 Sangdong 分部收入仅 C$64 千元、Panasqueira C$42,925 千元；上半年 Sangdong 收入 C$120 千元、资本开支 C$44,794 千元。溢价买的是 Sangdong，而 Sangdong 迄今确认的收入接近于零。维持谨慎／中确信：升级条款为合取且「产能利用率与现金成本」无披露，降级条款为析取且无一条触发（APT 约 US$3,087/MTU 远高于 $400 门槛，2026-08-17 董事会转为授权最多 US$3 亿回购而非增发）。历史财务口径为 Q2 2026；本次只增加 Q3 经营里程碑。</description>
+    </item>
+    <item>
+      <title>IGV 深度研究报告 - Software-mageddon后的软件行业ETF抄底机会？ / IGV Deep Research Report - A Buying Opportunity After the Software-mageddon?</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=igv-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=igv-2026#igv-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 重新估值：按 12 月 24 日收盘价 $104.87，30/40/30 情景加权每份额 $104.78（牛市 $142.33、基准 $107.79、熊市 $63.23），到 2028 年末年化约为零，低于 8% 门槛 8.0 个百分点；10 月的假设在同一价格下为 +2.9%。更新后的 CY2027 一致预期，本次没有取得可引用的来源，新网格改从最大 18 家软件持仓自己的业绩和指引出发（占权重 77.17%，外推到 100%）：现价为 CY2026 调整后盈利的 27.5 倍、最近四季 GAAP 盈利的 39.2 倍。11 月 17 日至 12 月 16 日有 13 个有记录的收盘价低于 $98.24，按 10 月的 EPS 计算低于 30 倍；上调条件还要求 EPS 未下降 5% 或以上，这一部分无法核对，所以当时条件是否成立未知。现价已回到 32.0 倍。五家席位制公司本季只有 Intuit 一家下调全年收入指引，“两家或以上”的下调条件不成立；Adobe 的 FY27 首次指引显示增速放慢，但不算下调。前 10 大持仓 61.77%（PLTR、PANW、ORCL 居前），名单内加密资产关联持仓 2.34%。立场维持谨慎、中确信。</description>
+    </item>
+    <item>
+      <title>Hims &amp; Hers 深度研究报告 - 增长质量与GLP-1监管考验 / Hims &amp; Hers Deep Research Report - Growth Quality and GLP-1 Regulatory Test</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=hims-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=hims-2026#hims-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 重估：按 2026-12-24 收盘 $13.26 重建估值，30/40/30 网格加权每股 $25.82，至 2028 年底年化 +39.3%；10 月的经营假设在新价格下重算为 $32.34、年化 +55.8%。立场仍为 bearish-avoid（回避）/ 低确信度，与网格方向相反：回到谨慎的条件没有满足（Q3 GAAP 毛利率 57.19%，要求 62%；订阅用户与指引两项从 Q4 2026 开始检验），按 2026-11-09 的申报和此后读到的公开信息，进一步不利检查也没有一条命中。FTC 案有新进展：11 月 10 日五个州加入并提交修订诉状，原告方州份增至七个；据 Law360，公司 11 月 24 日再次申请驳回，现在的听证日期没有核实。公司 Q3 起修订了调整后 EBITDA 的定义；不加回新增的汇兑损失和其他非经常性项目，Q3 为 $72.7M，公司列示 $82.4M。市值 $3,108.3M，窄口径企业价值 $3,798.6M，为 FY2026 收入指引中值的 1.21 倍、调整后 EBITDA 中值的 14.2 倍。Q3 自由现金流 $26.0M 含按摩根大通协议出售应收账款收到的 $433.3M。退出倍数 −3 倍、增速 −5 个百分点、利润率 −2 个百分点同时发生时，年化降到 +3.8%。 2026-12-28 补录：11 月 4 日，Andrew Huberman 出任第十名董事，董事会认定其不独立；子公司另与 Huberman 及其共同持股的 Scicomm Media 签有付费顾问和播客广告协议，固定现金合计每年 $8.5M（推算）。11 月 6 日，Hims &amp; Hers 与礼来宣布一项协议，在平台上取得处方的合资格患者可按任何患者都适用的同一自费价购买 Zepbound（替尔泊肽，每月 $299 起）和 Foundayo（orforglipron，每月 $149 起），药品直接寄到家。公告写明，公司从未提供礼来 GLP-1 的复方仿制品，并承诺今后也不提供。公告没有给出收入分成、最低采购量或预期用户数。11 月 18 日，公司推出新专科 Peptides+（随 Care+ 会员提供），经临床问诊后可为合资格用户开具最多五种产品：Sermorelin、NAD+、谷胱甘肽、维生素 B12 和 L-肉碱。这些产品在美国复方配制，由美国持牌药房发出；公司称将在符合监管标准的前提下再加入 BPC-157 和 TB-500。公告没有给出价格或收入贡献。这给公司增加了一条复方药业务，监管变化的影响面也随之扩大（这是本报告的解读）。12 月 18 日，Hims &amp; Hers 上架 Novo 新获 FDA 批准的减重药 Glemway（司美格鲁肽加 cagrilintide），面向符合条件的用户，预计 1 月初开始发货；公司称这是双方战略合作的一部分。自费药价每月 $149 起，只含药（须有处方）；用户须持有有效的 Care+ Weight Loss 计划才能拿药（首月 $39，之后每月 $149 自动续费）。公告没有给出收入分成、预期用户数或收入贡献。发货 1 月才开始，本报告预计对毛利率和订阅用户的影响要到 Q1 2027 及以后的财报才能较完整地看到。 2026-11-19 立场复核：由 cautious 下调至 bearish-avoid（回避）/ 低确信度。2026-10-02 发布的降级条件为析取式，其中两腿被 Q3 2026 业绩逐字命中：GAAP 毛利率 57.19%（推算；公司列示 57%）低于 62%，期末订阅用户由 289.1 万降至 278.8 万（−3.56%）。其余各腿：收入 $890.373M、调整后 EBITDA $82.4M 均高于 Q3 指引下限（未命中）；现金及短期投资 $712.221M 高于 $500M（未命中）；循环信贷季末无未偿借款，但 10-Q 显示年内曾动用、日期未披露，旧“动用”腿无法判定；FTC 无初步禁令、计提约 $60M（未命中）；10-Q 未披露 DOJ 起诉、新的点名公司的 FDA 正式执法或 Novo 再诉（未命中，依 10-Q）。2026-10-01 网格（$29.30 锚点，加权每股 $32.60）当时未重算，不作为维持理由；2026-11-18 收盘 $17.05，较锚点 −41.8%。回到 cautious 须同一季度同时满足：GAAP 毛利率回升至 62% 或以上、订阅用户环比增长、收入与调整后 EBITDA 均不低于该季指引下沿（Q4 2026 为 $875M、$70M），且同季未命中下调栏任一腿。 2026-11-10 更新（Mode A 事实增量，无估值重锚）：Q3 2026 收入 $890.4M（同比 +49%），GAAP 毛利率 57%、订阅用户环比降至 278.8 万，已发布下调触发的两条析取腿命中；FY2026 调整后 EBITDA 指引下调至 $257–277M。估值当时仍为下述 2026-10-02 口径，没有重算。2026-10-02 立场补录（历史，按 2026-10-01 收盘 $29.30 重锚）：谨慎、低确信。Q2 2026（2026-08-10 的 8-K 与 10-Q）收入 $753.2M（同比 +38%）、订阅 289.1 万（+19%），但毛利率降至 64%、净亏损 $86.3M、单季自由现金流 $(68.2)M；FY2026 指引收入 $31-33 亿、调整后 EBITDA $275-325M。按 233,313,413 股计市值 $6,836.1M，窄口径企业价值 $7,397.6M（可转债本金 $1,402.5M 扣现金与短期投资 $841.0M）＝ FY2026 收入中值 2.31 倍、EBITDA 中值 24.7 倍；计入 Eucalyptus 递延与或有对价 $866.0M 后为 $8,263.6M。30/40/30 情景网格加权每股 $32.60，至 2028 年底年化 +4.9%，低于 8% 门槛；反推在 15 倍退出下需收入年增约 24.5%，快于管理层 2030 目标隐含的约 19.4%。确信度低：退出倍数 +3 倍即升至 +14.1%。2026-10-02 同步更正：Novo 已于 2026-03-09 撤诉，公司 3 月转向品牌 GLP-1，FTC 诉讼已计提约 $60M。</description>
+    </item>
+    <item>
+      <title>Salesforce 深度研究报告 - CRM霸主的AI转型与估值重估 / Salesforce Deep Research Report - CRM Leader's AI Transformation and Valuation Reset</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=salesforce-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=salesforce-2026#salesforce-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 重新估值：立场维持看多、确信度中。按 2026-12-24 收盘 $156.67（较上次锚点 $252.05 低 37.8%）、约 7.96 亿股，市值约 $1,247.1 亿，EV 约 $1,566.8 亿，计入 11 月完成的 Listen Labs 收购后约 $1,585.8 亿。剔除投资收益的核心 EPS 为 $13.85，核心 Forward P/E 为 11.31x；FCF yield 为 11.58%。FY2028 三种情景为每股 $128 / $213 / $292，按 35/45/20 加权 $199，比现价高 27%。上行空间大多来自倍数回升：三档倍数降到 8x / 11.3x / 14x 时，加权只高 4%。FY2027 Q3 营收 $116.30 亿（+13%），cRPO $336 亿（+14%，已含 Contentful 和 Fin，8 月约 14% 的指引不含这两家），GAAP 经营利润率 22.8%（上年 21.3%），但剔除重组费后为 23.5%，上年 23.9%；全年自由现金流增速指引维持约 4–5%。按报告口径，上调确信度的四个条件都已满足，而公司的 Q4 cRPO 增速指引约 9%，低于下调条件里的 12%，全年指引又隐含 Q4 GAAP 经营利润率约 15.8%，低于上年同期的 16.7%。Informatica 从 Q4 起进入同比基数，可能解释很大一部分放缓。是否调整确信度另行裁定。更正：2026-01-31 公司已有净债务 $48.74 亿，不是旧版所说的净现金；2026-10-31 净债务为 $319.69 亿。Braze 和 Cresta 尚未交割，没有计入。</description>
+    </item>
+    <item>
+      <title>Amazon 深度研究报告 - AWS 建设速度与现金吸收的需求仪表盘 / Amazon Deep Research Report - Demand Dashboard for AWS Buildout Velocity and Cash Absorption</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=amzn-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=amzn-2026#amzn-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 重新估值：按 2026-12-24 收盘 $274.21（较 7 月 30 日 +16.4%），牛市 $345–385 / 基准 $280–310 / 熊市 $180–195，30/40/30 加权约 $284，比现价高 3.5%；7 月假设只换新价格为低 5.6%。正的差距全部来自首次计入的 Anthropic 和 OpenAI 股权，不计入时约 $263，比现价低 4.0%。Q3：收入 $201.944B（+12%），营业利润 $28.076B；AWS $45.984B（+39.3%），利润率 38.7%；履约义务约 $578B。TTM 自由现金流降至 −$42.357B，长期债务升至 $173.125B，12 月又发行 $13.0B 可转债。公司维持 2026 年约 $220B 的现金资本开支，并预计 2027 年明显增加；上调和下调触发条件都没有成立。本站基准假设自由现金流 2026 年末约 −$40B、2027 年约 −$50B；若长期债务继续增长，下调条件最早在 Q4 现金流量表公布时就可能成立。立场和确信度不变，仍为偏多 / 中确信。</description>
+    </item>
+    <item>
+      <title>Spotify 深度研究报告 - 全球音频科技平台的盈利转型与估值再评估 / Spotify Deep Research Report - The Global Audio Tech Platform's Profitability Transformation and Valuation Reassessment</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=spotify-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=spotify-2026#spotify-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 重新估值，立场由 constructive 下调至 neutral-watch（中性观察），确信度仍为低：按 2026-12-24 收盘 $621.60（较 10 月 1 日 +26.5%）和 ECB 1.0695，市值 $127,754.6M、企业价值 €110,016.7M，为 TTM 营业利润 €2,743M 的 40.1 倍，报告净利的 40.4 倍（正常化 53.8 倍），FCF 收益率 2.67%。30/40/30 情景为牛市 $846.09 / 基准 $620.56 / 熊市 $334.26，加权每股 $602.33，到 2028 年底年化 −1.6%，低于 8% 门槛；10 月的假设只换新价格也只有 +1.7%。增速、利润率、退出倍数和权重都没有改。“EV / TTM 营业利润高于 35 倍”这一下调条件已满足：10 月 22 日 Q3 业绩当天收盘已越线，10 月 30 日以后本站记录的每个收盘价都在线上；其余下调条件没有成立。Q3 2026：营收 €4,969M（+16%，恒定汇率 +14%）、毛利率 33.0%、营业利润 €672M、FCF €735M、Premium 3.06 亿、MAU 7.88 亿。Q4 营业利润指引 €820M，未计入 €40M–€45M 重组费用。没有调得更低，因为加权回报接近零、经营达到或略高于指引，并且公司有净现金。</description>
+    </item>
+    <item>
+      <title>COPX 深度研究报告 - 铜超级周期的杠杆化敞口 / COPX Deep Research Report - Leveraged Exposure to the Copper Supercycle</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=copx-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=copx-2026#copx-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 重新估值：COPX 于 12 月 24 日收于 $61.24，比 7 月 30 日锚点低 23.0%。30/45/25 情景表给出牛市 $79.6、基准 $60.9、熊市 $44.8，加权 $62.5，12 个月 +2.1%（不含分派），偏斜由“为正”改为大致持平；立场由偏多下调至中性观察，中确信。同期 COMEX 铜价跌 15.4% 至每吨 $12,026；按 1.5 倍盈利弹性假设，这基本解释了跌幅，COPX 仍约为现货铜价口径盈利的 14.7 倍，没有变便宜；弹性取 1.2 时从 15.1 倍降到 14.2 倍。反方理由：澳大利亚工业部和智利铜业委员会预计 2027 年铜均价 $13,483 和约 $13,117，对应 +14% 到 +19%。Cochilco 汇总的三大交易所库存 12 月 24 日为 1,125,163 吨，比 7 月 24 日多 14.2%；四个阶段读数逐次升高，本站据此认为原下调条件“库存持续上升”已满足；若要求每周不间断上升，则不满足。没有找到白宫或联邦公报关于精炼铜关税决定的原文，公告中的潜在起征日是 2027 年 1 月 1 日。基金净资产 $44.6 亿，份额约 7,336 万份，比 4 月 30 日少约 16%；持仓 41 项，第一大为必和必拓 5.74%，费率 0.65%。</description>
+    </item>
+    <item>
+      <title>PayPal 深度调研报告 - 2025-2026年度分析 / PayPal Deep Research Report - 2025-2026 Analysis</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=paypal-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=paypal-2026#paypal-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 重新估值：按 12 月 24 日收盘 $57.17，PayPal 市值约 $47.5B，为 TTM 非 GAAP 盈利的 10.59 倍。30/40/30 情景加权每股 $69.22（牛市 $99.64、基准 $67.96、熊市 $40.48），到 2028 年末年化 +9.9%，高于 8% 门槛但余量很薄：各情景退出倍数同时低 1 倍就降到 +4.6%。回报下降主要因为管理层 10 月 27 日在电话会上口头表示，目标是 2027 年非 GAAP EPS 增速与今年相近（约 +5.5%），不是正式指引。“基准路径未上修时收盘价高于 $60.13”这一下调条件已在 11 月 4 日满足（收于 $60.20），现价已回到线下；同一套假设按 $60.20 计算年化约 +6.8%。下调立场还要求按现价重算的年化低于 8%，这一点不成立，所以本次立场维持偏多、低确信。Q3 线上品牌结账披露增速 +1%，正好在下调线上，未四舍五入的数字没有找到；Venmo TPV +14%；非 GAAP EPS $1.45；FY2026 EPS 指引上调至约 $5.60。10-Q 新披露 FTC 在 9 月就金融产品营销、收费和购买保障发出民事调查令。人事方面：Claire Bramley 将于 2027 年 2 月 3 日接任 CFO，Brian J. Lee 已于 11 月 30 日加入董事会，Meron Colbeci 将于 2027 年 1 月出任首席产品官。Q4 业绩与 FY2027 指引定于 2027 年 2 月 2 日。</description>
+    </item>
+    <item>
+      <title>金盘科技深度研究报告 - AI电力设备的高估值兑现考验 / Jinpan Technology Deep Research Report - AI Power Equipment Execution at a Demanding Valuation</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=jinpan-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=jinpan-2026#jinpan-2026@2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-28 重新估值：维持中性观察、中确信。按 12 月 25 日收盘 47.88 元（比 7 月锚点低 25.5%），25/45/30 加权每股价值 55.2 元（+15.4%），沿用 7 月权重为 56.7 元（+18.4%），基准 P/E 降到 25x 时为 51.0 元（+6.6%）；悲观情景 28.8 元（−40%）。滚动十二个月 P/E 30.7x。前三季营收 61.04 亿元（+17.52%），归母净利 5.44 亿元（+12.02%），数据中心收入 23.98 亿元（+146.24%），9 月末在手订单 113.00 亿元（+62.70%）。应收账款同比 +17.83%，与营收增速接近；经营现金流只有归母净利的 16.68%。SST 只有一个没有金额的原型系统项目中选，没有找到大额订单的披露。同时更正 2024 年经营现金流为 −3,698.13 万元，2024 年末应收账款为 26.76 亿元。</description>
+    </item>
+    <item>
+      <title>Reddit 深度研究报告 - 变现驱动增长与搜索流量依赖的压力测试 / Reddit Deep Research Report - Monetization-Driven Growth and the Search-Referral Dependency Stress Test</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=reddit-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=reddit-2026#reddit-2026@2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-27 事实更新：公司发布的 Q3 电话会文字稿说，中型市场活跃广告主同比增长超过 50%，但没有给出全部活跃广告主的增速；业绩稿、股东信和 10-Q 也没有这个数字。Q2 为 +70%。因此无法判断总增速是否低于 +30%，一个季度没有给出也不能说明公司已停止披露。估值、立场和确信度不变。 2026-12-25 事实更新：公司 2026-12-17 发文点名说明 Google 协议的时间：现有协议即将进入最后 120 天，期间条款继续有效，Google 继续付款；双方对话仍在继续。此前 Q3 10-Q 只说，贡献几乎全部授权合同价值的两家合作方，其协议都接近当前期限的尾声，没有点名。12 月的公告没有说是否续签，也没有给出具体到期日。按公告日起算 120 天为 2027 年 4 月 16 日，窗口开始更晚则到期也更晚（本报告推算）。下调条件“Google 协议确认不续签”未满足。 2026-11-27 回购监测：Q3 10-Q 披露回购 669,959 股，期末 A 类与 B 类流通股数合计环比增加 0.41%，两季条件仍待 Q4 期末读数。2026-11-19 立场复核：由 constructive 下调至 neutral-watch（中性观察）/ 低确信度。预先承诺的降级条件“美国 DAUq 连续两个季度环比下滑”随 2026-10-29 Q3 2026 业绩逐字命中：美国 DAUq Q1、Q2、Q3 依次为 5,350 万、5,320 万、5,070 万（Q1–Q3 各季 Exhibit 99.1 业绩稿；Q3 股东信第 3 页亦列出该序列）（环比 −0.6%、−4.7%，同比 −2%；breached），因此翻转。其余降级腿均未触发：Q3 收入 $895.0M（同比 +53%，高于 $860-870M 指引），Q4 收入指引 $1,000-1,030M（中值 $1,015M，高于约 $979.6M 阈值）；Q3 美国 ARPU $13.82（同比 +53%，阈值 +25%）；Q3 调整后 EBITDA $402.3M、利润率 44.9%（上年 40.3%），Q2 亦同比扩张；公司未披露 Google 协议续约或不续约。股东信称 Q3 搜索引流明显下滑、季末加速并延续至 Q4 初，若 10 月趋势持续，Q4 总 DAUq 可能较 1.3 亿下降低双位数百分比；同期美国登录 DAUq 由 2,310 万升至 2,340 万。估值网格不重算：2026-10-01 锚点 $149.53 下的 30/50/20 网格加权每股 $200.44、年化 +13.9%，保留为历史锚点，不作为维持理由；2026-11-18 收盘 $94.09，较锚点 −37.1%。回到 constructive 须同一季度同时满足：美国 DAUq 环比增长且美国登录 DAUq 不低于 2,340 万；收入不低于该季公司指引下沿；美国收入（美国 DAUq×美国 ARPU）同比不低于 +25%。首次覆盖 2026-08-01，立场补录 2026-10-02。</description>
+    </item>
+    <item>
       <title>AAOI 深度研究报告 - AI数据中心光模块高弹性与估值重定价 / AAOI Deep Research Report - AI Data Center Optics High Beta and Valuation Re-Rating</title>
       <link>https://atypicallife.club/invest/research/reports/view.html?id=aaoi-2026</link>
       <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=aaoi-2026#aaoi-2026@2026-12-26</guid>
       <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
       <description>2026-12-25 估值更新：维持回避／低确信。按 12 月 22 日收盘价 $31.65 重建估值，股价较 8 月 21 日估值锚点低 74.6%。企业价值约 $25.8 亿，约为追溯十二个月收入 $747.2M 的 3.45 倍、Q4 指引中点年化收入的 1.60 倍。估值过高不再是主要问题，资金缺口成为主要风险：9 月 30 日约 $955.9M 的未付资本承诺，超过 $605.4M 的现金。公司 11 月 24 日公布的四年期协议中，一家现有大客户承诺 2027 年采购约 $15 亿 800G 光模块，三个情景的收入已据此上调；公告未披露毛利率，客户也没有投入资金。2027 年末情景（30/30/40）加权每股价值 $33.15，累计 +4.7%，低于 10% 的年化要求回报；牛市 $66.47、基准 $33.38、熊市 $7.98。结果对退出倍数很敏感：各情景下调或上调 0.25 倍，分别为 −9.1% 和 +18.5%，后者越过该门槛。承诺额按全额待付现假设；若已付的设备预付款可全部抵扣，加权为 $36.75（+16.1%），同样越过该门槛。Q3 收入 $269.9M 落在指引内，非 GAAP 毛利率 28.7% 低于指引；Q4 指引收入 $385–420M、非 GAAP 毛利率 29.5%–31%。回到谨慎的条件首个检验是 Q4 2026 财报；确信度上调条件目前没有一条命中。12 月 17 日流通股 95,570,279 股，1 月 29 日股东将表决是否把授权股本从 1.2 亿股提高到 2 亿股。</description>
+    </item>
+    <item>
+      <title>AppLovin 深度研究报告 - 增长不再自我复利之后，价格已经打了多少折 / AppLovin Deep Research Report - How Much the Price Already Discounts Once Growth Stops Compounding on Its Own</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=applovin-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=applovin-2026#applovin-2026@2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>按 2026-12-23 收盘价 $496.49 重建估值。10 月情景网格原样不动，加权每股价值 $392.41，年化 −11.0%。换用 Q3 实绩、Q4 指引、9 月 30 日资产负债表和更低的现金转化率后，牛市 / 基准 / 熊市为 $603.33 / $430.85 / $197.74，按 30/40/30 加权 $412.66，累计 −16.9%，年化 −8.7%，低于 8% 门槛，只有牛市情景高于门槛。Q3 收入 $2,184.8M（同比 +55%），Q4 指引中值环比 +8.9%。立场由偏多下调至中性观察，确信度仍为低。变动主要来自价格：股价由 $281.31 涨到 $496.49。圣迭戈县 10 月 5 日的起诉按本报告的解读也满足了一项已发布的下调条件；条件没有界定“监管机构”，此案的财务影响无法估算。</description>
+    </item>
+    <item>
+      <title>AXT 深度研究报告 - 被许可证把守的磷化铟瓶颈 / AXT Deep Research Report - An Indium Phosphide Bottleneck Guarded by an Export Permit</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=axti-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=axti-2026#axti-2026@2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-25 InP 稀缺性重测与估值更新：立场维持观望中性（neutral-watch）/ 低确信。价格锚点仍为 2026-12-23 收盘 $36.60。按 12 月 24 日假设，加权 $45.24、年化 +11.1%；重测后加权 $40.43、年化 +5.1%，低于 8% 门槛。20/45/35 网格：牛市 $91.50 / 基准 $38.06 / 熊市 $14.30。2027 年供给偏紧有合同与预付款支持；2028 年有争议，因为 AOI 已与另一家中国供应商签约，Coherent 也据报道签了意向协议，多家对手计划大幅扩产。通美私募最低额的 2026-12-20 期限已过，截至 12 月 25 日未查到交割、延期或终止公告，结果未知。上调与下调条件均未确认触发；两条价格触发随新网格由约 $38.5 / $50 改为约 $34.5 / $45，其余条件不变。此前：2026-11-02 由 cautious / medium 调整为 neutral-watch / low，当时锚点 $55.06、加权 $58.43、年化 +2.8%。</description>
+    </item>
+    <item>
+      <title>Vistra 深度研究报告 - AI 电力约束的核电与燃气高 beta 仪表盘 / Vistra Deep Research Report - Nuclear and Gas High-Beta Dashboard for AI Power</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=vistra-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=vistra-2026#vistra-2026@2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-25 事实更新：Vistra 12 月 2 日宣布与 Diamondback Energy、Helix Digital Infrastructure 成立合资公司，为西得州 Midland 附近 Bryant Ranch 的数据中心园区供电。一期为 486 MW 模块化燃气发电，另配储能，一家未具名的前沿 AI 实验室已签订正式电力协议，购电期 15 年。三方预计一期合计投资约 $2.3B，目标 2027 年第四季度开始商业运营，供电量预计逐步爬升，持续到 2028 年第二季度；最早 2029 年可能接入最多 800 MW 电网供电。以上时间都取决于开发、许可、施工和商业条件，包括 ERCOT 的 Batch Zero 研究完成。Vistra 负责开发和运营，Diamondback 提供土地和天然气。Vistra 也是 Helix 的创始投资方，因此还通过 Helix 间接参与。公告没有给出购电价格、Vistra 的持股比例和出资份额。 2026-12-21 Vistra 在 12 月 21 日的 8-K 披露，将向 Amazon 供应 Beaver Valley 核电站合计 1,872 MW 的无碳电力、容量和相关属性，期限为 20 年。协议于 2027 年 1 月 1 日开始，并于 2029 年 1 月 1 日达到全量。Vistra 同时披露另一组与 Amazon 和 X-energy 的开发协议，用于评估同址 960 MW 小型模块化反应堆项目的可行性。 长约为既有核电的双边需求提供了证据。新建项目仍处可行性评估阶段，最终投资决定、许可、实际交付和合同价格均待核实。该披露没有提供 Meta 协议的新条款，也没有给出 PJM 容量拍卖价格。 此前披露：Vistra Q3 10-Q（2026-11-09 提交）：截至 9 月 30 日，按六月复核同口径计算的债务类项目减现金为 190.25 亿美元，较 6 月 30 日的 200.73 亿美元下降 5.2%。前九个月经营现金流减含核燃料与 LTSA 预付款的资本开支为 20.11 亿美元，上年同期为 7.22 亿美元。上述为交割前读数。公司于 11 月 5 日用现金及融资工具借款偿还 17 亿美元 Cogentrix 承接债务，收购日余额与补充备考业绩待 2026 年 10-K。交割后杠杆和现金流压力仍待核实。 2026-11-07 — Q3 2026（季度截至 2026-09-30；8-K Ex 99.1 业绩稿，2026-11-06 盘前）GAAP 净利润 $1,140M（上年同期 $652M），含预计在以后年度结算的套保未实现收益 $559M；Ongoing Operations 调整后 EBITDA $2,378M（上年同期 $1,581M，增加 $797M），公司归因于已实现电价与容量价格上升、Lotus 电厂三个月贡献以及 Martin Lake 1 号机组恢复运行。分部调整后 EBITDA：Texas $1,227M（上年 $784M）、East $979M（$719M）、Retail $98M（$37M）、West $76M（$63M）。2026 年指引收窄为 Ongoing Operations 调整后 EBITDA $7.1–7.5B、调整后 FCFbG $4.3–4.7B；首次给出 2027 年区间 $7.7–8.5B 与 $4.3–5.1B。董事会追加 $1.5B 回购授权（剩余约 $2.5B，预计不晚于 2028 年底用完）；2026-11-02 在外流通股约 3.39 亿股。与 Odessa 燃气联合循环电厂签订 20 年、207MW 购电协议（对手方 New Era Energy and Digital）。Cogentrix 收购于 2026-10-30 完成（8-K，2026-11-05 提交）：现金约 $2.2B（已扣除营运资本、所得现金及承担约 $1.7B 债务等调整），另发行 5,000,000 股 Vistra 普通股（约定价每股 $185），取得约 5,500MW 燃气装机。10–11 月 Vistra 赎回全部 $1B A 系列优先股、支付上述约 $2.2B、提满应收账款融资额度并偿还约 $1.7B 承担债务，备考可用流动性由 9-30 的 $8,923M 降至约 $5.4B。业绩稿未说明 2026／2027 指引是否包含 Cogentrix，未附资产负债表，也未提及 Meta 核电 PPA。 估值与立场仍按 2026-07-30 历史基础；Q3 实绩与 Cogentrix 交割后的资本结构待 Mode B 重算，价格、估值数字、立场和确信度本包未更新。</description>
+    </item>
+    <item>
+      <title>SanDisk 深度研究报告 - NAND寡头格局中的AI存储周期暴露 / SanDisk Deep Research Report - AI Storage Cycle Exposure in the NAND Oligopoly</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=sandisk-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=sandisk-2026#sandisk-2026@2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-25 估值更新：维持观望中性／中确信。按 12 月 23 日收盘价 $87.315（一股拆八股后）重建估值，股价比 8 月 17 日锚点（折合 $223.36）低 60.9%。企业价值约 $984.5 亿，股价为 FY2026 非 GAAP EPS 的 9.85 倍、Q2 指引中点年化 EPS 的 3.12 倍。按 12-15 倍计算，当前价格只要求每股可持续盈利 $5.82-$7.28，为 FY2026 平均水平的 0.66-0.82 倍。2027 年末情景（20/50/30）加权每股价值 $113.55，累计 +30.0%；牛市 $212.17、基准 $113.28、熊市 $48.23。若不计未来五个季度产生的现金，回报降为 +9.8%。Q1 FY2027 收入 $110.31 亿、非 GAAP 毛利率 85.1%，均高于指引；Q2 指引收入 $122-126 亿、非 GAAP 毛利率 84.5-85.5%。NBM 剩余履约义务为 $889 亿，第三方抵押品 $128 亿。上调条件尚缺两条：SEC 申报未量化 FY2027 bit 覆盖（公司演示称约一半）；同业 NAND 价格仍在上涨，但扩产计划增加，供给纪律未获证明。两家客户各占 Q1 收入 12%，FY2026 没有客户超过 10%。</description>
+    </item>
+    <item>
+      <title>Oklo 深度研究报告 - 前商业化核能期权与AI电力需求 / Oklo Deep Research Report - Pre-Commercial Nuclear Optionality Meets AI Power Demand</title>
+      <link>https://atypicallife.club/invest/research/reports/view.html?id=oklo-2026</link>
+      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=oklo-2026#oklo-2026@2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2026-12-25 — 按 2026-12-23 收盘 $20.48 重估。以 11 月 4 日在外流通股 195,289,593 股计，股权价值约 $4.00B；扣除 9 月末现金及有价债务证券 $3.131B，企业价值约 $0.87B，计入 10 月释放的 $58.0M 信用证后约 $0.81B。8 月的 $12.6B 情景参考若不变，会高出 215%，但它没有计入时间成本和后续增发，因此已被取代。重建的 2030 年末情景为每股 $70.56 / $28.07 / $7.50，按 20/45/35 加权 $29.37，年化 +9.4%；把 10 个百分点权重从牛市移到熊市则为 +3.0%。维持偏多 / 低确信。首座目标由 2028 年改为 2028–2029 年，时间线监测条件已突破，首堆成本仍未披露。NRC 未列出许可申请，NRC 工作人员了解到，Oklo 打算在 DOE 授权下建成并安全运行后再申请。燃料已有正式合同，仍未披露约束性供电合同。</description>
     </item>
     <item>
       <title>Rocket Lab 深度研究报告 - 现有交付、Neutron 风险与每股资本回报 / Rocket Lab Deep Research Report - Delivery, Neutron Risk and Per-Share Capital Returns</title>
@@ -20,25 +412,11 @@
       <description>2026-12-24 更新（Mode B 交割后重建）：Iridium 已于 12 月 17 日交割，每股对价 $27 现金加 0.4000 股、$1.775B 定期贷款留存均已确认；总现金支出、实际发行股数和合并现金仍未披露，本次按已确认单价和 Iridium 最近披露的 106.158M 股推算。以 2026-12-23 收盘 $57.40、约 722.9M 经济股数计，市值约 $41.5B，交割后示意 EV 约 $42.0B，为合计 TTM 收入约 $1.785B 的 23.5x。20%/50%/30% 牛/基准/熊 2030 值 $90.43/$37.22/$8.76，加权 $39.33、3.82 年年化 -9.42%，低于 8% 参考与 15% 门槛；复核线由 $22.60 改为 $23.00。交割结果与 11 月的假设接近，去掉了成交不确定性，但没有提高每股价值。交割后示意现金约 $1.15B，Neutron 首飞目标仍为 2027 年。维持谨慎、中确信。 https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_8k.htm</description>
     </item>
     <item>
-      <title>AXT 深度研究报告 - 被许可证把守的磷化铟瓶颈 / AXT Deep Research Report - An Indium Phosphide Bottleneck Guarded by an Export Permit</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=axti-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=axti-2026#axti-2026@2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-12-24 Mode B 重锚，立场维持观望中性（neutral-watch）/ 低确信。按 2026-12-23 收盘 $36.60、65,722,351 股（Q3 10-Q 封面），市值 $24.05 亿，净现金 $7.379 亿，企业价值 $16.68 亿，对应 TTM 收入 9.8 倍、Q4 指引年化 4.6 倍。重建的 25/40/35 网格：牛市 $91.50 / 基准 $41.94 / 熊市 $15.97，加权 $45.24，2.02 年年化 +11.1%。股价已低于已发布的约 $50 上调价位，但该条件要求基本面不变；通美私募最低额的 2026-12-20 交割期限已过，截至 12 月 24 日未查到交割、延期或终止的公告，这项前提目前无法确认，因此本次不上调。 历史摘要：流动合同负债从 2026 年二季度末的 $12.078M 升至三季度末的 $82.512M，季度营收从 $47.589M 升至 $73.410M。两项均环比上升，Q3 未出现两者同时下降。Coherent 或 Lumentum 协议是否实际退款或终止仍待核实。 AXT Q3 10-Q（2026-11-12 提交）：通美签署协议，拟以 115,132,900 元人民币收购一家持有北京通州约 69,452 平方米工业土地使用权的公司。发行人将拟收购与未来制造扩产联系起来，未给出交割或投产时间，Q4 收入实绩和 2027 年产能目标仍待核实。 2026-11-16 事实补充（证据日 2026-11-12）：2026-11-12 Q3 10-Q Note 15：2026-09-30 合同负债流动 $82.512M＋非流动 $25.707M＝$108.219M（自算，与表内合计一致；2025 年末 $0.103M）。所列长期协议 RPO 约 $293.5M，预计 2026 剩余期间确认 $15.5M、2027 年 $196.4M、以后 $81.6M，三项合计 $293.5M；合约预付款约 $179.5M，已收约 $92.4M。预付款与全部合同负债范围未对账，不强行相等或指认为某一客户。未用完预付款在协议规定条件下可退，不是已退款/终止证据；该节未给出 Coherent/Lumentum 分户履约及退款状态，原退款/终止腿仍未知，维持 unclear。 以上仅为指定监测项的事实更新。下文旧期事实按其原日期保留，不代表已核实所有监测项为当前期；估值沿用已发布的 2026-10-30 历史锚，当前资本及财务分母待 Mode B，已发布立场及确信度不变。 历史摘要：2026-11-02 Mode B 重锚与立场重裁：观望中性（neutral-watch）/ 低确信，由 cautious / medium 调整。按 2026-10-30 收盘 $55.06、65,573,212 股（Q2 10-Q 封面，Q3 10-Q 未出），市值 $36.10 亿，合并口径净现金 $7.379 亿，企业价值 $28.73 亿，对应 TTM 收入 16.8 倍、Q4 指引年化 8.0 倍、Q4 非 GAAP EPS 中值年化 23.7 倍。Q3 收入 $73.4M、GAAP 毛利率 56.0%、InP $54.3M（电话会）；Q4 收入约 $90M、在手超过 $5 亿（电话会）。通美私募满额后 AXT 持股 73.4%，穿透净现金每股 $9.55。30/40/30 网格：牛市 $105.16 / 基准 $52.07 / 熊市 $20.19，加权 $58.43，2.163 年年化 +2.8%，低于 8% 门槛 5.2 个百分点；基准略低于现价、加权略高于现价、牛熊大致对称。这是现价政策下的价格驱动重推，已发布上调腿没有一条字面触发。</description>
-    </item>
-    <item>
       <title>Western Digital 深度研究报告 - 可计数的位元周期与不可计数的可见度 / Western Digital Deep Research Report - A Countable Bit Cycle and Uncountable Visibility</title>
       <link>https://atypicallife.club/invest/research/reports/view.html?id=wdc-2026</link>
       <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=wdc-2026#wdc-2026@2026-12-24</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description>2026-12-24 Mode B 重锚与立场重裁：观望中性（neutral-watch）/ 低确信，由 cautious / medium 调整。按 2026-12-23 收盘 $362.62、10-Q 封面 374,323,269 股，市值 $1,357 亿、企业价值 $1,352 亿，对应 TTM 收入 9.3 倍、Q2 FY2027 指引年化 P/E 15.6 倍。Q1 FY2027 近线 EB 223（同比 +22%、环比 +7%），每 EB 收入 $17.67 百万（环比 +9%），非 GAAP 毛利率 58.1%。重建的 20/50/30 网格：牛市 $776 / 基准 $357 / 熊市 $126，加权 $371.59，2.51 年年化 +1.2%，仍低于 8% 门槛。基准价值已贴近现价，敏感性跨过零轴，负偏斜不再成立；已发布的上调条件没有整组满足。 历史摘要：2026-10-23 — 10-Q 封面列示 2026-10-15 收盘在外 374,323,269 股，较 10-K 封面的 2026-08-07 多 13,782,325 股。季度内按计划回购 200 万股，现金成本约 10 亿美元。三段购股均价分别为 526.29、488.15、461.59 美元，均高于报告历史锚 448.17 美元。 在外股数在回购期间仍上升。10-Q 列示截至 10 月 2 日未偿本金 1.41 亿美元与 9 月 14 日新闻稿所列拟赎回的 109,505,000 美元需按日期及结算范围对账。10 月封面股数早于 11 月 16 日赎回日。 2026-10-23 更新（Mode A 事实增量，无估值重锚）：Q1 FY2027（截至 2026-10-02）收入 $43.81 亿（同比 +55%、环比 +17%），非 GAAP 毛利率 58.1%（高于 55%–56% 指引），非 GAAP EPS $4.64（指引 $4.00 ± $0.15），自由现金流 $13.8 亿，季度股息上调 17% 至 $0.175；Q2 FY2027 指引收入 $51 亿 ± $1 亿、非 GAAP 毛利率 60%–61%、EPS $5.80 ± $0.20。业绩稿无 EB 数据，EB 相关读数仍为 2026-08-05 口径；估值仍按 2026-09-21 锚定的旧口径（$448.17、指引年化 P/E 28.0x），运行率分母、当前股价与 2026-10-02 股本待 Mode B 重算，本次未重新裁定立场。2026-09-23 首次覆盖，锚定 2026-09-21 收盘 $448.17。以下限口径 365,194,516 股（10-K 封面 2026-08-07 的 360,540,944 股 ＋ 8-K/A 披露的 4,653,572 股交换股）计市值 $1,636.7 亿，扣 2026-07-03 净现金 $5.27 亿后企业价值 $1,631.4 亿，对应 FY2026 EV/Sales 12.63x、非 GAAP P/E 43.85x、FCF 收益率 2.15%，Q1 FY2027 指引年化 P/E 28.0x。核心发现：这一轮 AI 存储周期在 HDD 这一腿是可计数的位元周期——FY2026 收入 $129.19 亿（+36%）＝ EB 出货 +25% × 每 EB ASP +8%，Cloud（占收入 89%）为 EB +27% × ASP/EB +8%；而配对的 sandisk-2026 一手证据是 Q4 环比增长「约三分之一来自出货量、三分之二来自价格」。但可见度不可计数：10-K 称剩余履约义务「并不重大」，同期 sandisk-2026 披露 $598 亿 NBM 剩余履约义务；长期协议按「预定或公式化价格」同时锁住上行与下行，且未被量化。周期振幅是真实的：对称剔除诉讼与重整后，同一业务 FY2024 营业利润仅 $0.97 亿（1.5%，GAAP 口径为亏损 $4.03 亿 / -6.4%）、FY2026 为 $45.99 亿（35.6%），24 个月内 34.1 个百分点。股本方面，$16.00 亿 3.00% 可转债（转股价 $37.72、capped call 上限 $50.40 已失效）在 FY2026 交出 21.3 百万股，以约 $176 均价回购 14.7 百万股 / $25.92 亿仍未阻止加权股数由 3.59 亿升至 3.83 亿；剩余 $1.09505 亿本金已公告于 2026-11-16 赎回。情景网格 20/50/30 加权每股价值 $321.54，2.77 年年化 -11.2%，低于 8%–10% 要求回报 19.2–21.2 个百分点；退出倍数整体上调 4 倍仍为 -4.1%，再叠加更高收入与毛利率路径也只有 +2.0%。牛市情景本身交付 +11.8% 年化，因此立场谨慎 / 中确信，而非 bearish-avoid。</description>
-    </item>
-    <item>
-      <title>Ondas Inc. 深度研究报告 - 用股权买来的收入增长与一台仍在运转的稀释机器 / Ondas Inc. Deep Research Report - Revenue Growth Bought with Equity and a Dilution Machine Still Running</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=onds-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=onds-2026#onds-2026@2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-12-24 估值与立场更新：维持谨慎／中确信。ONDS 12 月 23 日收于 $4.70，较 9 月 18 日研究锚低 36.4%。两年同为 11 月 10 日的 10-Q 封面股数同比增加 60.52%，超过 25% 稀释阈值，下调条件已满足。以新收盘价重算，原 30/40/30 网格加权每股价值 $5.86，年化 +7.59%；更新退出股数后为 $5.75，年化 +6.90%，已低于 8% 门槛，但仍为正。熊市情景累计损失约 71.4%，牛市约 +109%，两侧都很宽。经营证据偏正面：Q3 收入 $167.489M 高于指引，12 月 23 日和 24 日又先后披露约 $60M 的欧洲合同与上限 $500M 的美国陆军反无人机 IDIQ 合同，后者的实际收入取决于后续订单。计入稀释后，加权回报仍为正，因此维持谨慎、中等确信，不下调至回避。</description>
     </item>
     <item>
       <title>Palantir 深度研究报告 - AI 应用变现跑通了，但价格在跟倍数赛跑 / Palantir Deep Research Report - Application-Layer AI Monetization Works, but the Price Is Racing the Multiple</title>
@@ -53,20 +431,6 @@
       <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=cameco-2026#cameco-2026@2026-12-24</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description>2026-12-24 估值与立场更新：维持中性观察／中确信。按 2026-12-23 收盘 67.70 美元，市值 294.9 亿美元、企业价值 425.4 亿加元，为追溯调整后 EBITDA 的 24.2 倍。20/50/30 情景加权至 2028 年末为每股 73.07 美元，年化 +3.8%。市场对增长支付的溢价较 7 月收窄，但加权回报仍低于 8% 门槛。Q3 敏感性表把 2029／2030 年高现货实现价下调 3／2 美元/磅，满足一项监测条件，公司主要归因于一份合同的计价修正。新签合同条款与 Key Lake 停修进度仍待核。Westinghouse 与美国政府的最终协议若到 2026-12-31 仍未签署，将满足下调触发中的一项，届时需要重新评估。</description>
-    </item>
-    <item>
-      <title>Astera Labs 深度研究报告 - 机架级 fan-out 是否构成独立瓶颈的架构校验 / Astera Labs Deep Research Report - Architecture Check on Whether Rack-Scale Fan-Out Is a Distinct Bottleneck</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=alab-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=alab-2026#alab-2026@2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-12-24 估值与立场更新。立场由回避上调至谨慎，确信度由中降为低。10 月定为回避时，企业价值 $58.12B，20/50/30 情景终值折现后低于当时价值 34.8%。按 12 月 23 日收盘 $211.97，企业价值降至 $35.670B，同一网格折现值 $37.902B 比现价高 6.3%，三年年化约 +10.2%；把权重移到 10/50/40 则低 12.5%，年化约 +3.3%。负偏斜已不足以支持回避。没有上调更多，是因为 Q3 最大直接客户占比 53%、权证冲减占收入 3.09% 都超过已发布门槛，原“回到谨慎”条件中权证冲减回落到约 2% 以下这一项没有满足。本次调整由价格重估推动，不代表这些风险已经解除。</description>
-    </item>
-    <item>
-      <title>NRG Energy 深度研究报告 - AI 电力需求是否穿透到 merchant gas 与零售电力 / NRG Energy Deep Research Report - Does AI Power Demand Reach Merchant Gas and Retail Power?</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=nrg-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=nrg-2026#nrg-2026@2026-12-24</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-12-03 · NRG 燃气资产出售的 HSR 等待期提前结束。NRG 在 12 月 4 日的 8-K 披露，12 月 3 日收到 HSR 等待期提前结束的通知。交易涉及向 LS Power 关联方出售六项燃气发电资产，合计约 4.9 GW。其他交割条件及监管批准仍待满足，公司预计 2027 年第二季度交割。 同一份 8-K 披露一项仍在调查的客户数据事件。公司表示，发电设施及服务客户的能力未受影响。截至申报日，公司预计该事件不会对经营、财务状况或业绩产生重大影响。 交割所需的一项条件已经满足。实际所得款、减债执行和可比净杠杆仍待证实，原监测读数维持不明。 核对后续监管批复、交割申报及实际减债。 估值沿用 2026-07-30 的历史口径。已发布立场和确信度沿用原记录。 2026-11-29 容量价格监测补录：Q3 10-Q 的 East 经济毛利桥列出 $30M 需求响应增益，合并计入 CPower 收购与较高的 PJM 拍卖价格。2026-11-10 更新（Mode A 事实增量，无估值重锚）：Q3 2026 调整后 EBITDA $2,013M，首发 2027 指引；以 $4B 向 LS Power 出售 4.9GW 燃气电厂（目标 2027 Q2 交割），2026–2027 回购合计 $3B。估值与立场仍按 2026-07-30 旧口径，待 Mode B 重算。2026-07-07 v5更新：NRG仍是AI基础设施power层的merchant + retail dashboard，价格锚点$133.97（2026-07-02）、市值约$28.3B、EV约$52.2B，约15.1x 2026调整后EPS指引中点、约9.3x 2026调整后EBITDA指引中点。20%牛市/50%基准/30%熊市情景显示合同转化尚未证明而杠杆/回购纪律仍是约束，v5立场迁移为谨慎/中确信。</description>
     </item>
     <item>
       <title>Airbnb 深度研究报告 - 全球短租霸主的增长再加速之问 / Airbnb Deep Research Report - Can the Global Short-Term Rental Leader Re-Accelerate Growth?</title>
@@ -97,104 +461,6 @@
       <description>2026 年前九个月，SoFi 的风险加权资产增加 51%，CET1 从 22.8% 降到 16.9%，期间没有出售正常个人或学生贷款整贷。第三季调整后净收入 $1,371.1M，同比 +44%，77% 的增量来自贷款分部。以 $12.98 计为有形账面价值的 1.74 倍，年化 ROTCE 约 10%。三档情景加权年化约 2.7%，谨慎、低确信。</description>
     </item>
     <item>
-      <title>AppLovin 深度研究报告 - 增长不再自我复利之后，价格已经打了多少折 / AppLovin Deep Research Report - How Much the Price Already Discounts Once Growth Stops Compounding on Its Own</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=applovin-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=applovin-2026#applovin-2026@2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-11-05 — Q3 2026（季度截至 2026-09-30；8-K Ex 99.1 与 10-Q，2026-11-04）收入 $2,184.8M（同比 +55%），指引 $2,055–2,085M；净利润 $1,438.9M，调整后 EBITDA $1,842M（利润率 84%），GAAP 摊薄 EPS $4.30；经营现金流 $1,428.8M，自由现金流 $1,418.4M。10-Q：单次安装净收入 +55%、安装量 +2%。Q4 2026 指引：收入 $2,365–2,395M、调整后 EBITDA $1,995–2,025M（利润率 84–85%）。 估值与立场仍按 2026-10-01 历史基础；Q3 实绩与新指引待 Mode B 重算，发布后首个完整交易时段尚未结束，价格、估值数字、立场和确信度本包未更新。</description>
-    </item>
-    <item>
-      <title>中际旭创深度研究报告 - 可插拔光模块量价拆解的架构校验 / Zhongji Innolight Deep Research Report - Architecture Check on the Volume-and-Price Decomposition of Pluggable Optics</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=innolight-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=innolight-2026#innolight-2026@2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-11-12，发行人官网称 Q3 单季毛利率为 46.6%，与季报和半年报推算的合并毛利率约 46.61% 一致。公司称高端产品占比提升和硅光渗透率提高推动盈利能力改善。光模块单独毛利率及其价格影响仍待披露，原触发条件仍无法判定。 2026-10-31 事实更新：2026-10-30 于巨潮资讯网披露的《2026 年第三季度报告》（未经审计，报告期截至 2026-09-30）显示，Q3 营业收入 277.69 亿元（+171.83%）、归母净利 85.87 亿元（+173.74%）、扣非归母净利 90.18 亿元（+190.13%）；1–9 月营业收入 695.47 亿元（+178.13%）、归母净利 222.38 亿元（+211.81%）、经营活动现金流量净额 80.08 亿元（+46.81%）。按 1–9 月减半年报推算，Q3 经营现金流约 62.09 亿元、对归母净利转化率约 72.3%（Q2 −19.8%），Q3 合并毛利率约 46.61%（Q2 约 46.42%）；2026-09-30 应收账款与存货较 6 月末分别 +15.39%、+20.44%，低于单季收入环比 +24.63%。三季报全文 14 页已通读，不披露销量、模块毛利率、客户集中度或分形态数据。估值仍按 2026-09-09 历史基础；新实绩待 Mode B，价格、估值数字、立场和确信度未更新。</description>
-    </item>
-    <item>
-      <title>Kioxia 铠侠深度研究报告 - NAND 发明者的 AI 存储超级周期与顶峰定价 / Kioxia Deep Research Report - The NAND Inventor's AI Storage Supercycle and Peak-Cycle Pricing</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=kioxia-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=kioxia-2026#kioxia-2026@2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-10-31 事实更新：Q2 FY2026（2026 年 7–9 月，2026-10-30 发布的 IFRS 合并业绩）营收 ¥2,480.0B（Q1 ¥1,767.1B）、营业利润 ¥1,994.7B（营业利润率 80.43%，Q1 71.87%）、归母净利润 ¥1,355.7B；Q3 展望（公司预测）营收 ¥2,500.0B、营业利润 ¥1,995.0B，仍不提供全年指引；K3 场地前期工作进行中、FY2026 总资本开支计划 ¥470B。估值仍按 2026-09-29 复核的历史基础；新实绩待 Mode B，价格、估值数字、立场和确信度未更新。 Q2 营收与归母净利润均超隐含指引，发行人仍未提供全年指引，该项原监测条件交由 Mode B 评估。10 月 30 日董事会批准渐进分红及灵活回购方针。</description>
-    </item>
-    <item>
-      <title>Synopsys 深度研究报告 - AI 芯片设计的 EDA/IP 与仿真约束 / Synopsys Deep Research Report - EDA/IP And Simulation Constraint For AI Silicon Design</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=synopsys-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=synopsys-2026#synopsys-2026@2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-12-17 · 截至 2026 年 10 月 31 日，140 亿美元积压中包含 41 亿美元不可撤销的灵活支出账户（FSA）承诺，约占 29%。客户后续决定具体产品与数量。剔除这部分后的积压约 99 亿美元，公司预计其中约 42% 将在未来 12 个月确认为收入。 2026-12-08：12 月 8 日业绩稿披露，FY2026 营收 97.74 亿美元，其中 Ansys 贡献 30.30 亿美元。经营现金流 32.94 亿美元减资本开支 2.58 亿美元，得自由现金流 30.36 亿美元，高出此前约 26 亿美元指引 4.36 亿美元。第四季度 Design Automation 营收 20.89 亿美元，同比增 13.1%。Design IP 营收 5.234 亿美元，同比增 28.5%，全年按披露口径增 6.1% 至 18.584 亿美元。年末订单积压约 140 亿美元，第三季末为 109 亿美元。 全年自由现金流已达到既定门槛。业绩稿未拆分 Ansys 联合产品销售额、Design Automation 各工作流需求或出售 Processor IP 后的可比增速。FY2027 指引以出口管制和实体清单限制不再变化为前提。 AI 基础设施 eda-ip 层的公共约束：SNPS 验证 AI silicon 需求是否穿透到 design automation、verification、simulation、IP blocks 和 system-level complexity。此前披露的 FY2026 Q3（截至 2026-07-31）revenue $2,476.8M（去年同期 $1,739.7M）、GAAP EPS $2.84、non-GAAP EPS $3.91；分部为 Design Automation $2,003.0M（同比 +53%）与 Design IP $473.8M（同比 +11%，但前九个月仍同比 -1%），backlog $10.9B。FY2026 指引上调至 revenue $9,690-9,740M、non-GAAP EPS $15.04-15.10、FCF 约 $2.6B，含约 $2.98B Ansys revenue，并假设没有进一步 export-control / Entity List 变化。以 2026-07-30 收盘 $372.33 计，市值约 $71.3B、EV 约 $79.7B，约 8.2x EV/FY2026E sales、约 25.2x non-GAAP P/E —— 该组倍数按**当时**的 FY2026 指引口径计算，未按 2026-08-26 上调后的指引与 Q3 实际数重算，属明确标注日期的历史估值快照。偏多 / 中确信：倍数在 2026 年 7 月链条重定价中压缩，同一套指引框架反而更便宜，温和正预期差变宽；但整合、出口和客户周期性仍限制确信度。</description>
-    </item>
-    <item>
-      <title>TSMC 深度研究报告 - AI 基建链的先进制程与封装公共约束 / TSMC Deep Research Report - The Advanced-Node and Packaging Constraint in AI Infrastructure</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=tsmc-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=tsmc-2026#tsmc-2026@2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>台积电 12 月 17 日披露拟在得州布拉索斯县建设并运营一座 2 纳米晶圆厂，预计项目总资本开支约 226 亿美元。公司已启动购地，并订购定制设备和交期较长的厂务部件。 购地和设备订购是已启动的前期工作。申报没有给出投产或量产时间、良率或客户排期，N3／N2 爬坡条件仍待核实。 https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm 台积电董事会 11 月 10 日批准约 409.267 亿美元的多用途资本拨款，列示用途包括先进封装。申报未单列封装金额或交付进度，交付瓶颈仍待核实。 11 月 25 日 Form 6-K 披露，台积电及子公司 10 月取得房屋及设施共新台币 388 亿元。当月无董事会批准的资本拨款。 AI 基础设施书 foundry 层补位：TSMC 是整条链最硬的制造瓶颈，而不是又一个芯片设计公司。2026Q2 收入 US$40.20B（同比 +33.7%）落在指引区间上沿，毛利率 67.7% 高于 65.5-67.5% 指引；2nm 首次贡献 3% wafer revenue、7nm 及以下占 77%，HPC 占收入 66%。管理层把全年收入增速展望上调至略高于 40%，并把 2026 capex 从原 $52-56B 区间上调至 $60-64B；Q3 指引 US$44.6-45.8B。2026-07-31 重新锚定：ADR $403.31（2026-07-30 收盘）、约 $2.09T 市值、约 12.8x 2026E EV/Sales，隐含收入 CAGR 要求降至约 17%，低于未变的 20-22% 基准情景，预期差转为温和正向，立场由中性观察上调为偏多 / 中确信。</description>
-    </item>
-    <item>
-      <title>金盘科技深度研究报告 - AI电力设备的高估值兑现考验 / Jinpan Technology Deep Research Report - AI Power Equipment Execution at a Demanding Valuation</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=jinpan-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=jinpan-2026#jinpan-2026@2026-12-23</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-10-14 三季报：Q3 数据中心收入 11.33 亿元（同比 +179.41%），海外收入 10.33 亿元（+45.36%），两项可能重叠。期末 AIDC 相关产品在手订单为 55.65 亿元。该季报未单列 SST 商业订单或确认收入。 2026-10-14 三季报：前三季度经营现金流净额 9,074.36 万元（同比 −49.04%），约为归母净利 5.44 亿元的 16.68%。应收账款由 2025 年末 23.68 亿元增至 2026 年 9 月末 30.30 亿元。该比较无法建立应收同比增速或回款质量。 估值没有重算；中性／观察、中确信仍沿用 2026-07-31 收盘 64.30 元的历史裁定。</description>
-    </item>
-    <item>
-      <title>Lumentum 深度研究报告 - 光源利润、架构迁移与增长定价 / Lumentum Deep Research Report - Laser Economics, Architecture Migration and Growth Pricing</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=lumentum-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=lumentum-2026#lumentum-2026@2026-12-22</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-12-04 — 复算 FY2026 Q3、Q4 与 FY2027 Q1 的现金流。经营现金流减购建固定资产及 RSU 净额结算代扣税后，分别为 $22.3M、$79.4M、−$269.0M。最新季转负，扩产专项资金仍待对账。 2026-11-03 — 截至 2026-09-26 的季度，最大两家终端客户占净收入 37% 和 11%（上年同期 22% 和 21%）。10-Q 附注 3 的 GAAP 每股收益采用 101.7M 加权摊薄股，业绩稿的非 GAAP 口径为 101.0M。 37% 已超过单一客户 35% 门槛。两项股数是季度每股收益的加权分母，尚不足以核定研究所用的完全稀释分母与现金留存条件。 2026-11-04 — Q1 FY2027 10-Q（0001628280-26-069615，2026-11-03）：经营现金流 $267.7M（上年同期 $57.9M），资本开支 $229.8M（上年同期 $76.2M），二者之差约 $37.9M（推算）；融资现金流中的 RSU 净额结算代扣税 $306.9M（上年同期 $47.4M）。 分部附注：两家终端客户分别占季度净收入 37% 和 11%（上年同期为 22% 和 21%）。37% 超过已发布的单一客户 35% 门槛。客户身份与完全稀释分母尚待核实。 2026-11-03 — Q1 FY2027（季度截至 2026-09-26；8-K Ex 99.1，2026-11-02）收入 $1,262.6M（环比 +25.5%、同比 +136.5%），其中 Components $754.2M（占 59.7%，同比 +98.9%）、Systems $508.4M（占 40.3%，同比 +228.8%）；GAAP／非 GAAP 毛利率 51.0%／53.2%，GAAP／非 GAAP 营业利润率 28.5%／42.3%。Q2 FY2027 指引：收入 $1.575B–$1.625B、非 GAAP 营业利润率 45.0%–46.0%。公司称本季获得第二个重大 NPO/CPO 项目（由超过 $5B 的采购承诺支撑），并称 OCS 将成为年收入数十亿美元的业务流；该 8-K 未给 OCS 季度实绩。11-03 10-Q 的 MD&amp;A 披露，OCS 本季度贡献超过 $108M 收入。采购承诺、未来收入与 CPO 首批出货仍需分别验证。 并购（8-K Item 1.01，2026-11-02；协议日 2026-11-01）：Marvell 与 Lumentum 签署最终协议，以全股票方式收购 Lumentum，固定换股比例为每股 Lumentum 换 4.500 股 Marvell。公司预计 2028 年上半年交割，尚需双方股东批准、HSR 及其他监管批准、S-4 生效等条件；协议外部日为 2027-11-01，在监管批准未取得等情形下可延至 2028-08-01。交易尚未完成。 估值、情景网格与立场仍按 2026-10-16 历史基础，均以独立公司为前提；Q1 实绩、新指引和并购条款待 Mode B 重算，价格、估值数字、立场和确信度本包未更新。</description>
-    </item>
-    <item>
-      <title>Vistra 深度研究报告 - AI 电力约束的核电与燃气高 beta 仪表盘 / Vistra Deep Research Report - Nuclear and Gas High-Beta Dashboard for AI Power</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=vistra-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=vistra-2026#vistra-2026@2026-12-22</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-12-21 Vistra 在 12 月 21 日的 8-K 披露，将向 Amazon 供应 Beaver Valley 核电站合计 1,872 MW 的无碳电力、容量和相关属性，期限为 20 年。协议于 2027 年 1 月 1 日开始，并于 2029 年 1 月 1 日达到全量。Vistra 同时披露另一组与 Amazon 和 X-energy 的开发协议，用于评估同址 960 MW 小型模块化反应堆项目的可行性。 长约为既有核电的双边需求提供了证据。新建项目仍处可行性评估阶段，最终投资决定、许可、实际交付和合同价格均待核实。该披露没有提供 Meta 协议的新条款，也没有给出 PJM 容量拍卖价格。 此前披露：Vistra Q3 10-Q（2026-11-09 提交）：截至 9 月 30 日，按六月复核同口径计算的债务类项目减现金为 190.25 亿美元，较 6 月 30 日的 200.73 亿美元下降 5.2%。前九个月经营现金流减含核燃料与 LTSA 预付款的资本开支为 20.11 亿美元，上年同期为 7.22 亿美元。上述为交割前读数。公司于 11 月 5 日用现金及融资工具借款偿还 17 亿美元 Cogentrix 承接债务，收购日余额与补充备考业绩待 2026 年 10-K。交割后杠杆和现金流压力仍待核实。 2026-11-07 — Q3 2026（季度截至 2026-09-30；8-K Ex 99.1 业绩稿，2026-11-06 盘前）GAAP 净利润 $1,140M（上年同期 $652M），含预计在以后年度结算的套保未实现收益 $559M；Ongoing Operations 调整后 EBITDA $2,378M（上年同期 $1,581M，增加 $797M），公司归因于已实现电价与容量价格上升、Lotus 电厂三个月贡献以及 Martin Lake 1 号机组恢复运行。分部调整后 EBITDA：Texas $1,227M（上年 $784M）、East $979M（$719M）、Retail $98M（$37M）、West $76M（$63M）。2026 年指引收窄为 Ongoing Operations 调整后 EBITDA $7.1–7.5B、调整后 FCFbG $4.3–4.7B；首次给出 2027 年区间 $7.7–8.5B 与 $4.3–5.1B。董事会追加 $1.5B 回购授权（剩余约 $2.5B，预计不晚于 2028 年底用完）；2026-11-02 在外流通股约 3.39 亿股。与 Odessa 燃气联合循环电厂签订 20 年、207MW 购电协议（对手方 New Era Energy and Digital）。Cogentrix 收购于 2026-10-30 完成（8-K，2026-11-05 提交）：现金约 $2.2B（已扣除营运资本、所得现金及承担约 $1.7B 债务等调整），另发行 5,000,000 股 Vistra 普通股（约定价每股 $185），取得约 5,500MW 燃气装机。10–11 月 Vistra 赎回全部 $1B A 系列优先股、支付上述约 $2.2B、提满应收账款融资额度并偿还约 $1.7B 承担债务，备考可用流动性由 9-30 的 $8,923M 降至约 $5.4B。业绩稿未说明 2026／2027 指引是否包含 Cogentrix，未附资产负债表，也未提及 Meta 核电 PPA。 估值与立场仍按 2026-07-30 历史基础；Q3 实绩与 Cogentrix 交割后的资本结构待 Mode B 重算，价格、估值数字、立场和确信度本包未更新。</description>
-    </item>
-    <item>
-      <title>Marvell Technology 深度研究报告 - Broadcom 之外的 custom ASIC 与光互连架构校验 / Marvell Technology Deep Research Report - Custom ASIC and Optical Interconnect Check Beyond Broadcom</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=marvell-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=marvell-2026#marvell-2026@2026-12-22</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-12-01 FY2027 Q3：数据中心收入 $2,650.4M，同比 +75%、环比 +22%，占总收入 84%。业绩稿未拆分具体云厂商的定制芯片项目收入。 2026-11-29 监测更新：Marvell 2026-02-02 交割公告预计 Celestial AI 自 FY2028 下半年开始贡献收入，FY2028 第四季年化运行率达 5 亿美元、FY2029 第四季达 10 亿美元（管理层预期）；2026-08-28 提交的 FY2027 第二季 10-Q 附注 4 披露，交割至 2026-08-01 季末的收入和盈利均未达到重大水平，未证实收入里程碑或具名大客户设计导入提前或延后。 2026-11-03 — 并购（8-K Item 1.01，2026-11-02；协议日 2026-11-01）：Marvell 与 Lumentum 签署最终协议，以全股票方式收购 Lumentum，固定换股比例为每股 Lumentum 换 4.500 股 Marvell，Matt Murphy 续任董事长兼 CEO，含 Lumentum CEO Michael Hurlston 在内的三名 Lumentum 董事将进入 Marvell 董事会。公司预计 2028 年上半年交割，尚需双方股东批准（含增加授权股本的章程修订）、HSR 及其他监管批准、S-4 生效等条件；协议外部日为 2027-11-01，在监管批准未取得等情形下可延至 2028-08-01。交易尚未完成。 同一联合新闻稿（8-K Ex 99.1，0001193125-26-442714）称 FY2027 Q3 初步收入与此前指引一致，维持中值（2026-08-27 指引 $3.150B），区间由 ±5% 收窄至 ±2%；未给分部或客户拆分。 估值、网格与立场仍按 2026-07-30 历史基础，均以独立公司为前提；并购条款待 Mode B 重算，价格、估值数字、立场和确信度本包未更新。</description>
-    </item>
-    <item>
-      <title>Constellation Energy 深度研究报告 - AI 电力约束的核电与 Calpine 综合电力锚 / Constellation Energy Deep Research Report - Nuclear and Calpine Integrated Power Anchor for AI</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=constellation-energy-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=constellation-energy-2026#constellation-energy-2026@2026-12-22</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-11-25：公司确认已向 LS Power 出售约 4.4 GW 的 PJM 发电资产，完成 Calpine 收购所需剥离。公告未披露成交对价、净所得款或对净债务与自由现金流的影响。 2026-11-10 更新（Mode A 事实增量，无估值重锚）：Q3 2026 调整后营运 EPS $5.06，全年指引收窄至 $12.50–12.80；拟 $715M 收购 RISEC（待批），DOE 至多 $5.0B 担保为有条件承诺；9-30 扣现金债务约 $22.8B（推算）。估值仍按 2026-07-30 旧口径，待 Mode B 重算。2026-10-23 更新（Mode A 事实增量，无估值重锚）：2026-10-14 已完成向 LS Power 出售 606MW Brazos Valley 电厂（交割稿未披露对价或所得款），约 4.4GW PJM 资产出售预计 2026 年底前交割；估值仍按 2026-07-30 锚定的旧口径（净债务约 $21.6B），Brazos 所得款待 Q3 10-Q / Mode B 重算，本次未重新裁定立场。2026-08-07 监测更新：CEG Q2 GAAP EPS $1.42、调整后运营 EPS $2.55，并把 2026 全年调整后运营 EPS 指引上调至 $11.50-12.50。公司新增签署 920MW、15-20 年 PPA（2029-2032 年起供；价格与 hyperscaler 占比未披露），FERC/NRC 推进 Crane 重启审批，并拟以 $860M 出售 606MW Brazos Valley 电厂。2026-07-30 的价格、倍数与情景网格保留为明确历史快照，本次不重算估值或立场；中性观察/中确信暂维持，待债务、FCF 与新指引纳入完整估值后重新裁定。</description>
-    </item>
-    <item>
-      <title>SK hynix 深度研究报告 - HBM 垄断地位与周期顶点的再定价 / SK hynix Deep Research Report - HBM Leadership and a Cyclical-Peak Repricing</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=sk-hynix-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=sk-hynix-2026#sk-hynix-2026@2026-12-21</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <description>SK 海力士于 10 月 29 日至 12 月 16 日在公开市场购入 16,311,851 股普通股，支出约 20.0077 万亿韩元，未含券商佣金。12 月 21 日持有 17,927,643 股库存股，占股份总数 2.54%。 该申报核实本批回购的执行和库存股余额。实际注销、全年回报目标的完成情况以及重新定价监测要求的峰值盈利变化仍待核查。 12 月 8 日 Form 6-K：SK 海力士称没有出售重庆封装子公司股权的计划。11 月 25 日 Form 6-K 披露，FY2026 股东回报目标约 100 万亿韩元，包括至少 30 万亿韩元的现金股息及至少 60 万亿韩元的库存股购入与注销。公司披露 9 月末净现金为 99 万亿韩元。11 月 27 日 Form 6-K 称 Solidigm 仍在评估扩产方案，尚未就媒体报道的美国 NAND 工厂作出决定。 2026-10-28更新（Mode A事实增量，无估值重锚）：2026-10-28发布的2026 Q3（K-IFRS初步数）收入₩104.6155万亿（环比+32%、同比+328%，首次单季破₩100万亿）、营业利润₩83.3338万亿（营业利润率80%，Q2为76%）、净利润₩39.7756万亿（净利率38%，Q2为₩93.9226万亿；新闻稿未拆分营业利润至净利润的桥接）；公司称HBM4出货全面展开、预计Q4在出货量与收入上超过HBM3E；已与14家主要客户签订LTA，锁定量相当于2027-2028年总产能逾50%，价格在双方约定区间内随市况调整（具体数量、价格与客户名单未披露；通常五年，部分客户正讨论延长），并预计需求大于供给的格局持续至2030年。估值仍按2026-07-31锚定的旧口径，TTM收入分母、当前股价、股本（注销未执行）与净现金待Mode B重算；本次未重新裁定立场（观望中性／中确信，2026-07-31裁定）。</description>
-    </item>
-    <item>
-      <title>Almonty Industries 深度研究报告 - 西方钨供应链稀缺资产的兑现考验 / Almonty Industries Deep Research Report - Western Tungsten Scarcity Asset Execution Test</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=almonty-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=almonty-2026#almonty-2026@2026-12-21</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-12-21 Almonty 于 12 月 21 日披露，截至 12 月 18 日晚，Sangdong 选矿厂已连续七天全天运转，试车结束。管理层称处理速率约为设计水平的 55%，完整设计速率为每小时 90 吨。精矿约含 58% 三氧化钨，目标为 60%。 连续运行确认了此前待核的运营节点。设计水平的 55% 对应约每小时 50 吨，仅是按管理层披露推算的速率。回收率、单位现金成本、实际交付及与同口径爬坡计划的对照仍待披露，原监测读数仍不明确。 此前披露：2026-11-22 经营监测：Almonty 管理层称 Sangdong 水处理仍制约连续运行，替换压滤机已到场。安装与持续运行尚待确认，放量读数维持 unclear。 Almonty 11 月 12 日的三季度 MD&amp;A 和报表披露，当季按加权均价 16.58 美元回购并注销 2,914,739 股，季后又回购并注销 703,053 股。公司披露的在外股数由 6 月末 288,109,013 股降至 9 月末 285,670,318 股，环比净减 2,438,695 股（0.85%）。 历史估值沿用报告注明的口径。已发布的立场及确信度维持原值。 2026-11-16 事实补充（证据日 2026-11-12）：2026-11-12 Q3 MD&amp;A 引述欧洲 APT 市场报价：2026 年 9 月末 US$2,800/MTU，11 月 6 日约 US$2,650/MTU，按两端点自算约 -5.4%。同稿亦以年初 US$862.5 为基准描述全年上涨，不能把年内上涨等同于 9 月后未回落；业绩稿的 Q3 平均价 US$2,800 不与 11-06 单日报价混比。本项旧“公开报价上涨，故 within”的当前含义由此取代：端点回落已有证据，但该跌幅是否使历史估值前提失效未获当前项目经济与估值桥验证，按原完整条件改为 unclear。报价是发行人引用的第三方 MB 市场读数，不是 Almonty 实现单价；没有借此改任何估值或立场，也不宣称 US$400 的另一独立下调门槛已触发。 以上仅为指定监测项的事实更新。下文旧期事实按其原日期保留，不代表已核实所有监测项为当前期；估值沿用已发布的 2026-08-17 历史锚，当前资本及财务分母待 Mode B，已发布立场及确信度不变。 历史摘要：2026-11-16 经营事实更新（证据日 2026-11-12）：2026-11-12 发行人三季度业绩稿披露，Sangdong 于 2026 年 9 月产出首批钨精矿；季后首个精矿集装箱在釜山港装载、拟运往海外客户。装载不等于已交付、已确认收入或已回款。同日 MD&amp;A 的项目章节仍称选矿厂在 2026 年四季度处于试车与爬坡，二期在一期运行及市场条件允许下可能于 2027 年完成。对照“矿山未按计划放量”原触发条件，首批产出和装载尚不能证明按计划达产，所核项目段没有可比季度爬坡计划、绝对产量或单位现金成本，sangdong-ramp 维持 unclear。 本次仅更新经营里程碑，不前移历史估值锚。估值仍沿用已发布的 2026-08 历史口径；当前股本、现金债务与财务分母待 Mode B 重建。已发布立场及确信度不变。除另列的钨价监测更新外，其他监测项保留各自原证据日，未认证为三季度当前读数。 以下为历史记录：2026-08-18 立场重锚：ALM 于 2026-08-17 收于 $16.36，较 2026-07-30 锚点 $11.67 上涨 40.2%。按 288,480,750 股（MD&amp;A 日期 2026-08-11，含 CDI）重算：市值约 $47.2 亿；TTM 收入 C$85,803 千元（约 US$6,180 万，按 2026-08-14 USD/CAD 1.3875），P/S（TTM）约 76x；按可转债面值口径净债务约 US$6,100 万，企业价值约 $47.8 亿、EV/Sales 约 77x（IFRS 账面口径为净现金 US$2.909 亿、EV 约 $44.3 亿、约 72x）。倍数温和上升（约 66x → 约 76x），因为二季度收入把分母顶了上去——但分部附注（附注 16）显示这笔收入几乎全部来自 Panasqueira：二季度 Sangdong 分部收入仅 C$64 千元、Panasqueira C$42,925 千元；上半年 Sangdong 收入 C$120 千元、资本开支 C$44,794 千元。溢价买的是 Sangdong，而 Sangdong 迄今确认的收入接近于零。维持谨慎／中确信：升级条款为合取且「产能利用率与现金成本」无披露，降级条款为析取且无一条触发（APT 约 US$3,087/MTU 远高于 $400 门槛，2026-08-17 董事会转为授权最多 US$3 亿回购而非增发）。历史财务口径为 Q2 2026；本次只增加 Q3 经营里程碑。</description>
-    </item>
-    <item>
-      <title>Micron Technology 深度研究报告 - AI memory 周期的 HBM/DRAM/NAND 仪表盘 / Micron Technology Deep Research Report - HBM, DRAM, and NAND Dashboard for the AI Memory Cycle</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=micron-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=micron-2026#micron-2026@2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-12-18 · 美光在 FY2027 首季按战略客户协议及其他销售协议收到 137.8 亿美元客户押金，几乎全部列作融资活动。合同负债由 129.1 亿美元增至 266.9 亿美元，几乎所有押金计划于 2028 至 2033 年返还。截至 12 月 3 日，分配给公司整体剩余履约义务的交易价格为 1,720 亿美元，预计约四分之一在未来 12 个月确认为收入。 美光 12 月 17 日公布截至 12 月 3 日的 FY2027 Q1 业绩。营收 636.13 亿美元，环比增 17.3%，高于原指引区间 600–630 亿美元。GAAP 与非 GAAP 毛利率分别为 86.7% 和 87.0%，经营现金流 482.5 亿美元。公司给出 FY2027 Q2 营收 680 亿美元上下 15 亿美元、毛利率约 87% 的指引。 实际毛利率仍高于监测项的 80% 观察线。季报未量化 2027 年 HBM 订单覆盖或战略客户协议收入占比。 https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm FY2026 10-K 披露战略客户协议实收现金押金 $12.75B，几乎全部预计于 2029–2031 年返还；实际收入占比和毛利率影响仍待核实。FY2026 10-K 预计爱达荷州两座厂分别于 2027 年年中和 2028 年底前产出首批晶圆，纽约州首座厂预计 2030 年初始出片。对可售 bit 供给和价格的影响仍待核实。 【2026-07-31 立场重新裁定：MU 于 2026-07-30 收于 $874.66，较 07-29 低点反弹 +18.4%、较原锚点 -10.3%，市值约 $987.9B；按所有者 Q1 裁定按当前价格复核，维持谨慎（中确信）——隐含可持续 EPS 约 $58-73 仍高于网格加权约 $53，负预期差收窄但仍成立。】AI 基础设施书 memory-storage 层补位：Micron 是 HBM、DDR5、数据中心 SSD 和长期供货协议共同构成的 AI 供给瓶颈仪表盘。FY2026 Q3 收入 $41.46B、毛利率约 84.6%、营业利润 $33.32B、净利润 $28.24B，Q4 指引收入 $49-51B、调整后 EPS $30-32、毛利率约 86%。HBM 产能公开报道显示已售罄至 2026，16 个战略客户协议中 14 个最低合同收入约 $100B、约 $22B 现金存款/承诺。2026-07-07 v5 更新：以 $975.56（2026-07-02 收盘，旧锚点）、市值约 $1.10T 计，20% 牛市 / 50% 基准 / 30% 熊市情景网格给出温和负偏斜，判断改为谨慎 / 中确信。2026-07-09 官方公告最多 $3B 的美国供应链投入、拟向 GlobalWafers 融资 $500M 并签 10 年 300mm 原始硅片协议，强化长期供给响应证据，但不代表新增 bit supply 已上线，也不刷新 2026-07-02 估值快照。</description>
-    </item>
-    <item>
-      <title>Aehr Test Systems 深度研究报告 - 老化工序是否前移到晶圆级 / Aehr Test Systems Deep Research Report - Whether Burn-In Moves To The Wafer</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=aehr-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=aehr-2026#aehr-2026@2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-11-05 首次完整覆盖：谨慎 / 低确信。按 2026-11-04 收盘 $60.84、摊薄 33.584M 股，市值 $20.43 亿，现金 $1.049 亿、无金融负债，EV $19.38 亿，对应 FY2027 指引 $150M 12.9 倍。Q1 FY2027（至 09-25）收入 $33.007M、GAAP 毛利率 47.5%、经营现金流 -$3.054M；预订 $46.7M，有效在手 $109.3M，相当于其余收入的约 93%。分歧在 FY2028：零回报需收入约 $310M（FY2027 指引的 2.07 倍），基准 $230M。30/40/30 网格 $97.65 / $36.08 / $15.80，加权 $48.47，至 2028-06-30 年化 -12.8%；在此网格下含转产本身不足以支撑现价，基准的 40% 只含 +$17M 的较晚、较小转产；按基准结构，FY2028 总收入约 $310M 可持平、约 $337M 可取得 8% 年化。权重是本报告的设定，不是证据。评估客户已决定购买一套评估单元，尚未披露量产订单。Q1 10-Q 未出，客户集中度与产品拆分 review-pending。</description>
-    </item>
-    <item>
       <title>Broadcom 深度研究报告 - 自定义 AI 硅的卖铲人与 VMware 现金机器 / Broadcom Deep Research Report - The Pick-and-Shovel of Custom AI Silicon, Plus a VMware Cash Machine</title>
       <link>https://atypicallife.club/invest/research/reports/view.html?id=broadcom-2026</link>
       <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=broadcom-2026#broadcom-2026@2026-12-17</guid>
@@ -202,53 +468,11 @@
       <description>截至 11 月 1 日的 FY2026 Q4 营收 354.42 亿美元，同比增 97%。半导体和基础设施软件营收分别为 265.34 亿和 89.08 亿美元。CEO 披露 AI 半导体营收 223 亿美元，同比增 245%，高于 217 亿美元指引。经营现金流 142.89 亿扣除资本开支 9.45 亿，得到自由现金流 133.44 亿美元。FY2026 营收 1,065.31 亿美元，自由现金流 452.81 亿美元。公司预计 Q1 FY2027 营收约 387 亿美元，其中 AI 半导体 260 亿美元，非 GAAP 营业利润率约 66%。 期末净债务为 285.99 亿美元，较上季减少 68.45 亿美元。业绩稿支持近期 AI 放量和期末净债务下降。全年订单转化、客户集中度及 VMware 留存尚缺证据。 2026-10-28更新（Mode A事实增量，无估值重锚）：Broadcom 2026-10-26 发行人稿确认 Anthropic 项目——新设 SPV 获美银、黑石、花旗、摩根士丹利 $630 亿承诺融资，用于购买 Broadcom XPU 加速器与网络方案并租给 Anthropic，预计 2027 日历年起交付；2026-10-27 的 8-K（Item 2.03）披露 Broadcom 向 SPV 提供残值支持（或有负债），潜在责任＝租赁未付额 72.5% 与机架处置价值之差，部署完成后最高未折现约 $430 亿。$630 亿为融资承诺而非订单／收入，$430 亿为最高未折现或有敞口而非已付现金。Broadcom 另于 2026-04-06 提交的 8-K 确认 Google TPU 供货协议及扩大后的 Anthropic 算力合作，逐客户交付和集中度仍待核实。估值仍按2026-09-03历史基础，或有敞口的估值处理待Mode B；既有观望中性／中确信立场未重新裁定。</description>
     </item>
     <item>
-      <title>Equinix 深度研究报告 - AI 数据中心设施层的互联溢价仪表盘 / Equinix Deep Research Report - The Interconnection-Premium Dashboard for AI Data-Center Facilities</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=eqix-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=eqix-2026#eqix-2026@2026-12-16</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Equinix 的间接全资子公司 Equinix Europe 2 Financing Corporation LLC 于 12 月 14 日发行并出售本金 7.5 亿美元的优先票据，票息 6.300%，2034 年 2 月 15 日到期。Equinix 提供无担保的全额无条件担保。 8-K 确认此前定价的融资已发行，项目层面的用款、供电和机柜交付仍待核对。 2026-12-08：12 月 8 日招股补充文件载明，Equinix Europe 2 Financing Corporation LLC 于 12 月 7 日为本金 7.5 亿美元的优先票据定价，票息 6.300%，2034 年 2 月 15 日到期。发行价为本金的 99.865%，复算费用前发行款为 7.489875 亿美元，预计净款约 7.42 亿美元。预计约在 12 月 14 日交券付款。 文件明确了融资定价，披露用途包括开发及再融资。交割、资金投向以及对产能、电力和项目回报的实际影响仍待核实。 2026-10-30 — Q3 2026（季度截至 2026-09-30；8-K Ex 99.1 与 10-Q 于 2026-10-28 提交）收入 $2.571B（同比 +11% reported、+12% normalized and constant currency），recurring revenue $2.442B（据 10-Q 同比 +10%，reported 与 constant currency 一致），营业利润 $600M（+27%），调整后 EBITDA $1.321B（+15% reported、+14% normalized and constant currency）。全球 interconnection revenue $465M（Q3 2025 为 $422M；据新闻稿 reported 与 normalized constant currency 均 +10%），Fabric revenue 增长 24%，本季净增 interconnections 6,900 个（Q2 2026 为 9,700 个）。Annualized gross bookings 创纪录 $533M（同比 +35%；前九个月 $1.3B、+23%）；据 10-Q，该指标只计入预计 90 天内开始产生收入的合同，且不含合资企业的 recurring revenue。2026-09-30 cabinet utilization 约 78%，与 2025-09-30 持平。Q3 资本开支 $1,558M（Q3 2025 为 $1,136M）；新闻稿称 2026 年计划交付的 cabinets 比最初预期多近 40%。FY2026 指引（新闻稿称为连续第三个季度上调）：收入 $10.325–10.365B（约 +12%）、调整后 EBITDA $5.290–5.330B（利润率约 51%）、总 capex $5–6B；仅作为指引事实记录，不作为新的估值分母。所读文件未给出 AI 相关交易占比、presales 金额、计费 cabinet 增量或 xScale 产能数据，因此 AI bookings、MRR/cabinet yield、xScale 与 power/capex 读数仍为 unclear；电话会与投资者演示本轮未读。 估值仍按 2026-07-30 历史基础；新实绩／指引待 Mode B，价格、估值数字、立场和确信度未更新。</description>
-    </item>
-    <item>
       <title>Oracle 深度研究报告 - AI 云 RPO 仪表盘与资本开支融资压力 / Oracle Deep Research Report - AI Cloud RPO Dashboard and Capex Financing Pressure</title>
       <link>https://atypicallife.club/invest/research/reports/view.html?id=oracle-2026</link>
       <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=oracle-2026#oracle-2026@2026-12-16</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>FY2027 第二季度 10-Q 披露，截至 11 月 30 日，6,380 亿美元 RPO 预计约 15% 在未来 12 个月、39% 在第 13 至 36 个月确认，上一季分别为 13% 和 37%。Oracle 称已因美国 11 月的新规扣减部分已取消或预计停止提供服务的合同 RPO，并列示相关可退预付款为流动负债 65 亿美元、非流动负债 68 亿美元，合计 133 亿美元。 两段预计确认比例均上升约 2 个百分点。季报披露了合同扣减机制，但未列出扣减金额或新增订单的客户份额。 2026-12-14 FY2027 第二季度（截至 11 月 30 日）：营收 220.89 亿美元（同比 +38%），OCI 100 亿美元（+146%），RPO 6,380 亿美元（环比 −260 亿美元，同比 +1,150 亿美元）。经营现金流 64.07 亿美元、资本开支 308.25 亿美元、自由现金流 −244.18 亿美元。公司重申全年资本开支 900–950 亿美元，预计资本开支净现金支出约 700 亿美元。供应商融资成本仍待核实。 2026-09-24 监测更新：FY2027 Q1（截至 2026-08-31）收入 $19.35B（+30%）、OCI 收入 $7.39B（+121%）、RPO $664B（环比 +$26B；按 10-Q 约 13% 在 12 个月内、37% 在第 13-36 个月确认），FY2027 指引上调至收入不低于 $90B、非 GAAP EPS $8.10，capex 维持 $90-95B（电话会转写）。经营现金流 $23.10B 中含 $11.36B 具重大融资成分的客户预付款，Q1 自由现金流 −$5.40B、近四季 −$28.72B；$20B ATM 已在 Q1 全部完成（约 1.41 亿股）。负面：S&amp;P 于 2026-07-09 降至 BBB-；毛利率下滑；2026-09-24 据 Bloomberg，Oracle 对 2.45GW 的 Project Jupiter 发出不可抗力通知，燃料管道两次被州土地办公室否决后推迟到 2027-02-01。按 2026-09-23 收盘 $144.56：市值约 $437B、notes payable 口径净债务约 $88.3B、EV 约 $525B，约 7.3x EV/TTM 收入、约 22.8x EV/TTM GAAP 营业利润、约 17.8x FY2027 EPS 指引。20/40/40 网格加权每股 $164.60，年化 +4.8%，低于 8% 门槛，立场维持谨慎 / 中确信；若权重改为 30/40/30 即越过门槛，结论对权重敏感。 Oracle 于 11 月 4 日完成 86,206,897 股普通股发行（8-K 列示发行规模 100 亿美元），并发行本金共 100 亿美元的五档票据，票面利率为 7.000%–8.650%。10 月 28 日投资者日披露，FY2027–FY2030 增量融资计划为 200 亿美元，其中股权和总债务各 100 亿美元，不含现有债务再融资，也不含 FY2027 Q1 已完成的 200 亿美元 ATM。 11 月 20 日，Oracle 称已落实履行 OpenAI 合同所需的全部资金，供应商融资也已到位。声明未披露供应商融资金额、成本或稀释条款，也未更新 FY2027 资本开支指引。</description>
-    </item>
-    <item>
-      <title>CoreWeave 深度研究报告 - AI 建设的风险锚：真实需求还是杠杆与循环融资？ / CoreWeave Deep Research Report - The AI Buildout's Risk Anchor: Real Demand or Leverage &amp; Circular Financing?</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=coreweave-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=coreweave-2026#coreweave-2026@2026-12-16</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description>CoreWeave 子公司 12 月 11 日签订 DDTL 4.5 信贷协议。延迟提款额度为 43.47 亿美元，SOFR 贷款利率为日复利 SOFR 加 300 个基点，可提款至 2027 年 9 月 30 日，2032 年 12 月 11 日到期。公司 12 月 14 日披露，按当时一个月 SOFR 并计入发行折价，隐含收益率约 7.4%。 额度用于履行客户合同所需的资本开支。额度和定价已有原文证据，实际提款和 24 个月偿债压力仍待核对。 2026-12-07：12 月 7 日初步招股补充文件披露，拟发售 700 万股 A 类普通股和 4,300 万份预付认股权证，每份配一份可分离认股权证。以 5,000 万份组合、每份 60 美元复算，毛募资约 30 亿美元，发行人预计净筹资约 29.604 亿美元，未计行权款。文件还披露拟议延迟提款定期贷款金额最高约 43 亿美元，仍取决于正式文件。公司称 9 月末后签订的短期算力合同约为三至六个月，单位功率年化收入约每兆瓦 4,000 万美元。 文件明确了潜在融资来源和部分合同条款，交割、可立即动用资金、托管释放及贷款定价仍待核实。按兆瓦计算的年化收入无法确定可比 GPU 租金或利用率，现有融资条款也不足以完成 24 个月偿付压力检验。 2026-11-28 监测更新（证据日 2026-11-12）：三季度 10-Q 列示截至 2027 年末计划偿还的债务本金 134.07 亿美元、已计入租赁负债的经营及融资租赁未折现付款 33.33 亿美元（均按 2026 年余下期间和 2027 年金额加总）。2028 年只给出全年到期金额，原 24 个月偿付压力测试仍为 unclear。以下为历史更新。 2026-11-16 Q3 10-Q 事实更新（证据日 2026-11-12）：2026-11-12 提交的 Q3 10-Q 附注 2：截至 2026-09-30 的三个月，客户 A 占收入 24%、客户 B 占 30%，其余客户均不足 10%；前两大合计 24%+30%=54%，低于原触发条件约三分之二。九个月 A/B 为 33%/26%，不得与单季混用。申报明确 A-D 标签可能代表与以前期间不同的客户，不据此把 A/B 指认为微软、OpenAI 或 NVIDIA，也不按字母追踪同一客户。按原条目合取条件，集中度腿已明确不满足，故 reading=within；这不等于证明 NVIDIA 兜底已取消，也不关闭循环融资风险或其他未知腿。 同份 10-Q 附注 2 披露 2026-09-30 未履约 RPO $132.3B，其中 36% 预计在截至 2028-09-30 的头 24 个月确认、38% 在第 25-48 个月、余量在第 49-86 个月确认；RPO 不等于公司口径 revenue backlog。季度内因合约变为可取消，期初递延收入中的 $1.9B 被重分类至其他流动负债中的客户负债；这不是已发生退款、已取消订单或已确认收入的证明。原触发条件要求的供应商兜底/单一客户订单占比仍未由这张收入集中度表或附注 14 的关联交易披露闭合，real-demand-vs-financing 维持 unclear；不能仅凭 backlog/单季收入比率收窄认定转化改善。 此项更新取代 11-11 记录中“等待 Q3 10-Q 集中度/RPO”的状态。其余监测项仍保留各自证据日；到期结构与 GPU 寿命压力模型未在本包重建。估值仍锚定已发布的 2026-07-30 历史口径，当前资本与财务分母待 Mode B；已发布立场及确信度不变。 以下为原时点历史记录：2026-11-11 更新（Mode A 事实增量，无估值重锚；据 2026-11-10 的 8-K Item 2.02 与 Ex 99.1）：2026 年三季度收入 $3,661M（环比 +42.2%、同比 +168.2%），公司口径 revenue backlog 约 $132.5B（6 月约 $104B），约为单季收入 36 倍（二季度约 40 倍，推算）；营业利润 $207M、利息净支出 $846M（二季度 $640M）、净亏损 $709M。资产负债表债务账面值合计 $46,873M（推算；与 Q2 10-Q 的本金口径 $35.6B 不完全可比）、经营租赁负债 $18,697M、现金 $4,122M；FY2026 收入指引上调至 $13.0–13.3B，资本开支指引 $37–39B。Q3 10-Q 截至采集时未提交，客户集中度与到期表待核；三条监测读数维持 unclear，revenue-quality-circularity 未更新。估值未重算，立场与确信度仍为下述 2026-07-30 收盘 $73.90 的完整裁定。2026-08-13 监测更新：CoreWeave 2026 年二季度收入 $2,575M（同比 +112%），RPO $103.7B、公司口径 revenue backlog 约 $104B；总有息负债 $35.6B、经营租赁负债 $16.3B、现金 $5,524M。客户集中度明显下降，前三大客户占收入 36%／26%／10%，去年同期为单一客户 71%。收入转化改善，但 backlog 仍约为单季收入 40 倍，且 NVIDIA 需求兜底在本次申报中未被重述，因此 real-demand-vs-financing 严格判为 unclear。此次仅更新监测事实；未重算估值，bearish-avoid／中确信仍沿用 2026-07-30 收盘 $73.90 的完整裁定。</description>
-    </item>
-    <item>
-      <title>Digital Realty 深度研究报告 - AI 数据中心租赁与互联需求仪表盘 / Digital Realty Deep Research Report - Leasing and Interconnection Dashboard for AI Data Centers</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=digital-realty-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=digital-realty-2026#digital-realty-2026@2026-12-15</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-12-14 12 月 14 日，Digital Realty 和 APG 公告称，APG 向投资北美已稳定运营超大规模数据中心的永续私募策略作出 6 亿美元基石承诺。初始组合含 10 座数据中心，IT 容量合计超过 350 MW。Digital Realty 将维持至少 10% 的承诺资本份额。公告未披露出资实缴、交易对价或合并净债务变化。 Digital Realty 在公司页面列为 12 月 11 日发布的公告中称，马来西亚 Cyberjaya 的 KUL12 已开始场地开发。KUL12 规划容量 14 MW，三座设施合计规划 32 MW。公告没有确认新容量已通电、已交付或已转成租金。 12 月 9 日 8-K 披露，Teraco 重订的兰特计价优先担保信贷自 12 月 3 日生效，合计承诺额 195.06 亿南非兰特。Digital Realty Trust, L.P. 同日提供不可撤销、无条件的付款与履约担保，涵盖部分套保义务。 担保明确了运营合伙企业的责任范围。承诺额度只说明融资上限，提款以及合并利息和现金流影响仍须核实。 开租监测复核：新签租约至合同开租的加权平均滞后由 Q2 的 9 个月增至 Q3 的 17 个月，剔除收购后的开租进度仍待核实。 2026-10-31 — Q3 2026（季度截至 2026-09-30；8-K Ex 99.1/99.2 于 2026-10-29 发布，10-Q 于 2026-10-30 提交）总营业收入 $1.902B（据新闻稿同比 +21%，剔除 Q2 $201M promote income 后环比 +10%），Adjusted EBITDA $978M（同比 +13%，环比持平），Core FFO/share（ex net promote）$2.10（Q2 2026 为 $2.13，Q3 2025 为 $1.89）。总 bookings 创纪录：年化 GAAP base rent $855M（100% share）/ $627M（DLR share）（Q2 2026 为 $307M / $208M），其中 &gt;1MW 创纪录 $474M、0-1MW $129.6M、interconnection $22.2M；0-1MW + interconnection 合计创纪录 $152M，占 DLR-share bookings 的 24%（Q2 2026 为 52%），演示材料称新增 155 个客户 logo。续约租约对应年化 cash rent $261M，续约租金 cash 口径 +11.8%、GAAP 口径 +17.0%（Q2 2026 cash 口径为 +25.4%）。本季新签租约至合同开租日的加权平均滞后为 17 个月（Q2 2026 为 9 个月）。Signed-but-not-commenced backlog 创纪录：$2.5B（100% share）/ $1,846M（DLR share）（Q2 末 $1,427M 加本季签约 $627M、减本季开租 $207M），其中计划 2026 年开租 $371M、2027 年 $831M、2028 年及以后 $643M（按签约时预计开租日）。Interconnection and other 收入 $131.4M（Q2 2026 为 $130.4M，Q3 2025 为 $120.4M）。截至 2026-09-30，演示材料显示 in-place IT capacity 约 3GW、future development 约 10GW（合计约 13GW，100% share），在建约 1.5GW；Q3 土地收购合计 $742M。FY2026 指引上修：收入（不含 promote income）$7.050–7.125B、Adjusted EBITDA $3.800–3.850B、cash renewal spread 10.0–12.0%、Core FFO/share（ex net promote）$8.30–8.35；仅作为指引事实记录，不作为新的估值分母。不以本季 bookings 证明 AI 因果关系；本轮 10-Q 不可读，项目级供电与许可仍未核实；电话会本轮未读。估值仍按 2026-07-30 历史基础；新实绩／指引待 Mode B，价格、估值数字、立场和确信度未更新。</description>
-    </item>
-    <item>
-      <title>MiniMax Group 深度研究报告 - 应用层需求验证与高估值压力测试 / MiniMax Group Deep Research Report - Application-Layer Demand Validation and Valuation Stress Test</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=minimax-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=minimax-2026#minimax-2026@2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description>截至 2026 年 11 月，MiniMax 已发行 352,480,183 股，包含 9 月股份激励实际增发的 3,244,875 股。11 月未因可转债转股增发。2026-08-26 港交所 H1 业绩：收入 US$116.573M、+283.1%，AI-native 产品 US$42.644M、+100.9%、占比 36.6%，Open Platform 与其他 AI 企业服务 US$73.929M、+703.1%、占比 63.4%；毛利率 17.9%，期内亏损 US$358.0M，调整后净亏损 US$293.0M。9 月 30 日完整中报披露经营净现金流出 US$318.106M，占同期收入 272.9%；可比 MAU、付费用户数及 ARPU 仍待披露。2026-08-17 价格与 FY2025 分母形成的旧估值快照已被 H1 实际数取代；谨慎 / 低确信仅暂时保留，并未重新验证，须待当前价格、股本、EV、前瞻分母、现金流与完整论文复核。</description>
-    </item>
-    <item>
-      <title>NVIDIA 深度研究报告 - AI 计算中枢的高质量与高预期 / NVIDIA Deep Research Report - The AI Compute Hub, High Quality Meets High Expectations</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=nvidia-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=nvidia-2026#nvidia-2026@2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <description>NVIDIA 在 12 月 9 日提交的 8-K Item 5.02 中称，黄仁勋因违反《行为准则》和《利益冲突政策》于 11 月 11 日辞任，并丧失全部未归属股权奖励。公司按 11 月 11 日收盘价并假设相关业绩目标最高档达成，估算这部分奖励约值 1.89 亿美元。该披露补充了辞任原因。黄仁勋于 11 月 22 日复任。 NVIDIA 于 2026-11-30 称正落实美国新增的远程访问出口管制。直接对华出货许可和中国数据中心收入能否持续恢复仍待核实。11 月 23 日提交的 8-K 载明，NVIDIA 董事会于 11 月 22 日恢复黄仁勋的总裁、CEO 及董事职务，即时生效。Colette M. Kress 继续任 EVP 兼 CFO，Harvey C. Jones 继续任董事会主席。 2026-11-19 Q3 FY2027 事实同步（不重算估值）：NVIDIA 于 2026-11-17 公布截至 2026-10-25 的 Q3 FY2027，营收 $115.8B（同比 +103%、环比 +20%），高于 $108.0B±2% 指引上限 $110.16B；Data Center $107.6B（同比 +110%、环比 +21%）；公司整体 GAAP／non-GAAP 毛利率 74.8%／74.9%；含额外一周的 Q4 FY2027 指引营收 $130.0B±3%、毛利率 71.0%–72.0%，仍不假设任何中国 Data Center compute 收入。Q3 FY2027 Form 10-Q 后于 12 月 9 日提交。 2026-11-17 治理事实更正（不更新经营监测或估值）：2026-11-12 提交的 8-K Item 5.02 明确：董事会于 2026-11-11 接受黄仁勋辞去总裁、CEO 及董事职务，即时生效；CFO Colette Kress 出任临时 CEO 并继续兼任 CFO，董事会寻找永久继任者；Harvey C. Jones 同日获任董事会主席。附件新闻稿日期为 11-12，不把它与 8-K 当作两个独立发布族，也不将附件日期覆盖 8-K 的 11-11 生效日。公司称客户承诺和产品路线将不受中断，是管理层预期，不是本轮已观察到的经营结果。11 月 12 日的申报未给出辞任原因。 下列财务与估值叙述保留其原证据日期：v5 回填：NVIDIA 仍是 AI compute profit pool 的中枢。当时最新的 Q2 FY2027（截至 2026-07-26）营收 $96.2B（同比 +106%）、Data Center $89.0B（同比 +117%、环比 +18%），毛利率 75.0%；Q3 FY2027 指引营收 $108.0B±2%，且不假设任何来自中国的 Data Center compute 收入。同一份 10-Q 显示供应与产能采购承诺由上季 $119B 升至 $279B，公司称主要用于采购内存。以 **2026-07-30 收盘 $195.04** 计的约 $4.74T 市值与 mid-20s forward P/E 是明确标注日期的历史估值快照，其分母仍为 Q1 FY2027 口径、未按 Q2 FY2027 重算：市场定价的不是泛泛 AI CAGR，而是 GPU+networking+systems+software 继续保护盈利分母。30% 牛市 / 50% 基准 / 20% 熊市情景给出温和正偏斜，因此改为偏多 / 中确信；风险仍是 hyperscaler capex、自定义 ASIC、中国和循环融资减值。</description>
-    </item>
-    <item>
-      <title>三星电子（005930）深度研究报告 - 存储利润还能维持多久 / Samsung Electronics (005930) Deep Research Report - How long can memory profits hold?</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=samsung-electronics-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=samsung-electronics-2026#samsung-electronics-2026@2026-12-13</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <description>中性观察，确信度中。2026-12-11 普通股收盘 ₩175,900，优先股 ₩147,800，两类合计市值约 ₩1,122.90T，过去十二个月归母利润的 5.28x。Q3 存储产品销售增量超过集团收入增量，DS 营业利润率 72.4%。低倍数能否成立取决于价格回落后能保留多少利润。</description>
     </item>
     <item>
       <title>Dell Technologies 深度研究报告 · 1,323 亿美元 AI 在手订单，多少能变成现金？ / Dell Technologies Deep Research Report — How much of the $132.3B AI backlog will turn into cash?</title>
@@ -279,123 +503,11 @@
       <description>谨慎 / 中确信。2026-12-11 收盘 $121.17，为 2027 年经营 EPS 指引中点的 17.56x。AEP 披露到 2031 年新增签约负荷 84 GW，其中有最低付款义务的供电协议 35 GW，另有 49 GW 协议函。两类受监管业务 Q3 工商业零售用电合计同比增 12.8%，无法单独归给 AI。2027–2031 年计划需外部资本 $58.3B，关键是获准回收的成本与每股收益。</description>
     </item>
     <item>
-      <title>Applied Materials 深度研究报告 - AI 扩产的广谱半导体设备仪表盘 / Applied Materials Deep Research Report - Broad Semicap Dashboard For AI Capacity Buildout</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=applied-materials-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=applied-materials-2026#applied-materials-2026@2026-12-13</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-11-16 事实补充（证据日 2026-11-12）：2026-11-12 业绩稿：FY2026 Q4（截至 2026-10-25）Semiconductor Systems 收入 $7,996M，对上年同期 $4,879M 增长 63.9%（自算）；GAAP 营业利润率 38.8%（上年 29.3%）、non-GAAP 39.0%（29.6%）。按系统收入与营业利润率两腿评 within；公司称 AI 推动增量需求，但单一公司的分部数据不独立证明整个 WFE 周期或 HBM 订单。 FY2026 Q4 系统收入结构为 foundry/logic 58%、DRAM 33%、Flash 9%（上年 66%/28%/6%）。按已四舍五入占比乘分部收入估算，foundry/logic 约 $4,637.7M、DRAM 约 $2,638.7M，上年约 $3,220.1M/$1,366.1M，均同比增长。该估算不是公司单列收入，分类也未按 HBM 拆分；不同季度的 foundry/logic/other 标签不保证同口径。两类同比增长已获支持，但未披露 HBM 专项收入，且不同季度的分类范围未对账，不能仅据同比增长确认完整“保持强势/验证 HBM”条件，故 reading=unclear；不推断客户订单或全部环比方向。 FY2026 Q4 中国收入 $2,642M（占 25%，上年 $1,964M/29%）；台湾 $2,916M（28%，上年 $1,834M/27%），同比约 +34.5%/+59.0%（自算）。新期中国同比下降的旧现象已不适用；但表格没有把本期变化归因于出口管制或客户节奏，原触发条件的因果腿仍缺，故 unclear，不把收入增长解释成出口限制解除。 FY2026 Q4 实际收入 $10,409M，高于已发布触发器的 $10,250M 中点 $159M（+1.6%，自算）；non-GAAP EPS 为 $4.16，GAAP/non-GAAP 毛利率 50.4%/50.6%、营业利润率 35.1%/35.3%。已复核 2026-08-13 原 Q3 业绩稿所载 Q4 指引：收入中点 $10,250M、non-GAAP EPS 中点 $4.02。Q4 实际收入高于中点 1.6%，non-GAAP EPS $4.16 高于 $4.02 约 3.5%；GAAP/non-GAAP 毛利率由 Q3 的 50.3%/50.4% 升至 50.4%/50.6%，营业利润率由 33.7%/34.0% 升至 35.1%/35.3%。按同口径季度实际与原指引比较，收入、EPS 与利润率未失速，故 q3-guidance-conversion 评 within；这不是估值或全年盈利预测上调。下一季度 $11,100M±$500M 与 non-GAAP EPS $4.35±$0.20 是指引，不是已实现结果，不替换历史估值分母。 2026-10-25 存货 $6,889M，对上年财年末 $5,915M 为 +16.5%；应收账款 $8,998M 对 $5,185M 为 +73.5%（自算）；两者是期末对期末比较，不是与单季收入同比同一期间。业绩稿未给出订单或 backlog 金额；收入实现和存货变化不能证明原条目要求的订单转化或物流能力，故维持 unclear。 以上仅为指定监测项的事实更新。下文旧期事实按其原日期保留，不代表已核实所有监测项为当前期；估值沿用已发布的 2026-08-13 历史锚，当前资本及财务分母待 Mode B，已发布立场及确信度不变。 历史摘要：【2026-08-14 监测与估值重锚：AMAT 于 2026-08-13 收于 $534.54；按 Q3 公告的 794M 基本加权平均股数，市值约 $424.4B，窄口径 EV 约 $421.7B；约 10.3x EV/Q4 年化收入、33.2x Q4 指引 EPS 年化。立场维持观望中性 / 中确信。】AI 基础设施 semicap-equipment 层的广谱设备仪表盘：FY2026 Q3（截至 2026-07-26）收入创纪录 $9,115M（同比 +25%），GAAP gross margin 50.3%、non-GAAP EPS $3.50，均高于 $8,950M / $3.36 的指引中点；Semiconductor Systems 收入 $7,040M，其中 foundry/logic/other 67%、DRAM 26%、Flash 7%。Q4 指引收入 $10,250M +/- $500M、non-GAAP EPS $4.02 +/- $0.20。中国是唯一同比收入下降地区（$2,506M，占比 28%，去年同期 35%），公告未作归因；订单/backlog 也未披露。尽管股价较 2026-07-30 上升 6.5%，下一季度口径销售倍数降至 10.3x；中国归因与订单转化仍未闭合，因此不升至 constructive。</description>
-    </item>
-    <item>
-      <title>ASE Technology Holding 深度研究报告 - 第三方 OSAT 能否拥有独立先进封装份额的架构校验 / ASE Technology Holding Deep Research Report - Architecture Check on Whether a Merchant OSAT Can Own Independent Advanced-Packaging Share</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=ase-technology-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=ase-technology-2026#ase-technology-2026@2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description>日月光投控 6-K 披露，11 月未经审计合并营收为新台币 950.30 亿元，环比增 7.2%、同比增 61.6%。封装、测试与材料业务（ATM）营收为新台币 599.14 亿元，分别增 5.4% 和 66.1%。 月报补充 ATM 营收增速。计算业务占比、利润率和台积电体系外独立先进封装项目仍须单独核实。 2026-10-31 事实更新：发行人 2026-10-29 委托 PRNewswire 发布的未经审计 Q3 业绩：合并营收 NT$244,161 百万（同比 +44.8%、环比 +27.8%），毛利率 22.1%、经营利润率 13.6%，归母净利 NT$26,996 百万；ATM 营收 NT$151,485 百万（同比 +51.0%、环比 +20.1%），毛利率 30.6%、经营利润率 20.0%。设备资本开支 US$2,104 百万；EBITDA NT$57,963 百万，未以未经核实汇率相互比较。Q3 简单自由现金流为 NT$50,462−125,852=−75,390 百万，九个月为 NT$133,863−249,792=−115,929 百万。ATM 前五客户约 46%、前十 63%，一家超过 10%，客户身份不可比。简报和电话会本轮不可读，计算占比、美元 EBITDA 图表和 Q4 简报预测未采用。估值仍按 2026-08-07 历史基础；新实绩待 Mode B，价格、估值数字、立场和确信度未更新。</description>
-    </item>
-    <item>
-      <title>Spotify 深度研究报告 - 全球音频科技平台的盈利转型与估值再评估 / Spotify Deep Research Report - The Global Audio Tech Platform's Profitability Transformation and Valuation Reassessment</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=spotify-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=spotify-2026#spotify-2026@2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Spotify 在 6-K 披露拟裁减约 400 人（约 5%），预计 Q4 营业利润减少 4,000 万至 4,500 万欧元。此前 8.20 亿欧元指引未纳入该项。部分地区拟于 2027 年另调整最多约 250 个岗位，仍须与员工委员会磋商。 仅扣已披露费用的简算区间为 7.75 亿至 7.80 亿欧元，仍高于 7.50 亿欧元监控线。该计算只衡量此次披露的费用影响。 Q3 2026 监控更新：广告支持收入恒定汇率增 9%，LTM 自由现金流 €3.190B，Q4 营业利润指引 €820M。2026-10-02 立场补录与重锚（Q2 2026 证据层）：Q2 营收€4.777B（+14%，恒定汇率+15%）、毛利率33.4%、营业利润€655M、FCF€797M、Premium 3.00亿、MAU 7.77亿。按2026-10-01收盘$491.40及ECB EUR/USD 1.1298，市值$101,024.1M、企业价值€80,495.7M，对应TTM营业利润30.3倍、TTM报告净利26.8倍（正常化约41.0倍）、FY2026一致预期EPS 35.5倍（第三方）、FCF收益率3.65%。30/40/30情景网格加权每股$643.53、至2028年底年化+12.7%，高于8%门槛；但退出倍数下调4倍即降至+5.1%，重算DCF基准$431.92低于股价。立场 constructive / 确信度 low。</description>
-    </item>
-    <item>
-      <title>Salesforce 深度研究报告 - CRM霸主的AI转型与估值重估 / Salesforce Deep Research Report - CRM Leader's AI Transformation and Valuation Reset</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=salesforce-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=salesforce-2026#salesforce-2026@2026-12-07</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-10-21更新（事实增量，无估值重锚）：2026-10-20宣布以约$56.6亿企业价值现金收购Braze（每股$47.50，预计FY2028交割，须股东与监管批准），公司称FY27指引不变、近期盈利摊薄；交易未交割，企业价值不等于股权现金对价；估值仍锚定2026-08-27基础，交割影响与当前估值待Mode B。全球CRM霸主。2026-08-28更新（纯重锚，无新增业务事件）：兑现上一轮承诺的定期步骤，按财报后首个完整交易日2026-08-27收盘$252.05（单日+22.58%）与Q2 FY27 10-Q封面股数约8.23亿股（截至2026-08-20）二次重锚。业务面仍为FY2027 Q2：营收$113.45亿(+11% YoY)、订阅与支持$108.20亿(+12%)、cRPO $335亿(报告口径同比+14%，与Q1持平；固定汇率同比由+13%升至+14%)，FY2027营收指引$461-464亿(+11-12%)、Non-GAAP EPS指引$16.67-16.71；GAAP经营利润$23.31亿同比持平(上年$23.32亿)、经营利润率22.8%→20.5%，GAAP EPS $4.29(+119%)主要来自$26.13亿战略投资未实现收益与14.7%股数下降；净债务$278.85亿(债务$392.88亿)、季度利息支出$4.73亿。重锚后：市值约$2,074.37亿、EV约$2,353.22亿、P/S(TTM) 4.72x、EV/EBITDA(TTM) 18.59x、FCF yield约7.30%、公司口径Forward P/E 15.10x；剔除发行人披露的H1战略投资每股影响$2.98后核心EPS约$13.71、核心Forward P/E约18.38x。折价已经消失：2026-08-27 锚点价高于核心Forward P/E法($192-247)与EV/Sales法($180-233)两条中高置信度区间的上沿，仅落在中置信度的FCF yield区间($230-283)内。立场维持看多、信心维持中——2026-08-28裁定时无新业务事实、四个降级触发器一条未触发，单纯价格上涨不构成立场变更依据；但支撑看多的「估值折价」这根支柱已很薄，多头论点几乎全压在「需求加速终将带回利润扩张」这一尚未被Q3证实的假设上。</description>
-    </item>
-    <item>
-      <title>Credo 深度研究报告 - 从有源铜缆到光学的架构与每股现金流检验 / Credo Deep Research Report - Testing Architecture and Cash per Share from Copper to Optics</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=crdo-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=crdo-2026#crdo-2026@2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-12-01 FY2027 Q2：实际收入 $540.189M，高于 $525M—$535M 指引；非 GAAP 毛利率 67.6%。12 月 2 日提交的 10-Q 与 Q1 申报相减，得出 Q2 单季经营现金流 $152.729M，自由现金流 $121.827M，扣除股权激励后为正 $19.854M，Q1 为负 $5.030M。FY2027 光学组合收入实绩仍待披露。 2026-10-19 首次完整覆盖：以 2026-10-16 常规收盘 $169.70、187.951918M 股为锚，市值 $31.895B、EV $31.141B，19.57x EV/TTM 收入、14.16x 自估 FY2027E 收入。谨慎／中确信：20/50/30 情景加权 2029 年每股终值 $179.50、年化 +1.89%，低于 8% 参照及 10% 风险调整门槛；基准 FY2027—2030 CAGR 29.7%，10% 回报反需 38.3%。AEC 超过 90% 是收入增量口径，四家终端占 84%；光学超过 $500M 为公司 FY2027 预期，非 DustPhotonics 单体实际。</description>
-    </item>
-    <item>
-      <title>Alphabet 深度研究报告 - TPU 外部化与 capex 融资质量的架构校验 / Alphabet Deep Research Report - Architecture Check on TPU Externalization and Capex Funding Quality</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=alphabet-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=alphabet-2026#alphabet-2026@2026-12-05</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-11-29 复评为谨慎 / 中确信。Q3 实际动用 ATM 净筹 $12.4B，满足原下调触发器的融资分句。Q3 自由现金流 −$9.065B，TTM 仍为 +$19.747B。Cloud 收入同比 +102.6%，积压 $560.8B，分部利润率 36.2%，为下调的反向证据。以 11 月 27 日 GOOG 收盘 $272.44 和最新申报资本结构计，按股类市值 $3,366.299B，基准 EV $3,336.953B，对应 7.15x TTM 收入、21.26x EV/营业利润及 168.99x EV/FCF。基准情景 $255–285，变数集中在 2027 年资本开支、TPU 变现、现金流及股权融资。 2026-12-05 事实补充：Alphabet 在三季度电话会上称 AI Mode 变现较低是搜索收入增速放缓的因素之一；可比单次查询收入仍待披露。</description>
-    </item>
-    <item>
-      <title>Lam Research 深度研究报告 - AI 内存与先进逻辑的刻蚀/沉积校验 / Lam Research Deep Research Report - Etch And Deposition Check On AI Memory And Advanced Logic</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=lam-research-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=lam-research-2026#lam-research-2026@2026-12-05</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-12-04补充9月季度监测：10-Q列示Systems收入$5.733B（环比+34.9%、同比+61.6%）。管理层称foundry/logic与DRAM合计贡献年初至今约80%的Systems收入增量，并披露HBM量产与先进逻辑TSV导入进展。2026-10-22更新（Mode A事实增量，无估值重锚）：2026-10-21发布的9月季度（FY2027 Q1）营收$8.22B（环比+22%、同比+54%）、non-GAAP营业利润率40.2%；营收与non-GAAP EPS $2.20高于各自指引中点；Systems revenue $5.733B（同比+62%），customer support-related and other $2.487B（同比+40%），deferred revenue $2.66B；地区占比China 35%、Korea 20%、Taiwan 18%；12月季度指引营收$8.60B +/- $400M。估值仍按2026-07-30锚定的旧口径（$297.72、约13.8x EV/6月季度年化收入），年化收入分母、当前股价、股本与现金债务待Mode B重算；本次未重新裁定立场。【2026-07-31 立场重新裁定：LRCX 于 2026-07-30 收于 $297.72，较 07-29 低点反弹 +18.0%、较原锚点 -15.3%，市值约 $372.3B；按所有者 Q1 裁定按当时价格复核，维持观望中性（中确信）。】2026-07-30 监测更新：AI 基础设施 semicap-equipment 层的刻蚀/沉积仪表盘。FY2026 Q4（6 月季度，截至 2026-06-28）：营收 $6.72B（环比 +15%、同比 +30%），non-GAAP gross margin 52.0%（GAAP 51.7%）、non-GAAP operating margin 38.4%（GAAP 37.4%）、non-GAAP 摊薄 EPS $1.82（GAAP $1.81）；Systems revenue $4.250B、customer support-related and other revenue $2.472B；deferred revenue 升至 $2.43B。管理层给出 9 月季度（FY2027 Q1）指引：营收 $8.10B +/- $400M、gross margin 52.0% +/- 1%、non-GAAP 摊薄 EPS $2.15 +/- $0.15。公司称创下 revenue、operating margin 与 EPS 纪录，并称广泛的 AI 驱动需求正在重塑半导体市场；新闻稿未把需求具体归因到 NAND、DRAM 或先进逻辑。按 2026-07-30 收盘重算：约 13.8x EV/6 月季度年化收入（旧口径 16.6x 为 2026-07-02 快照）；立场按当时价格复核后维持中性观察 / 中确信。</description>
-    </item>
-    <item>
-      <title>Arista Networks 深度研究报告 - AI 集群开放以太网 fabric 的系统软件卖铲人 / Arista Networks Deep Research Report - The Open Ethernet Fabric of AI Clusters</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=arista-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=arista-2026#arista-2026@2026-12-05</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-11-05 — Q3 2026 10-Q（0001596532-26-000254，2026-11-04 申报）：风险因素只重述年度客户占比（两家终端客户 2025 年 26%／16%），所读章节没有季度客户占比；Americas 收入占比 81.4%（上年同期 79.8%）；不可撤销采购承诺 $11.4B，其中 $9.3B 预计 12 个月内到货。 2026-11-04 — Q3 2026（季度截至 2026-09-30；8-K Ex 99.1，2026-11-03）收入 $3,657.6M（同比 +58.5%、环比 +20.5%），指引约 $3.3B；GAAP／非 GAAP 毛利率 63.6%／64.0%，GAAP／非 GAAP 营业利润率 44.9%／49.1%；GAAP／非 GAAP 摊薄 EPS $1.22／$1.20（GAAP 含战略投资收益 $134.5M，非 GAAP 已剔除）。递延收入合计 $6,839.5M（流动 $5,102.2M＋非流动 $1,737.3M，2025-12-31 为 $5,372.4M）；前九个月经营现金流 $3,977.4M。Q4 2026 指引：收入 $3.9–4.0B、非 GAAP 营业利润率 48–49%、非 GAAP 摊薄 EPS $1.26–1.30。 估值与立场仍按 2026-07-30 历史基础；Q3 实绩与新指引待 Mode B 重算，价格、估值数字、立场和确信度本包未更新。</description>
-    </item>
-    <item>
-      <title>Bloom Energy 深度研究报告 - AI电力基础设施高弹性与估值重定价 / Bloom Energy Deep Research Report - AI Power Infrastructure Upside After a Sharp Valuation Reset</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=bloom-energy-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=bloom-energy-2026#bloom-energy-2026@2026-12-05</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <description>三季度产品非 GAAP 毛利率从二季度的 37.2% 升至 38.4%，公司整体口径则从 34.3% 升至 34.5%。经营现金流同期由净流入 2.264 亿美元转为净流出 2,714.7 万美元。新增订单、扩产交付和现金流兑现仍待核实。2026-11-05，Bloom Energy 与 NTT DATA 公布 900 MW 数据中心现场供电协议，首批出货计划于 2027 年开始。2026-07-31 立场重新裁定（并入 Q2 2026）：Q2 收入 $1.0654B（同比 +165.5%，首个十亿美元季度）、非 GAAP 毛利率 34.3%（越过报告自设的 32%+ 门槛）、非 GAAP 摊薄 EPS $0.78，FY2026 指引上调至收入 $3.9-4.2B、非 GAAP EPS $2.55-2.85。价格锚点重设为 2026-07-30 收盘 $207.12、市值约 $610 亿，约为上调后指引中值的 15.1x——设定谨慎立场时的约 26x 前提已不成立。按所有者 Q1 裁定，立场由谨慎调整为观望中性（中确信）：15.1x 前瞻销售额仍偏高，2 GW 扩产待 H2 2026 交付量验证，故不转为看多；网格权重（20/40/40）保留。</description>
-    </item>
-    <item>
-      <title>Amazon 深度研究报告 - AWS 建设速度与现金吸收的需求仪表盘 / Amazon Deep Research Report - Demand Dashboard for AWS Buildout Velocity and Cash Absorption</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=amzn-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=amzn-2026#amzn-2026@2026-12-05</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-12-04 · Amazon 完成 130 亿美元可转换优先票据发行。Amazon 在 12 月 4 日的 8-K 披露，当日完成本金总额 130 亿美元、票息 0.75%、2030 年到期的可转换优先票据私募发行。扣除初始购买人折扣、未扣发行费用的估计所得款为 129.60 亿美元。 该笔交易提供融资现金流证据。后续财报仍需验证滚动十二个月自由现金流是否见底及可比长期债务变化，原合取读数维持不明。 核对下一份报表的融资现金流、长期债务以及重新计算的滚动自由现金流。 估值沿用 2026-07-30 的历史口径。已发布立场和确信度沿用原记录。 2026 Q3 10-Q：主要与 AWS 相关的长期履约义务约 5,780 亿美元（环比约 +16.5%）；Anthropic 优先股与可转债合计约 2,387 亿美元，AWS 客户集中度仍未量化。2026H1 全周期重写，把 Amazon 升级为 AI 基础设施书 demand-risk 层的 dashboard 节点。2026 Q2（截至 06-30、07-30 盘后发布）：营收 $200.606B（+20%），AWS $42.232B（+37%、18 季最快、年化运行率 $169B）、分部营业利润 $16.621B / 利润率 39.4%，合并营业利润 $27.461B、利润率创纪录 13.7%，广告 +26%。净利润 $62.647B 含 $53.415B 非经营性其他收益（主要为 Anthropic 重估），不代表经营盈利。TTM 经营现金流 $161.403B，但 PP&amp;E 净购置 $169.007B 使 TTM 自由现金流降至 -$7.604B；据电话会报道全年现金资本开支指引由约 $200B 上调至约 $220B，其中约 $20B 归因于内存涨价而非产能，AWS backlog 达 $496B。2026-08-13 S-4/A 补充了待交割 Globalstar 收购的公司级卫星 / 频谱可选性，但监管与 C-3 授权仍待完成，且该交易不构成现有 AI 链信号。估值锚为 2026-07-30 收盘 $235.50，该价格早于盘后财报数小时：市值约 $2.539T、窄口径 EV 约 $2.545T、EV/TTM 销售额约 3.28x（含长期租赁约 3.40x）。30/40/30 情景网格在这个新闻前锚点上读出温和为正的预期差，立场偏多、中确信。</description>
-    </item>
-    <item>
-      <title>Seagate 深度研究报告 - 先定价、后兑现的 HAMR 领先 / Seagate Deep Research Report - A HAMR Lead Priced Before It Pays</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=seagate-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=seagate-2026#seagate-2026@2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-10-28更新（Mode A事实增量，无估值重锚）：2026-10-27美股收盘后发布的Q1 FY2027（季度截至2026-10-02）收入$42.33亿（上年同期$26.29亿）、非GAAP毛利率57.8%（GAAP 57.3%；Q4 FY2026为52.7%）、非GAAP营业利润率50.7%（GAAP 48.8%）、非GAAP摊薄EPS $7.68（GAAP $7.59）；经营现金流约$17亿、自由现金流约$15亿；向股东返还$5.68亿，季度股息上调约3%至$0.76；Q2 FY2027指引收入$48亿±$1亿、非GAAP EPS $9.20±$0.20。2026-11-01补充（Mode A）：Q1补充财务资料显示近线EB 198（环比+1.5%、同比+24.5%）、总EB 220，混合每EB收入约$19.24百万（本报告自算，Q4 FY2026为$16.65百万）；电话会称绝大部分近线供给已按长期协议分配至2028年、部分云客户协议延伸至2030年；本次复核未能独立取得10-Q，季度客户集中度未核实。HAMR数据本轮未更新。估值仍按2026-09-22锚定的旧口径，当前股价、股本、现金债务与年化分母待Mode B重算；本次未重新裁定立场（谨慎／中确信，2026-09-23首次覆盖）。 2026-12-04复核近线同比基数：Q1 FY2027 10-Q列示198 EB、上季195 EB、上年同期160 EB，据此算同比+23.8%；补充资料的159 EB基数对应+24.5%。</description>
-    </item>
-    <item>
-      <title>Microsoft 深度研究报告 - Azure AI 收入与 capex 吸收的需求锚 / Microsoft Deep Research Report - Demand Anchor for Azure AI Revenue vs Capex Absorption</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=microsoft-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=microsoft-2026#microsoft-2026@2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-10-29 — FY2027 Q1（截至2026-09-30，10-28发布）收入$92.279B（同比+19%）、营业利润$45.915B（+21%）、GAAP摊薄EPS $4.92、剔除OpenAI投资影响的非GAAP EPS $4.89。新分部Agents and Infra收入$76.795B、Devices and Consumer $15.484B；以往期间按新分部重列，不是财报差错重述。Azure收入$33.165B、同比及固定汇率均+48%，指标因分部调整变更，与7月约45%指引尚未完成同口径桥接。商业RPO $677B（同比+73%）；OpenAI商业安排关联方收入$10.0B不代表其RPO占比。经营现金流$58.000B、现金PP&amp;E增置$39.367B（同比+103%）；按经营现金流减PP&amp;E口径自算季度FCF $18.633B、TTM $59.957B，仍高于$50B监测阈值；此口径不含其它投资现金流出$12.949B。折旧费用$11.1B（去年$7.1B）不能单独证明寿命政策对利润率的贡献。 Azure 指引的同口径对照、OpenAI RPO 集中度和折旧贡献仍待核实。随后核查的电话会披露 Q1 公司口径资本开支为 452 亿美元，日历 2026 年预期由约 1,750 亿美元降至约 1,700 亿美元。 估值仍按2026-07-30历史基础；新实绩、指引或交易资本影响待Mode B，价格、估值数字、立场和确信度未更新。 Microsoft 在 11 月 4 日提交的 8-K 披露，根据 10 月 29 日承销协议发行了十档优先无担保票据：固定利率票据合计 230 亿美元，浮动利率票据合计 20 亿美元，各档本金加总为 250 亿美元。固定票息为 4.850%–6.350%，到期日介于 2028 年和 2066 年之间。</description>
-    </item>
-    <item>
-      <title>Amkor Technology 深度研究报告 - 先进封装的瓶颈究竟在 OSAT 还是在代工厂的架构校验 / Amkor Technology Deep Research Report - Architecture Check on Whether the Advanced-Packaging Bottleneck Sits at the OSAT or Inside the Foundry</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=amkr-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=amkr-2026#amkr-2026@2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>三季度计算收入同比增 37%，通信收入同比降 28%。Amkor 已在韩国光州启动扩建，原封装供给受限条件仍待证。 亚利桑那在建成本由 6 月末至 9 月末增加 2.197 亿美元。一期投产和点名多年期合约量仍待证。 2026-10-29 — 2026-10-27提交的Q3 2026 10-Q披露：9月30日合同负债$547.6M（6月30日$393.0M），其中短期$127.5M，其余预计1–5年确认$406.3M、5–10年确认$13.9M；相关已收预付款的在外备用信用证$200M。公司预计未来12个月收到约$1.9B客户预付款（其中$200M到账时需信用证）；10月与未点名客户新签协议，预计2027年收到约$1.3B。两数字不能相加，也不能与Q2披露的7月协议约$1.5B作无证据对账。CHIPS最高$407M直接资助仍未到账，35%税收抵免资格不等于已收现金。亚利桑那在建成本$553.3M、含资本化利息$8.5M，不证明投产。Q3毛利率同比提升主要由低材料含量产品占比提高解释；未给稼动率百分比。 预付款与补贴复合腿仍unclear；电话会与演示稿未读。 估值仍按2026-07-30历史基础；新实绩、指引或交易资本影响待Mode B，价格、估值数字、立场和确信度未更新。</description>
-    </item>
-    <item>
-      <title>AMD 深度研究报告 - AI时代的半导体挑战者 / AMD Deep Research Report - AI Era Semiconductor Challenger</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=amd-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=amd-2026#amd-2026@2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-11-05 — Q3 2026 10-Q（0000002488-26-000191，2026-11-04 申报）：AMD 分别于 2025 年 10 月和 2026 年 2 月向两家客户发行认股权证，各可购买至多 1.6 亿股；截至 2026-09-26 没有任何认股权证股份归属或可行权。10-Q 称公司只供应 Helios 所用的部分产品，不制造也不销售完整的 Helios 机架方案。 2026-11-04 — Q3 2026（季度截至 2026-09-26；8-K Ex 99.1 与演示稿，2026-11-03）收入 $13,377M（同比 +45%、环比 +16%），公司称超过指引上沿；Data Center 收入 $8,546M（同比 +97%、环比 +27%），分部营业利润 $2,882M；GAAP／非 GAAP 毛利率 54%／56%，GAAP／非 GAAP 摊薄 EPS $1.46／$2.09。Q4 2026 指引：收入约 $17B（±3%）、非 GAAP 毛利率约 55%。 公司称 Anthropic、Meta、Microsoft、OpenAI、Oracle Cloud Infrastructure 已在首批 Helios 机架上运行模型和负载，MI450 系列已上市并计入 Data Center 增长驱动；稿内没有已出货吉瓦数或 Meta 首个 1GW 的完成情况。ROCm 10 已发布。公司另称已宣布拟收购 World Labs 与 Taalas 的协议，稿内未给对价。 估值与立场仍按 2026-07-30 历史基础；Q3 实绩与新指引待 Mode B 重算，价格、估值数字、立场和确信度本包未更新。</description>
-    </item>
-    <item>
-      <title>MP Materials 深度研究报告 - 稀土磁材对 AI 基建的约束检验与政府托底的真实代价 / MP Materials Deep Research Report - Rare-Earth Magnets as an AI-Buildout Constraint, and What the Government Floor Actually Cost</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=mp-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=mp-2026#mp-2026@2026-12-02</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-11-27 — 随后提交的 Q3 10-Q 确认年度净资本开支仍指引 $500M–$600M，期末流动性 $1,337.911M，并披露截至 9 月末已收到对应 2025 Q4 与 2026 上半年 PPA 收入的约 $110.9M。 2026-11-06 — Q3 2026（季度截至 2026-09-30；8-K Ex 99.1 业绩稿，2026-11-05 盘后；10-Q 尚未提交）收入 $147.7M（同比 +176%）另加价格保护协议（PPA）收入 $8.1M（Q2 为 $17.58M）；NdPr 产量 1,018 吨（+41%）、销量 1,020 吨（+94%）。Materials 分部收入 $133.5M（含向一家美国航空航天与国防客户出售 SEG+ 的 $31.6M；分部收入合计需抵销内部交易 $4.507M 才得到合并收入）、分部调整后 EBITDA $47.8M，扣除 PPA 约 $39.7M（推算）；Magnetics 分部收入 $18.6M（全部为磁材前驱体）、分部调整后 EBITDA $5.3M。合并调整后 EBITDA $41.1M，净亏损 $20.7M。9-30 现金及短期投资 $1,337.9M、长期债务 $936.3M；九个月经营现金流 −$7.8M、购置固定资产 $420.3M。公司称已完成 GM 磁体认证，可销售磁体交付与收入从第四季度开始。 估值与立场仍按 2026-07-30 历史基础；Q3 实绩待 Mode B 重算，价格、估值数字、立场和确信度本包未更新。</description>
-    </item>
-    <item>
       <title>Coherent 深度研究报告 - AI 光连接层的全栈光子仪表盘 / Coherent Deep Research Report - Full-Stack Photonics Dashboard for AI Optical Connectivity</title>
       <link>https://atypicallife.club/invest/research/reports/view.html?id=coherent-2026</link>
       <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=coherent-2026#coherent-2026@2026-12-02</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
       <description>2026-12-02 监测补充：Coherent 在 11 月 4 日演示稿中称 CPO 与 NPO 均已获得首批核心客户和长期协议，预计 2026 年第四季度开始放量。相关已确认收入仍待核实。2026-11-05 — Q1 FY2027（季度截至 2026-09-30；8-K Ex 99.1 与 10-Q，2026-11-04）收入 $2,370.3M（同比 +49.9%、环比 +15.9%）；GAAP／非 GAAP 毛利率 39.1%／40.6%，GAAP／非 GAAP 摊薄 EPS $1.90／$2.09。10-Q 分部：Datacenter &amp; Communications 收入 $1,951.7M（+79%）、分部利润 $508.7M（上年同期 $269.3M），Industrial 收入 $418.6M（-15%，主要因业务出售）。经营现金流 -$92.7M，资本开支 $775.5M，差额约 -$868.2M（推算）；存货 $3,341.4M（2026-06-30 为 $2,581.0M）；合同负债 $333M（2026-06-30 为 $63M）。Q2 FY2027 指引：收入 $2.55–2.75B、非 GAAP 毛利率 40–42%、非 GAAP 摊薄 EPS $2.28–2.48。 估值与立场仍按 2026-07-30 历史基础；Q1 实绩与新指引待 Mode B 重算，价格、估值数字、立场和确信度本包未更新。</description>
-    </item>
-    <item>
-      <title>Oklo 深度研究报告 - 前商业化核能期权与AI电力需求 / Oklo Deep Research Report - Pre-Commercial Nuclear Optionality Meets AI Power Demand</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=oklo-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=oklo-2026#oklo-2026@2026-12-02</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <description>2026-11-07 — Q3 2026 10-Q（季度截至 2026-09-30；2026-11-06 提交）收入 $1.861M（九个月 $3.071M），主要为工程咨询与制造服务；Q3 净亏损 $41.746M（上年同期 $29.722M，Q2 2026 为 $48.536M）。九个月经营活动现金净流出 $110.941M，减去 H1 的 $65.459M，Q3 单季约 $45.5M（推算）；九个月购置固定资产 $280.874M。9-30 现金及现金等价物 $1,550.061M、有价债务证券 $1,580.724M（流动 $951.768M、非流动 $628.956M），合计约 $3.131B，另有受限现金 $81.9M；负债合计 $120.037M。Q3 通过 ATM 增发 9,519,950 股、净额 $401.761M；9 月新签 $1.0B ATM（2026 ATM Program 2），截至 9-30 已售 2,260,556 股、平均净价 $39.30。在外流通股 9-30 为 195,161,750 股（6-30 为 185,090,155 股），11-04 为 195,289,593 股。10-Q 现称首座 powerhouse 的目标部署时间为 2028–2029 年（Q2 10-Q 为 2028 年）。9-30 与 Centrus 签订 HALEU 供应协议（与 Meta 预付协议相关，附若干条件）；11-02 Meta 的首笔资金从托管账户释放，直接支付给 Centrus，作为燃料订单的抵免。10 月与 U.S. Forged Rings 签战略制造协议，为大型反应堆部件预留产能，首批成品部件预计 2030 年交付。客户层面仍是不具约束力的意向书（Equinix、Diamondback Energy、Prometheus Hyperscale），另有 Switch 主电力协议与 Meta 预付框架；未披露约束性 PPA。 估值与立场仍按 2026-08-07 历史基础；Q3 现金、股本与新 ATM 待 Mode B 重算，价格、估值数字、立场和确信度本包未更新。</description>
     </item>
     <item>
       <title>Tempus AI 深度研究报告 - 精准医疗数据飞轮的高增长与高风险 / Tempus AI Deep Research Report - Precision Medicine Data Flywheel's High Growth and High Risk</title>
@@ -405,90 +517,6 @@
       <description>Tempus 与阿斯利康于 2026-11-16 签订第五次修订，续约期自 2027 年起至 2031 年底。合格费用承诺合计 2 亿美元，年度目标 4,000 万美元，合同约定年度最低支出 3,200 万美元并受具体条款约束。 2026-11-03 — Q3 2026（季度截至 2026-09-30；8-K Ex 99.1 与 10-Q，2026-11-02）收入 $411.5M（同比 +23%），诊断 $303.5M（同比 +20%，肿瘤检测量 +32%、遗传业务收入 +3%），数据与应用 $108.1M（同比 +33%，Insights +29%）；毛利 $266.7M（同比 +27%）；经营亏损 $(56.9)M（上年 $(61.0)M）；调整后 EBITDA $25.6M（上年 $1.5M）；净亏损 $(14.9)M（上年 $(80.0)M）。FY2026 收入指引上调至 $16.0–16.05 亿，调整后 EBITDA 约 $6500 万不变。 Tempus 于 2026-12-01 完成 Personalis 收购，支付约 6 亿美元现金及价值约 9 亿美元的 A 类普通股。11 月 30 日合计提取 5 亿美元贷款，其中定期贷款 3.85 亿美元，循环贷款 1.15 亿美元。交割净债务及实际稀释幅度待对账。 估值与立场仍按 2026-08-24 历史基础；Q3 实绩与新指引待 Mode B 重算，价格、估值数字、立场和确信度本包未更新。</description>
     </item>
     <item>
-      <title>Meta Platforms 深度研究报告 - AI 基建书的需求锚与算力外售压力测试 / Meta Platforms Deep Research Report - Demand Anchor and Compute-Resale Stress Test for the AI-Infra Book</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=meta-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=meta-2026#meta-2026@2026-11-29</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Meta 2026 年第三季度资本开支（含融资租赁本金）同比增约 80.2%，高于收入及广告指标增速，合并报告营业利润率为 20%。Q3 10-Q 披露，Meta 与美国各司法辖区总检察长达成的协议包含面向美国未满 18 岁用户的 Facebook 和 Instagram 功能改动，以及五年的独立合规报告。 Meta 11 月 23 日提交的 8-K 载明，公司同意在特拉华州衡平法院相关诉讼的审前及庭审期间暂停发行 C 类普通股，包括以股票股息方式发行。庭审计划于 2027 年 4 月 19 日开始。 2026-07-30 监测更新（Q2 2026，季度截至 2026-06-30）：收入 $60.80B（同比 +28%）、营业利润 $18.775B、营业利润率 31%（去年同期 43%）、净利润 $15.848B（同比 -14%）、摊薄 EPS $6.18；总成本费用 $42.026B（同比 +55%）。经营现金流 $31.862B（+25%），但 $31.078B capex 把自由现金流压至 $0.784B（-91%）；FY2026 capex 指引收窄至 $130-145B。application-monetization 是混合读数：收入与经营现金流增长，营业利润率、净利润与 FCF 恶化。本中心 AI 基础设施书 demand-risk 层的需求锚覆盖：Meta 不是 GPU/HBM/电力/光模块供应商，而是整条链最重要的终端买方之一。2026-07-31 重新锚定至 2026-07-30 收盘 $539.03：市值约 $1.37T、EV 约 $1.41T，约 6.4x TTM P/S、约 15.9x EV/TTM 营业利润，按 Q1 剔除税益 EPS 年化约 18.4x（按 Q2 实际 EPS 年化约 21.8x）。倍数较旧锚点更宽松，立场按当前价格算术维持 neutral-watch / 中确信；上述 TTM 口径为 Q2'25-Q1'26，不含 2026 Q2，Q2 的 FCF 与利润率恶化关系到偏斜，须由 Q2 后重建口径的重新承保处理。</description>
-    </item>
-    <item>
-      <title>GE Vernova 深度研究报告 - AI 电力侧的卖铲人与燃气轮机超级周期 / GE Vernova Deep Research Report - The Pick-and-Shovel of AI's Power Side and the Gas-Turbine Super-Cycle</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=gevernova-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=gevernova-2026#gevernova-2026@2026-11-29</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2026-10-30 — 2026-10-28 发布的 Q3 2026：订单 $29.3B（有机 +96%），总 backlog（RPO）$196.7B（发布稿 $197B、环比 +$20B）；燃气设备 backlog 64 GW + slot 预留 58 GW 合计 122 GW（Q3 将 13 GW 预留转为订单），管理层预计年底至少 130 GW。营收 $12.6B（+27%，有机 +18%），调整后 EBITDA $1.943B、利润率 15.4%（有机 14.7%），Wind 分部 EBITDA +$72M；FCF $5.409B。FY2026 指引上调至营收 $46.5-47.5B、调整后 EBITDA 利润率 13.5-14.5%、FCF $16-17B，Wind 全年亏损指引放宽至 $400-500M。年底 GW 一腿与数据中心订单拆分尚无法判定。估值仍按 2026-07-30 历史基础；新实绩／指引待 Mode B，价格、估值数字、立场和确信度未更新。</description>
-    </item>
-    <item>
-      <title>Cerebras 深度研究报告 - 晶圆级推理被一份 OpenAI 合同定价 / Cerebras Deep Research Report - Wafer-Scale Inference Priced by One OpenAI Contract</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=cerebras-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=cerebras-2026#cerebras-2026@2026-11-28</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>截至 2026-09-30，Cerebras 按原口径算出的 Q3 稀释代理约 3.156 亿股，低于 3.30 亿股门槛。按招股书原条款，最终锁定期对应 2026-11-09。 2026-11-16 事实补充（证据日 2026-11-12）：2026-11-12 业绩稿：2026-09-30 RPO $26.1B，高于 $24.0B 下限；稿件点名 Oracle 合作（计划 2027 年提供服务），另称一项前三大 hyperscaler 合同但未具名、未给可归属 RPO 金额。不能把总 RPO 或新客户数量当作非 OpenAI/非 UAE 具名合同新增至少 $3B 的证明，也不能由稿件未谈终止推断 OpenAI 承诺未变。原正负复合腿仍未全闭合，reading=unclear。 Q3 2026 core 收入 $230.9M（非 GAAP；GAAP 收入 $210.8M），高于原 $214M 负面下限 $16.9M（+7.9%，自算）；core 毛利率 41%，GAAP 20%，不可混用。FY2026 core 收入 $940–960M 与 Q4 core 毛利率 47–49% 均为指引，虽跨过正面门槛，但原条件要求全年与 Q4 实绩，尚未成熟。因此 Q3 负面腿未触发，未来正面腿未知，reading=unclear，不把指引直接升为完成。 以上仅为指定监测项的事实更新。下文旧期事实按其原日期保留，不代表已核实所有监测项为当前期；估值沿用已发布的 2026-10-16 历史锚，当前资本及财务分母待 Mode B，已发布立场及确信度不变。 历史摘要：2026-10-19 首次完整覆盖：以 2026-10-16 常规收盘 $127.21、2026-08-05 已发行 237.564041M 股为锚，市值 $30.221B；6/30 不受限现金投资 $7.922B 扣 OpenAI 贷款 $0.918B 后 EV $23.217B，34.11x EV/TTM GAAP 收入、26.23x EV/FY2026 core 收入指引中点。谨慎／低确信：20/50/30 情景加权 2029 年每股终值 $126.43、年化 -0.20%，低于 8% 参照及 10% 门槛；保持现价需 FY2030E core 收入 $7.89B，10% 回报需 $10.80B。RPO $25.4B 相当大部分归属 OpenAI，Q2 MBZUAI／G42／OpenAI 合计约 75% 收入；TTM FCF -$680.2M，完全稀释代理约 313.6M 股。</description>
-    </item>
-    <item>
-      <title>康宁 深度研究报告 - AI 基础设施的光连接卖铲人 / Corning Deep Research Report - The Optical-Connectivity Pick-and-Shovel of AI Infrastructure</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=corning-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=corning-2026#corning-2026@2026-11-28</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2026-10-28更新（Mode A事实增量，无估值重锚）：2026-10-27发布的2026 Q3 core sales $50.81亿（同比+19%）、core EPS $0.91（同比+36%）（GAAP net sales $48.55亿、GAAP EPS $0.78）；Optical Communications净销售额$23.79亿（同比+44%、环比+15%），Enterprise Networks同比+84%，公司称Gen AI产品销售同比增长逾100%；核心毛利率40.5%、核心营业利润率22.7%，调整后自由现金流$6.61亿（前九个月$22.7亿）；Q3新签四份长期、数十亿美元级客户协议（含Verizon与AT&amp;T）；Q4指引core sales $52-53亿、core EPS $0.96-1.00。估值仍按2026-07-31锚定的旧口径，当前股价、股本、现金债务与一致预期分母待Mode B重算；本次未重新裁定立场（中性观察／中确信，2026-07-31裁定）。</description>
-    </item>
-    <item>
-      <title>Reddit 深度研究报告 - 变现驱动增长与搜索流量依赖的压力测试 / Reddit Deep Research Report - Monetization-Driven Growth and the Search-Referral Dependency Stress Test</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=reddit-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=reddit-2026#reddit-2026@2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2026-11-27 回购监测：Q3 10-Q 披露回购 669,959 股，期末 A 类与 B 类流通股数合计环比增加 0.41%，两季条件仍待 Q4 期末读数。2026-11-19 立场复核：由 constructive 下调至 neutral-watch（中性观察）/ 低确信度。预先承诺的降级条件“美国 DAUq 连续两个季度环比下滑”随 2026-10-29 Q3 2026 业绩逐字命中：美国 DAUq Q1、Q2、Q3 依次为 5,350 万、5,320 万、5,070 万（Q1–Q3 各季 Exhibit 99.1 业绩稿；Q3 股东信第 3 页亦列出该序列）（环比 −0.6%、−4.7%，同比 −2%；breached），因此翻转。其余降级腿均未触发：Q3 收入 $895.0M（同比 +53%，高于 $860-870M 指引），Q4 收入指引 $1,000-1,030M（中值 $1,015M，高于约 $979.6M 阈值）；Q3 美国 ARPU $13.82（同比 +53%，阈值 +25%）；Q3 调整后 EBITDA $402.3M、利润率 44.9%（上年 40.3%），Q2 亦同比扩张；公司未披露 Google 协议续约或不续约。股东信称 Q3 搜索引流明显下滑、季末加速并延续至 Q4 初，若 10 月趋势持续，Q4 总 DAUq 可能较 1.3 亿下降低双位数百分比；同期美国登录 DAUq 由 2,310 万升至 2,340 万。估值网格不重算：2026-10-01 锚点 $149.53 下的 30/50/20 网格加权每股 $200.44、年化 +13.9%，保留为历史锚点，不作为维持理由；2026-11-18 收盘 $94.09，较锚点 −37.1%。回到 constructive 须同一季度同时满足：美国 DAUq 环比增长且美国登录 DAUq 不低于 2,340 万；收入不低于该季公司指引下沿；美国收入（美国 DAUq×美国 ARPU）同比不低于 +25%。首次覆盖 2026-08-01，立场补录 2026-10-02。</description>
-    </item>
-    <item>
-      <title>Nebius Group 深度研究报告 - neocloud 的『干净对照组』：对 CoreWeave 风险锚的架构校验 / Nebius Group Deep Research Report - The 'Clean' Neocloud: An Architecture Check on the CoreWeave Risk Anchor</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=nebius-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=nebius-2026#nebius-2026@2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2026-11-27 — 同期 6-K 财务报表披露，前九个月累计经营亏损 $253.5M，持续经营净利润 $393.3M，其中包含 $780.6M 的 ClickHouse 投资重估收益。 2026-11-16 事实补充（证据日 2026-11-12）：2026-11-12 发行人 Q3 业绩稿：持续经营收入 $980.8M，经营成本费用 $930.4M，故 GAAP 经营利润为 $50.4M（自算，约 5.1% 利润率）；持续经营净亏损 $37.5M、调整后 EBITDA $465.8M。季度经营现金流为 -$273.0M，购置物业设备与无形资产现金流出 $7,300.4M。严格对照“利润持续依赖非现金重估而非经营转正”，本季 GAAP 经营线已转正，故本季 reading=within；净亏损不当作重估盈利。单季改善不证明九个月整体已经营盈利，更不证明正现金流、自筹 capex 或 ARR/backlog 高利用率转化，其余监测保留各自证据日。 以上仅为指定监测项的事实更新。下文旧期事实按其原日期保留，不代表已核实所有监测项为当前期；估值沿用已发布的 2026-07-30 历史锚，当前资本及财务分母待 Mode B，已发布立场及确信度不变。 历史摘要：2026-10-23 监测更新：Nebius 于 2026-10-17 与花旗签署 35 亿美元高级担保过桥贷款（364 天，2027-10-16 到期，SOFR + 2.75% 起、每 90 天上调 0.25% 至最高 3.50%，含最低流动性契约，以几乎全部资产担保），用于 GPU 产能建设与一般公司用途；未披露提款，公司仍未重述 2026 年资本开支「&gt;90% 已锁定」比例，funding-durability 仍为 unclear。未重算估值、稀释或净现金，保留 2026-07-30 收盘 $188.43 的历史估值边界。2026-08-25 监测更新：Nebius 的两档可转债已于 2026-08-24 完成交割，初始购买人全额行使增购选择权，原始本金总额由定价时的 $5.0B 升至 $5.75B（0.50% 2030 档 $3.45B ＋ 4.50% 2034 档 $2.3B）；交割新闻稿未披露净募资金额。交割这一腿已由一手源坐实，但公司仍未重述 2026 年资本开支“&gt;90% 已锁定”的覆盖率，$5.75B 相对 $200-250 亿资本开支区间约为 23%-29% 且募集用途并列一般公司用途，因此 funding-durability 仍为 unclear。此次仅更新融资监测事实；未重算估值、稀释或净现金，谨慎／中确信仍沿用 2026-07-30 收盘 $188.43 的完整裁定。</description>
-    </item>
-    <item>
-      <title>Vertiv 深度研究报告 - AI 数据中心电力与散热的卖铲人（建设速度仪表盘） / Vertiv Deep Research Report - The Power &amp; Cooling Pick-and-Shovel of AI Data Centers (Buildout Dashboard)</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=vertiv-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=vertiv-2026#vertiv-2026@2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2026-10-29 — Q3 2026（截至2026-09-30，10-28发布）净销售额$4.313B（同比+61%、有机+55%），调整后营业利润率25.2%（+290bps）、摊薄EPS $1.95、调整后EPS $2.21、经营现金流$794M、调整后FCF $652M。公司称有机订单同比增长逾100%，未给订单金额；本轮所读业绩稿与演示稿未给本季backlog金额或book-to-bill，不能据增长率判复合监测全部未触发。FY2026净销售额指引$14.45–14.85B、调整后EPS $7.10–7.20、调整后FCF $2.6–2.8B，仅作为指引事实，不替换旧估值分母。10-27 8-K Item 2.01确认当日完成UIG收购：约$1.45B交割现金及最高$1.15B或有现金，后者按EBITDA目标计，不能当全额已付或直接并入EV。 订单/backlog与hyperscaler capex复合读数仍unclear；Q3 10-Q本轮未能独立读取、电话会未读，不认证该10-Q的缺失项或XBRL日期冲突。 估值仍按2026-08-17历史基础；新实绩、指引或交易资本影响待Mode B，价格、估值数字、立场和确信度未更新。</description>
-    </item>
-    <item>
-      <title>KLA 深度研究报告 - AI 产能的过程控制与良率仪表盘 / KLA Deep Research Report - Process-Control And Yield Dashboard For AI Capacity</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=kla-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=kla-2026#kla-2026@2026-11-26</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2026-10-30 — FY2027 Q1（季度截至2026-09-30，10-28发布）营收$4.136B（环比+13%、同比+29%），GAAP摊薄EPS $1.18、non-GAAP摊薄EPS $1.22（拆股调整后口径）。Semiconductor Process Control营收$3.754B（环比+15%、同比+29%）；Specialty Semiconductor Process $139.5M（环比-13%、同比+16%，10-Q称主要因系统出货时点）；PCB and Component Inspection $242.2M（环比持平、同比+28%）；Services $850.5M（环比+4%、同比+14%）。经营现金流$1.531B、资本开支$194.8M、FCF $1.336B（LTM经营现金流$4.512B、LTM FCF $4.038B）。12月季度指引：营收$4.7B±$200M、non-GAAP毛利率62.5%±1.0%、GAAP／non-GAAP摊薄EPS $1.41／$1.44±$0.11，仅作为指引事实，不作为估值分母。10-Q（10-29提交）将过程控制增长归因于memory、foundry/logic与advanced packaging先进制程客户；营收环比增加的$478.5M中$469.0M来自中国（foundry/logic，尤其成熟制程），台湾与北美先进制程foundry/logic交付环比下降。10-28致股东信：Semi Process Control仅系统收入约72% foundry/logic／28% memory；KLA将2026日历年晶圆设备市场预期上调至约$150B中段（公司预测）。 未知腿：所读文件未给出按终端市场的美元收入与backlog金额。 估值仍按 2026-07-30 历史基础；新实绩／指引待 Mode B，价格、估值数字、立场和确信度未更新。 Q1 自由现金流 13.36 亿美元，覆盖现金分红与回购合计 12.41 亿美元。11 月 5 日宣告下一次季度股息为每股 0.23 美元。</description>
-    </item>
-    <item>
-      <title>PayPal 深度调研报告 - 2025-2026年度分析 / PayPal Deep Research Report - 2025-2026 Analysis</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=paypal-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=paypal-2026#paypal-2026@2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <description>PayPal 11 月 20 日的 8-K 载明，董事会任命 Claire Bramley 为执行副总裁兼 CFO，2027 年 2 月 3 日生效。Jamie Miller 将于 2 月 2 日卸任执行副总裁、财务长兼营运长。 Q3 线上品牌结账 TPV 汇率中性同比增 1%，Venmo 增 14% 至 968.10 亿美元。全年调整后自由现金流指引为 65 亿美元以上。 线上品牌结账位于已披露精度的观察线，未四舍五入增速仍待核实。Venmo 相对更强，全年调整后自由现金流指引高于 60 亿美元观察线。 Q3 营收 85.84 亿美元（同比 +2%），剔除客户余额利息的交易利润额 36.61 亿美元（+3%），非 GAAP 每股收益 1.45 美元。沿用 2026-10-02 历史估值口径和已发布的立场及确信度。</description>
-    </item>
-    <item>
-      <title>SanDisk 深度研究报告 - NAND寡头格局中的AI存储周期暴露 / SanDisk Deep Research Report - AI Storage Cycle Exposure in the NAND Oligopoly</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=sandisk-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=sandisk-2026#sandisk-2026@2026-11-21</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-      <description>SanDisk 2026-10-30 提交的 Q1 FY2027 10-Q 披露，截至 10 月 2 日，NBM 剩余履约义务为 889 亿美元，其中 874 亿美元未开票，约 15 亿美元计入合同负债，约 20% 预计未来 12 个月确认为收入。 2026-10-30 — Q1 FY2027（季度截至 2026-10-02，2026-10-29 发布）收入 $110.31 亿（环比 +23%、同比 +378%），高于原 $103-108 亿指引；GAAP 毛利率 85.0%、非 GAAP 85.1%（Q4 FY2026：84.6%），高于 GAAP 83.0-84.9% / 非 GAAP 83.0-85.0% 指引；GAAP 营业利润 $87.80 亿（营业利润率 79.6%）。数据中心收入 $48.02 亿（环比 +61%），按新闻稿表格自算约占收入 43.5%（Q4 约 33.2%）；Edge $58.32 亿（+7%）、消费 $3.97 亿（-29%）。经营现金流 $63.63 亿、资本开支 $0.54 亿、自由现金流 $63.09 亿；公司定义的调整后自由现金流 $56.96 亿（扣除 $1.48 亿 Flash Ventures 净活动与 $4.65 亿 NBM 预付款及保证金；63.09 − 1.48 − 4.65 = 56.96 亿美元）。Q2 FY2027 指引收入 $122-126 亿、毛利率 GAAP 84.4-85.4% / 非 GAAP 84.5-85.5%。新闻稿未涉及约 $420 亿 NBM 最低合同收入、RPO、FY2027 committed-bit 覆盖或交付，也无 NAND 合同价与 bit 结构数据；上述新闻稿读数为当时口径。估值仍按 2026-08-17 历史基础；新实绩／指引待 Mode B，价格、估值数字、立场和确信度未更新。</description>
-    </item>
-    <item>
-      <title>Hims &amp; Hers 深度研究报告 - 增长质量与GLP-1监管考验 / Hims &amp; Hers Deep Research Report - Growth Quality and GLP-1 Regulatory Test</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=hims-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=hims-2026#hims-2026@2026-11-19</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <description>2026-11-19 立场复核：由 cautious 下调至 bearish-avoid（回避）/ 低确信度。2026-10-02 发布的降级条件为析取式，其中两腿被 Q3 2026 业绩逐字命中：GAAP 毛利率 57.19%（推算；公司列示 57%）低于 62%，期末订阅用户由 289.1 万降至 278.8 万（−3.56%）。其余各腿：收入 $890.373M、调整后 EBITDA $82.4M 均高于 Q3 指引下限（未命中）；现金及短期投资 $712.221M 高于 $500M（未命中）；循环信贷季末无未偿借款，但 10-Q 显示年内曾动用、日期未披露，旧“动用”腿无法判定；FTC 无初步禁令、计提约 $60M（未命中）；10-Q 未披露 DOJ 起诉、新的点名公司的 FDA 正式执法或 Novo 再诉（未命中，依 10-Q）。2026-10-01 网格（$29.30 锚点，加权每股 $32.60）未重算，不作为维持理由；2026-11-18 收盘 $17.05，较锚点 −41.8%。回到 cautious 须同一季度同时满足：GAAP 毛利率回升至 62% 或以上、订阅用户环比增长、收入与调整后 EBITDA 均不低于该季指引下沿（Q4 2026 为 $875M、$70M），且同季未命中下调栏任一腿。 2026-11-10 更新（Mode A 事实增量，无估值重锚）：Q3 2026 收入 $890.4M（同比 +49%），GAAP 毛利率 57%、订阅用户环比降至 278.8 万，已发布下调触发的两条析取腿命中；FY2026 调整后 EBITDA 指引下调至 $257–277M。估值仍为下述 2026-10-02 口径，本次不重算。2026-10-02 立场补录（历史，按 2026-10-01 收盘 $29.30 重锚）：谨慎、低确信。Q2 2026（2026-08-10 的 8-K 与 10-Q）收入 $753.2M（同比 +38%）、订阅 289.1 万（+19%），但毛利率降至 64%、净亏损 $86.3M、单季自由现金流 $(68.2)M；FY2026 指引收入 $31-33 亿、调整后 EBITDA $275-325M。按 233,313,413 股计市值 $6,836.1M，窄口径企业价值 $7,397.6M（可转债本金 $1,402.5M 扣现金与短期投资 $841.0M）＝ FY2026 收入中值 2.31 倍、EBITDA 中值 24.7 倍；计入 Eucalyptus 递延与或有对价 $866.0M 后为 $8,263.6M。30/40/30 情景网格加权每股 $32.60，至 2028 年底年化 +4.9%，低于 8% 门槛；反推在 15 倍退出下需收入年增约 24.5%，快于管理层 2030 目标隐含的约 19.4%。确信度低：退出倍数 +3 倍即升至 +14.1%。2026-10-02 同步更正：Novo 已于 2026-03-09 撤诉，公司 3 月转向品牌 GLP-1，FTC 诉讼已计提约 $60M。</description>
-    </item>
-    <item>
-      <title>ASML 深度研究报告 - EUV / High-NA 作为设备层公共约束 / ASML Deep Research Report - EUV / High-NA as the Equipment-Layer Common Constraint</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=asml-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=asml-2026#asml-2026@2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <description>AI 基础设施 semicap-equipment 层的公共约束：ASML 验证 foundry / memory capex 是否真正穿过光刻、EUV、High-NA、长期协议和出口管制这道最硬瓶颈。Q2 2026 net sales EUR 9.326B、gross margin 54.0%、net income EUR 2.918B；FY2026 指引第二次上调至 net sales EUR 43-45B、gross margin 54-56%，并计划把 2027 年 low-NA EUV 与 DUV immersion 产能各较 2026 年增加 30%。本次监测没有季度 net bookings 或 backlog 披露，因此只加强设备侧确认，不证明客户特定 capex 已全部承诺。2026-07-31 重新锚定至 2026-07-30 收盘 ADR $1,651.44、市值约 $636.5B、约 14.6x EV/2026E sales；倍数仍高于基准情景所设的高个位数至低十几倍区间，且立场并不主要依赖倍数，维持中性观察 / 中确信。</description>
-    </item>
-    <item>
       <title>Quanta Services 深度研究报告 - 建设与并网这一层是否卡住了 AI 数据中心通电 / Quanta Services Deep Research Report - Does the Build-and-Connect Layer Gate AI Data-Center Power?</title>
       <link>https://atypicallife.club/invest/research/reports/view.html?id=quanta-services-2026</link>
       <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=quanta-services-2026#quanta-services-2026@2026-10-30</guid>
@@ -496,39 +524,11 @@
       <description>2026-10-30 — 2026 Q3（截至 2026-09-30，2026-10-29 发布）收入 120.15 亿美元（同比 +57.4%；公司对账内生 +37.1%），归属普通股净利润 6.949 亿美元，调整后摊薄每股收益 6.06 美元；电力分部收入 98.00 亿美元（+58.8%）、营业利润率 12.6%（去年 11.4%，追溯四季 11.1%，推导值）。总在手订单 637.3 亿美元（+62.7%），剩余履约义务 417.5 亿美元（+99.1%）占比升至 65.5%（6 月末 62.8%）。前九个月自由现金流 22.698 亿美元，高于归属普通股净利润 13.669 亿美元。2026 全年指引上调至收入 413-416 亿美元（中值 +19.5 亿，其中公司口径约 1 亿美元来自二季度后并购）、调整后摊薄每股收益 17.90-18.30 美元。10-Q 无 10% 以上客户；所读文件中未见 2027 财年初始指引，科技／负荷中心收入仅有 IR 评论中的方向性估计。估值仍按 2026-07-30 历史基础；新实绩／指引待 Mode B，价格、估值数字、立场和确信度未更新。</description>
     </item>
     <item>
-      <title>Cadence Design Systems 深度研究报告 - AI 设计复杂度的 EDA/IP backlog 仪表盘 / Cadence Design Systems Deep Research Report - EDA/IP Backlog Dashboard For AI Design Complexity</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=cadence-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=cadence-2026#cadence-2026@2026-10-27</guid>
-      <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
-      <description>2026-10-27更新（Mode A事实增量，无估值重锚）：2026-10-26发布的2026Q3营收$1.633B（同比+22%，高于$1.595-1.625B的Q3指引上沿）、non-GAAP营业利润率44.1%、non-GAAP EPS $2.11；季度末backlog $8.2B（公司口径record，Q2为$8.1B），未来12个月预计从RPO确认收入$4.2B（与Q2持平）；Core EDA／Semiconductor IP／System Design &amp; Analysis收入同比+20%／+24%／+30%；FY2026指引再上修至营收$6.387-6.417B（约+21%）、non-GAAP EPS $8.37-8.43。估值仍锚定2026-07-30历史基础，当前价格、股本、现金债务与财务分母待Mode B重算；本次未重新裁定立场。</description>
-    </item>
-    <item>
       <title>Netflix 深度研究报告 - 估值压缩与有机增长再验证 / Netflix Deep Research Report - Valuation Compression and Organic Growth Test</title>
       <link>https://atypicallife.club/invest/research/reports/view.html?id=netflix-2026</link>
       <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=netflix-2026#netflix-2026@2026-10-22</guid>
       <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
       <description>2026-10-22 Q3 2026 完整重锚与立场复核：由 constructive 下调至 neutral-watch（中性观察）/ 低确信度。预先承诺的下调条件“约 $3B 的 FY2026 广告收入目标被撤回或下调”在 2026-10-20 股东信中逐字命中（$3B → $2.7B，breached，如实保留），因此翻转。Q3 营收 $12.874B（+11.8%），与 $12.86B 指引一致；营业利润率 34.6%、EPS $0.87；FY2026 营收预期 $51.1B、营业利润率 31.5%；FCF 预期由约 $12.5B 降至约 $12.0B（股东信称主要因预计 Q4 完成一笔房地产交易）。2026-10-21 收盘 $65.04（财报后首个完整交易日 −5.3%）、市值 $267.1B、企业价值 $274.2B（公司口径净债务 $7.114B），TTM GAAP 市盈率 18.8x（剔除终止费约 22.0x，估算）、FY2027 一致预期 17.1x，价格已计入与共识相当的增速加进一步去估值。重建后的 20/50/30 网格加权每股 $87.90、2.193 年年化 +14.7%，记录为回到 constructive 的路径算术，不作为维持理由；回到 constructive 需 2027 年 1 月 Q4 股东信确认 FY2026 广告收入不低于约 $2.7B，且 FY2027 指引隐含营收增速不低于 11%、营业利润率不低于 33.5%。Paramount Skydance 已于 2026-10-06 完成收购 WBD（现名 Skydance Corp）。</description>
-    </item>
-    <item>
-      <title>SMH 深度研究报告 - AI 半导体链条的基准篮子 / SMH Deep Research Report - Benchmark Sleeve For The AI Semiconductor Chain</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=smh-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=smh-2026#smh-2026@2026-10-02</guid>
-      <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
-      <description>VanEck 半导体 ETF，是 AI 半导体链条的 benchmark/control sleeve，而不是 coverage-map 单一链条节点。2026-10-02 立场补录：以 2026-10-01 收盘 $617.81 计（NAV $617.90、总资产 $75.75B、总费率 0.35%，26 只持仓，前五为 NVDA 19.27%、TSM 9.16%、AMD 5.52%、AVGO 5.01%、MU 4.98%，SK hynix ADS 4.55% 于 2026-08-31 至 2026-10-01 间纳入），VanEck 基金 trailing 市盈率 37.21x（2026-08-31），持仓汇总估算 NTM 22.4x、CY2028E 15.6x。立场 neutral-watch、确信度低：30/40/30 情景网格加权每份额 $758.33，年化 +9.5%，落在 8-10% 门槛区间内，退出倍数 ±3 倍即在 +2.9% 与 +15.8% 之间摆动。作为默认基准，此立场是对半导体篮子的绝对判断，不是相对判断。</description>
-    </item>
-    <item>
-      <title>IGV 深度研究报告 - Software-mageddon后的软件行业ETF抄底机会？ / IGV Deep Research Report - A Buying Opportunity After the Software-mageddon?</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=igv-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=igv-2026#igv-2026@2026-10-02</guid>
-      <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
-      <description>2026-10-02 立场补录（锚点 2026-10-01 收盘 $108.23，NAV $108.15、溢价 0.07%）：基金净资产 $14.276B，iShares P/E 35.13 倍（09-30），按本报告持仓加权一致预期估算为 33.05 倍 CY2027 盈利。30/40/30 情景网格加权每份额 $111.03，至 2028 年末年化 +1.1%，低于 8% 门槛 6.9 个百分点，只有倍数与增速同时上调才过门槛。立场：谨慎 / 中确信。前 10 大持仓 61.71%（PANW、PLTR、CRWD 居前），加密资产关联持仓 4.47%。</description>
-    </item>
-    <item>
-      <title>COPX 深度研究报告 - 铜超级周期的杠杆化敞口 / COPX Deep Research Report - Leveraged Exposure to the Copper Supercycle</title>
-      <link>https://atypicallife.club/invest/research/reports/view.html?id=copx-2026</link>
-      <guid isPermaLink="false">https://atypicallife.club/invest/research/reports/view.html?id=copx-2026#copx-2026@2026-07-31</guid>
-      <pubDate>Fri, 31 Jul 2026 00:00:00 GMT</pubDate>
-      <description>2026-07-31 重新锚定：COPX 于 2026-07-30 收于 $79.50（较前一锚点 +1.3%）。全球最大纯铜矿ETF。2026-06-25 增量更新：AUM增至$79.9亿(+8%)，加权P/E从30-35x压缩至17.74x（盈利兑现）。铜价突破二月bull case上沿至~$13,531/吨($6.14/lb)，但price基本持平反映关税不确定性。YTD回报从+20.14%回落至+5.45%。COMEX溢价和232条款审查是短期核心变量。</description>
     </item>
     <item>
       <title>SanDisk 深度研究报告 - FY2026 重跑前归档版 / SanDisk Deep Research Report - FY2026 Pre-rerun Archive</title>

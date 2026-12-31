@@ -1,13 +1,15 @@
 # Vistra (VST) Deep Research Report
 
 Coverage date: 2026-07-04
-Last updated: 2026-12-22
+Last updated: 2026-12-25
 Ticker: NYSE: VST
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
 ---
 
 ## Executive Summary
+
+> **2026-12-25 factual update · West Texas data center power joint venture (evidence dated 2026-12-02).** On December 2 Vistra announced a joint venture with Diamondback Energy and Helix Digital Infrastructure to power a data center campus at Bryant Ranch near Midland, West Texas. Phase one is 486 MW of modular natural gas generation with added energy storage. An unnamed frontier AI lab has signed definitive power agreements, with a 15-year power purchase agreement. The three partners expect to invest about $2.3B in total in phase one, targeting commercial operations from the fourth quarter of 2027 and a ramp through the second quarter of 2028. A grid connection of up to 800 MW could follow as early as 2029. All timing is subject to development, permitting, construction and commercial conditions, including completion of ERCOT's Batch Zero study. Vistra will develop and operate the power project, and Diamondback supplies land and natural gas. Vistra is also a founding investor in Helix, so it has indirect exposure through Helix as well. The release does not give the power price, Vistra's ownership share or its part of the investment. It is an example of Texas data center load contracting directly for dispatchable gas power. The units are new and phase one is off-grid, so it does not show higher ERCOT prices or a higher value for existing gas plants, and it is not a contract for Cogentrix plants. Valuation stays on the historical July 30, 2026 basis; stance and conviction are unchanged. Source: [Vistra release](https://investor.vistracorp.com/news-events/news-releases/detail/347/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas).
 
 > **2026-12-21 · Vistra signs a long-term Beaver Valley nuclear agreement with Amazon.** Vistra disclosed in its December 21 Form 8-K a 20-year agreement to supply Amazon with 1,872 MW of carbon-free energy, capacity and attributes from Beaver Valley. The agreement starts January 1, 2027 and ramps fully by January 1, 2029. Separate development agreements with Amazon and X-energy support feasibility work for a 960 MW small modular reactor project at the site. The contract documents bilateral demand for existing nuclear generation. New construction remains at the feasibility stage, with a final investment decision, licensing, actual deliveries and contract pricing still to verify. The filing gives no new Meta agreement terms or PJM capacity-auction prices. The report retains its historical valuation basis. The published stance and conviction are unchanged. [Source 1](https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm) · [Source 2](https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_ex99-1.htm)
 
@@ -70,7 +72,7 @@ The chain role is to prevent the power layer from becoming a single clean-nuclea
 | Nuclear fleet | Meta 20-year agreements cover Ohio/Pennsylvania nuclear assets | Low-carbon baseload and hyperscaler PPA validation |
 | Nuclear uprates | Perry, Davis-Besse, and Beaver Valley uprates are central to the Meta agreement frame | Existing assets can be repriced without waiting for new nuclear |
 | Cogentrix gas capacity | About 5,500MW of gas capacity, expected mid-to-late 2026 close | Dispatchable capacity for data-center load growth |
-| PJM / Texas exposure | Capacity value rises in data-center-heavy regions | Direct beneficiary of grid shortage and capacity markets |
+| PJM / Texas exposure | Capacity value rises in data-center-heavy regions | Direct beneficiary of grid shortage and capacity markets. **Update (2026-12-25):** the West Texas joint venture's phase one is 486 MW under a 15-year power purchase agreement; the price is not disclosed |
 | Financial leverage | Q1 net debt about $19.3B | Expansion upside and financial risk coexist |
 | Historical valuation basis: Equity / EV scale | About $50.1B market cap and about $69.4B EV | Smaller and higher beta than CEG, but not cheap in absolute terms |
 
@@ -195,3 +197,4 @@ Upgrade trigger: Move to neutral-watch or constructive if Meta PPA capacity / pr
 - Meta's 6GW+ nuclear framework and Vistra's roughly 2.2GW existing-nuclear contribution are sourced from Tom's Hardware: https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-inks-deals-to-supply-a-staggering-6-gigawatts-in-nuclear-power-for-data-center-ambitions-enough-wattage-to-supply-5-million-homes.
 - Cogentrix's transaction is framed at about a $4B net purchase price, while public seller-side reporting has also framed it near $4.7B total consideration; roughly 5,500MW gas capacity, transaction valuation, and data-center demand background are sourced from Barron's and should be reconciled against final debt / cash / stock treatment at close: https://www.barrons.com/articles/vistra-stock-price-deal-cogentrix-3000d9df.
 - PJM's acceleration of data-center capacity procurement and VST / CEG / NRG market reaction are sourced from MarketWatch: https://www.marketwatch.com/story/constellations-and-vistras-stocks-rally-as-power-grid-operator-speeds-up-data-center-deals-67b95021.
+- The Vistra, Diamondback and Helix joint venture in West Texas is sourced from Vistra's 2026-12-02 release: https://investor.vistracorp.com/news-events/news-releases/detail/347/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas.
