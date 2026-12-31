@@ -9,7 +9,11 @@
     <link rel="stylesheet" href="/invest/research/report-style.css?v=20261213">
     <link rel="stylesheet" href="/invest/research/research-viz.css?v=20261213">
     <script src="/invest/research/research-data.js?v=20261213"></script>
-    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js"></script>
+    <script>
+        // Reports write "about" as a single ~ (~50%, then ~55%). Only ~~ strikes text out.
+        marked.use({ tokenizer: { del: src => (src.startsWith('~~') ? false : undefined) } });
+    </script>
 </head>
 <body class="research-reference-page report-detail-page">
     <div class="report-progress" id="reportProgress" aria-hidden="true"></div>
