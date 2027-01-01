@@ -11611,5 +11611,55 @@
       "mp-2026:dow-package-durability",
       "mp-2026:capex-funding-to-10x"
     ]
+  },
+  {
+    "id": "minimax-price-reset-lockup-20261231",
+    "date": "2026-12-31",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "MiniMax 按 12 月 31 日收盘价重算：差距变大只因股价下跌，维持谨慎",
+      "en": "MiniMax recalculated at the December 31 close: the gap widened only because the price fell; cautious maintained"
+    },
+    "detail": {
+      "zh": "收盘价由 12 月 24 日的 HK$259.0 降到 12 月 31 日的 HK$183.7（-29.1%）。没有找到新的经营、现金流或股本数字，所以假设一项没改，加权仍约 HK$301，由 +16% 变为 +64%；25 倍毛利退出为 +1%，约 24.7 倍就只等于股价。下跌的确切原因没有找到。创始人闫俊杰和另外三名执行董事的禁售期 2027 年 1 月 8 日结束，涉及 91,494,505 股，占 26.0%；其中 81,102,534 股是未上市 B 类股，A 类股 10,391,971 股。这些股份都已发行，不增加股本。可转债转股价 HK$335 比现价高 82.4%，未转股须在 2027 年 7 月 14 日前后还约 HK$6.68B。现金消耗占收入 272.9%，下调条件的这一项按字面仍成立，但估值没有指向更低立场；上调条件的毛利率和现金消耗都不满足。Hailuo 案 2026 年 5 月 22 日的裁定驳回撤案动议，没有禁令或判赔；12 月 1 日法院把开庭日推迟到 2028 年 1 月 24 日。补记：据媒体 2026 年 11 月报道，苹果把 Talkie 从全球 App Store 下架，没有读到苹果或公司的原始声明，不用来判定监测项；得克萨斯州 2026 年 1 月 26 日把 MiniMax 列入只适用于州政府设备和网络的禁用清单。两个监测项读数维持 unclear。 https://www.hkexnews.hk/listedco/listconews/sehk/2026/0313/2026031301613.pdf https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0930/2026093002173.pdf https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1203/2026120301068.pdf https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0710/2026071000027.pdf https://chatgptiseatingtheworld.com/wp-content/uploads/2026/05/Judge-Blumenfeld-denial-of-MTDs-May-22-2026.pdf https://storage.courtlistener.com/recap/gov.uscourts.cacd.987146/gov.uscourts.cacd.987146.72.0.pdf https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE https://www.scmp.com/tech/tech-trends/article/3375791/minimax-chatbot-talkie-removed-apple-app-store-over-alleged-sexual-content https://www.abc.net.au/news/2026-11-27/talkie-ai-app-blocked-taken-off-apple-store/107433834 https://gov.texas.gov/news/post/governor-abbott-updates-texas-prohibited-technologies-list",
+      "en": "The close fell from HK$259.0 on December 24 to HK$183.7 on December 31 (-29.1%). We found no new operating, cash-flow or share-count figure, so no assumption changed. The grid still weights to about HK$301, moving from +16% to +64%; a 25x gross-profit exit gives +1%, and at about 24.7x the value only equals the price. We did not find the cause of the fall. The lock-up on founder Yan Junjie and the three other executive directors ends on January 8, 2027. It covers 91,494,505 shares, or 26.0%; 81,102,534 are unlisted Class B and 10,391,971 are Class A. All are already issued, so the share count does not rise. The bond's HK$335 conversion price is 82.4% above the share price, and about HK$6.68B falls due around July 14, 2027 if it is not converted. Cash burn was 272.9% of revenue, so that downgrade clause is still met on its wording, but the grid does not point to a lower stance. The upgrade tests on gross margin and cash burn both fail. The May 22, 2026 order in the Hailuo case denied the motions to dismiss, with no injunction or damages award; on December 1 the court moved the trial to January 24, 2028. Addition: press reports in November 2026 said Apple removed Talkie from App Stores worldwide; we have not read an original statement by Apple or the company, and the reports are not used to judge the monitoring item. On January 26, 2026 Texas put MiniMax on a prohibited list that covers only state-owned devices and networks. Both monitoring readings stay unclear. https://www.hkexnews.hk/listedco/listconews/sehk/2026/0313/2026031301613.pdf https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0930/2026093002173.pdf https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1203/2026120301068.pdf https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0710/2026071000027.pdf https://chatgptiseatingtheworld.com/wp-content/uploads/2026/05/Judge-Blumenfeld-denial-of-MTDs-May-22-2026.pdf https://storage.courtlistener.com/recap/gov.uscourts.cacd.987146/gov.uscourts.cacd.987146.72.0.pdf https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE https://www.scmp.com/tech/tech-trends/article/3375791/minimax-chatbot-talkie-removed-apple-app-store-over-alleged-sexual-content https://www.abc.net.au/news/2026-11-27/talkie-ai-app-blocked-taken-off-apple-store/107433834 https://gov.texas.gov/news/post/governor-abbott-updates-texas-prohibited-technologies-list"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "0100.HK"
+    ],
+    "reportIds": [
+      "minimax-2026"
+    ],
+    "monitoringRefs": [
+      "minimax-2026:funding-dilution",
+      "minimax-2026:ip-regulatory-exposure"
+    ]
+  },
+  {
+    "id": "vistra-valuation-20270101",
+    "date": "2027-01-01",
+    "scope": "report-monitoring",
+    "title": {
+      "zh": "Vistra 重新估值：大致平衡，立场不变",
+      "en": "Vistra re-valued: roughly balanced, stance unchanged"
+    },
+    "detail": {
+      "zh": "维持谨慎 / 中确信。按 2026-12-30 收盘 $142.48，企业价值约 $74.4B，为 2027 年调整后 EBITDA 指引中点的 9.2x；情景加权 $143.8（+0.9%）。四个监测项的读数：gas-capacity-market 维持不明：PJM 2029/30 拍卖按上限 $337.83 出清，涨幅等于上限换算，没有证据表明由数据中心负荷推动；PJM 称短缺扩大也有供给减少的原因。按看来已含 Cogentrix 的持仓比较，Vistra 中标收入大致持平；得州远期电价下跌，大型数据中心的通电审批在 8 月到 12 月一度暂停。leverage-fcf-discipline 由不明改为阈内：公司口径净债务/EBITDA 从 2.6x 升到 2.8x，但现金流压力没有上升。cogentrix-integration 维持不明：按期交割，尚无实绩。meta-nuclear-ppa 维持不明：价格未找到披露，续期和增容申请都没有递交。补充：此前已注明 PJM 中标容量 +14.7% 不是同口径；与演示稿的 12,920 MW 持仓相比约为 −3.0%。来源：https://www.ercot.com/services/comm/mkt_notices/M-E121826-01 https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm https://d1io3yog0oux5.cloudfront.net/_9c542b36f88b74b7b0c44bacb34dd75f/vistracorp/db/3596/34588/presentation/Q3_2026_Results_Presentation_vFINAL.pdf https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/ef20088413_8k.htm https://www.nrc.gov/licensing-applications/operating-reactor-licensing/reactor-license-renewal/status-subsequent-license-renewal-applications https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-planning-period-parameters-for-base-residual-auction-report.pdf",
+      "en": "Cautious / medium conviction maintained. At the 2026-12-30 close of $142.48, enterprise value is about $74.4B, or 9.2x the 2027 adjusted EBITDA guidance midpoint; the weighted scenario value is $143.8 (+0.9%). Monitoring readings: gas-capacity-market stays unclear: the 2029/30 PJM auction cleared at the $337.83 cap, and the rise equals the cap reset, so it is not shown to come from data-center load. PJM says lower supply also widened the shortfall. Against positions that appear to include Cogentrix, Vistra's auction revenue is about flat; Texas forward prices fell, and approvals to energize large data centers were paused from August to December. leverage-fcf-discipline moves from unclear to within: net debt to EBITDA on the company's basis rose from 2.6x to 2.8x, but cash-flow pressure did not rise. cogentrix-integration stays unclear: closed on time, no realized results yet. meta-nuclear-ppa stays unclear: we found no disclosed price, and no renewal or uprate application has been filed. Added detail: we had already noted that the +14.7% in capacity cleared at PJM was not like-for-like; against the 12,920 MW of positions in the slides it is about −3.0%. Sources: https://www.ercot.com/services/comm/mkt_notices/M-E121826-01 https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm https://d1io3yog0oux5.cloudfront.net/_9c542b36f88b74b7b0c44bacb34dd75f/vistracorp/db/3596/34588/presentation/Q3_2026_Results_Presentation_vFINAL.pdf https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/ef20088413_8k.htm https://www.nrc.gov/licensing-applications/operating-reactor-licensing/reactor-license-renewal/status-subsequent-license-renewal-applications https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-planning-period-parameters-for-base-residual-auction-report.pdf"
+    },
+    "crossChecks": [],
+    "tickers": [
+      "VST"
+    ],
+    "reportIds": [
+      "vistra-2026"
+    ],
+    "monitoringRefs": [
+      "vistra-2026:meta-nuclear-ppa",
+      "vistra-2026:cogentrix-integration",
+      "vistra-2026:gas-capacity-market",
+      "vistra-2026:leverage-fcf-discipline"
+    ]
   }
 ]

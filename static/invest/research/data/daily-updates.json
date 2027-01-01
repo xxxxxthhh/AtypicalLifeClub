@@ -3,6 +3,58 @@
   "mode": "live",
   "entries": [
     {
+      "id": "vistra-20270101",
+      "publishedDate": "2027-01-01",
+      "evidenceDate": "2027-01-01",
+      "type": "facts",
+      "reportId": "vistra-2026",
+      "signalId": "vistra-valuation-20270101",
+      "company": "Vistra",
+      "ticker": "VST",
+      "title": {
+        "zh": "Vistra 重新估值：股价与情景价值大致持平，仍缺合同价格和收购实绩",
+        "en": "Vistra re-valued: the price matches the scenarios, but contract prices and deal results are missing"
+      },
+      "change": {
+        "zh": "按 12 月 30 日收盘 $142.48 重新估值，情景加权每股 $143.8（+0.9%），由温和偏负变为大致平衡。Cogentrix 交割后净债务约 $24.1B，企业价值为 2027 年调整后 EBITDA 指引中点的 9.2x。立场维持谨慎、中确信度。",
+        "en": "Valuation was rebuilt at the December 30 close of $142.48. The weighted scenario value is $143.8 a share (+0.9%), so the skew moves from mildly negative to roughly balanced. Net debt after the Cogentrix close is about $24.1B, and enterprise value is 9.2x the 2027 adjusted EBITDA guidance midpoint. The stance stays cautious with medium conviction."
+      },
+      "meaning": {
+        "zh": "PJM 容量稀缺得到确认，但 12 月涨价来自上限提高；按看来已含 Cogentrix 的持仓比较，Vistra 的中标收入大致持平。公司展望 2027–2030 年每股自由现金流增长约 70%；全部实现时回报约 +28%，现价约反映一半。",
+        "en": "PJM capacity scarcity is confirmed, but the December price rise came from a higher cap. Against positions that appear to include Cogentrix, Vistra's auction revenue is about flat. The company outlines about 70% growth in free cash flow per share from 2027 to 2030. Met in full, that would return about 28%; the price reflects about half."
+      },
+      "next": {
+        "zh": "2026 年 10-K（法定期限 2027 年 3 月 1 日）：看 Cogentrix 实绩、交割后现金流，以及 Meta 首批交付是否开始。",
+        "en": "The 2026 10-K (statutory deadline March 1, 2027): realized Cogentrix results, cash flow after the close, and whether first Meta deliveries have begun."
+      }
+    },
+    {
+      "id": "minimax-20270101",
+      "publishedDate": "2027-01-01",
+      "evidenceDate": "2026-12-31",
+      "type": "facts",
+      "reportId": "minimax-2026",
+      "signalId": "minimax-price-reset-lockup-20261231",
+      "company": "MiniMax Group",
+      "ticker": "0100.HK",
+      "title": {
+        "zh": "股价跌 29%，估值假设没变；立场维持谨慎",
+        "en": "The shares fell 29% while the valuation assumptions stayed the same; the stance stays cautious"
+      },
+      "change": {
+        "zh": "按 12 月 31 日收盘价 HK$183.7 重算，加权仍约每股 HK$301，由高于股价 16% 变为 64%。变化全部来自股价，没有找到新的经营或现金流数字。立场维持谨慎、低确信。",
+        "en": "Recalculated at the December 31 close of HK$183.7, the grid still weights to about HK$301 per share, now 64% above the price instead of 16%. The whole change comes from the price; we found no new operating or cash-flow figure. The stance stays cautious with low conviction."
+      },
+      "meaning": {
+        "zh": "差距变大不等于公司变好。退出倍数从 40 倍毛利降到约 24.7 倍，估值就只等于股价；上调条件要求的毛利率和现金消耗都没达到。下跌的确切原因没有找到。",
+        "en": "A wider gap does not mean a better company. At an exit of about 24.7x gross profit instead of 40x, the value only equals the price, and the upgrade tests on gross margin and cash burn both fail. We did not find the cause of the fall."
+      },
+      "next": {
+        "zh": "1 月 8 日，创始人和另外三名执行董事的 91.49M 股禁售期结束，其中 81.10M 股是未上市 B 类股；看权益披露和 12 月证券变动月报。之后看 2026 全年毛利率和现金流，以及 7 月 14 日前后到期的可转债。",
+        "en": "On January 8 the lock-up ends on 91.49M shares tied to the founder and the three other executive directors, of which 81.10M are unlisted Class B. Watch disclosure-of-interest filings and the December securities return, then full-year 2026 gross margin and cash flow, and the convertible bond due around July 14."
+      }
+    },
+    {
       "id": "mp-20261231",
       "publishedDate": "2026-12-31",
       "evidenceDate": "2026-12-31",

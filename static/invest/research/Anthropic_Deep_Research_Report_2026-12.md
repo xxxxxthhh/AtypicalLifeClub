@@ -1,7 +1,7 @@
 # Anthropic (ANT) Deep Research Report
 
 Coverage date: 2026-12-13
-Last updated: 2026-12-13
+Last updated: 2026-12-31
 Ticker: NASDAQ: ANT
 Disclaimer: This report is for informational and research purposes only. It does not constitute investment advice. Please conduct your own due diligence.
 
@@ -189,6 +189,8 @@ Dario Amodei and Daniela Amodei have served as CEO and President since the compa
 
 The founders' Class F share carries 50.1% of general voting power. The Long-Term Benefit Trust elects a board majority through Class T. The November 25 Form 8-K confirms execution of the stockholders' agreement [3]. That protects long-term research while giving outside holders limited power to change procurement. The test of capital allocation is whether new deals reduce expenses relative to sales.
 
+**Added 2026-12-31: founder control has no fixed end date.** Counting the Founder LLC's Class F share, the seven co-founders together hold about 61.1% of general voting power after the offering, or about 11.0% without it. New Class A shares do not dilute the Class F vote. Class F is redeemed only after a 450-day transition, which starts once fewer than three Continuing Founders have been in place for 90 consecutive days, or earlier if a supermajority of them agrees or the Founder LLC dissolves. [1], pp. 113–114, 256–257 and 315–316.
+
 | Counterparty | Disclosed terms [1][2][5][6] | Implication for the chain |
 |---|---|---|
 | Amazon | At least $110B from May 2026 to April 2036, also holds convertible notes | The floor can support cloud bookings even when usage lags |
@@ -240,6 +242,17 @@ Rising sales alongside worsening compute intensity and cash flow would indicate 
 
 **Check collateral and liquidity too.** The $15B secured revolver had no borrowings at September 30 but supported $0.205B of standby letters of credit. From year-end 2026, the agreement requires at least $5B of quarter-end liquidity as defined by the facility [1], p. 171. Where equipment leases have started but principal payments are unavailable, the cash test remains unverified. If principal turns a positive balance negative, first check asset additions and repayment dates. Improved operating cash flow alone cannot establish falling unit costs.
 
+### Legal, regulatory and conduct risks (added 2026-12-31)
+
+None of these items is itself a test in the table above, and none is quantified in §8.
+
+- **Pentagon supply-chain designation.** In February 2026 the President directed federal agencies to stop using the company's technology, and on March 4 the Department of War designated it a supply-chain risk under two statutes, 10 U.S.C. § 3252 and Section 4713 of the Federal Acquisition Supply Chain Security Act. A California federal court ruled largely for the company on August 27, finding the actions unconstitutional retaliation and the § 3252 designation beyond statutory authority, and the government filed notices of appeal. On September 25 the D.C. Circuit upheld the Section 4713 designation by 2–1. The company asked the full court to rehear the case, and we found no ruling on that request as of December 31. The company says it may suffer material revenue losses, and that the outcome could affect sales to agencies and to their contractors. [1], p. 77, pp. 250–251 and p. F-66.
+- **Export restrictions on models.** In June 2026 the Commerce Department restricted worldwide exports of Fable 5 and Mythos 5. The company disabled both models for every customer until it had updated its safeguards and the restrictions were lifted. It warns that similar controls could recur, last longer or cover more models. [1], p. 104.
+- **Copyright and data use.** The $1.5B Bartz class settlement received district court approval in July 2026 and was expensed in 2025. At September 30, $0.45B was still recorded as a current liability, so paying it will reduce operating cash flow in later quarters, including the cash test above. Suits by music publishers, by authors and publishers who opted out of the settlement, and by Canadian plaintiffs are pending, and statutory damages could add to the cost. Reddit's separate suit over its data was narrowed in September 2026 to contract, interference and unfair competition claims. [1], p. 97 and pp. F-61 to F-62.
+- **Revenue from customers who broke the rules.** The company estimates that about 5% to 7% of nine-month revenue came from customers later found to have violated its usage policy or commercial terms. On $33.242B that is about $1.7B to $2.3B by our calculation. It expects the share to fall after stepping up enforcement in August and September, and says the timing and size of any effect on growth are uncertain. Slower growth in Q4 could therefore partly reflect enforcement. [1], p. 151.
+- **FTC inquiry.** In October 2026 the FTC sent a civil investigative demand on consumer protection, privacy and product security. It asserts no claims. [1], p. 251.
+- **Reports since the prospectus.** These come from secondary reporting and we have not verified them. Yahoo Finance, citing The New York Times, reported on December 30 that SpaceX staff had used Claude to help train Grok. It said SpaceX shut down the projects after Anthropic complained, staff training Grok lost access permanently, and Anthropic gained the right to audit SpaceX's use. Elon Musk accused the Times of "half-truths and outright lies", though the article notes that he did not explicitly deny the use. He said he had briefly cut off access himself over a data dispute that was resolved within days, and that Tesla had signed a long-term agreement to use Anthropic's models the week before [7]. We found no company announcement of the Tesla agreement or its terms. SpaceX's subsidiary supplies the SpaceXAI compute in §4, which either side can cancel on 90 days' notice once the initial periods end in January and March 2027 ([1], p. 180). We found no company filing that reports a cancellation or default, so the contract-payment reading is unchanged. Separately, a proposed class action filed on December 30 alleges that Claude Desktop collected device information without adequate consent. According to the plaintiffs' counsel, the company says the test ran from December 15 to 27, reached fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop, did not read chats and has been turned off, and it concedes the code was broader than the test required [8]. No class has been certified.
+
 ## 8. Valuation and implied expectations <!-- report-module:valuation -->
 
 ### Counting shares after the IPO
@@ -262,6 +275,26 @@ At September end, $95.562B of cash and $36.283B of short-term investments totale
 **From legal shares to price-linked issuance.** The 13,366,642,276 shares above start with the September counts adjusted for the transaction. Adding 561,963 Class A and 848,882 Class N acquisition shares and 27,991,850 Class N matching shares issued after September gives 13,396,044,971 identifiable shares, pending a fresh period-end count. The broad calculation already includes all three, plus 1,590,190 acquisition holdbacks and up to 553,441,297 potential matches on vested awards. [1], pp. 23–26.
 
 The public benefit framework in [1] separately sets milestones at each 50% increase from the $83 IPO price, starting at $124.50 and $186.75. The close must exceed a milestone on at least 90 of the trailing 120 consecutive trading days and the average close over the ten trading days before issuance must also exceed it. At each qualifying milestone the board may issue up to 2% in Class N shares, measured then including options, RSUs, convertible securities and fund holdings. A one-day move cannot trigger an automatic grant. Future discretionary grants are outside today’s stress count.
+
+### When existing shares can be sold (added 2026-12-31)
+
+The lock-up ends in stages. The table gives the most Class A and Class N shares that could be sold from each date under the prospectus. It is not a forecast of sales. Goldman Sachs and Morgan Stanley, acting jointly, may release locked-up shares earlier. [1], p. 123, pp. 318–321 and pp. 334–336.
+
+| Earliest date | Maximum shares, A + N | Note |
+|---|---:|---|
+| 2026-11-19 | 315M | Non-founder directors and officers, current and former employees and consultants |
+| 2026-12-15 | 303M | Date has passed |
+| 2027-01-05 | 303M | Next release |
+| 2027-01-19 | 353M | |
+| 2027-02-02 | 353M | |
+| Second full trading day after FY2026 results | About 1.7B | Results date not announced |
+| Days 13, 27, 41, 55 and 69 after FY2026 results | 480M each | |
+| Second full trading day after Q1 2027 results, or after the close on 2027-05-17 if earlier | About 3.0B | Day 180 after the prospectus. Includes up to 29% of each co-founder's locked-up holdings |
+| Days 34, 48, 62 and 76 after Q1 2027 results | 447M each | |
+| Second full trading day after Q2 2027 results | 558M | Then 502M each on days 27, 41, 55, 69 and 83 |
+| Second full trading day after Q3 2027 results, or after the close on 2027-11-18 if earlier | About 1.9B | Day 365 after the prospectus, includes the rest of the co-founders' shares |
+
+The January 5 release equals about 27% of the 1.127B shares sold in the IPO, and the first release after FY2026 results about 1.5 times that total. Affiliates also face Rule 144 volume limits. The 0.313253B placement shares are outside the lock-up, but they are restricted securities and need registration or an exemption to be resold. Non-affiliates can generally use Rule 144 after six months, or from about May 20, 2027 by our calculation, and Google has registration rights. The schedule changes how many shares can trade, not how many exist. Outstanding shares, options and restricted stock units are already in the 18.304B stress count, so the valuation above is unchanged.
 
 ### Three valuation tests
 
@@ -323,6 +356,7 @@ Why do the methods diverge? The mature terminal value is only 3.33 times fifth-y
 
 | Window | Primary evidence | How to read it |
 |---|---|---|
+| 2027-01-05, 01-19 and 02-02 (added 2026-12-31) | Lock-up schedule in [1], then Forms 4 and 144 | Up to 303M, 353M and 353M more shares can be sold. Eligibility is not a sale, and only some holders must report |
 | FY2026 results | 10-K revenue, expenses, cash flows and notes | Subtract the first nine months from full-year results and isolate Q4 cash outlays from listing-related equity charges |
 | From January and March 2027 | Contract amendments and subsequent filings | Track expenses as SpaceXAI cancellation options open and replacement capacity arrives |
 | Q1 2027 onward | 10-Q and cloud counterparties' disclosures | First opportunity to test two new quarters of revenue, costs and cash together |
@@ -354,7 +388,7 @@ At the 2026-12-11 close of $121.64, assuming 18.304B shares, $200B of net cash i
 | Alphabet and Broadcom | Separate hosted TPUs, direct purchases and third-party leases | Count a block of capacity once across routes |
 | NVIDIA and AMD | Distinguish strategic equity from delivered systems | Investing does not secure future chip share |
 
-[1] [SEC final prospectus dated 2026-11-18, filed on November 19](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm). Shares and treasury method on pp. 20–26 and 132, quarterly results on pp. 165–169, notes and commitments on pp. 172–181. See consolidated cash flows and Notes 2, 7 and 8 for revenue, leases and functional expenses.
+[1] [SEC final prospectus dated 2026-11-18, filed on November 19](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm). Shares and treasury method on pp. 20–26 and 132, quarterly results on pp. 165–169, notes and commitments on pp. 172–181. Lock-up schedule on pp. 318–320 and 334–336, added 2026-12-31. See consolidated cash flows and Notes 2, 7 and 8 for revenue, leases and functional expenses.
 
 [2] [Company closing release, 2026-11-20](https://www.anthropic.com/news/ipo-close). Primary and secondary sales, full option and strategic placement.
 
@@ -365,3 +399,7 @@ At the 2026-12-11 close of $121.64, assuming 18.304B shares, $200B of net cash i
 [5] [Anthropic and Amazon compute partnership, 2026-04-20](https://www.anthropic.com/news/anthropic-amazon-compute). Trainium and capacity arrangements. Later figures in [1] govern.
 
 [6] [Anthropic, Google and Broadcom TPU agreement, 2026-04-06](https://www.anthropic.com/news/google-broadcom-partnership-compute). Delivery routes. Actual production timing remains to be verified.
+
+[7] [Yahoo Finance, 2026-12-30](https://finance.yahoo.com/technology/article/musk-reveals-long-term-tesla-deal-with-anthropic-after-report-spacex-secretly-used-its-ai-to-train-grok-185059921.html). Secondary report on SpaceX's use of Claude. The New York Times article and the contracts were not opened.
+
+[8] [Complaint, Boswell et al. v. Anthropic, PBC, No. 3:26-cv-17205, N.D. Cal., filed 2026-12-30](https://www.hallattorneys.com/dockets/anthropic/01-complaint.pdf). Hosted by the plaintiffs' counsel, whose [summary page](https://www.hallattorneys.com/news/anthropic-class-action) gives the company's response. These are allegations.

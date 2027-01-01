@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-31",
   "defaultTimezone": "America/New_York",
   "entries": [
     {
@@ -117,24 +117,13 @@
     {
       "reportId": "eqix-2026",
       "company": "Equinix",
-      "expectedDate": "2027-01",
+      "expectedDate": "2027-02",
       "precision": "month",
       "status": "estimated",
       "session": "not-applicable",
-      "sourceUrl": "https://beta.earningswhispers.com/stocks/EQIX",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000030/eqix-20260211.htm",
       "sourceType": "monitoring",
-      "verifiedAt": "2026-12-21",
-      "call": {
-        "eventType": "call",
-        "timezone": "America/New_York",
-        "expectedDate": "2026-10-28",
-        "localTime": "17:30",
-        "precision": "day",
-        "status": "stale",
-        "sourceUrl": "https://newsroom.equinix.com/2026-10-01-MEDIA-ALERT-Equinix-Sets-Conference-Call-for-Third-Quarter-Results",
-        "sourceType": "issuer-ir",
-        "verifiedAt": "2026-10-20"
-      }
+      "verifiedAt": "2026-12-31"
     },
     {
       "reportId": "nebius-2026",
@@ -238,13 +227,13 @@
     {
       "reportId": "gevernova-2026",
       "company": "GE Vernova",
-      "expectedDate": "2026-10-28",
+      "expectedDate": "2027-01-27",
       "precision": "day",
-      "status": "stale",
-      "session": "before-open",
-      "sourceUrl": "https://www.gevernova.com/investors/events",
-      "sourceType": "issuer-ir",
-      "verifiedAt": "2026-08-18",
+      "status": "estimated",
+      "session": "unspecified",
+      "sourceUrl": "https://beta.earningswhispers.com/stocks/GEV",
+      "sourceType": "monitoring",
+      "verifiedAt": "2026-12-31",
       "call": {
         "eventType": "call",
         "timezone": "America/New_York",
@@ -349,13 +338,13 @@
     {
       "reportId": "coinbase-2026",
       "company": "Coinbase",
-      "expectedDate": "2026-10-29",
-      "precision": "day",
-      "status": "stale",
-      "session": "after-close",
-      "sourceUrl": "https://investor.coinbase.com/news/news-details/2026/Coinbase-Announces-Date-of-Third-Quarter-2026-Financial-Results/default.aspx",
-      "sourceType": "issuer-ir",
-      "verifiedAt": "2026-10-15"
+      "expectedDate": "2027-02",
+      "precision": "month",
+      "status": "estimated",
+      "session": "not-applicable",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000011/coin-20260212.htm",
+      "sourceType": "monitoring",
+      "verifiedAt": "2026-12-31"
     },
     {
       "reportId": "amzn-2026",
@@ -562,13 +551,13 @@
     {
       "reportId": "quanta-services-2026",
       "company": "Quanta Services, Inc.",
-      "expectedDate": "2026-10-29",
-      "precision": "day",
-      "status": "stale",
-      "session": "before-open",
-      "sourceUrl": "https://investors.quantaservices.com/news-events/press-releases/detail/406/quanta-services-announces-third-quarter-2026-earnings-release-webcast-schedule",
-      "sourceType": "issuer-ir",
-      "verifiedAt": "2026-10-14"
+      "expectedDate": "2027-02",
+      "precision": "month",
+      "status": "estimated",
+      "session": "not-applicable",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1050915/000119312526058069/d101511d8k.htm",
+      "sourceType": "monitoring",
+      "verifiedAt": "2026-12-31"
     },
     {
       "reportId": "alphabet-2026",
