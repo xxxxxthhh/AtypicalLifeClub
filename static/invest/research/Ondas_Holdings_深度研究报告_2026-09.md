@@ -2,7 +2,7 @@
 
 标的收录日期：2026-09-21
 
-最近更新日期：2026-12-29
+最近更新日期：2026-12-31
 代码：NASDAQ: ONDS
 免责声明：本报告仅用于信息与研究交流，不构成任何投资建议，请自行完成尽职调查。
 
@@ -174,6 +174,7 @@ Ondas 的 TTM 倍数只与同为微型无人机叙事股的 Red Cat 同档，而
 - 9 月 30 日商誉 $1,500.967M 加无形资产净额 $1,025.448M，占总资产 $4,027.840M 的 62.72%。公司在三季报中称未发现期中商誉减值迹象，因此未作期中减值测试。DZYNE 交割后贡献营收 $30.1M、净亏损 $22.2M，初步对价修订为 $850.493M、商誉为 $536.148M。合并备考表涵盖多宗交易，仍缺 DZYNE 单体可比数据。 [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm)
 - 12 月 23 日，子公司 BIRD Aerosystems 获得一个欧洲北约成员国约 $60M（€55M）的合同，内容为特种任务飞机、情报监视侦察系统与机载导弹防护系统，公司未给出交付时间表。12 月 24 日，DZYNE 获得美国陆军三年期反无人机 IDIQ 合同，上限 $500M，已下达首个交付订单，合同预计执行至 2029 年 12 月。公司说明实际收入取决于后续交付订单，上限不等于订单额，本次估值没有计入。 [12 月 23 日公告](https://ir.ondas.com/press-releases/detail/346/ondas-secures-approximately-60-million-contract-from) · [12 月 24 日公告](https://ir.ondas.com/press-releases/detail/347/ondas-dzyne-technologies-awarded-u-s-army-counter-uas)
 - **2026-12-29 新增：** 公司宣布获得 $15M 的 IRONWAVE 后续订单，内容为多套地面与空中无人系统一体化装备，属于客户现有项目的扩展，计划 2027 年第一季度开始交付。公告没有点名客户。这笔订单约为 9 月 30 日公司口径在手订单 $835M 的 1.8%。公告没有说明收入确认时间，也没有提及 FY2026 或 FY2027 收入目标，因此订单转化监测项的读数不变，估值也没有计入。公司同时提到近期设立的陆地系统部门（Land Systems Division，11 月 12 日 Q3 业绩稿已披露设立陆地系统业务单元），并预计 2027 年还有追加订单，后者是公司预期。 [12 月 29 日公告](https://ir.ondas.com/press-releases/detail/348/ondas-secures-15-million-follow-on-order-for-combat-proven)
+- **2026-12-31 新增：** 德国联邦经济和能源部批准 Ondas 收购 Stemme GmbH，后者生产 ULTRA 侦察机的机身。这笔全现金交易还须满足惯常交割条件，公司预计 2027 年 1 月交割。Q3 10-Q 披露的对价约 €22.3M，折合约 $25.1M，当时预计 2027 年第一季度交割。本报告的示意流动资金和 EV 已经扣除这 $25.1M，因此不变。公司还提出到 2028 年每月生产 10 架 ULTRA，并计划在美国建设 34.5 万平方英尺的生产园区，公告没有给出园区的投资额。 [12 月 31 日公告](https://ir.ondas.com/press-releases/detail/349/ondas-secures-german-regulatory-clearance-for-stemme) · [Q3 10-Q 附注 18](https://www.sec.gov/Archives/edgar/data/1646188/000119312526458517/onds-20260930.htm)
 
 ### 历史分析 · 2026-09-18 锚点，2026-12-24 已被取代
 
@@ -705,6 +706,7 @@ EV 由市值加票据、收购类负债和少数股东权益，再减流动资�
 | FY2025 年报、October 2025 Offering 条款 | Form 10-K：https://www.sec.gov/Archives/edgar/data/1646188/000121390026035981/ea0282911-10k_ondas.htm | 申报于 2026-03-30 |
 | 在手订单、FY2026 与 Q3 指引、调整后 EBITDA／现金经营费用／毛利率的非 GAAP 对账、$982M LUS IDIQ、$140M 战斗工程车辆项目、DZYNE 与 Cyberhawk 描述 | Q2 2026 业绩稿 Exhibit 99.1：https://www.sec.gov/Archives/edgar/data/1646188/000119312526347973/onds-ex99_1.htm | 2026-08-13 |
 | 2026-12-29 新增：$15M IRONWAVE 后续订单、交付时间、陆地系统部门 | 公司公告：https://ir.ondas.com/press-releases/detail/348/ondas-secures-15-million-follow-on-order-for-combat-proven | 2026-12-29 |
+| 2026-12-31 新增：Stemme 收购获德国批准、预计交割时间、ULTRA 产量目标 | 公司公告：https://ir.ondas.com/press-releases/detail/349/ondas-secures-german-regulatory-clearance-for-stemme | 2026-12-31 |
 | Gate Technologies／Bron Technologies 收购对价与对赌条款 | Form 8-K：https://www.sec.gov/Archives/edgar/data/1646188/000121390026099531/ea0304980-8k_ondas.htm | 2026-09-14 |
 | 2026-08-28 8-K 经核为 World View 已发行股份的转售登记（99,105 股），非新增发行 | Form 8-K：https://www.sec.gov/Archives/edgar/data/1646188/000121390026095097/ea0303660-8k_ondas.htm | 2026-08-28 |
 | CEO 薪酬、薪酬与业绩对照、FY2025 净亏损 | DEF 14A：https://www.sec.gov/Archives/edgar/data/1646188/000121390026045735/ea0285575-02.htm | 2026-04-21 |

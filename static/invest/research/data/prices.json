@@ -505,11 +505,11 @@
       "symbol": "VST",
       "status": "carried-forward",
       "attemptedAt": "2027-01-01",
-      "baseDate": "2026-07-30",
-      "basePrice": 148.62,
+      "baseDate": "2026-12-30",
+      "basePrice": 142.48,
       "lastDate": "2026-12-30",
       "lastClose": 142.48,
-      "changePct": -4.1,
+      "changePct": 0.0,
       "currency": "USD"
     },
     {
@@ -613,11 +613,11 @@
       "symbol": "0100.HK",
       "status": "carried-forward",
       "attemptedAt": "2027-01-01",
-      "baseDate": "2026-12-24",
-      "basePrice": 259.0,
+      "baseDate": "2026-12-31",
+      "basePrice": 183.7,
       "lastDate": "2026-12-31",
       "lastClose": 183.7,
-      "changePct": -29.1,
+      "changePct": 0.0,
       "currency": "HKD"
     },
     {
