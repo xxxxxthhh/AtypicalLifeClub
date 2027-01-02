@@ -16159,14 +16159,14 @@
   },
   {
     "date": "2026-12-31",
-    "scoredCount": 170,
-    "medianRelativePct": 0.5,
+    "scoredCount": 173,
+    "medianRelativePct": 0.3,
     "nonNeutralBeatRate": 0.45794392523364486,
     "byBenchmark": {
       "COPX": {
         "scoredCount": 5,
-        "medianRelativePct": 3.0,
-        "nonNeutralBeatRate": 0.6,
+        "medianRelativePct": -0.4,
+        "nonNeutralBeatRate": 0.4,
         "byStance": {
           "cautious": {
             "scoredCount": 4,
@@ -16174,7 +16174,7 @@
           },
           "bearish-avoid": {
             "scoredCount": 1,
-            "medianRelativePct": 4.9
+            "medianRelativePct": -0.4
           }
         }
       },
@@ -16191,54 +16191,54 @@
       },
       "QQQ": {
         "scoredCount": 26,
-        "medianRelativePct": -3.7,
-        "nonNeutralBeatRate": 0.4090909090909091,
+        "medianRelativePct": -3.8,
+        "nonNeutralBeatRate": 0.45454545454545453,
         "byStance": {
           "constructive": {
             "scoredCount": 2,
-            "medianRelativePct": 9.1
+            "medianRelativePct": 9.3
           },
           "neutral-watch": {
             "scoredCount": 4,
-            "medianRelativePct": -0.5
+            "medianRelativePct": 0.0
           },
           "cautious": {
             "scoredCount": 15,
-            "medianRelativePct": -6.0
+            "medianRelativePct": -6.5
           },
           "bearish-avoid": {
             "scoredCount": 5,
-            "medianRelativePct": -4.4
+            "medianRelativePct": -7.2
           }
         }
       },
       "REMX": {
         "scoredCount": 1,
-        "medianRelativePct": 31.1,
+        "medianRelativePct": 29.4,
         "nonNeutralBeatRate": null,
         "byStance": {
           "neutral-watch": {
             "scoredCount": 1,
-            "medianRelativePct": 31.1
+            "medianRelativePct": 29.4
           }
         }
       },
       "SMH": {
         "scoredCount": 104,
-        "medianRelativePct": -0.3,
+        "medianRelativePct": -0.4,
         "nonNeutralBeatRate": 0.3793103448275862,
         "byStance": {
           "constructive": {
             "scoredCount": 10,
-            "medianRelativePct": -0.2
+            "medianRelativePct": 0.0
           },
           "neutral-watch": {
             "scoredCount": 46,
-            "medianRelativePct": 0.7
+            "medianRelativePct": 0.5
           },
           "cautious": {
             "scoredCount": 45,
-            "medianRelativePct": -4.8
+            "medianRelativePct": -5.0
           },
           "bearish-avoid": {
             "scoredCount": 3,
@@ -16247,8 +16247,8 @@
         }
       },
       "SRVR": {
-        "scoredCount": 4,
-        "medianRelativePct": 8.5,
+        "scoredCount": 5,
+        "medianRelativePct": 5.3,
         "nonNeutralBeatRate": 1.0,
         "byStance": {
           "constructive": {
@@ -16256,8 +16256,8 @@
             "medianRelativePct": 12.3
           },
           "neutral-watch": {
-            "scoredCount": 3,
-            "medianRelativePct": 5.3
+            "scoredCount": 4,
+            "medianRelativePct": 2.8
           }
         }
       },
@@ -16273,25 +16273,25 @@
         }
       },
       "XLU": {
-        "scoredCount": 27,
-        "medianRelativePct": 0.2,
+        "scoredCount": 29,
+        "medianRelativePct": -0.2,
         "nonNeutralBeatRate": 0.47619047619047616,
         "byStance": {
           "constructive": {
             "scoredCount": 5,
-            "medianRelativePct": -3.4
+            "medianRelativePct": -3.7
           },
           "neutral-watch": {
-            "scoredCount": 6,
-            "medianRelativePct": 5.0
+            "scoredCount": 8,
+            "medianRelativePct": 1.2
           },
           "cautious": {
             "scoredCount": 15,
-            "medianRelativePct": -1.1
+            "medianRelativePct": -0.2
           },
           "bearish-avoid": {
             "scoredCount": 1,
-            "medianRelativePct": 4.0
+            "medianRelativePct": 3.2
           }
         }
       }
